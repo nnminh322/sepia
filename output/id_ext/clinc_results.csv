@@ -1,0 +1,9 @@
+dataset,fit,view,feature,rule,n,correct,accuracy,macro,pair_both,wrong_other,two_way
+clinc,native,native,text,tfidf,2400,1922,80.08333333333333,80.08333333333333,,,
+clinc,native,native,all0,maha,2400,1974,82.25,82.25,,,
+clinc,native,native,all12,maha,2400,2205,91.875,91.875,,,
+clinc,native,native,all18,maha,2400,2269,94.54166666666667,94.54166666666667,,,
+clinc,native,native,all24,maha,2400,2249,93.70833333333334,93.70833333333334,,,
+clinc,native,native,all24,cosine,2400,2033,84.70833333333333,84.70833333333333,,,
+clinc,native,native,all24,sub8,2400,2117,88.20833333333333,88.20833333333333,,,
+clinc,native,native,all24,ridge,2400,2217,92.375,92.375,,,

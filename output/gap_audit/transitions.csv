@@ -1,0 +1,7 @@
+router,condition,trajectories,comparisons,ever_miss,final_miss,transient,lost_inputs,all_switch,all_lost,all_gain,new_switch,new_lost,new_gain,old_switch,old_lost,old_gain
+maha,original,288,2352,0,0,0,0,0,0,0,0,0,0,0,0,0
+maha,changed,864,7056,110,62,11,11,214,24,14,76,19,0,138,5,14
+multi,original,288,2352,0,0,0,0,0,0,0,0,0,0,0,0,0
+multi,changed,864,7056,70,20,11,9,156,16,14,54,12,0,102,4,14
+sig,original,288,2352,1,1,0,0,1,0,0,1,0,0,0,0,0
+sig,changed,864,7056,70,70,1,12,68,19,4,68,19,4,0,0,0

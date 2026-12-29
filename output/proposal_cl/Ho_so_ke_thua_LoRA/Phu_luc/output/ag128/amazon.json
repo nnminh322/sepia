@@ -1,0 +1,4445 @@
+{
+ "task": "amazon",
+ "options": [
+  "imdb",
+  "yelp"
+ ],
+ "overlaps": {
+  "mnli": 0.7560610876197194,
+  "cb": 0.7577507836030429,
+  "wic": 0.7269879784098472,
+  "copa": 0.5377297535072093,
+  "qqp": 0.7610710174477033,
+  "boolq": 0.7106686604845416,
+  "rte": 0.743967322468681,
+  "imdb": 0.8719260835774552,
+  "yelp": 0.8825544090344649
+ },
+ "rows": [
+  {
+   "index": 1507,
+   "group": "a97189671f5bd1e1af72741012c931b3cd2baec3a590cfcbae19147a2a6a821c",
+   "prompt_hash": "f6277e9a5c71ebe6ea129f85fd711c1273ba0f9fe745e3c13c548c2b24c4d1b9",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.36242491006851196,
+   "raw": 3.0182220935821533,
+   "prox": 0.36242491006851196,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 679,
+   "group": "1a59852ad8dd3eee73bd6df770639753da79947225d409fb1fc1789b2d4279ee",
+   "prompt_hash": "7177d5b8b4e7de0d391b9c136d2bdefa33183cc04d81e5eef692c74b399f5f06",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.43392273783683777,
+   "raw": 3.569085121154785,
+   "prox": 0.43392273783683777,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 2793,
+   "group": "b8994940821eb0382a3c2f81d90e2cb4baeccb8a788169c5faf5ab3ff844084a",
+   "prompt_hash": "d59b3e67f11d410411ade138017e32f2259dd21b76446286f6a9bf1b445da8b7",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.4690239429473877,
+   "raw": 3.093384027481079,
+   "prox": 0.4690239429473877,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 4800,
+   "group": "feb293ea1c8942e5a49b2ffff6f17f0043364c1b5521b86ae18b3ab6a1ff9853",
+   "prompt_hash": "c3a1872bf42abd5d111cd03dc888d7284abd4e71cabdd0d58824a180af978b95",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.3939332067966461,
+   "raw": 3.805758237838745,
+   "prox": 0.3939332067966461,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 2428,
+   "group": "405870a98bcd70a0142a713d2424987c90898db5af6035e3c23cf83ea4b4e74e",
+   "prompt_hash": "12ecf7acfc589b5fa6bf7707c08d06a0e5dc5f982843fb395a46d599a34ab3a7",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3950332701206207,
+   "raw": 3.472287654876709,
+   "prox": 0.3950332701206207,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 1423,
+   "group": "bea49c24d44213c896bf968b44cab3aa58e0e7fcd26cce846bf6b30b7b771c6f",
+   "prompt_hash": "3b25a579cf51497861a63dfe4244ad273a53c953b2b3b31e41443661e6a55d6c",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.4113125801086426,
+   "raw": 3.1265246868133545,
+   "prox": 0.4113125801086426,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 422,
+   "group": "f279c2e2e7905a27fd395c3826348307db03cf67494cb7b16df5241745899153",
+   "prompt_hash": "88727c0547eb7cd68f3d1bbfb20d6fe8dbe36b70c65331776507faac585a6c48",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.3813793957233429,
+   "raw": 3.0602126121520996,
+   "prox": 0.3813793957233429,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 1360,
+   "group": "558c436b1e40a6b65de7390c4727cb0cfb6231efcb175d67c152ab787ccccbc5",
+   "prompt_hash": "675e81b5cdddb5b56acc4062f4705fe025760c0301159ec74ac555211c376277",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.3390943706035614,
+   "raw": 2.9665374755859375,
+   "prox": 0.3390943706035614,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 1931,
+   "group": "3a64df7a8e562254de6a58c2594c64425206868c0ca2c8a418995f909e4417bb",
+   "prompt_hash": "9ed4b6f85fb5a9fc8ad37768abb99b2d73521c86b83e2cf5173a7d5f6a7f13f1",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.3691820800304413,
+   "raw": 3.738182306289673,
+   "prox": 0.3691820800304413,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 2102,
+   "group": "1c918abac3a0a92d8154aa3b3a996565e66341b85f7b62705d11dd7cea0855b8",
+   "prompt_hash": "c8e695ff62d540fca3c11d6c44e21da7f964ae0d9113abfe54bd86725d10c8ae",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.433112770318985,
+   "raw": 3.5670690536499023,
+   "prox": 0.433112770318985,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 3816,
+   "group": "18166459e5f5b73c2e2fb428fae3374ae29b2e46f04f9d5ce4ff25b6411de344",
+   "prompt_hash": "b9a28b039ca1ef40932bac166a01d78f9946957346409bc0fa42eb0af6ce8398",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.38874250650405884,
+   "raw": 3.791586399078369,
+   "prox": 0.38874250650405884,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 4643,
+   "group": "8a836be871d71bf5ea6189e6d280241516fea8fb9f05e3650833e63ebf1b4915",
+   "prompt_hash": "86201dcb71d052272b4da98c8d61c2be7ed6a6cfe4767ae062900ea6660e721c",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.45532339811325073,
+   "raw": 3.0645344257354736,
+   "prox": 0.45532339811325073,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 1981,
+   "group": "cd805d10743fb87477f8361701afedf25b78dfe08b23bfef4428497a7c1cf322",
+   "prompt_hash": "a943f3d12bdfc35b8ef4dcc5afd6667ccc7468a54429b349f32ac2b86f6835b6",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.42356938123703003,
+   "raw": 2.997668504714966,
+   "prox": 0.42356938123703003,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 2921,
+   "group": "c473ea2b53d42aa41ac762c7d177de41b4ce371c470d82519d95565711c3a2ed",
+   "prompt_hash": "78b185c4fde0bd2c6742a701144bb3abded0109e654a50abd77cff023df73122",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.38966259360313416,
+   "raw": 3.4589200019836426,
+   "prox": 0.38966259360313416,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 4746,
+   "group": "0cdb970f43d4609d24b3e4fe0a67884b55f7832d1f44165d4371080e634a359f",
+   "prompt_hash": "7bba0b0601eb45a41c231182d2b77d8687862535404a9dccefe3f31552d1d763",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.30087143182754517,
+   "raw": 2.8818607330322266,
+   "prox": 0.30087143182754517,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 1522,
+   "group": "aa723ac9a4fba7cae33e350227320c30ca4f23b625dcd64a421cfbe1e320ed15",
+   "prompt_hash": "2de5d6ed68a89c8862ee63153d536e02aca8ac89502f3690050460425674a4ff",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.37060338258743286,
+   "raw": 3.0363402366638184,
+   "prox": 0.37060338258743286,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 3184,
+   "group": "6718a4b9ec88dcfa3c32462c0f9eaca79fc5abbd863059a78ba09914266c31dd",
+   "prompt_hash": "2e916372e5f83db9a35c1cbb24be62f9a71748f2ecddeb69cc802acf51490416",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.40365269780158997,
+   "raw": 3.8322947025299072,
+   "prox": 0.40365269780158997,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 2745,
+   "group": "2c08ac9855921ff79a0d62b6d1abb508cca9d53b9166fe6343ea7b412a471846",
+   "prompt_hash": "e8cf1df11fbfbd0e93ef5e30d375a4a4553d9ad18a835f1574f5c0cba5b08f9c",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.3543172776699066,
+   "raw": 3.0002613067626953,
+   "prox": 0.3543172776699066,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 2646,
+   "group": "bc595b266e287515b66c111fc216fe1115e518d9848bc80560460b4383803434",
+   "prompt_hash": "a7b8dd880a98955fd03fcc2f44c8c0aa3e875e794d7182d9947c3cc617e7ebf1",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.4351036548614502,
+   "raw": 3.572024345397949,
+   "prox": 0.4351036548614502,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 4926,
+   "group": "da3efab0a6497315e802581fb010eee5841f3dd09677c2d8ad0d2abc20391134",
+   "prompt_hash": "bc43e5419cebb40c0b222f006b5741bad0906622ccc90f64d12dfc6daf9c8627",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.38329577445983887,
+   "raw": 3.7767157554626465,
+   "prox": 0.38329577445983887,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 3778,
+   "group": "4dda192c4114148068eb1b65aabbf2a7997737168f814ba74a48b7ddbdf1e928",
+   "prompt_hash": "436ffc39ef3a45cf81674dcebc71f99e9c84fb50797ebe3c4a69e466f5c6bbed",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.3964304029941559,
+   "raw": 3.8125762939453125,
+   "prox": 0.3964304029941559,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 790,
+   "group": "eba8d97c29fc3c029f0328a670175777876c166c63b3eaa2f307abd2257a627e",
+   "prompt_hash": "f5a691aaa7d96e7e1a2d2bfcf72b0d1a5a7494b76ff0d9cf2c9de7bd8dabab66",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.43751823902130127,
+   "raw": 3.5780344009399414,
+   "prox": 0.43751823902130127,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 4664,
+   "group": "4d7b6e524799d7a104785cffc68d1445dab9113d53f7d99d2cba1ec26d619723",
+   "prompt_hash": "9a783a106eb89f3007b62e3ad60a08f831cbef35e32dd8878038c9e41f432480",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.44550570845603943,
+   "raw": 3.043860673904419,
+   "prox": 0.44550570845603943,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 1811,
+   "group": "d335d43fb5d166c69eee4d802d562e12311b68bcb24644d785dfd09ea408522c",
+   "prompt_hash": "51e915e51576417d96a540e9c38f9695e0eda2741d73e8044813f31f80daca80",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.4045187830924988,
+   "raw": 2.957552909851074,
+   "prox": 0.4045187830924988,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 4261,
+   "group": "e8384929bfece418c6c1401a4d22794902d056887049f1a01f65de5a9b6c75d1",
+   "prompt_hash": "52034b4760840f76ddbad0a31fabdbe8522074a1b0970d26eaa92faa2456ddaa",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.412924200296402,
+   "raw": 3.5168190002441406,
+   "prox": 0.412924200296402,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 2183,
+   "group": "41b30eff3406e38d7af6c04fbe7a2e9c2537ae3bc9b2bcdfb608186af3b59b57",
+   "prompt_hash": "0abda337ba67830d71e5355037c2c7ce180ca1e61905106a6a0e1ea9a2c793c2",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.40200987458229065,
+   "raw": 3.8278095722198486,
+   "prox": 0.40200987458229065,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 4699,
+   "group": "9c4b86c6e78b57333a0889550e0bcc83124290313d5eb234588d769ac677f95d",
+   "prompt_hash": "c2b552fe3f70dcaa54838d28677804aa746b3b8995921011dd85d746733073ce",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.44113320112228394,
+   "raw": 3.034653425216675,
+   "prox": 0.44113320112228394,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 2320,
+   "group": "d034c77157ce59a54eede797cf7631a9146af123be7a23ae86cbe80f62aca6a5",
+   "prompt_hash": "87ea148d946441f085cc5e9c1855b96327f391712dba2c1c30acc1d9fc558f29",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.3917413353919983,
+   "raw": 3.799773931503296,
+   "prox": 0.3917413353919983,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 3001,
+   "group": "76f5f7b7e47b883c5e946431f691570c84adc63ec311989d5db352d43214de88",
+   "prompt_hash": "969233475a4c73fa47580df80eb0a821ae58204ce2dcd0000f6bfea58e699637",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.40837782621383667,
+   "raw": 3.120023250579834,
+   "prox": 0.40837782621383667,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 1009,
+   "group": "7bc96e7babac1bda92f73f1d75a540b960ff6c608b38e6d743f755a23e2b5c15",
+   "prompt_hash": "bb62234c6be21a17b46b68704ffdd1499cf920fb0c8dcbba53c197a8d7deec36",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.41801756620407104,
+   "raw": 2.9859778881073,
+   "prox": 0.41801756620407104,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 3438,
+   "group": "747c62bdcc71f323ceefc182a1248ae9cedf834063ffa965fbe54003285310d0",
+   "prompt_hash": "4f0c027c5bcf8006c3c03edeeb43aa03ef807008d78850f6cfdbf4e21cffa492",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.43034955859184265,
+   "raw": 3.0119457244873047,
+   "prox": 0.43034955859184265,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 1628,
+   "group": "2c6dee37cf7a6a6118cf7bcd56b5e7f3f8c39113c3e6a1c70ba8162338665a26",
+   "prompt_hash": "eefcfebfa57c2ce7ddb4fe2585b8069b729af3338233703972023047ee543e24",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3439817428588867,
+   "raw": 2.9773645401000977,
+   "prox": 0.3439817428588867,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 4641,
+   "group": "332d7ae67632bb79fd5c0bebd4b15b7a80da8d2f349fd98a196e9b5b7f010370",
+   "prompt_hash": "6ea28ffa42138cb57d87b450593d74003a2c960122597b9893ce3bdcb106a5be",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.4528956115245819,
+   "raw": 3.616309404373169,
+   "prox": 0.4528956115245819,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 4336,
+   "group": "216258f55f9a4074617704fc0e3c9dcd91ae44c3e4b52e5dd78d0f58e84404f0",
+   "prompt_hash": "09c370df5e9468144fdc292ae8af363580c6e4fd580b0af51499bf82212cef6c",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.4169580638408661,
+   "raw": 2.9837467670440674,
+   "prox": 0.4169580638408661,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 879,
+   "group": "5785b7c5ae67d28e3938455db74fee5a508774d7466527db58cc7cbb22adf67a",
+   "prompt_hash": "7bf4dea9d688b182fadd390fbf95cbc0e42488e21051d74f4fbe8d2951e9bccb",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.3935914635658264,
+   "raw": 3.087266445159912,
+   "prox": 0.3935914635658264,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 4822,
+   "group": "f9a530ce87a5b113669af072212151159d9055e8b5eb77f44ee075099ed40bff",
+   "prompt_hash": "805a9cec2c642d0289999638b6949053a5621d7030fea8dd2897a0f961524a57",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.39578676223754883,
+   "raw": 3.810818910598755,
+   "prox": 0.39578676223754883,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 3255,
+   "group": "c74e05b1e00ad57cfbca58e8a78cf32bcbbe9e5cacf444f36357c55c955270b9",
+   "prompt_hash": "a43505681b56d158d6663c1f96eda8da5ff5f2a8a41fa9d1e79b8370a1ffd99f",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.41193732619285583,
+   "raw": 2.9731743335723877,
+   "prox": 0.41193732619285583,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 3467,
+   "group": "f1382ab6dbc3be67b627e224f11320160490362835175d60bb298864ba008449",
+   "prompt_hash": "c02d3f30ecfdccdc25d3797bb5e8a50b17ed6a37689e2be8d2c2edb383be513d",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.42818009853363037,
+   "raw": 3.0073773860931396,
+   "prox": 0.42818009853363037,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 2997,
+   "group": "73fdadc97d478614f62e521a7d2bf4decfe9ac59f61b0e17ab136007cd50a9d3",
+   "prompt_hash": "a1364a7085c14ff7d9f00b28ecb8a125e8fc462ede5523d0671289a098333782",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.410525381565094,
+   "raw": 3.510848045349121,
+   "prox": 0.410525381565094,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 931,
+   "group": "9989cca785b1276d08cb7bee274f0d7672a8d297cf5a42f3747f400a8968c4ed",
+   "prompt_hash": "6463a0dfe0bb914b2b032b346abf17f1b49ba291a4bd7b5e7ff27d7a08853e30",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.37055060267448425,
+   "raw": 3.7419185638427734,
+   "prox": 0.37055060267448425,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 1598,
+   "group": "3c8914058b3a3251e529c68a0a8b6d8e38a7cef4dc5a840cdff4c9ab50f1c027",
+   "prompt_hash": "085f256b09fe563abb32e4b853e5af865ed102de7ed08534f3cbbb83125bcf42",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.382800817489624,
+   "raw": 3.441840887069702,
+   "prox": 0.382800817489624,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 476,
+   "group": "444573273e080d98b6b8d1e526569e01c6bf42d6f75d1bc5288b14019bf2bc09",
+   "prompt_hash": "3a00d65e82d9eba216a980f90fb36d10539b2607eb13d710f539665acde86726",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3843095898628235,
+   "raw": 3.066704034805298,
+   "prox": 0.3843095898628235,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 324,
+   "group": "b3530359896f8dcaf6af72dde0bc9c6dc474d8608e3f463a10ce0ce1c9bce3ce",
+   "prompt_hash": "d2ebecb51168944b90d0a8435621c3e4a672b97ca9d10e1b1bcb8970402d40f4",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.3942030072212219,
+   "raw": 3.088621139526367,
+   "prox": 0.3942030072212219,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 237,
+   "group": "ccbc8875431444a3eeccccec8c9e003c91c86715e00d09127ea9fa351dcb2c20",
+   "prompt_hash": "916f2f5f8dbeb1ec37656b451964246a34e31e9e4456f19dc28b2ce7ce70d37b",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3418421149253845,
+   "raw": 2.9726247787475586,
+   "prox": 0.3418421149253845,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 4737,
+   "group": "2a0df30b6fc5dac716fc65a982cc389a3504561061e7f433c1b86efde5cc14db",
+   "prompt_hash": "bb9558bcdaa355671c0a9669f0d32ea3327a3ba721caf173a4eee8b3347b12d7",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.40804538130760193,
+   "raw": 3.5046753883361816,
+   "prox": 0.40804538130760193,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 4736,
+   "group": "ad9247c5881802b3507ba340ab7534560d3e48c3138f8cc2050c955f4fe311ce",
+   "prompt_hash": "34b570beccf7a1b0d52b8ca9014dff5185aea2320f8b79c582f72abac2b10f76",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.4310058057308197,
+   "raw": 3.5618247985839844,
+   "prox": 0.4310058057308197,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 1805,
+   "group": "a6547cb0c6766b14a753182591fb1cfe59c01ee9a31b37c030ccd342b1cb2578",
+   "prompt_hash": "5ec6a540000111422de320457be7290468794bd44b1bc43111d02344031781ff",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.3111412823200226,
+   "raw": 3.9334237575531006,
+   "prox": 0.3111412823200226,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 148,
+   "group": "24591e49f84456b9c659b80809ce7a462e176e43e4f53248268fff17040e2395",
+   "prompt_hash": "0ec4a26062d16af604256338c4dfc3da534e615a33110fc0b302ac05ade2ced8",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.32679975032806396,
+   "raw": 3.9803991317749023,
+   "prox": 0.32679975032806396,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 4243,
+   "group": "b4db2f8a86317d33f9ebe43e0eef49d509c0c2877b26a888549f41c4a2412382",
+   "prompt_hash": "f5644e537e1be95db43148c3c09088e6d304675199ecbd824f29d8bc1d440a62",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.4411742091178894,
+   "raw": 3.0347397327423096,
+   "prox": 0.4411742091178894,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 4216,
+   "group": "02a103b411d94230aada196139b2602fa9b6ccf36aafb963716704759654f1b8",
+   "prompt_hash": "b689049e737ce0c8b26fc132ee9062eca200a1c6511c348a0e36f3c501cf60b6",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3795335292816162,
+   "raw": 3.0561234951019287,
+   "prox": 0.3795335292816162,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 4978,
+   "group": "a8131968586bca89d44c71905a3dae40e31b771089244de8a0472c7ca0350dca",
+   "prompt_hash": "b59f777d12c8ae2c69ec5ce1253c144a2116754adcfa7afb047a9fa7654e821c",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.4079263210296631,
+   "raw": 3.5043790340423584,
+   "prox": 0.4079263210296631,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 692,
+   "group": "6c614e9a18d86290ee4fb473874f04bb1825ba8b4767ae3a4941fb34b51da0a7",
+   "prompt_hash": "cc83e26f3d64f0d8b7621271e930b5f922aeab24822e7194f3ff110c5969b81a",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.3650398552417755,
+   "raw": 3.024015188217163,
+   "prox": 0.3650398552417755,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 150,
+   "group": "69f4bc9087d6b0bb895418ccd1caec8c17ab6005934de4abd46b6d2c72911829",
+   "prompt_hash": "f8c7aded900c8c48368bdec98090728de29418c83792a9f099167b816fbe22f3",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.37287673354148865,
+   "raw": 3.748269557952881,
+   "prox": 0.37287673354148865,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 2228,
+   "group": "4ef504c6f94445698eb3f8791500ad1d45fce9d9adc09576e46af4025ec69bf2",
+   "prompt_hash": "0e5cfa14f682c17296dcef7a163b09179645ac718fae6681307819c4fcb0456d",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.4467582702636719,
+   "raw": 3.0464982986450195,
+   "prox": 0.4467582702636719,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 742,
+   "group": "f4ed5899f7aa189f17968b69d9a38aaf80c71fe5250d958e2f0a2373e8dd748d",
+   "prompt_hash": "35fbf3e3f3a9f0d86fc1c0c926723f17a37761a37bf2529abfa73eefad3f4d23",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.4260338246822357,
+   "raw": 3.5494494438171387,
+   "prox": 0.4260338246822357,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 2561,
+   "group": "ddab2be4c23e9e3f49abef814511c6b6653c0851f28a97ed4897d1aaa617242f",
+   "prompt_hash": "b9c1bb60b8cdb14297c428c0c3ddd36333bfcc8062bf6580c6f0097862605686",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.41313350200653076,
+   "raw": 3.5173399448394775,
+   "prox": 0.41313350200653076,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 933,
+   "group": "55ec06e102c0aa980706d2245eb11e2598000a6616b56103be852cf5b1b5cc9f",
+   "prompt_hash": "98ddabea45d731242fa5a3e28606fe2ab6c09a3045f2f99bf7113e1aa83f44aa",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.4708172082901001,
+   "raw": 3.0971601009368896,
+   "prox": 0.4708172082901001,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 4189,
+   "group": "8da0db58d63bd3c581891144663203a42f47c8f74b72c80afcc184615c3727be",
+   "prompt_hash": "5ca9f0245a4e730d6f9de51b06f2427f8be4ef404f1ea846f24bfacbb1f8267b",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3791496753692627,
+   "raw": 3.7653958797454834,
+   "prox": 0.3791496753692627,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 4622,
+   "group": "80eb2f9390217400028acfd9ef4de2839c816662af4945fcc782dbea8c17eb0b",
+   "prompt_hash": "f17efe3b537fcea1f082d2a4320f6920f30af250a226e41f05c2bfc6346529a8",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.4042172133922577,
+   "raw": 3.833836078643799,
+   "prox": 0.4042172133922577,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 4747,
+   "group": "cc9418ba3da014d469299c76ec68f4eb9a72117671bb363384c28a37d09e189c",
+   "prompt_hash": "6a79dbe0c798755f472172335b59114cf6d5c1f48cf5e9cdc198432c76daef5b",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.33493492007255554,
+   "raw": 2.957322835922241,
+   "prox": 0.33493492007255554,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 1368,
+   "group": "0f5ae918b2b8f02e9be4b8333650b682fd5f10bf43fec8a81d09495026e32a56",
+   "prompt_hash": "74ad22652895621ede593f4d8c5de38cc3ffc0250d1a21935976b76817628377",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.4181915819644928,
+   "raw": 3.8719892501831055,
+   "prox": 0.4181915819644928,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 141,
+   "group": "64460dbd16688885e87eda328e6ef5294dcc424ff84fa283c5e69dd4bac5325f",
+   "prompt_hash": "fa7c8e82dd1739b883fa879806a2aea800903bef2a82c079676514af86d6bdbe",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.41765084862709045,
+   "raw": 3.8705129623413086,
+   "prox": 0.41765084862709045,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 4032,
+   "group": "9e3592bd01b5212da57dfb0cbf2e08c1b097c4fd3c438f0a0aad0fcf0d59a7da",
+   "prompt_hash": "9e12349ff1f6bb5ff0eba8329b57fef3adc05760b411582851f4171c04f141eb",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3665620982646942,
+   "raw": 3.0273876190185547,
+   "prox": 0.3665620982646942,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 625,
+   "group": "dfc0272a6c538ac9ddf1a3b6aae3f5b86d4e4041da8810bee39a56a4af384d48",
+   "prompt_hash": "95e0fea0b4bf671302b8c953dd81504b881b7f0c6b6b5abee316bce986abe81a",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.40871018171310425,
+   "raw": 3.8461031913757324,
+   "prox": 0.40871018171310425,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 836,
+   "group": "ea6a70b5dfefcac05394b63f9f9e48e199350da305ae0f916bd42238914c9b67",
+   "prompt_hash": "a3aa0b34f0de4d64acd9d11b5b2e4c5f19d026ceb165e6e49bdde9aa7da2f0f7",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.34038570523262024,
+   "raw": 2.969398021697998,
+   "prox": 0.34038570523262024,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 3447,
+   "group": "27a4fd0c91e4d0558fac95f3b5ec955d97fd39584034a3af77766a4e63e6cc45",
+   "prompt_hash": "328518487a4c34a0ff898ca50dd80ffc4c9b5adf2ef8d94f8489c137266ca149",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.4704739451408386,
+   "raw": 3.096437454223633,
+   "prox": 0.4704739451408386,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 3972,
+   "group": "d1ead3e86cc2a407faeee442ce2a3badf8c5e8b530846b37d9f37e8126b4ca94",
+   "prompt_hash": "e7443109c275c7d9d46f8c930e69975aca8424615b9d445b2b63598391bec23a",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.45857277512550354,
+   "raw": 3.0713765621185303,
+   "prox": 0.45857277512550354,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 433,
+   "group": "3716ed0af1262309c3364aeb05d2e3c6d1b10451c9afa3c88b5f751fc918f603",
+   "prompt_hash": "8c3465051edd880a015b540fd53f33923fa979bf132abbbe05c766ab9ab02952",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.4600323736667633,
+   "raw": 3.0744500160217285,
+   "prox": 0.4600323736667633,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 4781,
+   "group": "185482e4ebdf0e919ac84568cfabe791e28b1cdd80c0fee759e497ced8127bbe",
+   "prompt_hash": "6e4df7c798ebf467009411d1541552f00c6ef0bf05bbd67d3948ad67ae955867",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.4188928008079529,
+   "raw": 2.987820863723755,
+   "prox": 0.4188928008079529,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 4739,
+   "group": "e7dec94b0e0b48bd8cceef9de6028527402b0baf0baa8de13822f44321f54d18",
+   "prompt_hash": "dce3c27c016c9996a59998cec028ff63e25834fc437a7ae371e7eb37fab82ffe",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.4211442470550537,
+   "raw": 3.8800508975982666,
+   "prox": 0.4211442470550537,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 4743,
+   "group": "33a965b935a16eace2fbe7e7aa333a73fe5c11dcc32b36050c36fb2bd02a57b6",
+   "prompt_hash": "e7a3c1e7567c47ea4f640c80aa2de41f8fe86f9d0bcf100f58864568df296c18",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.4145251512527466,
+   "raw": 2.978623628616333,
+   "prox": 0.4145251512527466,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 2529,
+   "group": "0189f9c1f5ece0c6e6e5d9b75ce2b5eb7153698b8ef22ad2ff07ad75debf00a3",
+   "prompt_hash": "64f0a3e51b702ca9bbd13bb428d5ad46d09582b969fce9f1f76eeab581a3c085",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.3638352155685425,
+   "raw": 3.0213465690612793,
+   "prox": 0.3638352155685425,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 3935,
+   "group": "077e4473d3b17893ca705f0adf19beb53b9949da52024f6df5dbc193882f68b0",
+   "prompt_hash": "5ee8e842e6e062a693aff027749b40aff52c2de6b497f7c19db27cab9913e017",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.40767210721969604,
+   "raw": 3.843268871307373,
+   "prox": 0.40767210721969604,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 1203,
+   "group": "c627a9e70f97bac7291f1bd9bcb57a0916fd19804ca02b0cf5689f0b62a8baeb",
+   "prompt_hash": "3a2efc21f74fe942a922eb08057a565d2ffa8808c6e7f283c20578ff312cdf80",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.4113140106201172,
+   "raw": 2.9718618392944336,
+   "prox": 0.4113140106201172,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 2483,
+   "group": "068342df11d9954d463bfa2484bcc42b0d3fa4db4e18fb554710b3b8084a2e4f",
+   "prompt_hash": "62b83d2b814d65b1e592e1292aaa43af19033f0b6853108747dc981894b6b44e",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.43475139141082764,
+   "raw": 3.0212149620056152,
+   "prox": 0.43475139141082764,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 3018,
+   "group": "66658e3125382b0ec5feb8dff41a8e92aa6d2a9e3aea2049e3ad478928f0f422",
+   "prompt_hash": "fe676d9d74568b3813fe4aacb2535ee919f1d4f3ffa46355383ed7ad69f1fe09",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.2500213384628296,
+   "raw": 3.750063896179199,
+   "prox": 0.2500213384628296,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 3003,
+   "group": "6cbc9510d0c63329cfcf1ef0f53c139259cdc7cdcbaef9d17ff9bc252c514065",
+   "prompt_hash": "59691df59c176de79702132e4bd7cd8932f2ca6f07c05021b5bb307c11ea9f4e",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.38878482580184937,
+   "raw": 3.7917022705078125,
+   "prox": 0.38878482580184937,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 3257,
+   "group": "72da892934f170e68794712dbe9bcce2c9cebfbc7932044a2c7d8cc472946066",
+   "prompt_hash": "a4b0a16acf3d58938bdbc64616c6ca3b02e624ea80061028c72a9493014fce14",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.3872149884700775,
+   "raw": 3.0731406211853027,
+   "prox": 0.3872149884700775,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 2538,
+   "group": "37750c174a463f3eb4940a4fb49ebb6402d2c1445c61f120026ca2d5f120365f",
+   "prompt_hash": "e22dbab81312ca7f9e093b3d53b9835644458dba84062558d7378781548ae834",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.4065883457660675,
+   "raw": 3.5010488033294678,
+   "prox": 0.4065883457660675,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 1472,
+   "group": "d6c394e715d399f17249854c4e2d0fd73327d43d4856bebafa895c806ae45c4d",
+   "prompt_hash": "3262688eae5939286c7f40699a8b28076c714c89a6a41aa77402b334ab6ea90d",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.4325539171695709,
+   "raw": 3.016587495803833,
+   "prox": 0.4325539171695709,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 1752,
+   "group": "9f7bb962476e104207e106977b34f71fb14ed9288be98ff522fdec6f5ecdeae4",
+   "prompt_hash": "69fab28f5fa6e463775f6ffb49186fa58b24c82a338df7f87c68cab621de3e6e",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.4348926246166229,
+   "raw": 3.021512269973755,
+   "prox": 0.4348926246166229,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 4976,
+   "group": "ad341e192fc6f842abd28850f6d3ab7336423ff4b37fa94925f2a9b64694cb56",
+   "prompt_hash": "1730ad35b7d7557d9b1a15df57e85b01c57a6e763a204c1cb17a661302fe2d9e",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.39519408345222473,
+   "raw": 3.0908167362213135,
+   "prox": 0.39519408345222473,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 4760,
+   "group": "ce607b0a32a84fb170535a89047dcb441047b32ee1f26ca11e63a98b7094a36f",
+   "prompt_hash": "59d0c66c745d501faec659fd8e277c79f51e0433a210a5d0fae9d9ad205fe756",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3704085052013397,
+   "raw": 3.741530656814575,
+   "prox": 0.0,
+   "F": "",
+   "G": "",
+   "D": ""
+  },
+  {
+   "index": 3579,
+   "group": "4bc1a9c4c3a30e70d9db71ceccbbf7df356dbb7533ecc69fb653cac4d5a33192",
+   "prompt_hash": "9086347c7d34b6b2b8ebcf409bc1ac111452a2751f008771bd9281d474dc7081",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3913397789001465,
+   "raw": 3.082278251647949,
+   "prox": 0.3913397789001465,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 1199,
+   "group": "1fdae59812be77f272d4319adbdd2325d9bb52d36e6cf4f7ae93a3d64d6b9ba0",
+   "prompt_hash": "70b50041cce4d1afb79318199ed47935b2b2a328dfaaf0844a5e3b8057f5e0b1",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.392845094203949,
+   "raw": 3.466841459274292,
+   "prox": 0.392845094203949,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 4725,
+   "group": "10d8a0d156cf9fc18695e8d5719906c0dcd896339ba9ddd1bddc16a9f8970fc7",
+   "prompt_hash": "bebfbc8a61ca78098d70d1a48912e6c9cd4f35d601f29876b416a34687995ed0",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.39136001467704773,
+   "raw": 3.4631450176239014,
+   "prox": 0.39136001467704773,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 1846,
+   "group": "2a6da4f04debbda17de62531be356c14ffe1eca60c8fc63de7cb10e3e8f35335",
+   "prompt_hash": "b4b929ab632906bcaabaabcc37d67ebb88961a09c75c48c10480ed56fabb379b",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.4317901134490967,
+   "raw": 3.014979124069214,
+   "prox": 0.4317901134490967,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 164,
+   "group": "cec22b7517ebebd3d919ef845971f8a55a1f473d02dfff680a862ef67433cc28",
+   "prompt_hash": "22e937ec9fb92c5a62fb1d722d59d317b32c8bcc8695ea38e0489b052030c7fb",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.42034828662872314,
+   "raw": 2.9908857345581055,
+   "prox": 0.42034828662872314,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 1652,
+   "group": "3b0672c429d754b5b5c2aaf5d23173b1aa117e7c8f5d12fd9195b89a2b6da0fd",
+   "prompt_hash": "75643c57d792c7e982dde17f71645a492de6663f818f047b1f9faa0895e4033f",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3850306570529938,
+   "raw": 3.0683014392852783,
+   "prox": 0.3850306570529938,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 2361,
+   "group": "550c0a19c803af487841c46f4f8e19d921f9158b4d52557960996a7d722d8cab",
+   "prompt_hash": "1abc6f8e83a81c84f1465db0a06d25cb16feb04d8b4ab980ea55ddaad50aeef4",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.3676300048828125,
+   "raw": 3.0297532081604004,
+   "prox": 0.3676300048828125,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 4271,
+   "group": "28e31a58f84565244a6527ed60b45bfb477dd4b37bc31bc2df4bf1cc8f81d022",
+   "prompt_hash": "da5688c5a91b370342869caafa48cf34cf55f213e92abd6cfc9d3694d77aac1c",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.2857923209667206,
+   "raw": 3.857377052307129,
+   "prox": 0.2857923209667206,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 695,
+   "group": "6af4a900b69f1c87919d0f2e1bdfd20cfa44aaf13c76986c1a8af66f906f8977",
+   "prompt_hash": "e51e0273dbbe5084e92fc735d39f1017a60d4fbc1d7020627d0ebacee7138a22",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.45091110467910767,
+   "raw": 3.0552430152893066,
+   "prox": 0.45091110467910767,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 4902,
+   "group": "36bf857fb45dfecbfdc4b049b979ad1cc15c52af3b6c02a5ea67044d8242b70a",
+   "prompt_hash": "ab86d320d64594ce5dc95e53036373a20b015910243f6ed71e74e2c69224f003",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.3475906252861023,
+   "raw": 2.9853594303131104,
+   "prox": 0.3475906252861023,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 2265,
+   "group": "f9917f315606f08640d6ecd820bf7848b927e0156e4ea09ee6569c30a1640d77",
+   "prompt_hash": "19c6765a9655f61bc041b35cb05c52a3664ea69b4bc20992a5847a035520bc98",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.42318394780158997,
+   "raw": 3.54235577583313,
+   "prox": 0.42318394780158997,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 1765,
+   "group": "eb7306d144eba021df900e028325ab2105185e91abe05465e099c38e5e314bc4",
+   "prompt_hash": "87c464e11392e6cf416d21a0e8b798aa42341d58aeaa6b10188167cfee4af985",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.4749041497707367,
+   "raw": 3.1057662963867188,
+   "prox": 0.4749041497707367,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 1209,
+   "group": "d0b9615df06a7d4b4b87003808cc8d8e315a10bff8a8988befa4b42af47cd312",
+   "prompt_hash": "fce17fc4cb97b7f8f036b0dbd59b179b827def2463b2c8723c06b9dc953a2fdd",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.42902469635009766,
+   "raw": 3.5568935871124268,
+   "prox": 0.42902469635009766,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 770,
+   "group": "72bfc7a37ecdd989b60cd54964e2ea59a8ee97962f56a72c1e4f409485e1075a",
+   "prompt_hash": "054cd27df381b87c1b23c56ae626ed281995f9641bae5dece7da07c948cad10c",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.41923007369041443,
+   "raw": 3.5325145721435547,
+   "prox": 0.41923007369041443,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 3494,
+   "group": "ed4fd23233c3ec53b70fde5674e6023614c8d2325cb07e65a1097f1c79565245",
+   "prompt_hash": "8062517fa9d054a5abb7bf878f0a3e0ab273c3c97e7b7a87099e607d620d6a3a",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.3358254134654999,
+   "raw": 2.9592955112457275,
+   "prox": 0.3358254134654999,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 2010,
+   "group": "88636a60dfe3830527148c6c0898e9b0daed528a6c4add1daefe9c63a3ea135b",
+   "prompt_hash": "febfef281fb4c234021bcec940eddf08cf294f78104941b8253f98f4e0050b01",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.41048574447631836,
+   "raw": 3.510749578475952,
+   "prox": 0.41048574447631836,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 4220,
+   "group": "a389653a2118ae358791578b83e39d0e98d1c7244116b8825f9995fbee073a52",
+   "prompt_hash": "e22e323662f30cfa459a44c24a05d0e195c38ce853d7ee7894394019ba2f14db",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3334411382675171,
+   "raw": 2.9540135860443115,
+   "prox": 0.3334411382675171,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 3835,
+   "group": "f7de40d52c9d137f6704af1af858f935c849220edb85a2ef11d435c8aac86416",
+   "prompt_hash": "069255ada10df58ae66a56aee9bb343e105ac34e6df6ebee26ae4b070d3ba97b",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.40075188875198364,
+   "raw": 3.4865214824676514,
+   "prox": 0.40075188875198364,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 1668,
+   "group": "3fed69c347c7f6eb047239d7d68ab0d50dc7bdf97d87d32ff86751cb17d85970",
+   "prompt_hash": "cb317d2cee782cf8be69c90494c0f7bca265a0ab95726c2bc2784bfa67ccd7c0",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.3170272707939148,
+   "raw": 2.917651653289795,
+   "prox": 0.3170272707939148,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 3752,
+   "group": "7e9594be30064f4112130293d9880532ce1f710bc3493f7a336aba6d28368131",
+   "prompt_hash": "47545238ec490f10cfb0e75d3679cca71013a2112486855438ec3363bd6cae7a",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.3884429931640625,
+   "raw": 3.4558844566345215,
+   "prox": 0.3884429931640625,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 1987,
+   "group": "c390b29d0d020a9dbbf53ade86e878fde6d88896a8b81d94f9eae7062869f286",
+   "prompt_hash": "4c98a3b97817ef4dcdf8a81d9c27bc831a8c35d108dc6c3ce188706b99b9ee54",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.4239007234573364,
+   "raw": 2.998366117477417,
+   "prox": 0.4239007234573364,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 146,
+   "group": "8bd62d883ec40b4cefe045c8581439a7e26262092a798047bf43f86cce22900f",
+   "prompt_hash": "59d1559532d59b33db5dea16af62281e132ef1a01c4d1c18dd64bbc0d29362d9",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.4296250343322754,
+   "raw": 3.010420083999634,
+   "prox": 0.4296250343322754,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 962,
+   "group": "fad446c9a5eca167806bf52c9aa43212c4a119c6cbc160bc4461d8b4689015ad",
+   "prompt_hash": "a453c3bdf11fb0045e55ec220db55d23b7134de76b9a5bc14b38f7e29e32bd49",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.37891295552253723,
+   "raw": 3.764749526977539,
+   "prox": 0.37891295552253723,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 3911,
+   "group": "728aa1a494a17fa96a43d111ccc1c9460a95d4726360eced204874f3f2d7c166",
+   "prompt_hash": "e8dc4e8a83b87f735afc89b9c447b09e68af7b80040ad0ddbab6ba894e60f63b",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.4198933243751526,
+   "raw": 3.534165143966675,
+   "prox": 0.4198933243751526,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 547,
+   "group": "d2d8febd75ced3eb0475947c04dc84cb0bcd4eb92b740de346c1620958b5e6ca",
+   "prompt_hash": "24e32dc5be253aad1abc131fbce22a3e9ff4f81371353f1b6105886b5a7916b1",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.40526214241981506,
+   "raw": 3.4977476596832275,
+   "prox": 0.40526214241981506,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 3399,
+   "group": "e96d98ac06e0ee4e04dbdad2079c34dca525ea33f3d69e638c56a485c22a1c70",
+   "prompt_hash": "22714c1327e00dc81d5f71ed2cea22253816683af02f8939581b08c8c403b21f",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.306488037109375,
+   "raw": 3.919464111328125,
+   "prox": 0.306488037109375,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 4269,
+   "group": "d5dd89e431fdcc2eb88e6a52a452cb1a493d9070caf2c9186e00535ebbb38c7a",
+   "prompt_hash": "622981341b28886b8ebe85f9a9c466ebc4711af67cd701598bc7e1398b6e742c",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.39009252190589905,
+   "raw": 3.7952723503112793,
+   "prox": 0.39009252190589905,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 1303,
+   "group": "d5aaf2fed7b49230911bd935064773cc57fa67c7b4ae3e322c93b06a706bf785",
+   "prompt_hash": "18d14e3efa8163b8f32a920388d2622916481db6ecef051e51b4bfc62e257dce",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.43107590079307556,
+   "raw": 3.9071664810180664,
+   "prox": 0.43107590079307556,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 3715,
+   "group": "32d03f2a848f883722b5b1ecd248c1ac557fb6b5d964f5215976b91c5455bb28",
+   "prompt_hash": "ba77467e93b968ff6a89b5669463667e6313374a23d8d02fbd132d8971c6f5ab",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.436942994594574,
+   "raw": 3.025830030441284,
+   "prox": 0.436942994594574,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 651,
+   "group": "659ca4a93a8662bd92532ef5b246fcee39eee3bb87bfe384c6d5aa3174113bca",
+   "prompt_hash": "2c3897f41ee5049c0deac41f74de7b5dc7eba6b5e9de24a5f7e77ec909ef072e",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.3421245813369751,
+   "raw": 2.973250389099121,
+   "prox": 0.3421245813369751,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 3670,
+   "group": "8195c30e1a4db63de4f8dd8f045fe3256552931d53cceea380b4789f104a0d2a",
+   "prompt_hash": "21f4e3ff7afef84b27f8f914d050d3855df35e10ac73fc0a1da2b259b1514b41",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.39399459958076477,
+   "raw": 3.0881595611572266,
+   "prox": 0.39399459958076477,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 3616,
+   "group": "524cb3f191d213660d8d35f18279956b5ad177493533bd7ff322eee44d2b40f3",
+   "prompt_hash": "51cf798a7222efab87e53b92f9d07339de573d131523ce53ac12d5ee2063a309",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.3156200051307678,
+   "raw": 2.914533853530884,
+   "prox": 0.3156200051307678,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 1438,
+   "group": "a9d50102de57d6fd514a44d2082005c8fe686193142659e41d87f7f4745b8ce8",
+   "prompt_hash": "ba6a7bb48f2024d19746fa19610ea3a95b0ce01b8bca2d85561886cf887a334b",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.36689209938049316,
+   "raw": 3.02811861038208,
+   "prox": 0.36689209938049316,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 2848,
+   "group": "3f58560f6cf9d66e4aac550da14899fa49816ce28d7756fa4c118c3d655ed4f3",
+   "prompt_hash": "95cbafa8f8a4b195ba1679d28d84853d5fbd3e343fe406377c1ecf262a332f2b",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.410892516374588,
+   "raw": 2.9709742069244385,
+   "prox": 0.0,
+   "F": "",
+   "G": "",
+   "D": ""
+  },
+  {
+   "index": 5,
+   "group": "aec469ef9bd0e659d0267bef428b8d621e1eff487de9e163577964e944710a32",
+   "prompt_hash": "b095462e9311a66952ea2730159219d8dfe975648379a9bf18047e0b7584ce68",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.3862636983394623,
+   "raw": 3.071033000946045,
+   "prox": 0.3862636983394623,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 2544,
+   "group": "1062044dcb1c6653de96b21ff341d578eddeb542c29d3128875b211191222ed7",
+   "prompt_hash": "176948b63a74f568e3828f8921fd4117525bd5359befe7f605746235bae912a7",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.35732319951057434,
+   "raw": 3.006920099258423,
+   "prox": 0.35732319951057434,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 731,
+   "group": "28f728b31fabb5b7b3fbea6be61aa2858dbf8b3aa3068b03fea93469ef59a2bb",
+   "prompt_hash": "842e398510fbd36ab3c877df03237a1c2d7b009fc8d67b6ca66699b03881b2b2",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.43653351068496704,
+   "raw": 3.0249674320220947,
+   "prox": 0.43653351068496704,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 3426,
+   "group": "b8d7d4bd7a9ad9dc52af87fc9650455c467703d4848a728cfb181616f03ec66c",
+   "prompt_hash": "348a1d9eae5aa35dabb1840360fbde2c13dd7e7440e1be4a964e617533aef78d",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.41143864393234253,
+   "raw": 2.9721243381500244,
+   "prox": 0.41143864393234253,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 3167,
+   "group": "04736e1866808e4c627159c129587b7391583a4af0317ff29e4636f6fde2d651",
+   "prompt_hash": "02abc17e422551d8a43db247e0f7e6302286250ab6ef4a05291028ee8999edf3",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.4245343804359436,
+   "raw": 2.9997003078460693,
+   "prox": 0.4245343804359436,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 4549,
+   "group": "2a035b889c821adc97f2110a7ba760019578207c59125ed03de7db028689c32e",
+   "prompt_hash": "0f1272afbf5742d73bc3f66ffbd33345eb5d2ccb2ec2fd941587ff83c510e2a1",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0,
+   "boundary": 0.44166576862335205,
+   "raw": 3.0357747077941895,
+   "prox": 0.44166576862335205,
+   "F": "imdb",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 2406,
+   "group": "eaa5e725e905a9905f77134523d9c9e504a7543e784aa055949902ba69d176b4",
+   "prompt_hash": "f5885d64ffd823dd9531557f72e63e6453bb254b5c537da9f0d0ee6b49cc16e2",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.43930622935295105,
+   "raw": 3.5824849605560303,
+   "prox": 0.43930622935295105,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "imdb"
+  },
+  {
+   "index": 2344,
+   "group": "2f2c9851588c4b96c3a21538f59d3928fca63eb96057ee8dded31f1f67602f89",
+   "prompt_hash": "45c3d71a3a677e48afe1b08a1889cdb39513638e5bb7fd9c64073c3a13044d04",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0,
+   "boundary": 0.4450722634792328,
+   "raw": 3.596836805343628,
+   "prox": 0.4450722634792328,
+   "F": "yelp",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 4191,
+   "group": "661b20801e92da8a5178984d6d6366ce96812f040cbccfbb9f2d725ba8c005b0",
+   "prompt_hash": "2bfa66f560c9adefa1810f2c69bd1e71d4effb71cfb1044e457c2b3c37af5408",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0,
+   "boundary": 0.42908942699432373,
+   "raw": 3.901742935180664,
+   "prox": 0.42908942699432373,
+   "F": "yelp",
+   "G": "imdb",
+   "D": "yelp"
+  },
+  {
+   "index": 3611,
+   "group": "8f081c2fc4cc08b4d58abdbf9177144bd3fe4e070fa888b2da5a0d7533005707",
+   "prompt_hash": "c3ab1c8e148f98f08f2d1d308dc80c03a4f33e67dda36720f588d1170a417311",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0,
+   "boundary": 0.393036812543869,
+   "raw": 2.9333748817443848,
+   "prox": 0.393036812543869,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "imdb"
+  },
+  {
+   "index": 3491,
+   "group": "3b5300d0618b3c6c425f0d4c82bf3ede4a307e2330ff3f25fc54138e74d024d0",
+   "prompt_hash": "c41658e7fd85c0728bb4ae5805229dac28d0ce5df046d2e693a2b8ccecbb10b7",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0,
+   "boundary": 0.4454243779182434,
+   "raw": 3.043689250946045,
+   "prox": 0.4454243779182434,
+   "F": "imdb",
+   "G": "yelp",
+   "D": "yelp"
+  },
+  {
+   "index": 4165,
+   "group": "5e39a8a8f18df4f198597805c4000b78d2c901f6239e887275c363dd30715a5c",
+   "prompt_hash": "7b16423866f138e4a6ae03168b96bbb1ec265793dfb32ef2c61db34e3ee3fddd",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4618,
+   "group": "92e10f107fc0089057d549979a60ed9eeab4aa0b640d16c75c33ee4e7c1a9589",
+   "prompt_hash": "470430fd9c544e935d8730afeb1eb88fe9faf2ceba4d90abadbdd2807096f949",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2177,
+   "group": "98a53d1e4683b8af15515670f5b94444c8743e1baba7b6c500e9a68f5648d4fb",
+   "prompt_hash": "76a04b3497bb324d565535dfede68628f9e89830feb10f5d9ce087fe86c1e042",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 88,
+   "group": "edbd053a1f61c24eb830b1689e7092d98e3138ee5f977a3c1de6d37c317b1434",
+   "prompt_hash": "b4181a7038a3b1b17ac4ec51d417697fba913ed6d0e57b564d9fc7983e2f0cfc",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 441,
+   "group": "3f79ce64e8630fad7aa6396cb9fed26c3c352b3e016d1216589a85633925a9e9",
+   "prompt_hash": "61f8451ddf39612118abd04756c26b21daa5fadcd904988dafbec257ade9f641",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 4772,
+   "group": "509d6d6e575b05a5dbde977092d6800f6b662a52d1be4ec8c82f890011829513",
+   "prompt_hash": "5264ccd3c3b8bdd96d375a405a9e070c391d3fcf0294eefa2a01aa00bed56116",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1398,
+   "group": "992806bc925551d8ef059805b972171753247ef2ba747615e3c0d582ba84f771",
+   "prompt_hash": "ded0e0cc6ef6a14aad79607107e71a65e3fe686d622cc8720812d4868eef66eb",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 1741,
+   "group": "492228aab61ce8ef37ae192ad0287c4f95e6dcbad0492eb12bfad8fa42fa54da",
+   "prompt_hash": "49a3fd696533f2718b2fb80a3f9fa203fed7b6a2816d07a8114abe0aef7e90de",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 960,
+   "group": "807a61de024be9316db0d00e5153b676dc41e4acf5e89ae3d0a4004d903d2afe",
+   "prompt_hash": "e5c0ede067fd41da2e07eda6183fa97fd9ccce423c408845d2db3c46ed4fa93a",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4080,
+   "group": "476b484ee59348021c122e9cfada053c2e844d31ea4b3cb49ecaec73af95c9ea",
+   "prompt_hash": "403609bc91dde9df9ab51f43cd4f8cc9bcbbff67d8217a00e0edf4bedbc65ef1",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 79,
+   "group": "151001956cbef4fbd157cb732a6c519093a08b740c311c252b90ff8082690e97",
+   "prompt_hash": "9f878423dce3dab35feabe5299dc81b230326551b4ea240463ecc337753f8886",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 3793,
+   "group": "4da90a686b0544992c4412450b23cef621600fccda6ae1dc51f7788b809ebb7b",
+   "prompt_hash": "55658aa64c4450b8f29dd83170e89bdb2f559164dff587e91988b5bc303ef915",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 112,
+   "group": "ac2818ef2b0eadc8412357feba9d4a7f996caa56c5bf7bc2511597cfaebb046f",
+   "prompt_hash": "9ec1b9c29af56a504f37a23910544ef4ddd53083a2adbb91203e9f11b28c5211",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 552,
+   "group": "015030cd58df68fd6e84883b736aae03bbeb5792b1b83ab88ad3cd8bf33a8bf0",
+   "prompt_hash": "7a94f1a835c6bf8d33d52d23f2f8caf7b006690238b1c31f3516b2887adbceff",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 408,
+   "group": "0d66d0ee2a911a646b92ccc45ed37fffce25f2e5618065b93dc08b54605f9edb",
+   "prompt_hash": "aec780dfbf1868956a6faace9d951ea610c68c6cba22ad0b1484dbe3308ca468",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 1983,
+   "group": "31939a5437b4bc2f98418c143ba7491f89908543cd2898e999ab4e0894af96bb",
+   "prompt_hash": "38436d47b783129a98329f9e1deacf9ec3720eaab32c4365fa6b13d546373152",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 1714,
+   "group": "a08327d44d54c045de9ab429bc438f7c3d0977c22c31d19376b9f21f4261e153",
+   "prompt_hash": "ab17d91af693e1edaa3849571bab012934055465de7c4016a66341d7461da447",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 4874,
+   "group": "ec80f5e06a8499c27555ae8169f1dedaf673d6fe3011a58c64e1c70e87fc453e",
+   "prompt_hash": "37591872652e9eed762ce3b58c55f033d65f0b1a16504119d99ed04ac920fa98",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 3450,
+   "group": "b27d0318b60f8268723a4bc2b43ce701d5421a63a76eecb3da7b8a6dea8c8c50",
+   "prompt_hash": "ec3673656b6b1b1c20dcafe6414150acc26e7c6dcfb6fec428c5211dd01d7bdb",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 4561,
+   "group": "464b1136810f4badadbd7157d7f6ec719f5267d4ac5ea4586ac1b4ff3551cfd2",
+   "prompt_hash": "ce30c97b459f6ecf4092f77a320d8e0827ac5ad58d4ca3f0315adea6500197b8",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4820,
+   "group": "7d0821aacfc50d80c9848f62fc660d610e5ec567a485ca3100f20a9601093f7f",
+   "prompt_hash": "1a9105e218f27ab7a74acecea1bc5571ae2c257d9853ec1e409a4271a3b47838",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 1718,
+   "group": "8db3c8fa79cef2db8b36ad9fee61622c5eaf133c4a0e69d01fd67d019e58368f",
+   "prompt_hash": "69b40312ebba6036634e98505a2e849d45a43d35563be612a8c07810610c74e6",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1013,
+   "group": "3c31e8e167628712eff1f228bbb4ac5913f48d2ee642b289b0bd13b087e6e140",
+   "prompt_hash": "f886ef57fb70174d32c5cf28c90afa94dd5aa98554a428079d960684f47300d2",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 4429,
+   "group": "2db2db4a51f9af8a7c13f0ec12a4d9d9a3ff8add8831e0f4f9e566816f012922",
+   "prompt_hash": "ae3cdb93dd63ef4476966dd2742ef0f890ff234cff680c89916857a870043b6e",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1684,
+   "group": "e67b579d732158e48b8ca212188a0868ddeb2f0cae06033e14ebfceab85e6f41",
+   "prompt_hash": "9eef8c6208e88d71c3dd29c1880367e89aaf16a8e02bca0db9637028f5994248",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 3144,
+   "group": "f2a7bc42884d81ff29ee4bd661e8fc881a880eead7ebd4cef36472f5843e3bb8",
+   "prompt_hash": "7f38960a6ab92f1d45ffa7d980d3616d18d05df18157a40d07430c10bfcddf75",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 3029,
+   "group": "54bcd245443b387ddf3f27db056224ce215dbba9e89f4afca63a260aa06c53e3",
+   "prompt_hash": "a47b57382c93686c7be26fbb47f62a739cc94f6de7e6ef7d7e69e6615fb8a84f",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 2377,
+   "group": "9e17339bc35e992cc998a2c0f679b0445442d6297fe90397a133a69932126214",
+   "prompt_hash": "a52dd777ed598b504231a2914aaf55417cf1fa38d9aa0c8956e83699b836f879",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 3389,
+   "group": "fe1734c2040e72603e233ed99c7962c2a4497430f230f46fba2ef212b7ce4b7a",
+   "prompt_hash": "d5b8ba11f4780e47b45daeb40b01eb61e7ae0678a6b551735f09b1f45d1eabd4",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 650,
+   "group": "7da561eeb003558446e91d9b1a87f1a313c6c8122b9f8a92048938b90b40f474",
+   "prompt_hash": "1bee26e5bf706d328b3c007e03453373de34a79eab0759c22b01d39efc348e0d",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 1822,
+   "group": "bd159c635e4eb26dc40648470f064659140af98e5afaf87458238e94db9bc624",
+   "prompt_hash": "3ec44fbdc5ff2dfe4e262c68c28c8221891eb7c7eb4ecedc106b95246b0d3c62",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 3063,
+   "group": "b3a46ffe767e95591432945ae17dea3dc0b77bb4bd13c0572bdd18f0072c3441",
+   "prompt_hash": "b7297b15aa9f65e9eafead3da27343df089bb5bce33a1940aa42173a2019f1fc",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 3162,
+   "group": "898841a685b87097f1980702aa878202cbe3a7906f9b443b0457653a6706d5aa",
+   "prompt_hash": "956f720001ad9c05771e87a0950c73afb1aced24da504d95d4906b408a3535f2",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 3428,
+   "group": "b18cbecbe9d1b04c589c1ec15667f9b16777b913e7a2e6b4b1a5e0c07e7ca8cb",
+   "prompt_hash": "a4e99e7e2eca03809bc50c217ca3f412c13fe425e271d60c0f80b5d6073f5edd",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 1742,
+   "group": "15d5091faea886a19fa85c1791037b434cb57b1f956e868ef57d69a76177d233",
+   "prompt_hash": "e6550c6362b0444f6944d2733709281f6e1cf703cc68b56f7bf9aca901e7d385",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 2581,
+   "group": "a714b1396fcfd3e91124c6f1673efb2cccfb84b87af8f289214654eb0178f7f6",
+   "prompt_hash": "9833e79f457789648fc8e0e37fdae8f3b349e9dcd87c76b1fad4506b186dcca8",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 12,
+   "group": "3a8e827eb7cef23842683e3855c4346fb3900976e4cc181a4d2cef0d2cbeaaab",
+   "prompt_hash": "d994222adeb49af72fbbfb895becff3859d261b013b77d14b4d035ad35331a77",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 2856,
+   "group": "bdb3f74f2ceffa88922cc0f7da3090a31cb4d1905509e97d74e4bf1e818e4a51",
+   "prompt_hash": "2ccce92ad63dfb5cb981a78e8c90c8ecd537543d0e83ff467198c271fe8c9353",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4043,
+   "group": "3978f13c4fd49f925d2941e410c9368811cd3737036118ecba76477b270a8663",
+   "prompt_hash": "7dd8f38198c662605c479019d6af434218c760e67521eb88be391b17b70eb54c",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 1552,
+   "group": "15785d24519da1312b95672d0fd9284b7b881e1af5e744f767b0ede013257850",
+   "prompt_hash": "8b371e17558739ee271b7661822cd78fab7a072fafd8f4bc0b45a5b41f6b0d02",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 2825,
+   "group": "f3f214d87ef1d2da0fc2137f2f0905a187d5b078c846427905293f4fd895c97f",
+   "prompt_hash": "2588a2d09d59a9719a540e799b88a0ff2623d64caf9593cb3c0f104347cae9c4",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 1796,
+   "group": "7ebf074cdaaadd923ee0353c58f5b9491934e8254d086a617584474d4c465f18",
+   "prompt_hash": "45941c216d25f68a4290b9c26cce4569d0184d48d751a4386087a659eb7cd457",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 2249,
+   "group": "beafbc65f524e6dc580ec9e60c5b07f7cc2be65d249ed535a82076c3c39e75b7",
+   "prompt_hash": "9f31e250a7ff196ac2b93a93d3a2bce2c8634ef72fc0efb22c6aa4add792121b",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 2811,
+   "group": "6c720e1b86873b0a9cc2515c26eff140a9338fdfebf29b510f2af5779670a6d1",
+   "prompt_hash": "aa8a1eb7d65dd442bd12cb053d0fe26cd3ec4ca268fc419fed057ce0368863b9",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4872,
+   "group": "cccb4b55620e0bbcef6eafb6942b4361cb32fc03f5063a09c41fba7a0f8d9b67",
+   "prompt_hash": "f334a38bdac19fc181816ee13e4f44c3fb30fae60bec432c53831faa02690eb4",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 2450,
+   "group": "d8af0a27bd6ecc7592a670290070b7147709b210fc3ac95db380b6b701b7ab67",
+   "prompt_hash": "b7dc77259e100d2222850269acb367c90de2ea50387a4ab743ecf136d0792049",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 1419,
+   "group": "769f236ee344f161282a69af78eeabc6c995ecc33eb8cd7e0485eea5a4397981",
+   "prompt_hash": "6ab71c655a45d4c58d290755520ee763d9eeef5a3fb40285292c37770e4f922a",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 382,
+   "group": "726fb26e0fd81dc705faec8b508ccb19eae7faa04820c076a6d001ed2949c102",
+   "prompt_hash": "31af0ea98892f1ed1765dbe0d077b0c2458c49ebd3d540045707c012a113726d",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1895,
+   "group": "ba6d48bb39a1ce2d114f55edf297173fd012b6706b6eab9db2011db6dae0e321",
+   "prompt_hash": "24508030a5fb8087017ff8e3c2ada0432c801c94fa6baf0de855bb3ac6b6ac44",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 1415,
+   "group": "89ed4433517ed45a71fa81ea35afc72660498466ebd4e73c3a63858d5b4bad06",
+   "prompt_hash": "cdf856e265e9bbbff85ca5b39a616c95902e385da406da208c1d77a3a2929ed1",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 4894,
+   "group": "a325d34efb089ff35257a30880b6b057f8d678a45a85406f89e010b5312d7bf8",
+   "prompt_hash": "de0493ecdb3d43d41a960f292ecd10b0a02ca8f27f5ddec49c91d1cd9f931002",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 2094,
+   "group": "933cd3f32855de00f65d96bfb5a6799501871ce016fe39f17539b62882665830",
+   "prompt_hash": "68d88e232e5352783584d7ef51192dd3210b6fba365a5c5c6cdf62b1f101284c",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 3509,
+   "group": "9098807d81b95dc74bf4eac80f15d2034bca5ddf23c0ae5fc1829c174229af93",
+   "prompt_hash": "c375ad8e6565941a5274be8b3e2e39760014d04dad4379aa652c25ab7d37bce3",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4146,
+   "group": "d5ef672c5c85564d63a33b90310ab568a484a6cf1cd25ef60f59411db3ac5025",
+   "prompt_hash": "34bc160d15a6fa6f8c11deff707647c3190f6e9f6765c21abef559adb3645891",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 1548,
+   "group": "674452553ef580e7484260e7dd45a32e09298a1dcd87e7cf5e8848df4a09d2f3",
+   "prompt_hash": "59fa6290ad34ced8c6ae6d3fb52cd9c3c2ffed48c3a65950d6f03d918fbc6afa",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 1841,
+   "group": "eeb13597a4e76015d0def6c8e566e1285d4a882db568f1a29a6139795d3cb4d2",
+   "prompt_hash": "5e46913d9f8c4c5e9ac6cd4930b6d153c0b4579cb6b16f7b36b1d22a021fb711",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 3568,
+   "group": "ec8b5023e1dca751e695607fb6945e41e1fa3d8332447219ec9808c6459046d9",
+   "prompt_hash": "cabf69037abb7c26aa17e29b44df7f2e2902992e171a9158696213af8844b6f9",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 3191,
+   "group": "681ad7361d0764e0faeb6d19e0052617db6720df17eb4842365e350d6f1a57f8",
+   "prompt_hash": "94dcd4d0be92e52d2545b6f4096fb620b3f1b4939694619d1963f84cc91311f7",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 2348,
+   "group": "63e76a8a41ce4f68aa95ca2273274ed432d8cf515a4028185746d3be678f41a3",
+   "prompt_hash": "b83c9d8de32d3e125e6221e4fd0dfbcb238efc5a37ef1c0559f6d60e03d7043e",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 1476,
+   "group": "baca546cf941ab6297975c4caba575391f6c8c952f49228a7524dee64c14f290",
+   "prompt_hash": "ccdd175b96b8e8a000fcc659ade3ab6173a783a078f18a90eeaf95092e100541",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 967,
+   "group": "79aa879f76aacafb00f042d5a8661c6b48769c663c9ea08cf7a3033d3631acb9",
+   "prompt_hash": "45562d07b95abf5808b1710763e0b5039be95c64a987551caef3038921cf6600",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2643,
+   "group": "10a54f35a63c6d923e89ed1a57a5c736df8355af4e780f964536742b6aa3e60b",
+   "prompt_hash": "c08d838a7ebe8819af492c87d7ea70508be3bc61c517b5137f93bee71a841fb9",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 3376,
+   "group": "9ee698bd7f405c1cc1765627b7f359c26aec2191dfb03fc3a9221e0d5c92a081",
+   "prompt_hash": "3c3874584cff511e5aa13da67eda542d172b8a3e665881507ee40dadb7f95266",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 3789,
+   "group": "dde68209ffb579fed33af610e76235e9ce1f096b0f04308b89e9a362dd55cc11",
+   "prompt_hash": "cb08ddb0d1fc163afc9460d67274eea50700905a259e9bd3fd29100d0898576b",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 3894,
+   "group": "09b51669a7b28a32dc5bc06b15a4072ca6fffaacc422dd8bf60ca4d9f3ef0a85",
+   "prompt_hash": "9de732bab449075caa80b075c1cd1844583d647796d216f0337611ef52ad4d19",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 1970,
+   "group": "78e0fb8b45384297b9397d0d876b90838930a4d21f19e173ff99949235905699",
+   "prompt_hash": "fa0c262078a5ad103354627c5ba10177d5b651f3c14c0b4b67947aff22a1649f",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2525,
+   "group": "8c3dc42011403d7c410f6d71f7dcd66d3c64866609d3ab19279be9244c463b57",
+   "prompt_hash": "b102fa1a45732b45d4256c8c0f7734a8e4ebd01caa3f58b5904d024b99193f55",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 2038,
+   "group": "b269e39da2812e8abaa6341b5e0fd821fc1e2c55f7d906ffe8ca0a919f3a4c2d",
+   "prompt_hash": "2e87d1fec4dd439837aab3529aef0a16381e3c6fe8d51d886b74996454588ca1",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 3974,
+   "group": "baca674d8c340eee693773026c8bbaa87fc8e4034d4d6bd956cd8e0363151e72",
+   "prompt_hash": "ca28cd8466fca2fcca0120a63f823226589d7b6c95af53e48d464301648dc16c",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1519,
+   "group": "1257bf68c8d10a7d800572c73f0b142784f6ecb6f2415b312df42fb8b289100e",
+   "prompt_hash": "23af20592acf900eefb86e86df33c68481161c8bb2b6bf926feec01063be2d3c",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4246,
+   "group": "9320c3834aa5178a62b9c25634215816a1a7a119fe9fe37995d1134b12215f5a",
+   "prompt_hash": "edc827b577451b0619bd27a67e06df211886df0eb85dcfe75a24bdd964716941",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1166,
+   "group": "4dc84f897434d820142bd4c7210759ebc52ccde8d228d24446e0831fbdbe0753",
+   "prompt_hash": "7a15d5eb5468a4aefe05b1e4b7d98cb25c98e62dca68760b5ee72a269f7b6694",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1315,
+   "group": "753ec4f2f78449c2e9532685b5f8300abbab7b77f92131ba4775affef41675d0",
+   "prompt_hash": "41d01a30e80698af72b392ef77d746929c07108cd512e60e93dfaeb104dc1966",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4408,
+   "group": "3a0b3f23800d6187f8a16d5006d3540dd977f5647e6f825f48526cd61ca15f78",
+   "prompt_hash": "37ef7edb6beb4a82f0f6939c4dbb1efb9288241794de3def94542b05f9c10e61",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 1560,
+   "group": "1b20feeb2689c5a614f0bf63aa3c14d172fdb58ca497e5cb5e1551dd4fc5435a",
+   "prompt_hash": "8edfe44a49429973eb8a2732900edfa7aee8175e81215959b94a979922c1b6f5",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 2922,
+   "group": "d879da0a98e63b4fa25079473748f74e47a5da1cc508537033025ed240acb48f",
+   "prompt_hash": "1cea93985517b87defc7e8c90541459083b8fea2099aefd16613c05247d4e97d",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 1403,
+   "group": "5a5e999b5fbd8aeb689eb544d1ab403b259052480ed23fe1499175156462a818",
+   "prompt_hash": "d2305d3f94e22f1b08c5e17bcf273eb81dab5514af3fd61a66bf105eeeebc179",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 762,
+   "group": "5d95fd1b941504d8dde0b0b60e7771da3783db0cf3fe403b7a68eced1c8f25fe",
+   "prompt_hash": "3684675356fb0a8392b71b780a71065260e70de29679871060a5fbdf4313e9e0",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 3429,
+   "group": "3d8e34efcab0c6d5903a6137ba9364d93fd304becc7604fea47cfe15ec2182db",
+   "prompt_hash": "ca8be1e98537e92f59827efe811818a281f8661f64c1fbc321d9a784d2a0afd8",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 3501,
+   "group": "e611547803dc2c8697a4686ccfa0a8b4a77619ef4586650e5ed74e1850bdd869",
+   "prompt_hash": "6302d319ce3a1f04d845f506f978085252ccce4f441a1d6076c81463c9443159",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 190,
+   "group": "5abba8b6c8ecfbf0207b8fca77304718d1e86e0bc574078543898de094da7c3e",
+   "prompt_hash": "ecc654808fcf994bb06d145b79aca891af8fcd40907b1f915edf602e1727f434",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 1152,
+   "group": "6468454a3bdad00e6ad4e0a15cea279220f87bcf9f8e5fb91cc117a2c8522c2d",
+   "prompt_hash": "964c6f151cf2585461ab9516d33f716e36e2ec638858a26994292ca1697b06d9",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1322,
+   "group": "33b54929f9a526f90773f110e8e75c6df0c95723ee5f3a9c4376be117ff0e4f3",
+   "prompt_hash": "becbd76db89a5eeb96d0df24dcd0863f338410b1cc02c00d4fe5d8fd111c9b26",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1521,
+   "group": "53f3a10e235c1bb8f2b093681a3b1f3deb3b460ee65079cb79dcd9adff26fd00",
+   "prompt_hash": "7ab14b70ddf934055210a9ab1a03ce452e4683302629b9a38583cc064510a45f",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2604,
+   "group": "0fd21fdc9dbe5f54a2229fa2e93396d534c080216ab44b6c81734c7335d545ec",
+   "prompt_hash": "9d40016ac80eb403ef70030783e577e21a9a9e299090f29190fecc26da28c07d",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 3596,
+   "group": "3eeef3208214f2c6869bf78b763a0d8e757d6b6d2bf0e512822ec2f3e514bc7e",
+   "prompt_hash": "a94baa75c318280a2ab12b5a6408b763ca66b100b862e842690205e10d07db81",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4364,
+   "group": "df1e97afc9342f3b700c527c7ced153735586ba0a5f932cd44208302dd8bfc2a",
+   "prompt_hash": "ecab195eb7f9ee7f02ca08424deee68ce8ee89921b5e6f62c4296d9ffd1a45be",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 3844,
+   "group": "be2f10f987f452d079a12129508959e1481ac941dfc0d19b1e8c4df1dd559572",
+   "prompt_hash": "e3668fc6fe8eac237ac3fb1dd9aafc94310bef497afcc1fbfcfb7535c4c58aaa",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 2901,
+   "group": "3352d4ff9e193723cc5a1800d176468be42eb7471a1e8f929ca40ca231c4cbf1",
+   "prompt_hash": "5a7e5e700df981a9dfe54401aa7f9c87fa97a625158162d8d3236ec218cefb0e",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 3992,
+   "group": "23c56083ae4a2382a1d34075e708d20bf6d4ea27f42a0c471beaee57959965c7",
+   "prompt_hash": "cde98fc7faa154fd50d99a37f11c52a363f67bd07aeec80f25ae2ae96c3d72df",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 480,
+   "group": "0351ca15503c543ec923fca5e2446453c89cd6690de370c8f101556e11d9b638",
+   "prompt_hash": "f1f09ab3fa4ef1941a09d300f3c0898524f327db2d65d23b296b62bba5596ed8",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 2546,
+   "group": "494f53cb296a3280b536821cb60ef66e3529daee16d5e132d18b0d993257f30a",
+   "prompt_hash": "8b3acf4d2fa02db6401eea2466738b359750842e76b2a5ae1bb9c1ef5f9e6f61",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 2750,
+   "group": "22989026c68394c7117312992281faebf34b8714ef1dc5c7aacdfe7cc6865f28",
+   "prompt_hash": "d8a3176f92361ae37afb1eed8247a7b567f369cd7c2c426928fe57f0cf075f67",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 2053,
+   "group": "a75c10d04cc0c2f3dd77c210510e4cc3090ca0a6b8dc79d9fc30ce4e1dbdba9d",
+   "prompt_hash": "dfdbdde30503724a5ada5ccfbcc27d0a617f722afab84f822b60a57d4ab853e3",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4888,
+   "group": "bb886e40d11e073c6be55516798d84f2d48b96ce1a477307bfa793526d674b4f",
+   "prompt_hash": "d43250f1dfd30eb89e409022dbb0b5ab21d9a76083d03093248c6e6561f70ec6",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1905,
+   "group": "9e9e120ccb8e21ba4b9a53200ed4f6e95d19d9bad3a1dc2bcaa36e2c92006c45",
+   "prompt_hash": "8967c045e9a64eb785e06b0de46b842954e96c6d0743123b72d26a9cb4f2859d",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 3739,
+   "group": "bb41fa5245e0528f24ffe66122607a80b90002fc3416987393bb68cee5256ede",
+   "prompt_hash": "b7a9c189b5bf9428ea95d8ff3bbd96e6c108b5d02a6456f9bf7f5a0a00ffddc6",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 4387,
+   "group": "97636e08bd3d73e8a73866c3fc2624174fb66af4fc4d19140cdfbd714a23b987",
+   "prompt_hash": "a02e1b14d29396b9c2af3f70106f040cb6210dd0af4f5c03c02cebd660aa57cd",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2770,
+   "group": "82b3f2920cd185985f0b943bff0a6b00e36475bddab76d1d4f8fc3f1667544e5",
+   "prompt_hash": "056790584685fed4c94fecd82e307b27608094a0096b70710114510ec8f7db7d",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4442,
+   "group": "193d0f1aa30a9b956dc25a0218dfe89d8e3baee0b316655628c2750778b8ae65",
+   "prompt_hash": "cc689c3753408ee8c93bab651e897c5f79615563ec47a83079fb22509ca4191d",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 2806,
+   "group": "8a6edb2f61542d1ada7bc9568991111939011ab5908a75ec1d65c3f1d4c21b3b",
+   "prompt_hash": "31ebf3693a200159c93d8f501c23a163e21c4e614d658864c8d00a7cfae6bc1a",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 3999,
+   "group": "ad629460598e691ccf6d5f8fea8f87c1b41f27466c9a40e0df6b80c386c09b3c",
+   "prompt_hash": "a08bd214776521284c22d01ff6f4afdfe7120bd27f8fc498d1265566fe6f932c",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 124,
+   "group": "35b17387324682b03118c735bdbf452dcca58abfda565be87e73343a3cb8b468",
+   "prompt_hash": "3c6cbe5fc75d320cd14a77a4d0b64bde5ab9d9b13c567d74c85754b090178725",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1808,
+   "group": "4c8a9ecc7971608c556d2cc4e17741526b7284ab313e4f7da946171628fe4c75",
+   "prompt_hash": "f22026fcffae63727e87ac8f9c04145674a366babee235d51205003781763b18",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2140,
+   "group": "de884ba4eb95e256d9a460b7abf7284534dfa7bd8ba7993184f8515fcafb2b7a",
+   "prompt_hash": "15ae0c1796ff37eabf5f5a6291aa3daea9dda2e1e314b94b1bf08064fe4dc665",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 2425,
+   "group": "2b937e76b8105b26bb2ad508c5e0b0596511ecb97aa2d9357f31b6a4945d735a",
+   "prompt_hash": "e9c78b935910dceb73cd9c498031c949dbab12c64488b12b4bdb503f4e38cf0e",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1910,
+   "group": "d97a53179edead90ac84d753574cb61ee2837d2efa7d1d1233e47f5f2c206e74",
+   "prompt_hash": "d125bdcf346914b2dd6e704a679e6cedec9b46aae93983de1a6fb7d08baf0bb4",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 2221,
+   "group": "c8f95d0b1712f1e8d40dde27fd2101be7f977ba7e6f8134af8de30010df5e6be",
+   "prompt_hash": "e4624b7b0da5fc13b5a9add4a496b9522018044ae86d9d02bdcde7939e77f94f",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 2780,
+   "group": "25496f63e9393534da9f10ec77f8c4a263d3c3ae9d550579dde467353bf8be2c",
+   "prompt_hash": "dc906a45b290dea2f65d6a76c8cff28405384fecee215c12ab29a03b5f9e4fa0",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1449,
+   "group": "c6e532f45389a37d1d4972852e229245433f2cb75da021e85fa75df7d52be702",
+   "prompt_hash": "9ffac55a480f8ecc9e3c46a8574d16f9d6b1e379b948c675d485a49eeb3ab769",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4478,
+   "group": "6257c512cb39c70ab97074f797b9d5f688a2b1ba98b33846c21daa029a967247",
+   "prompt_hash": "1f26b782a37b16b38820962dd8b100faf829b57fc9a6badb9926549e4f9f634c",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2270,
+   "group": "6469c7b9fd77b9d6f164308a1d91606e7959cbcf58677433f94e0bb90c1cfa2d",
+   "prompt_hash": "bdef3fcdbf38cf8026f50dac2d2211d1413644c79b52458aa4d1494431324aeb",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 2379,
+   "group": "49fa23b405ec73757c7250df2488f7f6bfe63b2290fcb2f7f8b952b9354d819e",
+   "prompt_hash": "16ecfe24ae8f29c7fc9806ecb969aa8499674a72caac9cac5b3535f567db1049",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4105,
+   "group": "01cdb742666d8b2df1bad67095635281d09bc1fa5f108bcf19d794677cabb745",
+   "prompt_hash": "bc7b5b4b04aaee2d87daa6481ba450c364f817a03c4456f75f2c68319712c94a",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2127,
+   "group": "89c138585fbd83b7fea90e9d1b595b4524278bfc436a3edb02707f472c507779",
+   "prompt_hash": "b1f7522536a2e447c24410d1ff59e4cb98f3ba2e530d49b1c6392a033c11e36e",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 2048,
+   "group": "bf9e2da56ab1742cdf2ce57a22f89ed3817655df9b4fe980905a997ac20a4bab",
+   "prompt_hash": "20f8a638fcffeafcebdf348e91cddf423f9428b0de1e93674f4da38572a5ebd1",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 2384,
+   "group": "a867996ad1dccbd04b0090ce8c39cfa8dc286c8395eae01d849e03c9ba118629",
+   "prompt_hash": "114bd498a777e147c9bfe43bd6edbd9d76ab57d366adeff9f7d8a82d66e13333",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 336,
+   "group": "489842ebce5e2fc7d325ae47ce7f6e7437cc53fdb3a800bddc7a4310297c2884",
+   "prompt_hash": "07a9d0660233f57e88c2357d50ad02f13a30299527c9b4afdd1697b770d48362",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 3600,
+   "group": "1f888fa95d1411eb56bd0744e6d66785b6f9e297f28ce19a7996e843355f2ebd",
+   "prompt_hash": "fafe2728ea8d1f0670545effe7ac7956b64efa6c1dfaf04ed72b26c20fd70ed1",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 3952,
+   "group": "7fa3018fe2b16c098e7966dac1bc14a8522de17db7e4cabfa71f8336990f441c",
+   "prompt_hash": "81ed1029ff04725f37b1e89ff000ba55dfc939367a46ecd2027919e0afd04545",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 481,
+   "group": "74fd602b4e8775e943a635febe92a7ff63c91d360e4f666270bb62014dd22869",
+   "prompt_hash": "8f37b80df68a7b9cf9e2d84c8ac3fbbc88fa0e6b17a24eb3373e101f4ed7dce3",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 900,
+   "group": "af4d4e2ef4ce98c0a1f892cdb01a939a002c1e7ca2c6032ca003e583ff2b114d",
+   "prompt_hash": "79160cb3ddacda689106848c7780b13e2592ed92478b1930c8a0552afc10a721",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 1978,
+   "group": "ece681930f50f93c12296d153018a87ce4e5f13230ceac085830d65182013d02",
+   "prompt_hash": "c420d4e11d646b1a302285542c55df0d64e8a5ca6cbd797ac7cd3b529e927ca5",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 799,
+   "group": "1f87e58464bb4a041e05e4e5160d867214b809d55b0770077c3118248765d46c",
+   "prompt_hash": "449f24bcf4da926e965930d3d69de015c8aee6d30b35b98b2b7637d319b82b91",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 4816,
+   "group": "38329baa7c03ffa5918fbefe651f8e96f354350988f88fa2da13e6c80bf84bbc",
+   "prompt_hash": "198e8a641c5a0a7d9428055a29bd218112b753cfb28d1180d3c9c0ba845858d7",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4789,
+   "group": "418c30324d98c7196416c76f02374fe12b5fde01923a07c75d10bd266fc8a7f0",
+   "prompt_hash": "a784afc48a14b48974fedad1492161cafcb40f72dd48f9e6eafc38219f6340ce",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 2906,
+   "group": "7ba58a873ebdaf808b284bcbb12c604b103ddd09580c554ca7f835e68d9f0819",
+   "prompt_hash": "9a355ed1d4eff2ad9e265dd3c5ec338f91a29be1f6e70f0ce9d2d8dfbd0f8cf2",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 3283,
+   "group": "ce8b49aa7310c1cda3623bb14b5866a6ae9b8b3d3ac38abbd02f5e62addf3ac1",
+   "prompt_hash": "5cfe754ce0291faba7abce9c1f571cc5cfdc5f531f41cf9062cd13236056a7bd",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4566,
+   "group": "95d60cc661f2f3f6f753019bddcd32449e7a0bc0ff1074db633bf390c9bb2b4b",
+   "prompt_hash": "109a5325fce7899704eaa94aeca2d6c5ba12fe674c6b7cbd5f7cf3b99b53cffb",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 358,
+   "group": "dc1de89e6cb383527ab23716df7bb4b1184b033e43963c6d7c95bd4c39d543a5",
+   "prompt_hash": "5220164439f26dbc857aba784f352da138cdd1b0f12b63549a62cc5925edc65f",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1532,
+   "group": "162a083f65fb4c861ae87c30933b0c885e62e3b2eb3e904df14edfe3d43d33cb",
+   "prompt_hash": "f38427fcd47923cd19ac00fe84d694a37810e7ea18a444a0c1286851944cc41e",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 62,
+   "group": "bf98d8e7ae77060c43df137c4e904c6dfc4b4b53b989174620c0721335af5a25",
+   "prompt_hash": "7252f11fbd8e61579ef20b1c7910d69718579de1b13b24a96492f5bf93a8fbb9",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 2230,
+   "group": "2e45f84e27f058a39ff9f0772cffc859e368636ed28c1035cd549b05cd34911a",
+   "prompt_hash": "149f07651c17321aa5d82955a162be5c108bc2c9a0bf7c6be4f11e49cce8ec87",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 2904,
+   "group": "3ae9bb0595185bff53075b4d0f563065f2f86b249451494a1cd27b1b9f52bf6c",
+   "prompt_hash": "a67810b23147226e05f2cfa8975da0858dad7be0189037caa24314a882dc7ecb",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 2892,
+   "group": "35af385864da01bc3e482f2d3070adf4b827237cf45c3add00e7ef2334593389",
+   "prompt_hash": "1788be43e9ae55b02e84106e114163c79c9aae861a0c80093857787948e21b83",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2374,
+   "group": "2a37f6b4b0be416b0166dbd2a17b01b6381526368f2014547b07998ff08c040e",
+   "prompt_hash": "c21f194686b5bdf60fac89e374bdb84ee2704424e8701ca57eff460ae6d043a4",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1866,
+   "group": "e04e54170b3466fedc75984f4d4bdb404ccd0f3e4f6b92ca104ca14b5812ec76",
+   "prompt_hash": "e7685cf12d8ca79146892be8351adc4a76434e196cc638d8f2d7c786a2b97afd",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 3061,
+   "group": "d50fa2416486378b1927e4f3c446516c5f02493187cc3dbf7d79ae99a2d6775b",
+   "prompt_hash": "28d99e9181a73988f473a6d871d81dfef4a3e636a6b83b4de69c589a0dd06426",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1849,
+   "group": "d232b9e92f8b3c67e8bc5f63ee63aa64637040e8c9a86a4c9cd682dcf1f76239",
+   "prompt_hash": "516ac56e6f5a07e8cd7ce4ca841a2f5bece7595ccc5523fc970270e1f6cc5fa4",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 214,
+   "group": "f6e454c4903907ecd82460af518160dcd3b8f2784a26d4de6671b58b2ca69801",
+   "prompt_hash": "100a17bb4ac599823bd787339641825f82504e7992bc2731640eead7c11f4845",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1287,
+   "group": "d16d14b3de47a1c5b33841d8873b15c3213ad51725d43353e236f058bcd652ca",
+   "prompt_hash": "f60b813ad5b05aa3425347d3bb236656bf563256755e7ef81421d636f9ee6883",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2580,
+   "group": "45772db57a52993baa238e83a9f5bf7fd571ffe20798e7115c3cf6296190bfe4",
+   "prompt_hash": "18fb9c6229ff36a18933d46be4f55985b60ff5ebad62cdb13fc3e91b82abe51c",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 4785,
+   "group": "c9c924c1900948eedd709d925cab289020e6f36f5723c47809b23d20acb80527",
+   "prompt_hash": "cb38d9c7ab0d01ba18d6b8d99aaa97fe23a729c76ca15bbbce7770a0bfb213be",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 96,
+   "group": "95ae103c8d022fc60b43dfb3597874edfb42967142f16b1e819cccdb6b69095b",
+   "prompt_hash": "75dc3c05001db64abb77d540846908e23f5e26253093f5e885c804a9bbc66f6c",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4968,
+   "group": "c293155754001dd2d4333eea957bd1b671efc2427a77c758585f7915fd8308f1",
+   "prompt_hash": "21e3424f6f1b5105203b97ea92a9a961d4a257a522074b8c01da9ff64c4467c0",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4975,
+   "group": "8be6150b7c9cdddb15923d2fec0e704c0cf0991ed37c7e0210de2952568dce98",
+   "prompt_hash": "2dba330c93ae5d5a71a68563a76b5e12fac9276e8083f99463de8fc8fda75b9b",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1100,
+   "group": "775467f474dd0fc70e57e15b42aa73f22032448d24532cf0e632fee16948e02e",
+   "prompt_hash": "0cf20edd28a95286e988023d60196da6c865d18167dd1e067490fd5ac28132d2",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 3586,
+   "group": "6330795374559a7438ff0d9ae21d1e0a53d5a1fd35fe22b096b48277856c7d39",
+   "prompt_hash": "dc86475d1463a5b6402d6c4b8fd26269b4992d0c31e22e4cb2c206a90320d01a",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 48,
+   "group": "7dc27040886b0164a7d3caf15f7d1a7f5b953bcc69aa1c89c30e05c985eb1f8a",
+   "prompt_hash": "70af0dc3dcf7d4312191f3847f35b2a3418d9b742e582d2855e6d2a7a54adde4",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 20,
+   "group": "45253ddb015df8f1b414dbb9e7cf21f7022d210863ad9a615d1f7377b6b9b135",
+   "prompt_hash": "8cffceb6842d27361adb486e04b3f91b94c1196c1b695d58c9b5a5ba66c90307",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 55,
+   "group": "7d3c48fbae7d58842233c352aa3bbdaa5833d6bbd5f098c303da072e25aeb1fa",
+   "prompt_hash": "5ecd75a27df89f96080b6f1100be8b66b35d65d2600e9f3577333df381b362f9",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 944,
+   "group": "b259774386e6882d45ba94ac4e11ad0e46cad16c7e498ffcf124222d3936fd45",
+   "prompt_hash": "1352020cae922fedd2a65b4ae23bc82d69de4d19f2892687a6af99048e2afa79",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 4207,
+   "group": "3580b3cf86a1716c468ef846e3a04df3972882d1cc462181b72623aede5014fb",
+   "prompt_hash": "a803ebf8016d4d29f6ceda0575b9f08a5dc2f264558d7b8ffb6ae4950b2de3ee",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 3241,
+   "group": "f0a573352eeec332e79885ad7d8bc75133a8dbe3484ac4a3c62abe9754cf4b94",
+   "prompt_hash": "d7d7b072b050135b1aaf520a8e05b13b644b9259137dba1ec9e5f4cd15cc5eed",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2185,
+   "group": "7b218216139cf0b9490d275133c3398a55799683a704e19ac23e9ff8fed9fbf0",
+   "prompt_hash": "1492e622ade098724ae5ad966af0d4d6180a4f722e99e13b75d2fadf29f3f621",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 2171,
+   "group": "6f2bf386e62e8d90944605a2b9bc097cadda2c2dcc9adb0e0ab3dea05c058c16",
+   "prompt_hash": "4ef006e7c032fdc410e10bf54bd11f6306d1038125fa1a32b5903a398d2ea0e6",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 4811,
+   "group": "cd6dbc447983de153aeb3db5631a467d77e85574e73289e7e82d1f1515493b1f",
+   "prompt_hash": "63c987ffcd5ab57c472458c6868de8034ae48c554806efa2dbd0098df43ce47d",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 86,
+   "group": "950890be92ab48a15e8b1b08d91cdf9e95269f534d3b7923568d8e1555137c4e",
+   "prompt_hash": "4d32cbeb1816a5bcf539f682883d671a5907795083bcbebb595046631ea3c812",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 804,
+   "group": "8302d7d249bddd17e27e594551928aae9d625d9578483255e1d5a65613bfd386",
+   "prompt_hash": "12e7fb671702266a4a505e3c4504e7fa63cfe65169a0427a553666525362bee0",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 4197,
+   "group": "9c6ce939b72dfbed4ed6f306af7f33f5f1e7809f741b5c83259011f2325bc884",
+   "prompt_hash": "7fdb3cde0e8b47555705d90b7ac04291933f891546dfadbbe4049d475631bc18",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 1964,
+   "group": "28e2092b9678c42622f2c3c0b48f4e4a7a2522cccd10fd1fdfb5075e5201804e",
+   "prompt_hash": "97fb158e172f0a2c4d917c2cf4d210e835a9f4ee775a9f17bf6ac2a701d2a106",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 4069,
+   "group": "4772fa6d6876f463bbb5c01291ff6c0a683d93bd1d78d0078990bd5bee358c82",
+   "prompt_hash": "65e3798890fc92f457959c5ba3c913a6dc3853f0700480ba5e1674f8d83ab43f",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4620,
+   "group": "643b83aedc8340df42baab7638d9a5f3651cad656e82cafff0bbf6cd75b8f6c1",
+   "prompt_hash": "6ccd11aa6c40d3dd5d386050c00dac86a6c0a99e3cec055eb9df2065dc0efeeb",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 3140,
+   "group": "0e16a844d0c9fe28481c2393830e5de70dce81bcdd249c903b3ebc8e66934399",
+   "prompt_hash": "54afd7dc3c7e4fa72d21f204a6174088b22f27ba0bdf779817e26208027a41b8",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 66,
+   "group": "24dbfda2b6dbc3c9ace1f719728de76903e110b643039d21d5624bddd4816d3b",
+   "prompt_hash": "ae4b7c9105b2720ed40aa07609f68f30a3e20293b81a99fbddf23141df37082e",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 891,
+   "group": "59ee09f412c94467d647e9e94f31862f7631acf8f8ecd46286602cebd3d87530",
+   "prompt_hash": "a60747da9488b640f43fd9e1c2dc5edce7408a75b7de3605b1f334cca2151404",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 2685,
+   "group": "0ee2351bb88457c34587b81b5437785341c3b6815beca386903b65d55d6b16b2",
+   "prompt_hash": "4aaec1622739444cdacffcaa53fde627f0df46ebe4ee06d394569ecf8bfe2dba",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 881,
+   "group": "fc5cb4d7e8aaf2232716d4efd46acad729bc6209048b547fe6ef612d9758f972",
+   "prompt_hash": "a7bf2cdd4446248abee2e231ce4fde9d29343cb41b564e8052ce81faa9291771",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 2548,
+   "group": "8cf21bce2a6286ba8112a9c9d387422e88a117c30d739cc15945212a65154fcb",
+   "prompt_hash": "00c8166c5e783930fbf04971fa0e72703f62120598c2cf7a04a95eff50535049",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 1297,
+   "group": "a2a265becc502e5cf3fd026a04735007278d128ec9cf3d27a45dee01fea4ca95",
+   "prompt_hash": "ac00c9618c1fc808c06a431005561398e24add8d99e08ee493fd6cedfba15b31",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 2116,
+   "group": "a70d8ea308c425b5feb82e65b65ae24607295374c51f7050a30a91656cfd79e6",
+   "prompt_hash": "458e8b08adbee21ecdca4e85d30475db337dad54647881bb8599d139e44a64ad",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 3265,
+   "group": "2ed922f43d1b24ad53b84bb9f84d63da1492af33112a9f2f28e72a5d57242946",
+   "prompt_hash": "181bb316d66cd849972cb20a2644d52c463a3a5832312c9b3cb89ea8f13c9f7f",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 937,
+   "group": "c672d19f24eec7d6a40277b1a2134993e820b6f7056084209540a32e4bc86434",
+   "prompt_hash": "f5bb3d6338d3ef5560d9214decf56886a29494174b0f6b2294d9d514a1c82b15",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4951,
+   "group": "7fd673f513e1f21aa48b319a1c832ad63359be65218fd36bf93268f3c15d3373",
+   "prompt_hash": "5ab7c68252345de52633008857f360391e9581f8d3097d1f219d8eab2fb840b2",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 3012,
+   "group": "8978eb27f7a50943c6f69650c9cb67edb68430e98f6453b9fd7627f3f6f6f7b2",
+   "prompt_hash": "1466c33afb8caecc6a5d78242f93903eb93dc8822d312be67ed2911e45358209",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 3900,
+   "group": "49e958907dba5b070df20b83a5db9b88e88639981f9bf688ded207dfcc2faf9a",
+   "prompt_hash": "1cf2dd189c26b9a119c3e552816a92a96a647757152a67698027940a0716fb11",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 3849,
+   "group": "88fef8c8ede345eac6fd5d132627545f555473ab507caf3a45e970e4f181387b",
+   "prompt_hash": "03713eeed8e0393cb0ea28ea90e3463a19bb7a97becd8dbab7571dea67e1ca01",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 3996,
+   "group": "95a4288eaa9dec7615bf65cd5407e63386b45e5967a8116fac6a707eed7ce08a",
+   "prompt_hash": "5844931541cd5cccb2827503ff343f0379de28e418aabc3c192b1151267eed3d",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 3859,
+   "group": "6d13dbf87cb5945fec28f84f036890e75f76c2fe956623d61f2dc838103b26df",
+   "prompt_hash": "2629973da0c1a4b67e01556d65f0c8d9d1b3175d7d40465e3ca097b1d57591d0",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 4974,
+   "group": "e9faaccbb2009285ecb137db601c9c770362b105c76b52d400f5a412eab87664",
+   "prompt_hash": "8f9337afced14f50195cf9ea9394bfa1b34ffd4716e2f56fe283d6342932f7ae",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 3479,
+   "group": "721d06def12e3ff175e2be8b9660c3ae23a0f064a521518b5abc68a27a3f9797",
+   "prompt_hash": "22887739e93c2f536c72f4b2bb8629b266d4a5a11cce67ebfb0b7cefc8109d8c",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  },
+  {
+   "index": 3625,
+   "group": "2c41dae73c337675abe6ff0c7cd94e0bb01d13065cff258ef1def4341ee9ddd5",
+   "prompt_hash": "e5df200f1e1c2fcbde934647203968eb6f245f863b6585f708cabba2168d0e5e",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 2555,
+   "group": "a317c12696b109be3396c9937c3ed9a794e61ed9a876dee43a3a6c4246334ca5",
+   "prompt_hash": "a0149978960d68db290255fd3d3e8c8ee9e24b085fd9b9640f298a1297c65d36",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 2792,
+   "group": "e02806bc3ea4fbb183dbf0e500c4bcbc6ca104e16cee8f6a2190cb87e16b9990",
+   "prompt_hash": "b9d30d73545c87bf146b6b21b9a6153db3ece3a2090e861367a7e0bf104cd704",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 1279,
+   "group": "20ddf3916ed2a98bd655208befd903b529f48b9c00f3ec6bacf6b229ec528c39",
+   "prompt_hash": "4bedc676661f6a4f462bec39070cda0386019d83681348c120fd7bead585d78b",
+   "y": [
+    2841,
+    1
+   ],
+   "gold": "negative",
+   "truncated": 0
+  },
+  {
+   "index": 1345,
+   "group": "6e2a00194dfa8adadddc4cb6ae99239a4f26fb9929c91c9545ee946588040832",
+   "prompt_hash": "6daaecbecfa83cd318793a47bd18e7d78190cd110a9f4ffd54758e7533fad1e2",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 1518,
+   "group": "80228ae903bfe14f5d2a899817d72dcc80019c158cb92945111b04ce9fdd814a",
+   "prompt_hash": "8caad69589bc876af4cda19e79823c56e8d87a42cb9d4dc9f346ad2078a8ac98",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 4915,
+   "group": "4f708378ddb0cc0fa732924f0a48d83077a6f857b9fe6865529a4764b9d88625",
+   "prompt_hash": "49428f80ff933df2104c70e00ba01ea482f23076258713b7795c74451979bde0",
+   "y": [
+    182,
+    2841,
+    1
+   ],
+   "gold": "very negative",
+   "truncated": 0
+  },
+  {
+   "index": 2832,
+   "group": "48f5d0965ac452aa9527b5e98e8447749d5e2dc978f3dae555a9e24c298bd605",
+   "prompt_hash": "9bc3b1e8fb279520cd34ed54a5eebda763686fcc5d5315078dff95d88390c52f",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 4684,
+   "group": "87858f11dce2edce6d282b33a377cc9b1cbddf5df724cfa3d625b8719362313f",
+   "prompt_hash": "d5b8fa60b6f85431dd6b0f815feefcecaf692f06a39b1521dfd336126f515af2",
+   "y": [
+    1465,
+    1
+   ],
+   "gold": "positive",
+   "truncated": 0
+  },
+  {
+   "index": 2725,
+   "group": "8336e41dccea538780f734d064c82621519e0e2d97ef7dc46d3c21bd34ef77b1",
+   "prompt_hash": "11b388aba0b45db00726110db817f1c596a2611d43c065080b8ba78cf3440ce5",
+   "y": [
+    182,
+    1465,
+    1
+   ],
+   "gold": "very positive",
+   "truncated": 0
+  },
+  {
+   "index": 4081,
+   "group": "f1cbfe2cc3a3b5e29a3ae7e7d8c1c3f35d8dca5f2339674d00d7ee4233f6e870",
+   "prompt_hash": "36d35ba1fdaf3e4ea45de7dd7ce44412484455aa272ca3f19c00d717cfa6de25",
+   "y": [
+    7163,
+    1
+   ],
+   "gold": "neutral",
+   "truncated": 0
+  }
+ ],
+ "cal": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ]
+}

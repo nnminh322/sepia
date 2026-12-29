@@ -1,0 +1,66 @@
+== tran_bank
+bank biet dung nhom 98.18
+maha {'buoc_nhom_dau2cuoi_phang': [(1, 100.0, 96.59, 96.59), (2, 97.84, 96.02, 96.02), (3, 97.58, 95.76, 95.38), (4, 95.57, 94.15, 93.98), (5, 94.41, 93.05, 92.64), (6, 92.65, 91.48, 91.21), (7, 91.56, 90.55, 90.36)], 'giam_task_cu': 4.62}
+maha: dung trong top 1,2,3,5: [90.36, 95.13, 96.98, 98.28]
+thu tu lop ngau nhien 0 nhom, dau cuoi, phang (91.36, 90.42, 90.36) biet nhom 98.12 giam task cu 3.45
+thu tu lop ngau nhien 1 nhom, dau cuoi, phang (91.43, 90.39, 90.36) biet nhom 97.92 giam task cu 4.13
+thu tu lop ngau nhien 2 nhom, dau cuoi, phang (91.01, 90.62, 90.36) biet nhom 98.41 giam task cu 4.09
+thu tu lop ngau nhien 3 nhom, dau cuoi, phang (91.23, 90.65, 90.36) biet nhom 98.34 giam task cu 4.09
+thu tu lop ngau nhien 4 nhom, dau cuoi, phang (91.72, 90.68, 90.36) biet nhom 97.95 giam task cu 3.98
+LR train chung, C = 1 [(7, 92.99, 92.11, 92.05)] 67
+LR train chung, C = 10 [(7, 93.21, 92.24, 92.31)] 79
+LR train chung, C = 100 [(7, 93.28, 92.27, 92.21)] 90
+== bank_gc
+buoc 1 LR chung 96.36  maha 96.59
+buoc 2 LR chung 96.36  maha 96.02
+buoc 3 LR chung 95.98  maha 95.38
+buoc 4 LR chung 94.49  maha 93.98
+buoc 5 LR chung 93.95  maha 92.64
+buoc 6 LR chung 93.22  maha 91.21
+buoc 7 LR chung 92.31  maha 90.36
+task cu, luc moi hoc -> cuoi: LR chung 95.38 -> 92.23 | maha 94.70 -> 90.11
+cuoi: LR dung maha sai 97 ; nguoc lai 37 ; ca hai cung sai 200 cung doan mot lop sai 163
+== tran_clinc
+clinc biet dung nhom 98.8
+maha {'buoc_nhom_dau2cuoi_phang': [(1, 100.0, 99.0, 99.0), (2, 99.33, 97.67, 97.67), (3, 98.67, 96.78, 96.22), (4, 98.75, 97.08, 96.83), (5, 98.67, 97.27, 96.93), (6, 98.39, 97.28, 96.94), (7, 98.57, 97.57, 97.1), (8, 98.54, 97.54, 97.12), (9, 98.22, 97.3, 96.81), (10, 97.57, 96.6, 96.13), (11, 97.21, 96.33, 95.88), (12, 97.19, 96.25, 95.67), (13, 96.97, 96.05, 95.41), (14, 97.02, 96.14, 95.57), (15, 96.62, 95.6, 95.18)], 'giam_task_cu': 1.57}
+maha: dung trong top 1,2,3,5: [95.18, 98.18, 98.82, 99.4]
+thu tu lop ngau nhien 0 nhom, dau cuoi, phang (95.62, 95.31, 95.18) biet nhom 99.38 giam task cu 2.33
+LR train chung, C = 1 [(15, 97.13, 96.13, 96.04)] 40
+LR train chung, C = 10 [(15, 97.2, 96.22, 96.24)] 51
+LR train chung, C = 100 [(15, 97.13, 96.2, 96.29)] 61
+== gc_clinc
+buoc 1 LR chung 99.67  maha 99.00
+buoc 8 LR chung 97.58  maha 97.12
+buoc 15 LR chung 96.24  maha 95.18
+task cu, luc moi hoc -> cuoi: LR chung 99.50 -> 97.33 | maha 98.83 -> 96.00
+cuoi: LR dung maha sai 71 ; nguoc lai 23 ; ca hai cung sai 146 cung doan mot lop sai 132
+== cg1
+bank hoc tu 1 nhom; [nhom dung, lop dung, lop dung tren nhom chua hoc]
+thu tu 0 mean khong hoc maha [91.56, 90.36, 90.45] cos [82.79, 79.84, 79.66]
+thu tu 0 seed 0 mean+chieu loss 0.000 | gop+chieu maha [91.56, 90.42, 90.45] cos [83.8, 80.91, 80.34] 17 giay
+thu tu 0 seed 0 attention loss 0.000 | gop maha [88.28, 86.36, 86.55] cos [74.9, 71.07, 70.3] | gop+chieu maha [88.57, 86.85, 87.08] cos [75.97, 72.53, 70.87] 28 giay
+thu tu 0 seed 1 mean+chieu loss 0.001 | gop+chieu maha [91.59, 90.42, 90.49] cos [83.51, 80.62, 79.92] 13 giay
+thu tu 0 seed 1 attention loss 0.000 | gop maha [89.03, 87.66, 87.84] cos [76.04, 72.92, 72.84] | gop+chieu maha [88.6, 87.4, 87.42] cos [77.66, 74.74, 73.9] 27 giay
+thu tu 1 mean khong hoc maha [91.43, 90.36, 90.64] cos [82.31, 79.84, 80.83]
+thu tu 1 seed 0 mean+chieu loss 0.000 | gop+chieu maha [91.49, 90.39, 90.76] cos [83.99, 81.82, 82.27] 10 giay
+thu tu 1 seed 0 attention loss 0.000 | gop maha [87.76, 86.27, 86.59] cos [73.51, 70.06, 70.76] | gop+chieu maha [87.69, 86.27, 86.63] cos [74.71, 71.27, 71.74] 17 giay
+thu tu 1 seed 1 mean+chieu loss 0.000 | gop+chieu maha [91.49, 90.39, 90.76] cos [83.9, 81.69, 82.16] 10 giay
+thu tu 1 seed 1 attention loss 0.000 | gop maha [89.9, 88.54, 88.6] cos [77.31, 74.51, 74.81] | gop+chieu maha [90.23, 88.83, 88.83] cos [78.77, 76.27, 76.63] 18 giay
+== cg3
+bank hoc tu 3 nhom; [nhom dung, lop dung, lop dung tren nhom chua hoc]
+thu tu 0 mean khong hoc maha [91.56, 90.36, 90.06] cos [82.79, 79.84, 79.89]
+thu tu 0 seed 0 mean+chieu loss 0.003 | gop+chieu maha [91.53, 90.39, 89.89] cos [86.14, 83.51, 82.61] 13 giay
+thu tu 0 seed 0 attention loss 0.021 | gop maha [89.84, 88.51, 87.9] cos [78.51, 76.17, 73.24] | gop+chieu maha [89.87, 88.38, 87.78] cos [80.78, 78.31, 74.83] 19 giay
+thu tu 0 seed 1 mean+chieu loss 0.020 | gop+chieu maha [91.53, 90.32, 89.89] cos [86.1, 83.57, 82.56] 10 giay
+thu tu 0 seed 1 attention loss 0.001 | gop maha [90.1, 88.7, 88.47] cos [80.71, 78.08, 76.82] | gop+chieu maha [90.06, 88.77, 88.58] cos [83.15, 80.68, 78.75] 15 giay
+thu tu 1 mean khong hoc maha [91.43, 90.36, 91.31] cos [82.31, 79.84, 81.08]
+thu tu 1 seed 0 mean+chieu loss 0.007 | gop+chieu maha [91.49, 90.29, 91.14] cos [86.66, 84.74, 85.11] 11 giay
+thu tu 1 seed 0 attention loss 0.016 | gop maha [89.48, 87.99, 89.03] cos [79.29, 77.11, 79.32] | gop+chieu maha [89.87, 88.47, 89.26] cos [82.56, 80.39, 82.16] 18 giay
+thu tu 1 seed 1 mean+chieu loss 0.012 | gop+chieu maha [91.49, 90.32, 91.25] cos [86.69, 84.68, 85.06] 12 giay
+thu tu 1 seed 1 attention loss 0.005 | gop maha [90.23, 88.93, 89.2] cos [81.72, 78.99, 79.89] | gop+chieu maha [90.78, 89.42, 89.2] cos [84.42, 82.11, 82.5] 19 giay
+== cg0
+bank hoc tu 7 nhom; [nhom dung, lop dung, lop dung tren nhom chua hoc]
+thu tu 0 mean khong hoc maha [91.56, 90.36] cos [82.79, 79.84]
+thu tu 0 seed 0 mean+chieu loss 0.013 | gop+chieu maha [91.62, 90.42] cos [90.16, 87.89] 26 giay
+thu tu 0 seed 0 attention loss 0.009 | gop maha [90.81, 89.51] cos [83.83, 81.27] | gop+chieu maha [90.94, 89.71] cos [87.37, 85.52] 48 giay
+thu tu 0 seed 1 mean+chieu loss 0.069 | gop+chieu maha [91.66, 90.45] cos [90.32, 87.95] 30 giay

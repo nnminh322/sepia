@@ -1,0 +1,3 @@
+# Exploratory position control
+
+After the first MiniLM estimates, run MiniLM again with the same token IDs and no extra separator, putting history/passage first. Compare full pooling, current request positions, leading context positions of equal length (or all context if shorter), and a uniform random subset of the same number of non-special tokens drawn independently per example. No re-fitting on evaluation data. Repeat the matched admission diagnostic on reversed-order full and marked positions. This controls fixed locations and number of positions pooled. The query-only baseline has no position change.

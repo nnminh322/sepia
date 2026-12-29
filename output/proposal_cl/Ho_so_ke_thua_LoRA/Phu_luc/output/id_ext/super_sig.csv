@@ -1,0 +1,5 @@
+dataset,fit,view,feature,rule,n,correct,accuracy,macro,pair_both,wrong_other,two_way
+super,native,body,all24,sig,240,96,40.0,40.0,,,
+super,native,native,all24,sig,240,209,87.08333333333333,87.08333333333333,,,
+super,body,body,all24,sig,240,155,64.58333333333334,64.58333333333334,,,
+super,body,native,all24,sig,240,79,32.916666666666664,32.916666666666664,,,

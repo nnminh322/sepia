@@ -1,0 +1,401 @@
+split,seed,arm,label,gold,pred,right
+predictions,7,none,negative,40,88,36
+predictions,7,none,neutral,35,11,5
+predictions,7,none,positive,39,93,36
+predictions,7,none,very negative,42,0,0
+predictions,7,none,very positive,36,0,0
+predictions,17,none,negative,40,5,3
+predictions,17,none,neutral,35,44,19
+predictions,17,none,positive,39,14,10
+predictions,17,none,very negative,42,54,27
+predictions,17,none,very positive,36,75,35
+predictions,27,none,negative,40,20,10
+predictions,27,none,neutral,35,56,25
+predictions,27,none,positive,39,0,0
+predictions,27,none,very negative,42,43,24
+predictions,27,none,very positive,36,73,36
+predictions,37,none,negative,40,94,35
+predictions,37,none,neutral,35,1,1
+predictions,37,none,positive,39,97,38
+predictions,37,none,very negative,42,0,0
+predictions,37,none,very positive,36,0,0
+predictions,47,none,negative,40,0,0
+predictions,47,none,neutral,35,22,13
+predictions,47,none,positive,39,2,2
+predictions,47,none,very negative,42,86,39
+predictions,47,none,very positive,36,82,36
+predictions,7,rnd25,negative,40,84,36
+predictions,7,rnd25,neutral,35,27,14
+predictions,7,rnd25,positive,39,66,30
+predictions,7,rnd25,very negative,42,0,0
+predictions,7,rnd25,very positive,36,15,10
+predictions,17,rnd25,negative,40,24,15
+predictions,17,rnd25,neutral,35,26,14
+predictions,17,rnd25,positive,39,16,10
+predictions,17,rnd25,very negative,42,53,32
+predictions,17,rnd25,very positive,36,73,35
+predictions,27,rnd25,negative,40,12,5
+predictions,27,rnd25,neutral,35,49,20
+predictions,27,rnd25,positive,39,0,0
+predictions,27,rnd25,very negative,42,58,30
+predictions,27,rnd25,very positive,36,73,36
+predictions,37,rnd25,negative,40,96,37
+predictions,37,rnd25,neutral,35,1,0
+predictions,37,rnd25,positive,39,95,36
+predictions,37,rnd25,very negative,42,0,0
+predictions,37,rnd25,very positive,36,0,0
+predictions,47,rnd25,negative,40,4,2
+predictions,47,rnd25,neutral,35,37,19
+predictions,47,rnd25,positive,39,2,2
+predictions,47,rnd25,very negative,42,65,33
+predictions,47,rnd25,very positive,36,84,36
+predictions,7,sig25,negative,40,81,35
+predictions,7,sig25,neutral,35,33,18
+predictions,7,sig25,positive,39,78,31
+predictions,7,sig25,very negative,42,0,0
+predictions,7,sig25,very positive,36,0,0
+predictions,17,sig25,negative,40,24,15
+predictions,17,sig25,neutral,35,25,14
+predictions,17,sig25,positive,39,21,14
+predictions,17,sig25,very negative,42,49,28
+predictions,17,sig25,very positive,36,73,35
+predictions,27,sig25,negative,40,79,33
+predictions,27,sig25,neutral,35,36,19
+predictions,27,sig25,positive,39,25,14
+predictions,27,sig25,very negative,42,7,3
+predictions,27,sig25,very positive,36,45,27
+predictions,37,sig25,negative,40,102,38
+predictions,37,sig25,neutral,35,1,1
+predictions,37,sig25,positive,39,89,36
+predictions,37,sig25,very negative,42,0,0
+predictions,37,sig25,very positive,36,0,0
+predictions,47,sig25,negative,40,1,1
+predictions,47,sig25,neutral,35,61,26
+predictions,47,sig25,positive,39,0,0
+predictions,47,sig25,very negative,42,62,33
+predictions,47,sig25,very positive,36,68,36
+predictions,7,rnd50,negative,40,81,33
+predictions,7,rnd50,neutral,35,29,12
+predictions,7,rnd50,positive,39,41,19
+predictions,7,rnd50,very negative,42,5,0
+predictions,7,rnd50,very positive,36,36,23
+predictions,17,rnd50,negative,40,5,3
+predictions,17,rnd50,neutral,35,39,16
+predictions,17,rnd50,positive,39,21,14
+predictions,17,rnd50,very negative,42,59,30
+predictions,17,rnd50,very positive,36,68,33
+predictions,27,rnd50,negative,40,45,21
+predictions,27,rnd50,neutral,35,79,32
+predictions,27,rnd50,positive,39,0,0
+predictions,27,rnd50,very negative,42,9,7
+predictions,27,rnd50,very positive,36,59,35
+predictions,37,rnd50,negative,40,83,33
+predictions,37,rnd50,neutral,35,17,8
+predictions,37,rnd50,positive,39,92,37
+predictions,37,rnd50,very negative,42,0,0
+predictions,37,rnd50,very positive,36,0,0
+predictions,47,rnd50,negative,40,3,2
+predictions,47,rnd50,neutral,35,64,25
+predictions,47,rnd50,positive,39,0,0
+predictions,47,rnd50,very negative,42,49,28
+predictions,47,rnd50,very positive,36,76,36
+predictions,7,sig50,negative,40,79,32
+predictions,7,sig50,neutral,35,38,17
+predictions,7,sig50,positive,39,74,29
+predictions,7,sig50,very negative,42,0,0
+predictions,7,sig50,very positive,36,1,1
+predictions,17,sig50,negative,40,29,16
+predictions,17,sig50,neutral,35,24,13
+predictions,17,sig50,positive,39,11,7
+predictions,17,sig50,very negative,42,46,26
+predictions,17,sig50,very positive,36,82,36
+predictions,27,sig50,negative,40,11,6
+predictions,27,sig50,neutral,35,66,26
+predictions,27,sig50,positive,39,1,1
+predictions,27,sig50,very negative,42,53,29
+predictions,27,sig50,very positive,36,61,36
+predictions,37,sig50,negative,40,96,38
+predictions,37,sig50,neutral,35,12,5
+predictions,37,sig50,positive,39,84,34
+predictions,37,sig50,very negative,42,0,0
+predictions,37,sig50,very positive,36,0,0
+predictions,47,sig50,negative,40,0,0
+predictions,47,sig50,neutral,35,84,30
+predictions,47,sig50,positive,39,0,0
+predictions,47,sig50,very negative,42,46,26
+predictions,47,sig50,very positive,36,62,34
+predictions,7,rnd75,negative,40,94,37
+predictions,7,rnd75,neutral,35,16,6
+predictions,7,rnd75,positive,39,79,33
+predictions,7,rnd75,very negative,42,1,0
+predictions,7,rnd75,very positive,36,2,2
+predictions,17,rnd75,negative,40,11,8
+predictions,17,rnd75,neutral,35,16,10
+predictions,17,rnd75,positive,39,13,10
+predictions,17,rnd75,very negative,42,67,33
+predictions,17,rnd75,very positive,36,85,36
+predictions,27,rnd75,negative,40,49,24
+predictions,27,rnd75,neutral,35,51,23
+predictions,27,rnd75,positive,39,3,3
+predictions,27,rnd75,very negative,42,26,14
+predictions,27,rnd75,very positive,36,63,36
+predictions,37,rnd75,negative,40,90,35
+predictions,37,rnd75,neutral,35,11,5
+predictions,37,rnd75,positive,39,91,33
+predictions,37,rnd75,very negative,42,0,0
+predictions,37,rnd75,very positive,36,0,0
+predictions,47,rnd75,negative,40,7,3
+predictions,47,rnd75,neutral,35,75,31
+predictions,47,rnd75,positive,39,1,1
+predictions,47,rnd75,very negative,42,43,24
+predictions,47,rnd75,very positive,36,66,36
+predictions,7,sig75,negative,40,82,35
+predictions,7,sig75,neutral,35,28,13
+predictions,7,sig75,positive,39,80,32
+predictions,7,sig75,very negative,42,0,0
+predictions,7,sig75,very positive,36,2,1
+predictions,17,sig75,negative,40,0,0
+predictions,17,sig75,neutral,35,29,15
+predictions,17,sig75,positive,39,2,2
+predictions,17,sig75,very negative,42,67,33
+predictions,17,sig75,very positive,36,94,36
+predictions,27,sig75,negative,40,38,21
+predictions,27,sig75,neutral,35,47,21
+predictions,27,sig75,positive,39,1,1
+predictions,27,sig75,very negative,42,38,21
+predictions,27,sig75,very positive,36,68,36
+predictions,37,sig75,negative,40,65,27
+predictions,37,sig75,neutral,35,41,19
+predictions,37,sig75,positive,39,79,31
+predictions,37,sig75,very negative,42,1,0
+predictions,37,sig75,very positive,36,6,4
+predictions,47,sig75,negative,40,3,2
+predictions,47,sig75,neutral,35,66,28
+predictions,47,sig75,positive,39,1,1
+predictions,47,sig75,very negative,42,53,30
+predictions,47,sig75,very positive,36,69,36
+predictions,7,all,negative,40,75,31
+predictions,7,all,neutral,35,49,22
+predictions,7,all,positive,39,60,24
+predictions,7,all,very negative,42,0,0
+predictions,7,all,very positive,36,8,7
+predictions,17,all,negative,40,6,4
+predictions,17,all,neutral,35,25,15
+predictions,17,all,positive,39,5,4
+predictions,17,all,very negative,42,65,35
+predictions,17,all,very positive,36,91,36
+predictions,27,all,negative,40,6,3
+predictions,27,all,neutral,35,60,23
+predictions,27,all,positive,39,0,0
+predictions,27,all,very negative,42,57,31
+predictions,27,all,very positive,36,69,36
+predictions,37,all,negative,40,104,38
+predictions,37,all,neutral,35,0,0
+predictions,37,all,positive,39,88,37
+predictions,37,all,very negative,42,0,0
+predictions,37,all,very positive,36,0,0
+predictions,47,all,negative,40,6,2
+predictions,47,all,neutral,35,78,30
+predictions,47,all,positive,39,1,1
+predictions,47,all,very negative,42,40,25
+predictions,47,all,very positive,36,67,36
+confirm,7,none,negative,36,89,34
+confirm,7,none,neutral,44,10,6
+confirm,7,none,positive,37,91,35
+confirm,7,none,very negative,35,0,0
+confirm,7,none,very positive,40,2,2
+confirm,17,none,negative,36,11,4
+confirm,17,none,neutral,44,42,23
+confirm,17,none,positive,37,14,5
+confirm,17,none,very negative,35,44,24
+confirm,17,none,very positive,40,81,39
+confirm,27,none,negative,36,17,8
+confirm,27,none,neutral,44,58,31
+confirm,27,none,positive,37,0,0
+confirm,27,none,very negative,35,54,27
+confirm,27,none,very positive,40,63,37
+confirm,37,none,negative,36,95,36
+confirm,37,none,neutral,44,1,0
+confirm,37,none,positive,37,95,35
+confirm,37,none,very negative,35,1,0
+confirm,37,none,very positive,40,0,0
+confirm,47,none,negative,36,3,2
+confirm,47,none,neutral,44,31,22
+confirm,47,none,positive,37,1,1
+confirm,47,none,very negative,35,79,34
+confirm,47,none,very positive,40,78,39
+confirm,7,rnd25,negative,36,90,34
+confirm,7,rnd25,neutral,44,25,17
+confirm,7,rnd25,positive,37,50,26
+confirm,7,rnd25,very negative,35,2,0
+confirm,7,rnd25,very positive,40,25,19
+confirm,17,rnd25,negative,36,26,11
+confirm,17,rnd25,neutral,44,18,13
+confirm,17,rnd25,positive,37,17,6
+confirm,17,rnd25,very negative,35,52,23
+confirm,17,rnd25,very positive,40,79,38
+confirm,27,rnd25,negative,36,16,8
+confirm,27,rnd25,neutral,44,54,29
+confirm,27,rnd25,positive,37,0,0
+confirm,27,rnd25,very negative,35,54,26
+confirm,27,rnd25,very positive,40,68,38
+confirm,37,rnd25,negative,36,97,36
+confirm,37,rnd25,neutral,44,4,2
+confirm,37,rnd25,positive,37,90,34
+confirm,37,rnd25,very negative,35,0,0
+confirm,37,rnd25,very positive,40,1,1
+confirm,47,rnd25,negative,36,6,3
+confirm,47,rnd25,neutral,44,42,28
+confirm,47,rnd25,positive,37,0,0
+confirm,47,rnd25,very negative,35,62,31
+confirm,47,rnd25,very positive,40,82,39
+confirm,7,sig25,negative,36,85,33
+confirm,7,sig25,neutral,44,32,21
+confirm,7,sig25,positive,37,75,31
+confirm,7,sig25,very negative,35,0,0
+confirm,7,sig25,very positive,40,0,0
+confirm,17,sig25,negative,36,36,17
+confirm,17,sig25,neutral,44,22,16
+confirm,17,sig25,positive,37,17,7
+confirm,17,sig25,very negative,35,40,20
+confirm,17,sig25,very positive,40,77,38
+confirm,27,sig25,negative,36,76,30
+confirm,27,sig25,neutral,44,35,20
+confirm,27,sig25,positive,37,14,9
+confirm,27,sig25,very negative,35,13,6
+confirm,27,sig25,very positive,40,54,33
+confirm,37,sig25,negative,36,102,36
+confirm,37,sig25,neutral,44,1,1
+confirm,37,sig25,positive,37,89,34
+confirm,37,sig25,very negative,35,0,0
+confirm,37,sig25,very positive,40,0,0
+confirm,47,sig25,negative,36,1,0
+confirm,47,sig25,neutral,44,59,31
+confirm,47,sig25,positive,37,0,0
+confirm,47,sig25,very negative,35,63,31
+confirm,47,sig25,very positive,40,69,38
+confirm,7,rnd50,negative,36,82,33
+confirm,7,rnd50,neutral,44,31,20
+confirm,7,rnd50,positive,37,42,25
+confirm,7,rnd50,very negative,35,1,0
+confirm,7,rnd50,very positive,40,36,27
+confirm,17,rnd50,negative,36,12,7
+confirm,17,rnd50,neutral,44,34,20
+confirm,17,rnd50,positive,37,24,10
+confirm,17,rnd50,very negative,35,53,27
+confirm,17,rnd50,very positive,40,69,35
+confirm,27,rnd50,negative,36,50,19
+confirm,27,rnd50,neutral,44,76,36
+confirm,27,rnd50,positive,37,1,1
+confirm,27,rnd50,very negative,35,11,4
+confirm,27,rnd50,very positive,40,54,34
+confirm,37,rnd50,negative,36,87,34
+confirm,37,rnd50,neutral,44,14,10
+confirm,37,rnd50,positive,37,91,35
+confirm,37,rnd50,very negative,35,0,0
+confirm,37,rnd50,very positive,40,0,0
+confirm,47,rnd50,negative,36,2,1
+confirm,47,rnd50,neutral,44,63,32
+confirm,47,rnd50,positive,37,0,0
+confirm,47,rnd50,very negative,35,55,30
+confirm,47,rnd50,very positive,40,72,39
+confirm,7,sig50,negative,36,79,32
+confirm,7,sig50,neutral,44,37,21
+confirm,7,sig50,positive,37,74,31
+confirm,7,sig50,very negative,35,0,0
+confirm,7,sig50,very positive,40,2,2
+confirm,17,sig50,negative,36,40,15
+confirm,17,sig50,neutral,44,21,15
+confirm,17,sig50,positive,37,11,4
+confirm,17,sig50,very negative,35,35,15
+confirm,17,sig50,very positive,40,85,38
+confirm,27,sig50,negative,36,20,10
+confirm,27,sig50,neutral,44,64,32
+confirm,27,sig50,positive,37,1,1
+confirm,27,sig50,very negative,35,47,24
+confirm,27,sig50,very positive,40,60,37
+confirm,37,sig50,negative,36,95,35
+confirm,37,sig50,neutral,44,11,6
+confirm,37,sig50,positive,37,86,33
+confirm,37,sig50,very negative,35,0,0
+confirm,37,sig50,very positive,40,0,0
+confirm,47,sig50,negative,36,0,0
+confirm,47,sig50,neutral,44,86,37
+confirm,47,sig50,positive,37,0,0
+confirm,47,sig50,very negative,35,49,28
+confirm,47,sig50,very positive,40,57,36
+confirm,7,rnd75,negative,36,96,36
+confirm,7,rnd75,neutral,44,15,10
+confirm,7,rnd75,positive,37,73,32
+confirm,7,rnd75,very negative,35,0,0
+confirm,7,rnd75,very positive,40,8,7
+confirm,17,rnd75,negative,36,19,7
+confirm,17,rnd75,neutral,44,13,9
+confirm,17,rnd75,positive,37,11,5
+confirm,17,rnd75,very negative,35,58,25
+confirm,17,rnd75,very positive,40,91,38
+confirm,27,rnd75,negative,36,57,24
+confirm,27,rnd75,neutral,44,46,24
+confirm,27,rnd75,positive,37,1,0
+confirm,27,rnd75,very negative,35,21,10
+confirm,27,rnd75,very positive,40,67,36
+confirm,37,rnd75,negative,36,89,31
+confirm,37,rnd75,neutral,44,18,9
+confirm,37,rnd75,positive,37,85,32
+confirm,37,rnd75,very negative,35,0,0
+confirm,37,rnd75,very positive,40,0,0
+confirm,47,rnd75,negative,36,13,7
+confirm,47,rnd75,neutral,44,70,36
+confirm,47,rnd75,positive,37,0,0
+confirm,47,rnd75,very negative,35,44,26
+confirm,47,rnd75,very positive,40,65,37
+confirm,7,sig75,negative,36,83,34
+confirm,7,sig75,neutral,44,24,18
+confirm,7,sig75,positive,37,77,34
+confirm,7,sig75,very negative,35,1,0
+confirm,7,sig75,very positive,40,7,6
+confirm,17,sig75,negative,36,0,0
+confirm,17,sig75,neutral,44,34,19
+confirm,17,sig75,positive,37,0,0
+confirm,17,sig75,very negative,35,63,32
+confirm,17,sig75,very positive,40,95,39
+confirm,27,sig75,negative,36,43,18
+confirm,27,sig75,neutral,44,49,27
+confirm,27,sig75,positive,37,0,0
+confirm,27,sig75,very negative,35,31,14
+confirm,27,sig75,very positive,40,69,38
+confirm,37,sig75,negative,36,77,31
+confirm,37,sig75,neutral,44,25,15
+confirm,37,sig75,positive,37,76,31
+confirm,37,sig75,very negative,35,1,0
+confirm,37,sig75,very positive,40,13,10
+confirm,47,sig75,negative,36,4,2
+confirm,47,sig75,neutral,44,68,34
+confirm,47,sig75,positive,37,0,0
+confirm,47,sig75,very negative,35,51,29
+confirm,47,sig75,very positive,40,69,39
+confirm,7,all,negative,36,74,30
+confirm,7,all,neutral,44,51,29
+confirm,7,all,positive,37,54,26
+confirm,7,all,very negative,35,0,0
+confirm,7,all,very positive,40,13,12
+confirm,17,all,negative,36,11,6
+confirm,17,all,neutral,44,21,15
+confirm,17,all,positive,37,6,2
+confirm,17,all,very negative,35,64,31
+confirm,17,all,very positive,40,90,39
+confirm,27,all,negative,36,7,2
+confirm,27,all,neutral,44,61,30
+confirm,27,all,positive,37,0,0
+confirm,27,all,very negative,35,59,29
+confirm,27,all,very positive,40,65,37
+confirm,37,all,negative,36,100,36
+confirm,37,all,neutral,44,3,2
+confirm,37,all,positive,37,89,33
+confirm,37,all,very negative,35,0,0
+confirm,37,all,very positive,40,0,0
+confirm,47,all,negative,36,11,4
+confirm,47,all,neutral,44,79,38
+confirm,47,all,positive,37,0,0
+confirm,47,all,very negative,35,39,23
+confirm,47,all,very positive,40,63,38

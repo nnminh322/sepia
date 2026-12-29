@@ -1,0 +1,14 @@
+{
+  "reference_vectors": 1200,
+  "independent_support_refits": 240,
+  "bias_cases": 100,
+  "python": "3.11.13",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "sklearn": "1.8.0",
+  "sources": {
+    "sgd_t5_short.npz": "0af912e4a127fadcefd3f1959a61ea103acb15d0f1df914db4cd08418ec4ae5e",
+    "sgd_mini_short.npz": "ee48245c82c287d1d4aae3ff173b534953a492757b0227f45d5b4d4b19ebb32d",
+    "sgd_rows.json": "68641cbd5706d424878657a41ff017f56e957f4dc6b4a39a90a3ed1970b3544d"
+  }
+}

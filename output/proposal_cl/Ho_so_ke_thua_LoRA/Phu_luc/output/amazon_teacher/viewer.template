@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amazon · So sánh teacher</title>
+<style>
+:root{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172b39;background:#f5f7f6;--blue:#126b77;--rust:#af4e26;--hair:#dae1df}
+*{box-sizing:border-box}body{margin:0}main{max-width:1110px;margin:auto;padding:42px 25px}h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.12;letter-spacing:-.035em;margin:10px 0}h2{font-size:1.13rem;margin:0 0 .6rem}p{margin:.5rem 0;color:#415961}
+small,.fine{font-size:.85rem;color:#536971}.tag{color:#146b71;letter-spacing:.13em;font-size:.75rem;font-weight:750}
+a{color:#116270;text-underline-offset:.2em}label{font-size:.8rem;font-weight:650;color:#3e5662}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+select{display:block;font:inherit;font-size:1rem;font-weight:500;border:1px solid #bdccc7;padding:10px;border-radius:7px;width:100%;background:white;color:#18343a;margin:5px 0}
+.panel{background:white;border:1px solid var(--hair);padding:21px 23px;border-radius:12px;margin-bottom:16px}
+#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 15px}
+#cards>div{border-left:3px solid #79aaa9;padding-left:13px}
+.big{display:block;font-weight:720;font-variant-numeric:tabular-nums;font-size:clamp(1.36rem,3.6vw,2.15rem);line-height:1.4;letter-spacing:-.03em}
+#chart{margin:18px 0 5px}.line{display:grid;grid-template-columns:90px 1fr 80px;gap:12px;align-items:center;margin:8px 0;font-variant-numeric:tabular-nums;font-size:.93rem}
+.track{position:relative;height:25px;background:#f2f5f4;border-radius:3px}.track:before{position:absolute;height:100%;width:1px;background:#6d8589;left:50%;content:"";z-index:1}
+.mark{height:13px;position:absolute;top:6px;background:var(--blue);border-radius:2px}.end{text-align:right}
+table{min-width:680px;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.91rem}
+td,th{border-bottom:1px solid var(--hair);text-align:right;padding:8px 9px}th{background:#eff4f3;color:#40545c;font-size:.83rem}
+td:first-child,th:first-child{text-align:left}tr:hover td{background:#f0f6f4}.scroll{overflow-x:auto}
+.pos{color:var(--blue)}.neg{color:var(--rust)}
+footer{font-size:.86rem;display:flex;gap:17px;flex-wrap:wrap}#bottom{border-top:1px solid var(--hair);margin-top:21px;padding-top:12px}
+@media(max-width:700px){main{padding:24px 12px}.panel{padding:15px}.grid,#cards{grid-template-columns:1fr;gap:7px}.line{grid-template-columns:70px 1fr 64px;gap:7px}.big{display:inline;margin-left:12px}#cards small{display:block}}
+</style>
+<main>
+<div class="tag">T5-LARGE &nbsp; / &nbsp; AMAZON &nbsp; / &nbsp; RANDOM 50%</div>
+<h1>Yelp đóng góp thêm bao nhiêu?</h1>
+<p>Mỗi student học 128 câu. Hai nhánh KD dùng chung 64 câu, cùng trọng số từng câu và cùng lịch cập nhật.</p>
+<div class="grid">
+<label>Dữ liệu<select id="split"><option value="new">5 bộ mới · 384 câu chấm</option><option value="shuffle">Bổ sung · Hoán vị Yelp</option><option value="pooled">Bộ cũ · gộp 384 câu</option><option value="original">Bộ cũ · 192 câu A–G</option><option value="confirm">Bộ cũ · 192 câu bổ sung</option></select></label>
+<label>Hiệu ghép cặp<select id="contrast"><option value="yelp-base">Yelp − Backbone</option><option value="yelp-none">Yelp − Không KD</option><option value="base-none">Backbone − Không KD</option></select></label>
+<label>Chỉ số<select id="metric"><option value="em_pp">EM greedy (%)</option><option value="forced_pp">EM chọn nhãn (%)</option><option value="nll">NLL (nat/token)</option></select></label>
+</div>
+<section class="panel" aria-live="polite">
+<div id="cards"></div>
+<p id="hint"></p>
+<h2 id="title" style="margin-top:22px"></h2>
+<div id="chart"></div>
+<p class="fine" id="interval"></p>
+</section>
+<section class="panel">
+<h2>Kết quả từng cặp</h2>
+<div class="scroll"><table><thead><tr><th>Bộ</th><th>Seed</th><th>Không KD</th><th id="middle">Backbone</th><th>Yelp</th><th>Hiệu</th><th id="up">Sửa đúng</th><th id="down">Mất đúng</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="fine" id="note"></p>
+<div id="bottom"><h2>Teacher trực tiếp trên 384 câu mới</h2><p id="teachers"></p><p class="fine">Hai điểm này đo chính teacher trước khi học Amazon. Các điểm ở bảng trên đo student sau 32 bước cập nhật.</p></div>
+</section>
+<footer><a href="README.md">Nhận định</a><a href="protocol.md">Thiết kế</a><a href="contrasts.csv">Hiệu ghép cặp</a><a href="runs.csv">Điểm từng lượt</a><a href="shuffle/contrasts.csv">Hoán vị</a><a href="reproduce.md">Tái lập</a></footer>
+</main>
+<script>
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+const avg=arr=>arr.reduce((a,b)=>a+Number(b),0)/arr.length;
+const names={yelp:'Yelp',base:'Backbone',none:'Không KD',shuffle:'Hoán vị'};
+function render(){
+ const [view,selected,m]=['split','contrast','metric'].map(id=>el(id).value);
+ const extra=view==='shuffle', sp=extra?'new':view, mid=extra?'shuffle':'base', key=selected.replace('base',mid);
+ el('contrast').options[0].textContent='Yelp − '+names[mid];
+ el('contrast').options[2].textContent=names[mid]+' − Không KD';
+ el('middle').textContent=names[mid];
+ const primary=sp==='new', log=m==='nll', sign=log?-1:1, digits=log?4:2;
+ const f=v=>Number(v).toLocaleString('vi-VN',{minimumFractionDigits:digits,maximumFractionDigits:digits});
+ const delta=v=>(Number(v)>0?'+':'')+f(v);
+ const unit=log?'nat/token':'điểm %';
+ const filter=r=>r.split===sp&&r.contrast===key&&r.metric===m;
+ const p=data.pairs.filter(filter), c=data.contrasts.find(filter);
+ const [a,b]=key.split('-');
+ const values=data.runs.filter(r=>r.split===sp);
+ const color=v=>Number(v)*sign>0?'pos':(Number(v)*sign<0?'neg':'');
+ const ci=(l,h)=>'['+delta(l)+' đến '+delta(h)+']';
+ const mean=t=>f(avg(values.filter(r=>r.arm===t).map(r=>r[m])))+(log?'':'%');
+ const card=(title,n,desc)=>'<div>'+title+'<strong class="big">'+n+'</strong><small>'+desc+'</small></div>';
+ el('cards').innerHTML=card('Hiệu trung bình',delta(c.delta)+'<small> '+unit+'</small>',names[a]+' '+mean(a)+' · '+names[b]+' '+mean(b))+
+   card('Thắng / hòa / thua',[log?c.negative_pairs:c.positive_pairs,c.tied_pairs,log?c.positive_pairs:c.negative_pairs].join(' / '),'Theo '+p.length+' cặp bộ × seed')+
+   card('Bỏ seed 7',delta(c.no_seed7)+'<small> '+unit+'</small>',primary?'Trung bình seed 27 và 47':'Trung bình bốn seed còn lại');
+ el('hint').textContent=extra?'Phân tích bổ sung. Cùng 64 câu nhận KD, hoán đổi logits Yelp giữa các câu có cùng nhãn. Toàn bộ 64 câu đều nhận logits của câu khác.':primary?'Cả hai teacher có trọng số đều. Mỗi cột điểm dùng chung 384 câu chấm.':'Đối chiếu riêng trên bộ cũ D0. Cả hai teacher dùng hệ số từng câu phụ thuộc vào Yelp.';
+ el('title').textContent=names[a]+' − '+names[b]+(primary?' theo bộ học':' theo seed')+' · '+unit;
+ const g=primary?'draw':'seed';
+ const groups=Array.from(new Set(p.map(r=>r[g]))).map(v=>[v,avg(p.filter(r=>r[g]===v).map(r=>r.delta))]);
+ const half=Math.max(log?.0001:.01,...groups.map(x=>Math.abs(x[1])))*1.04;
+ el('chart').innerHTML=groups.map(([v,x])=>{
+   const left=50+Math.min(0,x)*50/half,width=Math.abs(x)*50/half;
+   return '<div class="line"><span>'+(primary?v:'Seed '+v)+'</span><div class="track"><div class="mark" style="left:'+left+'%;width:'+width+'%;background:var(--'+(x*sign>=0?'blue':'rust')+')"></div></div><b class="end '+color(x)+'">'+delta(x)+'</b></div>'
+ }).join('');
+ el('interval').textContent='Màu xanh khi '+names[a]+' tốt hơn. '+(log?'NLL thấp hơn là tốt hơn. ':'')+'Khoảng t 95% theo 5 '+(primary?'bộ':'seed')+' '+ci(c.lo95,c.hi95)+'. '+(primary?'Bootstrap theo bộ, seed và câu chấm '+ci(c.boot_lo95,c.boot_hi95)+'.':'');
+ el('up').textContent=log?'NLL tăng':'Sửa đúng';el('down').textContent=log?'NLL giảm':'Mất đúng';
+ el('rows').innerHTML=p.map(r=>{
+ const get=t=>values.find(v=>v.draw===r.draw&&v.seed===r.seed&&v.arm===t)[m];
+ return '<tr><td>'+r.draw+'</td><td>'+r.seed+'</td>'+['none',mid,'yelp'].map(t=>'<td>'+f(get(t))+'</td>').join('')+'<td class="'+color(r.delta)+'"><b>'+delta(r.delta)+'</b></td><td>'+r.increases+'</td><td>'+r.decreases+'</td></tr>'
+ }).join('');
+ el('note').textContent='Hai cột cuối đếm số câu thay đổi khi chuyển từ '+names[b]+' sang '+names[a]+'. Mỗi seed dùng lại cùng tập chấm. Hiệu được tính trước khi làm tròn.';
+ el('bottom').hidden=!primary;
+ el('teachers').textContent=data.teacher_scores.map(r=>names[r.arm]+' '+f(r[m])+(log?' nat/token':'%')).join('  ·  ');
+}
+for(const id of ['split','contrast','metric'])el(id).addEventListener('change',render);
+render();
+</script>
+</html>

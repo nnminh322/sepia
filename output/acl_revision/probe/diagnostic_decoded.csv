@@ -1,0 +1,769 @@
+encoder,fit,task,index,intent,guess,correct,ranking,expert,gold,prediction,em
+lookup,both,amazon,1438,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,1438,two,two,1,sig,sst2,good,good,1
+lookup,both,amazon,1438,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,amazon,1438,five,five,1,sig,amazon,positive,very positive,0
+lookup,both,amazon,916,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,916,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,916,five,five,1,earliest,yelp,positive,very positive,0
+lookup,both,amazon,916,five,five,1,sig,amazon,positive,very positive,0
+lookup,both,amazon,1418,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,1418,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,1418,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,amazon,1418,five,five,1,sig,amazon,positive,positive,1
+lookup,both,amazon,1626,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,1626,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,1626,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,amazon,1626,five,five,1,sig,amazon,negative,negative,1
+lookup,both,amazon,2049,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,2049,two,two,1,sig,sst2,good,good,1
+lookup,both,amazon,2049,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,amazon,2049,five,five,1,sig,amazon,positive,very positive,0
+lookup,both,amazon,729,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,729,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,729,five,five,1,earliest,yelp,very positive,positive,0
+lookup,both,amazon,729,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,4803,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,4803,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,4803,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,amazon,4803,five,five,1,sig,amazon,very negative,very negative,1
+lookup,both,amazon,4233,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,4233,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,4233,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,amazon,4233,five,five,1,sig,amazon,negative,neutral,0
+lookup,both,amazon,5939,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,5939,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,5939,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,amazon,5939,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,2609,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,2609,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,2609,five,five,1,earliest,yelp,positive,very positive,0
+lookup,both,amazon,2609,five,five,1,sig,amazon,positive,very positive,0
+lookup,both,amazon,6441,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,6441,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,6441,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,amazon,6441,five,five,1,sig,amazon,negative,negative,1
+lookup,both,amazon,3211,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,3211,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,3211,five,five,1,earliest,yelp,positive,very positive,0
+lookup,both,amazon,3211,five,five,1,sig,amazon,positive,very positive,0
+lookup,both,amazon,5659,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,5659,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,5659,five,five,1,earliest,yelp,positive,neutral,0
+lookup,both,amazon,5659,five,five,1,sig,amazon,positive,neutral,0
+lookup,both,amazon,5270,two,two,1,earliest,imdb,bad,good,0
+lookup,both,amazon,5270,two,two,1,sig,imdb,bad,good,0
+lookup,both,amazon,5270,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,amazon,5270,five,five,1,sig,amazon,negative,very negative,0
+lookup,both,amazon,3033,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,3033,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,3033,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,amazon,3033,five,five,1,sig,amazon,negative,negative,1
+lookup,both,amazon,6548,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,6548,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,6548,five,five,1,earliest,yelp,very negative,negative,0
+lookup,both,amazon,6548,five,five,1,sig,amazon,very negative,negative,0
+lookup,both,amazon,5100,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,5100,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,5100,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,amazon,5100,five,five,1,sig,amazon,negative,negative,1
+lookup,both,amazon,6633,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,6633,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,6633,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,amazon,6633,five,five,1,sig,amazon,positive,neutral,0
+lookup,both,amazon,6537,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,6537,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,6537,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,amazon,6537,five,five,1,sig,amazon,very negative,very negative,1
+lookup,both,amazon,5476,two,two,1,earliest,imdb,bad,good,0
+lookup,both,amazon,5476,two,two,1,sig,imdb,bad,good,0
+lookup,both,amazon,5476,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,amazon,5476,five,five,1,sig,amazon,negative,positive,0
+lookup,both,amazon,4170,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,4170,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,4170,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,amazon,4170,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,4773,two,two,1,earliest,imdb,bad,good,0
+lookup,both,amazon,4773,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,4773,five,five,1,earliest,yelp,very negative,very positive,0
+lookup,both,amazon,4773,five,five,1,sig,amazon,very negative,very positive,0
+lookup,both,amazon,2702,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,2702,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,2702,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,amazon,2702,five,five,1,sig,amazon,very negative,very negative,1
+lookup,both,amazon,3432,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,3432,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,3432,five,five,1,earliest,yelp,negative,very negative,0
+lookup,both,amazon,3432,five,five,1,sig,amazon,negative,negative,1
+lookup,both,amazon,5875,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,5875,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,5875,five,five,1,earliest,yelp,positive,neutral,0
+lookup,both,amazon,5875,five,five,1,sig,amazon,positive,positive,1
+lookup,both,amazon,4220,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,4220,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,4220,five,five,1,earliest,yelp,positive,very positive,0
+lookup,both,amazon,4220,five,five,1,sig,amazon,positive,positive,1
+lookup,both,amazon,2666,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,2666,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,2666,five,five,1,earliest,yelp,positive,neutral,0
+lookup,both,amazon,2666,five,five,1,sig,amazon,positive,positive,1
+lookup,both,amazon,1396,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,1396,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,1396,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,amazon,1396,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,6420,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,6420,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,6420,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,amazon,6420,five,five,1,sig,amazon,negative,negative,1
+lookup,both,amazon,5985,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,5985,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,5985,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,amazon,5985,five,five,1,sig,amazon,very negative,very negative,1
+lookup,both,amazon,1536,two,two,1,earliest,imdb,bad,good,0
+lookup,both,amazon,1536,two,two,1,sig,imdb,bad,good,0
+lookup,both,amazon,1536,five,five,1,earliest,yelp,negative,neutral,0
+lookup,both,amazon,1536,five,five,1,sig,amazon,negative,neutral,0
+lookup,both,amazon,1414,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,1414,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,1414,five,five,1,earliest,yelp,negative,very negative,0
+lookup,both,amazon,1414,five,five,1,sig,amazon,negative,negative,1
+lookup,both,amazon,3260,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,3260,two,two,1,sig,sst2,good,good,1
+lookup,both,amazon,3260,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,amazon,3260,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,7393,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,7393,two,two,1,sig,sst2,good,good,1
+lookup,both,amazon,7393,five,five,1,earliest,yelp,very positive,positive,0
+lookup,both,amazon,7393,five,five,1,sig,amazon,very positive,positive,0
+lookup,both,amazon,3680,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,3680,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,3680,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,amazon,3680,five,five,1,sig,amazon,very negative,very negative,1
+lookup,both,amazon,1763,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,1763,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,1763,five,five,1,earliest,yelp,positive,very positive,0
+lookup,both,amazon,1763,five,five,1,sig,amazon,positive,very positive,0
+lookup,both,amazon,7339,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,7339,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,7339,five,five,1,earliest,yelp,very negative,negative,0
+lookup,both,amazon,7339,five,five,1,sig,amazon,very negative,negative,0
+lookup,both,amazon,216,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,216,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,216,five,five,1,earliest,yelp,very negative,negative,0
+lookup,both,amazon,216,five,five,1,sig,amazon,very negative,very negative,1
+lookup,both,amazon,5335,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,5335,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,5335,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,amazon,5335,five,five,1,sig,amazon,negative,negative,1
+lookup,both,amazon,6746,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,6746,two,two,1,sig,sst2,good,good,1
+lookup,both,amazon,6746,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,amazon,6746,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,5025,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,5025,two,two,1,sig,sst2,bad,bad,1
+lookup,both,amazon,5025,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,amazon,5025,five,five,1,sig,amazon,very negative,negative,0
+lookup,both,amazon,7095,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,7095,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,7095,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,amazon,7095,five,five,1,sig,amazon,very negative,very negative,1
+lookup,both,amazon,4332,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,amazon,4332,two,two,1,sig,imdb,bad,bad,1
+lookup,both,amazon,4332,five,five,1,earliest,yelp,very negative,negative,0
+lookup,both,amazon,4332,five,five,1,sig,amazon,very negative,negative,0
+lookup,both,amazon,1835,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,1835,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,1835,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,amazon,1835,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,5008,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,5008,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,5008,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,amazon,5008,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,5781,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,5781,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,5781,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,amazon,5781,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,7006,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,7006,two,two,1,sig,sst2,good,good,1
+lookup,both,amazon,7006,five,five,1,earliest,yelp,very positive,neutral,0
+lookup,both,amazon,7006,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,amazon,6545,two,two,1,earliest,imdb,good,good,1
+lookup,both,amazon,6545,two,two,1,sig,imdb,good,good,1
+lookup,both,amazon,6545,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,amazon,6545,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,yelp,2339,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,2339,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,2339,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,2339,five,five,1,sig,yelp,very positive,very positive,1
+lookup,both,yelp,2705,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,2705,two,two,1,sig,sst2,bad,bad,1
+lookup,both,yelp,2705,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,yelp,2705,five,five,1,sig,yelp,very negative,very negative,1
+lookup,both,yelp,3719,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,3719,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,3719,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,yelp,3719,five,five,1,sig,yelp,very negative,very negative,1
+lookup,both,yelp,2962,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,2962,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,2962,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,yelp,2962,five,five,1,sig,yelp,very negative,very negative,1
+lookup,both,yelp,1499,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,1499,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,1499,five,two,0,earliest,imdb,very negative,bad,0
+lookup,both,yelp,1499,five,two,0,sig,imdb,very negative,bad,0
+lookup,both,yelp,6993,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,6993,two,two,1,sig,sst2,bad,bad,1
+lookup,both,yelp,6993,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,6993,five,five,1,sig,amazon,negative,negative,1
+lookup,both,yelp,4509,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,4509,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,4509,five,five,1,earliest,yelp,very negative,negative,0
+lookup,both,yelp,4509,five,five,1,sig,yelp,very negative,negative,0
+lookup,both,yelp,6360,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,6360,two,two,1,sig,sst2,bad,bad,1
+lookup,both,yelp,6360,five,five,1,earliest,yelp,very negative,neutral,0
+lookup,both,yelp,6360,five,five,1,sig,amazon,very negative,negative,0
+lookup,both,yelp,25,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,25,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,25,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,yelp,25,five,five,1,sig,yelp,very negative,very negative,1
+lookup,both,yelp,3725,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,3725,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,3725,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,3725,five,five,1,sig,yelp,negative,negative,1
+lookup,both,yelp,645,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,645,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,645,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,yelp,645,five,five,1,sig,yelp,positive,positive,1
+lookup,both,yelp,7296,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,7296,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,7296,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,7296,five,five,1,sig,yelp,negative,negative,1
+lookup,both,yelp,5545,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,5545,two,two,1,sig,sst2,good,good,1
+lookup,both,yelp,5545,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,yelp,5545,five,five,1,sig,yelp,positive,positive,1
+lookup,both,yelp,3945,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,3945,two,two,1,sig,sst2,good,good,1
+lookup,both,yelp,3945,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,yelp,3945,five,five,1,sig,yelp,positive,positive,1
+lookup,both,yelp,1195,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,1195,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,1195,five,five,1,earliest,yelp,positive,very positive,0
+lookup,both,yelp,1195,five,five,1,sig,yelp,positive,very positive,0
+lookup,both,yelp,3822,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,3822,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,3822,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,3822,five,five,1,sig,yelp,very positive,very positive,1
+lookup,both,yelp,8,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,8,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,8,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,yelp,8,five,five,1,sig,yelp,very negative,very negative,1
+lookup,both,yelp,2725,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,2725,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,2725,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,yelp,2725,five,five,1,sig,amazon,very negative,very negative,1
+lookup,both,yelp,3871,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,3871,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,3871,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,3871,five,five,1,sig,yelp,very positive,very positive,1
+lookup,both,yelp,6710,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,6710,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,6710,five,two,0,earliest,imdb,negative,bad,0
+lookup,both,yelp,6710,five,two,0,sig,imdb,negative,bad,0
+lookup,both,yelp,4419,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,4419,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,4419,five,two,0,earliest,imdb,very positive,good,0
+lookup,both,yelp,4419,five,two,0,sig,imdb,very positive,good,0
+lookup,both,yelp,3128,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,3128,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,3128,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,yelp,3128,five,five,1,sig,yelp,very negative,very negative,1
+lookup,both,yelp,2267,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,2267,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,2267,five,five,1,earliest,yelp,positive,very positive,0
+lookup,both,yelp,2267,five,five,1,sig,yelp,positive,very positive,0
+lookup,both,yelp,6969,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,6969,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,6969,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,yelp,6969,five,five,1,sig,yelp,very negative,very negative,1
+lookup,both,yelp,399,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,399,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,399,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,yelp,399,five,five,1,sig,yelp,positive,positive,1
+lookup,both,yelp,4905,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,4905,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,4905,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,4905,five,five,1,sig,yelp,negative,negative,1
+lookup,both,yelp,4225,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,4225,two,two,1,sig,sst2,good,good,1
+lookup,both,yelp,4225,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,4225,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,yelp,1122,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,1122,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,1122,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,1122,five,five,1,sig,yelp,negative,negative,1
+lookup,both,yelp,5192,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,5192,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,5192,five,five,1,earliest,yelp,very negative,very negative,1
+lookup,both,yelp,5192,five,five,1,sig,yelp,very negative,very negative,1
+lookup,both,yelp,1882,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,1882,two,two,1,sig,sst2,bad,bad,1
+lookup,both,yelp,1882,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,1882,five,five,1,sig,amazon,negative,negative,1
+lookup,both,yelp,7168,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,7168,two,two,1,sig,sst2,good,good,1
+lookup,both,yelp,7168,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,7168,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,yelp,6124,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,6124,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,6124,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,6124,five,five,1,sig,yelp,very positive,very positive,1
+lookup,both,yelp,6112,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,6112,two,two,1,sig,sst2,bad,bad,1
+lookup,both,yelp,6112,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,6112,five,five,1,sig,amazon,negative,negative,1
+lookup,both,yelp,6296,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,6296,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,6296,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,yelp,6296,five,five,1,sig,yelp,positive,positive,1
+lookup,both,yelp,4294,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,4294,two,two,1,sig,sst2,good,good,1
+lookup,both,yelp,4294,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,yelp,4294,five,five,1,sig,amazon,positive,positive,1
+lookup,both,yelp,67,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,67,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,67,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,yelp,67,five,five,1,sig,yelp,positive,positive,1
+lookup,both,yelp,7370,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,7370,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,7370,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,7370,five,five,1,sig,yelp,negative,negative,1
+lookup,both,yelp,2162,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,2162,two,two,1,sig,sst2,bad,bad,1
+lookup,both,yelp,2162,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,2162,five,five,1,sig,amazon,negative,neutral,0
+lookup,both,yelp,1404,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,1404,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,1404,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,yelp,1404,five,five,1,sig,yelp,positive,positive,1
+lookup,both,yelp,7166,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,7166,two,two,1,sig,sst2,good,good,1
+lookup,both,yelp,7166,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,7166,five,five,1,sig,yelp,very positive,very positive,1
+lookup,both,yelp,1640,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,1640,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,1640,five,five,1,earliest,yelp,positive,positive,1
+lookup,both,yelp,1640,five,five,1,sig,yelp,positive,positive,1
+lookup,both,yelp,1940,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,1940,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,1940,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,1940,five,five,1,sig,amazon,very positive,very positive,1
+lookup,both,yelp,6137,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,6137,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,6137,five,two,0,earliest,imdb,negative,bad,0
+lookup,both,yelp,6137,five,two,0,sig,imdb,negative,bad,0
+lookup,both,yelp,813,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,813,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,813,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,813,five,five,1,sig,yelp,very positive,very positive,1
+lookup,both,yelp,2431,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,2431,two,two,1,sig,sst2,good,good,1
+lookup,both,yelp,2431,five,five,1,earliest,yelp,positive,neutral,0
+lookup,both,yelp,2431,five,five,1,sig,yelp,positive,neutral,0
+lookup,both,yelp,2669,two,two,1,earliest,imdb,bad,bad,1
+lookup,both,yelp,2669,two,two,1,sig,imdb,bad,bad,1
+lookup,both,yelp,2669,five,five,1,earliest,yelp,negative,negative,1
+lookup,both,yelp,2669,five,five,1,sig,yelp,negative,negative,1
+lookup,both,yelp,3489,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,3489,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,3489,five,five,1,earliest,yelp,very positive,positive,0
+lookup,both,yelp,3489,five,five,1,sig,yelp,very positive,positive,0
+lookup,both,yelp,5047,two,two,1,earliest,imdb,good,good,1
+lookup,both,yelp,5047,two,two,1,sig,imdb,good,good,1
+lookup,both,yelp,5047,five,five,1,earliest,yelp,very positive,very positive,1
+lookup,both,yelp,5047,five,five,1,sig,yelp,very positive,very positive,1
+t5,both,amazon,1438,two,five,0,earliest,yelp,good,positive,0
+t5,both,amazon,1438,two,five,0,sig,amazon,good,positive,0
+t5,both,amazon,1438,five,five,1,earliest,yelp,positive,positive,1
+t5,both,amazon,1438,five,five,1,sig,amazon,positive,very positive,0
+t5,both,amazon,916,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,916,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,916,five,five,1,earliest,yelp,positive,very positive,0
+t5,both,amazon,916,five,five,1,sig,amazon,positive,very positive,0
+t5,both,amazon,1418,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,1418,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,1418,five,five,1,earliest,yelp,positive,positive,1
+t5,both,amazon,1418,five,five,1,sig,amazon,positive,positive,1
+t5,both,amazon,1626,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,1626,two,two,1,sig,sst2,bad,bad,1
+t5,both,amazon,1626,five,five,1,earliest,yelp,negative,negative,1
+t5,both,amazon,1626,five,five,1,sig,amazon,negative,negative,1
+t5,both,amazon,2049,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,2049,two,two,1,sig,sst2,good,good,1
+t5,both,amazon,2049,five,five,1,earliest,yelp,positive,positive,1
+t5,both,amazon,2049,five,five,1,sig,amazon,positive,very positive,0
+t5,both,amazon,729,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,729,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,729,five,five,1,earliest,yelp,very positive,positive,0
+t5,both,amazon,729,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,4803,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,4803,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,4803,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,amazon,4803,five,five,1,sig,amazon,very negative,very negative,1
+t5,both,amazon,4233,two,five,0,earliest,yelp,bad,negative,0
+t5,both,amazon,4233,two,five,0,sig,amazon,bad,neutral,0
+t5,both,amazon,4233,five,five,1,earliest,yelp,negative,negative,1
+t5,both,amazon,4233,five,five,1,sig,amazon,negative,neutral,0
+t5,both,amazon,5939,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,5939,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,5939,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,amazon,5939,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,2609,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,2609,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,2609,five,five,1,earliest,yelp,positive,very positive,0
+t5,both,amazon,2609,five,five,1,sig,amazon,positive,very positive,0
+t5,both,amazon,6441,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,6441,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,6441,five,five,1,earliest,yelp,negative,negative,1
+t5,both,amazon,6441,five,five,1,sig,amazon,negative,negative,1
+t5,both,amazon,3211,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,3211,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,3211,five,five,1,earliest,yelp,positive,very positive,0
+t5,both,amazon,3211,five,five,1,sig,amazon,positive,very positive,0
+t5,both,amazon,5659,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,5659,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,5659,five,five,1,earliest,yelp,positive,neutral,0
+t5,both,amazon,5659,five,five,1,sig,amazon,positive,neutral,0
+t5,both,amazon,5270,two,two,1,earliest,imdb,bad,good,0
+t5,both,amazon,5270,two,two,1,sig,imdb,bad,good,0
+t5,both,amazon,5270,five,five,1,earliest,yelp,negative,negative,1
+t5,both,amazon,5270,five,five,1,sig,amazon,negative,very negative,0
+t5,both,amazon,3033,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,3033,two,two,1,sig,sst2,bad,bad,1
+t5,both,amazon,3033,five,five,1,earliest,yelp,negative,negative,1
+t5,both,amazon,3033,five,five,1,sig,amazon,negative,negative,1
+t5,both,amazon,6548,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,6548,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,6548,five,five,1,earliest,yelp,very negative,negative,0
+t5,both,amazon,6548,five,five,1,sig,amazon,very negative,negative,0
+t5,both,amazon,5100,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,5100,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,5100,five,five,1,earliest,yelp,negative,negative,1
+t5,both,amazon,5100,five,five,1,sig,amazon,negative,negative,1
+t5,both,amazon,6633,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,6633,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,6633,five,five,1,earliest,yelp,positive,positive,1
+t5,both,amazon,6633,five,five,1,sig,amazon,positive,neutral,0
+t5,both,amazon,6537,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,6537,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,6537,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,amazon,6537,five,five,1,sig,amazon,very negative,very negative,1
+t5,both,amazon,5476,two,two,1,earliest,imdb,bad,good,0
+t5,both,amazon,5476,two,two,1,sig,imdb,bad,good,0
+t5,both,amazon,5476,five,five,1,earliest,yelp,negative,negative,1
+t5,both,amazon,5476,five,five,1,sig,amazon,negative,positive,0
+t5,both,amazon,4170,two,five,0,earliest,yelp,good,very positive,0
+t5,both,amazon,4170,two,five,0,sig,amazon,good,very positive,0
+t5,both,amazon,4170,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,amazon,4170,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,4773,two,two,1,earliest,imdb,bad,good,0
+t5,both,amazon,4773,two,two,1,sig,sst2,bad,bad,1
+t5,both,amazon,4773,five,five,1,earliest,yelp,very negative,very positive,0
+t5,both,amazon,4773,five,five,1,sig,amazon,very negative,very positive,0
+t5,both,amazon,2702,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,2702,two,two,1,sig,sst2,bad,bad,1
+t5,both,amazon,2702,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,amazon,2702,five,five,1,sig,amazon,very negative,very negative,1
+t5,both,amazon,3432,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,3432,two,two,1,sig,sst2,bad,bad,1
+t5,both,amazon,3432,five,five,1,earliest,yelp,negative,very negative,0
+t5,both,amazon,3432,five,five,1,sig,amazon,negative,negative,1
+t5,both,amazon,5875,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,5875,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,5875,five,five,1,earliest,yelp,positive,neutral,0
+t5,both,amazon,5875,five,five,1,sig,amazon,positive,positive,1
+t5,both,amazon,4220,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,4220,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,4220,five,five,1,earliest,yelp,positive,very positive,0
+t5,both,amazon,4220,five,five,1,sig,amazon,positive,positive,1
+t5,both,amazon,2666,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,2666,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,2666,five,five,1,earliest,yelp,positive,neutral,0
+t5,both,amazon,2666,five,five,1,sig,amazon,positive,positive,1
+t5,both,amazon,1396,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,1396,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,1396,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,amazon,1396,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,6420,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,6420,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,6420,five,five,1,earliest,yelp,negative,negative,1
+t5,both,amazon,6420,five,five,1,sig,amazon,negative,negative,1
+t5,both,amazon,5985,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,5985,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,5985,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,amazon,5985,five,five,1,sig,amazon,very negative,very negative,1
+t5,both,amazon,1536,two,two,1,earliest,imdb,bad,good,0
+t5,both,amazon,1536,two,two,1,sig,imdb,bad,good,0
+t5,both,amazon,1536,five,five,1,earliest,yelp,negative,neutral,0
+t5,both,amazon,1536,five,five,1,sig,amazon,negative,neutral,0
+t5,both,amazon,1414,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,1414,two,two,1,sig,sst2,bad,bad,1
+t5,both,amazon,1414,five,five,1,earliest,yelp,negative,very negative,0
+t5,both,amazon,1414,five,five,1,sig,amazon,negative,negative,1
+t5,both,amazon,3260,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,3260,two,two,1,sig,sst2,good,good,1
+t5,both,amazon,3260,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,amazon,3260,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,7393,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,7393,two,two,1,sig,sst2,good,good,1
+t5,both,amazon,7393,five,five,1,earliest,yelp,very positive,positive,0
+t5,both,amazon,7393,five,five,1,sig,amazon,very positive,positive,0
+t5,both,amazon,3680,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,3680,two,two,1,sig,sst2,bad,bad,1
+t5,both,amazon,3680,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,amazon,3680,five,five,1,sig,amazon,very negative,very negative,1
+t5,both,amazon,1763,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,1763,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,1763,five,five,1,earliest,yelp,positive,very positive,0
+t5,both,amazon,1763,five,five,1,sig,amazon,positive,very positive,0
+t5,both,amazon,7339,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,7339,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,7339,five,five,1,earliest,yelp,very negative,negative,0
+t5,both,amazon,7339,five,five,1,sig,amazon,very negative,negative,0
+t5,both,amazon,216,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,216,two,two,1,sig,sst2,bad,bad,1
+t5,both,amazon,216,five,five,1,earliest,yelp,very negative,negative,0
+t5,both,amazon,216,five,five,1,sig,amazon,very negative,very negative,1
+t5,both,amazon,5335,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,5335,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,5335,five,five,1,earliest,yelp,negative,negative,1
+t5,both,amazon,5335,five,five,1,sig,amazon,negative,negative,1
+t5,both,amazon,6746,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,6746,two,two,1,sig,sst2,good,good,1
+t5,both,amazon,6746,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,amazon,6746,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,5025,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,5025,two,two,1,sig,sst2,bad,bad,1
+t5,both,amazon,5025,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,amazon,5025,five,five,1,sig,amazon,very negative,negative,0
+t5,both,amazon,7095,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,7095,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,7095,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,amazon,7095,five,five,1,sig,amazon,very negative,very negative,1
+t5,both,amazon,4332,two,two,1,earliest,imdb,bad,bad,1
+t5,both,amazon,4332,two,two,1,sig,imdb,bad,bad,1
+t5,both,amazon,4332,five,five,1,earliest,yelp,very negative,negative,0
+t5,both,amazon,4332,five,five,1,sig,amazon,very negative,negative,0
+t5,both,amazon,1835,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,1835,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,1835,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,amazon,1835,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,5008,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,5008,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,5008,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,amazon,5008,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,5781,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,5781,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,5781,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,amazon,5781,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,7006,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,7006,two,two,1,sig,sst2,good,good,1
+t5,both,amazon,7006,five,five,1,earliest,yelp,very positive,neutral,0
+t5,both,amazon,7006,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,amazon,6545,two,two,1,earliest,imdb,good,good,1
+t5,both,amazon,6545,two,two,1,sig,imdb,good,good,1
+t5,both,amazon,6545,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,amazon,6545,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,yelp,2339,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,2339,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,2339,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,yelp,2339,five,five,1,sig,yelp,very positive,very positive,1
+t5,both,yelp,2705,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,2705,two,two,1,sig,sst2,bad,bad,1
+t5,both,yelp,2705,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,yelp,2705,five,five,1,sig,yelp,very negative,very negative,1
+t5,both,yelp,3719,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,3719,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,3719,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,yelp,3719,five,five,1,sig,yelp,very negative,very negative,1
+t5,both,yelp,2962,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,2962,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,2962,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,yelp,2962,five,five,1,sig,yelp,very negative,very negative,1
+t5,both,yelp,1499,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,1499,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,1499,five,two,0,earliest,imdb,very negative,bad,0
+t5,both,yelp,1499,five,two,0,sig,imdb,very negative,bad,0
+t5,both,yelp,6993,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,6993,two,two,1,sig,sst2,bad,bad,1
+t5,both,yelp,6993,five,five,1,earliest,yelp,negative,negative,1
+t5,both,yelp,6993,five,five,1,sig,amazon,negative,negative,1
+t5,both,yelp,4509,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,4509,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,4509,five,five,1,earliest,yelp,very negative,negative,0
+t5,both,yelp,4509,five,five,1,sig,yelp,very negative,negative,0
+t5,both,yelp,6360,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,6360,two,two,1,sig,sst2,bad,bad,1
+t5,both,yelp,6360,five,five,1,earliest,yelp,very negative,neutral,0
+t5,both,yelp,6360,five,five,1,sig,amazon,very negative,negative,0
+t5,both,yelp,25,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,25,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,25,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,yelp,25,five,five,1,sig,yelp,very negative,very negative,1
+t5,both,yelp,3725,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,3725,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,3725,five,two,0,earliest,imdb,negative,bad,0
+t5,both,yelp,3725,five,two,0,sig,imdb,negative,bad,0
+t5,both,yelp,645,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,645,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,645,five,two,0,earliest,imdb,positive,good,0
+t5,both,yelp,645,five,two,0,sig,imdb,positive,good,0
+t5,both,yelp,7296,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,7296,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,7296,five,two,0,earliest,imdb,negative,good,0
+t5,both,yelp,7296,five,two,0,sig,imdb,negative,good,0
+t5,both,yelp,5545,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,5545,two,two,1,sig,sst2,good,good,1
+t5,both,yelp,5545,five,five,1,earliest,yelp,positive,positive,1
+t5,both,yelp,5545,five,five,1,sig,yelp,positive,positive,1
+t5,both,yelp,3945,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,3945,two,two,1,sig,sst2,good,good,1
+t5,both,yelp,3945,five,five,1,earliest,yelp,positive,positive,1
+t5,both,yelp,3945,five,five,1,sig,yelp,positive,positive,1
+t5,both,yelp,1195,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,1195,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,1195,five,two,0,earliest,imdb,positive,good,0
+t5,both,yelp,1195,five,two,0,sig,imdb,positive,good,0
+t5,both,yelp,3822,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,3822,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,3822,five,two,0,earliest,imdb,very positive,good,0
+t5,both,yelp,3822,five,two,0,sig,imdb,very positive,good,0
+t5,both,yelp,8,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,8,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,8,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,yelp,8,five,five,1,sig,yelp,very negative,very negative,1
+t5,both,yelp,2725,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,2725,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,2725,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,yelp,2725,five,five,1,sig,amazon,very negative,very negative,1
+t5,both,yelp,3871,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,3871,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,3871,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,yelp,3871,five,five,1,sig,yelp,very positive,very positive,1
+t5,both,yelp,6710,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,6710,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,6710,five,two,0,earliest,imdb,negative,bad,0
+t5,both,yelp,6710,five,two,0,sig,imdb,negative,bad,0
+t5,both,yelp,4419,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,4419,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,4419,five,two,0,earliest,imdb,very positive,good,0
+t5,both,yelp,4419,five,two,0,sig,imdb,very positive,good,0
+t5,both,yelp,3128,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,3128,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,3128,five,two,0,earliest,imdb,very negative,bad,0
+t5,both,yelp,3128,five,two,0,sig,imdb,very negative,bad,0
+t5,both,yelp,2267,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,2267,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,2267,five,two,0,earliest,imdb,positive,good,0
+t5,both,yelp,2267,five,two,0,sig,imdb,positive,good,0
+t5,both,yelp,6969,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,6969,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,6969,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,yelp,6969,five,five,1,sig,yelp,very negative,very negative,1
+t5,both,yelp,399,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,399,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,399,five,five,1,earliest,yelp,positive,positive,1
+t5,both,yelp,399,five,five,1,sig,yelp,positive,positive,1
+t5,both,yelp,4905,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,4905,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,4905,five,five,1,earliest,yelp,negative,negative,1
+t5,both,yelp,4905,five,five,1,sig,yelp,negative,negative,1
+t5,both,yelp,4225,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,4225,two,two,1,sig,sst2,good,good,1
+t5,both,yelp,4225,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,yelp,4225,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,yelp,1122,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,1122,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,1122,five,five,1,earliest,yelp,negative,negative,1
+t5,both,yelp,1122,five,five,1,sig,yelp,negative,negative,1
+t5,both,yelp,5192,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,5192,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,5192,five,five,1,earliest,yelp,very negative,very negative,1
+t5,both,yelp,5192,five,five,1,sig,yelp,very negative,very negative,1
+t5,both,yelp,1882,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,1882,two,two,1,sig,sst2,bad,bad,1
+t5,both,yelp,1882,five,five,1,earliest,yelp,negative,negative,1
+t5,both,yelp,1882,five,five,1,sig,amazon,negative,negative,1
+t5,both,yelp,7168,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,7168,two,two,1,sig,sst2,good,good,1
+t5,both,yelp,7168,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,yelp,7168,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,yelp,6124,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,6124,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,6124,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,yelp,6124,five,five,1,sig,yelp,very positive,very positive,1
+t5,both,yelp,6112,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,6112,two,two,1,sig,sst2,bad,bad,1
+t5,both,yelp,6112,five,five,1,earliest,yelp,negative,negative,1
+t5,both,yelp,6112,five,five,1,sig,amazon,negative,negative,1
+t5,both,yelp,6296,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,6296,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,6296,five,two,0,earliest,imdb,positive,good,0
+t5,both,yelp,6296,five,two,0,sig,imdb,positive,good,0
+t5,both,yelp,4294,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,4294,two,two,1,sig,sst2,good,good,1
+t5,both,yelp,4294,five,five,1,earliest,yelp,positive,positive,1
+t5,both,yelp,4294,five,five,1,sig,amazon,positive,positive,1
+t5,both,yelp,67,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,67,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,67,five,five,1,earliest,yelp,positive,positive,1
+t5,both,yelp,67,five,five,1,sig,yelp,positive,positive,1
+t5,both,yelp,7370,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,7370,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,7370,five,five,1,earliest,yelp,negative,negative,1
+t5,both,yelp,7370,five,five,1,sig,yelp,negative,negative,1
+t5,both,yelp,2162,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,2162,two,two,1,sig,sst2,bad,bad,1
+t5,both,yelp,2162,five,five,1,earliest,yelp,negative,negative,1
+t5,both,yelp,2162,five,five,1,sig,amazon,negative,neutral,0
+t5,both,yelp,1404,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,1404,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,1404,five,five,1,earliest,yelp,positive,positive,1
+t5,both,yelp,1404,five,five,1,sig,yelp,positive,positive,1
+t5,both,yelp,7166,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,7166,two,two,1,sig,sst2,good,good,1
+t5,both,yelp,7166,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,yelp,7166,five,five,1,sig,yelp,very positive,very positive,1
+t5,both,yelp,1640,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,1640,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,1640,five,two,0,earliest,imdb,positive,good,0
+t5,both,yelp,1640,five,two,0,sig,imdb,positive,good,0
+t5,both,yelp,1940,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,1940,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,1940,five,five,1,earliest,yelp,very positive,very positive,1
+t5,both,yelp,1940,five,five,1,sig,amazon,very positive,very positive,1
+t5,both,yelp,6137,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,6137,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,6137,five,two,0,earliest,imdb,negative,bad,0
+t5,both,yelp,6137,five,two,0,sig,imdb,negative,bad,0
+t5,both,yelp,813,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,813,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,813,five,two,0,earliest,imdb,very positive,good,0
+t5,both,yelp,813,five,two,0,sig,imdb,very positive,good,0
+t5,both,yelp,2431,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,2431,two,two,1,sig,sst2,good,good,1
+t5,both,yelp,2431,five,five,1,earliest,yelp,positive,neutral,0
+t5,both,yelp,2431,five,five,1,sig,yelp,positive,neutral,0
+t5,both,yelp,2669,two,two,1,earliest,imdb,bad,bad,1
+t5,both,yelp,2669,two,two,1,sig,imdb,bad,bad,1
+t5,both,yelp,2669,five,five,1,earliest,yelp,negative,negative,1
+t5,both,yelp,2669,five,five,1,sig,yelp,negative,negative,1
+t5,both,yelp,3489,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,3489,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,3489,five,five,1,earliest,yelp,very positive,positive,0
+t5,both,yelp,3489,five,five,1,sig,yelp,very positive,positive,0
+t5,both,yelp,5047,two,two,1,earliest,imdb,good,good,1
+t5,both,yelp,5047,two,two,1,sig,imdb,good,good,1
+t5,both,yelp,5047,five,two,0,earliest,imdb,very positive,good,0
+t5,both,yelp,5047,five,two,0,sig,imdb,very positive,good,0

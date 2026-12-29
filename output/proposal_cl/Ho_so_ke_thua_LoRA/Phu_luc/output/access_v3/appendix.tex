@@ -1,0 +1,32 @@
+% Requires booktabs. Can be included independently in a two-column paper.
+\subsection{Does replay help control competition from newly added experts?}
+\label{sec:sgd-replay}
+We treat 24 intents in Schema-Guided Dialogue as routing IDs. Each stream uses 46 support utterances per ID from the training split and a fixed test set of 48 utterances per ID (1,152 utterances in 1,014 dialogues). Five support draws are crossed with five permutations using the seeds 7, 27, 47, 71, and 97 for each factor. We evaluate routing accuracy, not response quality. Of the test utterances, 553 have a target intent already annotated in the preceding multi-frame user turn. We therefore do not interpret every utterance as an intent switch.
+
+\paragraph{Matched comparison.}
+One frozen encoder pass processes the current request followed by the preceding user--system exchange. A local ridge classifier reads the current request positions after contextualization. A second ridge classifier reads the entire window. Both use unit-normalized means. Fixed fusion averages their scores. A scalar gate interpolates between them using a ridge regression with intercept and unit penalty on the concatenated normalized request and exchange means divided by $\sqrt{2}$. Predictions are clipped to $[0,1]$. Each training row receives a gate target only if exactly one classifier selects the correct ID under leave-one-out prediction. The target indicates whether the window classifier is correct. Online training accumulates the gate statistics at each ID's arrival. Replay recomputes the targets on all seen support rows at each step, with identical examples, ridge classifiers and gate capacity. This oracle grants access to historical support, not to test labels, and is not an upper bound on all possible routers.
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Encoder & Ridge penalty & Local & Fixed & Online & Replay & Paired gain [95\% CI] \\
+\midrule
+T5-Large & 1.0 & 75.89 & 87.52 & 89.61 & 90.17 & $+0.56$ [0.22, 0.92] \\
+T5-Large & 0.1 & 77.17 & 90.36 & 91.12 & 91.44 & $+0.32$ [0.04, 0.62] \\
+MiniLM & 1.0 & 87.34 & 89.98 & 90.12 & 90.35 & $+0.23$ [$-0.05$, 0.52] \\
+MiniLM & 0.1 & 86.22 & 89.88 & 89.89 & 90.05 & $+0.17$ [$-0.12$, 0.47] \\
+\bottomrule
+\end{tabular}
+\caption{Final routing accuracy (\%) and replay minus online in percentage points. Differences are computed before rounding. Percentile intervals resample whole dialogues 5,000 times after averaging paired correctness over runs. Intervals condition on the fitted models, sampled supports and orders. These exploratory analyses reuse a previously examined test set.}
+\label{tab:sgd-replay}
+\end{table*}
+
+\paragraph{Separating competition from refitting.}
+For queries from the first eight IDs, we fix the final scores and compare the correct routing rate when only these eight can win to that when all 24 can win. Replay reduces this displacement from 5.35 to 4.96 points on T5-Large (penalty 0.1) and from 7.10 to 6.73 on MiniLM (penalty 1). This contrast differs from the actual accuracy drop between steps 8 and 24, which also includes changes in the scoring functions. Mean accuracy on the newly introduced ID at steps 9--24 changes from 94.34 to 94.39 and from 94.625 to 94.651, respectively.
+
+\paragraph{Additional controls.}
+Allowing the replay gate to use 46 additional disjoint training rows per ID instead of the original gate training rows yields 91.55 and 90.42 percent, respectively, with the original ridge classifiers unchanged. A separate joint multinomial calibration using both scores per ID achieves 90.85 and 91.01 percent. Calibrating only the per-ID scale and offset of fixed fusion achieves 90.94 and 91.18 percent. These changes in supervision or capacity cannot be attributed solely to replay. The evidence supports a small advantage of updating historical gate targets, with no consistent additional advantage from class-specific context weighting.
+
+\paragraph{Controlling only the entrant.}
+At each of steps 9--24 we keep the other candidates at fixed fusion. On support predictions with the corresponding row left out of each ridge fit, we choose the entrant's mixture from 0 to 1 in increments of 0.1 and optimize its additive offset over score breakpoints to maximize accuracy over all currently seen IDs. This policy is reset at each step. The median number of previously correct old support routes displaced by the unadjusted entrant is two for each encoder. The fitted policy improves accuracy on the support scores by 0.27 points for both encoders, but changes held-out accuracy by $-0.10$ and $-0.03$ points for T5-Large and MiniLM, respectively. The support estimates are optimistic because calibration is evaluated on the rows used to fit it.

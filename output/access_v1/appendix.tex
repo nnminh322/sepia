@@ -1,0 +1,157 @@
+% Requires booktabs. See preview.tex for a standalone wrapper and references.
+% In a two-column document, use a one-column appendix or adapt the table floats.
+\providecommand{\AccessBreak}{}
+\section{Does a growing expert bank preserve access to earlier tasks?}
+\label{app:route-access}
+\paragraph{Scope.}
+We isolate the retrieval step of parameter-isolated continual learning. The encoder is frozen and each ID denotes a possible destination. We score the selected ID, without training an adapter or measuring generated answers. A drop on a fixed set of earlier queries measures a change in access. Two destinations may return the same correct answer, so an ID error need not cause a downstream error.
+
+\paragraph{Evaluation units.}
+We use the eight TRACE sources in the 5,000-example release configuration \cite{accessTrace}. As separate diagnostics, we predict MMLU subject \cite{accessMmlu}, QuAIL question type \cite{accessQuail}, and the active intent after a transition in Schema-Guided Dialogue (SGD) \cite{accessSgd}. These last three are derived classification tasks. We report no official benchmark scores. We sample equal counts per ID with seed 1729, rejecting duplicate normalized full prompts and token sequences before computing embeddings.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Data & IDs & Pool/ID & Fit/ID & Eval/ID & Support $\rightarrow$ evaluation \\
+\midrule
+TRACE & 8 & 128 & 64 & 64 & Train $\rightarrow$ test \\
+MMLU & 57 & 12 & 8 & 32 & Dev and validation $\rightarrow$ test \\
+QuAIL & 9 & 128 & 64 & 64 & Train $\rightarrow$ development \\
+SGD & 24 & 92 & 46 & 48 & Train $\rightarrow$ test \\
+\bottomrule
+\end{tabular}
+\caption{The five draws use the same 4,064 evaluation cases. A pool is the fixed set from which each support subset is drawn without replacement.}
+\end{table}
+
+\paragraph{Representations and scoring.}
+For a fixed pool we draw support sets with seeds 7, 27, 47, 71 and 97. We fit one prototype per ID and a shared within-ID covariance with oracle-approximating shrinkage (OAS). We compare TF--IDF word unigrams and bigrams with cosine-to-centroid scoring, mean T5 lookup vectors, and mean final states of T5-Large and all-MiniLM-L6-v2. Each representation gets its own fit using identical support indices. We also evaluate a single-seed SigRoute reference with five components and rank eight. Eight examples per MMLU subject give this mixture very little support.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Input & TF--IDF & Lookup & T5-Large & MiniLM & SigRoute$^{*}$ \\
+\midrule
+TRACE & 99.80 & 99.84 & $99.88\pm0.26$ & $99.88\pm0.26$ & 90.63 \\
+MMLU & 32.30 & 43.72 & $63.27\pm0.90$ & $53.99\pm1.54$ & 33.83 \\
+QuAIL & 26.63 & 27.71 & $19.55\pm0.80$ & $32.57\pm2.11$ & 13.54 \\
+SGD & 41.56 & 38.80 & $49.38\pm1.54$ & $56.77\pm1.09$ & 21.27 \\
+\bottomrule
+\end{tabular}
+\caption{Whole-input ID accuracy (\%). Means over five draws with sample SD for final-state encoders. $^{*}$T5-Large, seed 7 only.}
+\end{table}
+
+\paragraph{Input audit.}
+TRACE retains the supplied prompt. MMLU retains the question and options without a subject heading. T5 uses at most 512 tokens and MiniLM 256, truncating on the right. For TRACE, 114 and 159 of 512 inputs are truncated, respectively. C-STANCE contains many unknown tokens (37.48\% and 57.59\% of its tokens). Excluding its evaluation rows gives 99.87\% for both encoders in the eight-way bank. On the two NumGLUE sources with a shared introductory instruction, T5 reaches 99.69\% across 128 evaluation rows. Source identification is nearly saturated even where answering the question may be hard.
+\AccessBreak
+
+\subsection{Separating current requests from accompanying context}
+\paragraph{Natural inputs.}
+QuAIL uses nine supplied question types including unanswerable. We omit answer options. For SGD we retain the first occurrence of each new active intent after a different active intent, with one frame on the current user turn. We require at least 32 training and 12 test cases per intent before balanced sampling. Previous intent labels are used only for analysis. The input contains user and system text, without slot, service or intent labels.
+
+\paragraph{Segmentation.}
+We concatenate the current question or user turn with a passage prefix or dialogue history suffix. The query is limited to 96 tokens per tokenizer and the two segments to 253 content tokens jointly, using the same words for both encoders. All 576 QuAIL passages and 415 of 1,152 SGD histories are shortened. Full pooling includes special tokens and excludes padding. Local pooling averages the marked request positions after joint contextualization. The query-only control encodes the current request separately. Both controls use a known segment boundary. The model does not have to infer it.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Data & Encoder & Full & Query only & Local & Local minus full, 95\% interval \\
+\midrule
+SGD & T5 & 49.38 & 67.90 & 74.03 & $+24.65\ [21.81,27.55]$ \\
+SGD & MiniLM & 56.77 & 67.78 & 72.01 & $+15.24\ [12.56,17.86]$ \\
+QuAIL & T5 & 19.55 & 74.55 & 72.99 & $+53.44\ [49.69,57.16]$ \\
+QuAIL & MiniLM & 32.57 & 69.65 & 66.94 & $+34.38\ [31.20,37.53]$ \\
+\bottomrule
+\end{tabular}
+\caption{Final-state Mahalanobis routing. Paired percentile intervals resample 1,014 dialogues or 119 passage clusters 10,000 times after averaging paired differences per row over the five fixed fits. They do not cover new support pools or new benchmarks. Differences use unrounded scores.}
+\end{table}
+
+\paragraph{Does context help?}
+On SGD local pooling gains 6.13 points over query-only T5 (95\% interval 4.62 to 7.70) and 4.24 with MiniLM (2.34 to 6.13). Excluding the 35 turns whose normalized text appears in the support pool leaves gains of 5.89 and 3.49 points. On QuAIL the corresponding all-row differences are $-1.56$ and $-2.71$. Even query-only TF--IDF reaches 75.69\% there. QuAIL therefore illustrates a weakness of whole-input pooling without establishing a general benefit of contextualization.
+
+\paragraph{Position and weighting controls.}
+In an exploratory MiniLM replication we place context first. On SGD, pooling all tokens, the beginning of the context, a random subset and the actual request yields 47.78, 35.69, 38.00 and 75.90\%. On QuAIL the scores are 25.56, 12.92, 17.15 and 64.79\%. Random subsets have the same token count as the request. Prefixes use up to that many context tokens. These results argue against a simple positional or subset-size explanation.
+
+We also hold the fitted full-input router and all hidden states fixed and multiply each request token's pooling weight by 0.5, 1, 2 or 4 at evaluation, renormalizing the sum. T5 scores on SGD are 47.43, 49.38, 51.61 and 51.18\%. On QuAIL they are 16.08, 19.55, 27.36 and 37.71\%. Reweighting alone changes access. This intervention does not identify an optimal weighting or explain the entire gain from refitting local prototypes.
+\AccessBreak
+
+\subsection{Which additions displace previously accessible routes?}
+\paragraph{Shared streams.}
+At each of three bank sizes we evaluate the same examples from the first block. For TRACE we use the two repository orders. For other datasets we cross five random permutations with the five support draws. Each step recomputes pooled covariance from admitted IDs. Thus old scores can change even without a new winning ID.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Dataset & Bank sizes & Full & Local & Query only \\
+\midrule
+TRACE & 2, 5, 8 & $99.84\to99.84$ & -- & -- \\
+MMLU & 19, 38, 57 & $76.61\to61.95$ & -- & -- \\
+QuAIL & 3, 6, 9 & $40.98\to16.58$ & $88.06\to70.92$ & $89.60\to72.73$ \\
+SGD & 8, 16, 24 & $68.04\to50.81$ & $83.51\to76.53$ & $80.30\to69.60$ \\
+\bottomrule
+\end{tabular}
+\caption{First-block T5 ID accuracy (\%) at the initial and final step. The evaluation subset differs from the full-bank table. MiniLM on SGD drops 15.25 points with full pooling and 7.76 with local pooling.}
+\end{table}
+
+\paragraph{Fixed-metric admission.}
+In SGD, 961 turns from 842 dialogues have a previous intent in the bank. For each current/previous pair, sample the target and five other IDs excluding the previous intent. Fit the metric on these six IDs. Add either the previous intent prototype or one random remaining prototype, without changing old scores. Use five paired banks per support draw. This is a controlled intervention conditional on the target, not one shared stream. On whole-input T5 the prior addition leaves 57.65\% correct versus 68.16\% for the random addition. The excess loss is 10.51 points (95\% dialogue interval 9.40 to 11.65). With local pooling it is 0.41 (0.08 to 0.79).
+
+\paragraph{Matched rivals.}
+To control for inherently confusable ID pairs, fix the target and two possible previous intents. Exclude both from the initial bank. On turns following the first intent, compare adding it to adding the second. Reverse the comparison on turns following the second intent. Average both sides equally, then average over rival pairs within each target and over targets. This exploratory comparison covers 932 turns, 111 rival pairs across 22 targets. Equal weighting holds competitor identity frequencies fixed between conditions.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Encoder & Full & Local & Query only & Full, leave-one-target-out range \\
+\midrule
+T5-Large & $+8.96$ & $-0.63$ & $-0.63$ & $[7.99,9.48]$ \\
+MiniLM & $+15.92$ & $+0.47$ & $-0.78$ & $[15.04,17.08]$ \\
+MiniLM, history first & $+12.99$ & $+1.32$ & $-0.78$ & $[12.11,13.96]$ \\
+\bottomrule
+\end{tabular}
+\caption{Accuracy after control admission minus accuracy after actual prior admission, in points. Positive values indicate greater displacement by the previous intent. Ranges are sensitivity checks, not confidence intervals.}
+\end{table}
+
+The candidate intervention fixes the readout metric. History assignment is observational and may covary with wording. These tests isolate competition at the level of route IDs. They do not establish that a specific expert was necessary or that the system lost the corresponding answer.
+\AccessBreak
+\subsection{Additional checks and reproducibility}
+\paragraph{Changing the decision rule.}
+On normalized features, we compare cosine similarity to the class mean and a ridge classifier with unit penalty. We also fit a separate affine subspace per ID, retaining at most eight directions and at most half the support count. The score is the negative squared reconstruction error. These are diagnostic baselines, not reproductions of other published systems.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Whole-input T5 & Cosine & Subspace & Ridge & OAS, layer 18 & OAS, layer 24 \\
+\midrule
+TRACE & 99.61 & 99.69 & 99.80 & 99.80 & 99.88 \\
+MMLU & 56.35 & 60.31 & 63.09 & 62.86 & 63.27 \\
+QuAIL & 11.53 & 12.47 & 13.78 & 24.51 & 19.55 \\
+SGD & 30.14 & 35.69 & 40.43 & 49.36 & 49.38 \\
+\bottomrule
+\end{tabular}
+\caption{ID accuracy (\%) over the same five support draws. The first three columns use final states. OAS identifies the shared covariance estimate in the Mahalanobis rule.}
+\end{table}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Marked positions & TF--IDF & Lookup & Layer 18 & Layer 24 & Ridge, layer 24 \\
+\midrule
+QuAIL & 75.69 & 72.29 & 75.24 & 72.99 & 76.94 \\
+SGD & 60.31 & 64.03 & 75.43 & 74.03 & 72.73 \\
+\bottomrule
+\end{tabular}
+\caption{The same boundary is available to all five variants. TF--IDF only sees the marked words. Lookup and intermediate and final T5 states use Mahalanobis unless otherwise specified.}
+\end{table}
+
+\paragraph{Full-bank consequence.}
+The controlled admission effect need not equal achievable recovery in a full bank. On the 961 eligible SGD turns, T5 whole-input pooling routes 14.98\% to the preceding intent. Removing that one candidate while holding scores fixed would recover only 3.70 points. Other competitors still win on the remaining errors. For MiniLM, these numbers are 22.25\% and 9.12 points. This diagnostic requires gold previous intent and is not a deployment policy.
+
+\paragraph{Reporting boundary.}
+The study uses fixed support pools, one evaluation subsample per data source and two frozen encoders. The matched-rival, position and weight controls are exploratory. The results motivate measuring access under competing context. They do not establish that local pooling works when segment boundaries are unavailable or that existing routers rely exclusively on superficial cues.

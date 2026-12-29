@@ -1,0 +1,16 @@
+{
+  "6-boolq/saved_weights/lora_weights_A.pt": "b3d0d417b0fce34a583a20fefb7a0f43ace1eb18c1ed917bf1b5f2dc4ce658c6",
+  "6-boolq/saved_weights/lora_weights_B.pt": "349a89410f6f28393a27c03de68e6c26c1cf4e89f2edd8723ae9277bb54f2125",
+  "2-cb/saved_weights/lora_weights_A.pt": "744d593aa38eb6074314a5711643632d387f2e1ed4b660e81bba073f5b4c954b",
+  "2-cb/saved_weights/lora_weights_B.pt": "0655dfaa94829434d6b135493df772b51d2829bee6b48b64512ab68422f72625",
+  "8-imdb/saved_weights/lora_weights_A.pt": "a4edf3bef22143a8937fa9d7f5a44229d3d25330eed9adc25b0b33d168b46383",
+  "8-imdb/saved_weights/lora_weights_B.pt": "94a381e07775fe0a21a888b702cf01f302121cfa72d14cbb5a8b574b7289a179",
+  "1-mnli/saved_weights/lora_weights_A.pt": "eddf4193faf4d4cd668e3d08dc23d129cb47f679a229863b7bee35bc920641b5",
+  "1-mnli/saved_weights/lora_weights_B.pt": "82556f66900922dfff43f4647392c5db9d3df9dd7e38393c81f176d0dee1d5b4",
+  "5-qqp/saved_weights/lora_weights_A.pt": "c8396cf12c4e5c305a0cafbf356fd3e4fcfdc84388ecc264775bf79fee6d483c",
+  "5-qqp/saved_weights/lora_weights_B.pt": "79850ff9aff4aacc0f7f29b1e087a815e2c3838310e253041f213b282386ad10",
+  "7-rte/saved_weights/lora_weights_A.pt": "bd45aa80a1ec6139fa005cbc671f59498b3d6ae77c7b49491449e11d09e67a8a",
+  "7-rte/saved_weights/lora_weights_B.pt": "449f84817324021c30ac7b9c1e9229ad235995db85ee024c12c8d2234a946777",
+  "9-yelp/saved_weights/lora_weights_A.pt": "9f41ed922a4a548398f7a9f5e0fad32336b6bba1657baa739ba71f26871f2312",
+  "9-yelp/saved_weights/lora_weights_B.pt": "d3db5187e943d56345385a336f29b2c8013ffa7a2d1ef83502e99d3fb831b14e"
+}

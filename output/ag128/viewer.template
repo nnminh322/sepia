@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>So sánh A–G · SigRoute</title>
+<style>
+:root{color:#172d35;background:#f2f6f6;font:16px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+body{max-width:975px;margin:2.5rem auto;padding:0 15px}
+h1{letter-spacing:-1.5px;font-size:2.15rem;line-height:1.13;margin:12px 0}
+h2{font-size:1.18rem;margin:0 0 .5em}
+section{padding:1.2rem;background:white;border:1px solid #d9e3e5;border-radius:13px;margin:1.15rem 0}
+small,.note{color:#4e6269;font-size:.88rem}
+.tag{color:#006967;font-weight:650;letter-spacing:1.4px;font-size:12px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{padding:.61em;border-bottom:1px solid #e0e9e9;text-align:right;font-size:.92rem}
+th{font-weight:550;color:#4e6269;font-size:.84rem}
+td:first-child,th:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+tr.hi{background:#eef8f7}tr.ref{background:#fff5e9}
+.scroll{overflow-x:auto}
+label{font-weight:600;display:block}
+select{font:inherit;color:inherit;max-width:100%;border:1px solid #a3b9bd;border-radius:6px;background:#fafefe;padding:.38em .5em}
+.positive{color:#006e65;font-weight:bold}.negative{color:#aa5228;font-weight:bold}
+.bar{position:relative;height:16px;min-width:165px}
+.bar:before{content:"";position:absolute;left:50%;border-left:1px dashed #96a3a9;inset-block:-10px}
+.line{position:absolute;top:7px;height:2px;background:#59818b}
+.dot{position:absolute;border-radius:50%;width:10px;height:10px;top:3px;transform:translateX(-50%)}
+.controls{display:flex;gap:16px;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+.n{font-size:13px;color:#607780}
+</style></head><body>
+<div class="tag">SIGROUTE &nbsp; / &nbsp; T5-LARGE &nbsp; / &nbsp; O4 &nbsp; / &nbsp; SEED 7</div>
+<h1>Expert cũ có giúp học task mới?</h1>
+<div>128 mẫu học và 192 mẫu chấm riêng mỗi task · 32 bước LoRA · Cấp đúng task ID</div>
+<section>
+<div class="controls"><h2>Hiệu số trên cùng câu hỏi</h2><label>Chọn so sánh &nbsp;<select id="which"></select></label></div>
+<p id="meaning"></p><div class="scroll"><table>
+<thead><tr><th>Task</th><th>Đúng thêm</th><th>Mất</th><th>Δ EM</th><th style="text-align:center">← Bất lợi &nbsp; 0 &nbsp; Có lợi →</th><th>Khoảng 95%</th><th>Δ NLL</th></tr></thead>
+<tbody id="pairs"></tbody></table></div>
+<p class="note">Đọc nhánh đầu trừ nhánh sau. Mỗi điểm là chênh lệch EM theo điểm phần trăm. Đường ngang là khoảng bootstrap 95% ghép cặp, cùng thang đo cho các hàng. NLL thấp hơn tốt hơn. Hai hàng cuối chia nhỏ MultiRC, không cộng vào trung bình.</p>
+</section>
+<section><div class="controls"><h2>Kết quả từng nhánh</h2><label>Chỉ số &nbsp;<select id="metric"><option value="em_pct">EM (%)</option><option value="nll">NLL mỗi token</option><option value="forced_pct">Buộc chọn nhãn (%)</option><option value="invalid">Số câu ngoài bộ nhãn</option></select></label></div><div class="scroll"><table>
+<thead><tr><th>Nhánh</th><th>Amazon</th><th>RTE</th><th>MultiRC</th><th id="total">Trung bình</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="note">Màu nền xanh cho nhánh đầu, vàng cho đối chứng. C–G khớp tổng hệ số KD trong task. C0 giữ hệ số gốc của backbone. Không chọn checkpoint theo tập chấm.</p>
+</section>
+<small>Một lần huấn luyện mỗi nhánh. Khoảng bất định chỉ phản ánh lấy mẫu lại các câu trong cùng task, chưa tính seed. Phép đo này không tái lập trực tiếp mức tăng 1,18 điểm của toàn bộ Long Sequence.</small>
+<script>
+const [s,c]=__DATA__;
+const title={A:"CE",B:"Geometry",C:"Backbone, cân hệ số",D:"Teacher ngẫu nhiên",E:"Teacher cố định",F:"SigRoute",G:"Hoán vị giáo viên của F",C0:"Backbone, hệ số gốc"};
+const task={amazon:"Amazon",rte:"RTE",multirc:"MultiRC",macro:"Cả ba task",multirc_whole:"↳ MultiRC đủ văn bản",multirc_truncated:"↳ MultiRC bị cắt"};
+const byId=x=>document.getElementById(x), sel=byId('which'), metric=byId('metric');
+const f=(x,k=2)=>Number(x).toFixed(k).replace('.',','),sign=(x,k=2)=>(x>0?'+':'')+f(x,k);
+for(const v of new Set(c.map(x=>x.contrast)))sel.add(new Option(v.replace('-',' − '),v));
+function render(){
+const [a,b]=sel.value.split('-');
+byId('meaning').textContent=a+' · '+title[a]+' so với '+b+' · '+title[b];
+const rows=c.filter(d=>d.contrast===sel.value);
+const bound=Math.max(1,...rows.flatMap(d=>[Math.abs(d.low),Math.abs(d.high)]))*1.1, pos=x=>50+50*x/bound;
+byId('pairs').innerHTML=rows.map(d=>{
+ const col=+d.delta_pp>0?'#006e65':+d.delta_pp<0?'#aa5228':'#566';
+ const cls=+d.delta_pp>0?'positive':+d.delta_pp<0?'negative':'';
+ return '<tr><td>'+task[d.task]+' <span class="n">('+d.n+')</span></td><td>'+d.wins+'</td><td>'+d.losses+'</td><td class="'+cls+'">'+sign(d.delta_pp)+'</td><td><div class="bar"><span class="line" style="left:'+pos(d.low)+'%;width:'+(pos(d.high)-pos(d.low))+'%"></span><span class="dot" style="left:'+pos(d.delta_pp)+'%;background:'+col+'"></span></div></td><td>['+sign(d.low)+' đến '+sign(d.high)+']</td><td>'+sign(d.delta_nll,3)+'</td></tr>'
+}).join('');
+byId('total').textContent=metric.value==='invalid'?'Tổng':'Trung bình';
+byId('scores').innerHTML=Object.keys(title).filter(m=>s.some(d=>d.arm===m)).map(m=>{
+ const cols=['amazon','rte','multirc','macro'].map(t=>{const d=s.find(z=>z.arm===m&&z.task===t);return '<td>'+f(d[metric.value],metric.value==='invalid'?0:metric.value==='nll'?3:2)+'</td>'}).join('');
+ return '<tr class="'+(m===a?'hi':m===b?'ref':'')+'"><td><b>'+m+'</b> · '+title[m]+'</td>'+cols+'</tr>'
+}).join('');
+}
+sel.onchange=metric.onchange=render;render();
+</script></body></html>

@@ -1,0 +1,15 @@
+fit,view,method,n,miss
+full,full,euclidean,720,24
+full,full,cosine,720,22
+full,A,euclidean,288,37
+full,A,cosine,288,35
+full,B,euclidean,288,55
+full,B,cosine,288,58
+full,shared,euclidean,288,41
+full,shared,cosine,288,43
+aug,full,euclidean,720,32
+aug,full,cosine,720,30
+aug,B,euclidean,288,35
+aug,B,cosine,288,37
+aug,shared,euclidean,288,30
+aug,shared,cosine,288,30

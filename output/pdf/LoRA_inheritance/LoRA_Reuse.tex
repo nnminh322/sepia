@@ -1,0 +1,237 @@
+\documentclass[10pt,twocolumn]{article}
+\newcommand{\papertitle}{When Does Updating a LoRA Adapter Beat Frozen Reuse? Evidence from Continual Text Classification}
+\newcommand{\shorttitle}{Frozen reuse and the value of updating LoRA}
+\newcommand{\running}{Continual learning}
+\newcommand{\propname}{Proposition}
+\input{layout}
+\begin{document}
+\front{When Does Updating a LoRA Adapter Beat Frozen Reuse?\\Evidence from Continual Text Classification}{%
+When a new task arrives, an earlier low-rank adapter can supply useful features even if updating its weights yields little additional benefit. We study these two effects separately on four directed transfers with T5-Large. First, we measure what a frozen adapter adds to a backbone and a linear readout trained on the same 128 source examples as the adapter. With 128 target labels, the change in accuracy ranges from $-4.46$ points on CommitmentBank to $+7.42$ on RTE, although both tasks use the same MNLI adapter. Second, we compare a trainable copy of the source against independent adaptation and a frozen source with a new readout. Across four pairs and four label budgets, the copy exceeds independent training in 12 of 16 comparisons. It exceeds both alternatives in only two, with substantial uncertainty in each. A linear counterexample shows that equal frozen gains are compatible with opposite preferences between residual and independent adaptation. These exploratory results identify a missing comparison in the evaluation of transfer and motivate a separate test for allocating new parameters.}
+
+\section{Introduction}
+
+Consider a learner that has already trained a sentiment classifier on Yelp and now receives 128 labeled Amazon reviews. Training a new low-rank adapter on Amazon yields 44.92\% accuracy. Initializing it from Yelp raises accuracy to 56.12\%. This 11.20-point advantage appears to reward the use of an earlier task during training. Yet the frozen Yelp adapter already attains 56.25\% when asked to score the Amazon labels. Fitting a classifier on its outputs raises accuracy to 59.64\%. Which part of the original advantage required updating a single adapter weight?
+
+The answer matters in continual learning. With a frozen language model and isolated low-rank updates \cite{hu,epi}, the learner can retain an earlier function without replaying its training data. Each new task then poses a resource allocation problem. One can learn a readout, train a copy of a previous adapter, or allocate independent parameters. Each choice changes both the cost of the current task and the set of representations available to future tasks. A performance gain over independent training alone leaves the first option unevaluated.
+
+The choice of baseline also matters when studying what an adapter has learned. A classifier trained on old labels may identify a useful direction in the pretrained features. If a downstream learner benefits from that direction, the effect could be reproduced by retaining a small source classifier. Comparing the adapted network only against its backbone cannot distinguish these two explanations.
+
+We study two questions with different experimental controls. \textit{What predictive value does the frozen adapter add once the learner has access to a source classifier?} We match the examples used to train both and give a downstream probe the option to ignore either. \textit{How much does updating the source buy over leaving it fixed?} We compare a warm start against both independent training and a readout fitted to the frozen source. A separate intervention refits the same type of readout before and after an update.
+
+Our evidence concerns acquisition at a known task boundary. We use four source--target pairs from a continual text classification benchmark and condition on the intended target path. This design lets us study transfer without attributing a routing error to an adapter. The experiments do not establish an improvement in end-to-end continual learning. We derive a limitation of any decision based on the frozen gain alone and specify a prospective test of one alternative.
+
+\section{Related work}
+
+\paragraph{Reuse in continual learning.}
+Parameter isolation can preserve task-specific weights while leaving the inference path to be inferred \cite{epi}. Progressive Prompts conditions later tasks on previous prompts \cite{pp}. MoCL composes modules and SAPT shares an attention mechanism for continual adaptation \cite{mocl,sapt}. Sparse Adapter Fusion and LiteLoRA address the decision to reuse existing capacity or allocate more \cite{safm,lite}. TORA uses the geometry of existing adapters to guide transfer \cite{tora}. These methods make the quality of a reuse decision an empirical question. Our analysis concerns the performance contrasts needed to evaluate that decision, independent of how a source is retrieved.
+
+\paragraph{Initialization and accessible information.}
+Tabrizian et al.\ \cite{reuse} find early gains from adapter initialization that dissipate at the end of training in an orthogonal fine-tuning setting. Our experiments use LoRA with a fixed two-epoch schedule and make no claim about converged performance. We instead ask whether updating beats a frozen alternative at the same label budget. Following usable information \cite{xu} and conditional probing \cite{hewitt}, we specify the baseline features, the readout family, and the number of target labels. The resulting contrast measures the value of access to features for a particular learner. It cannot locate a fact in an individual weight matrix.
+
+\section{Two transfer contrasts}\label{sec:contrasts}
+
+Let $D_t^n$ be a support set of $n$ labeled examples from task $t$. A learner has a frozen backbone and a library of earlier adapters indexed by $s<t$. We assume a known task boundary and access to the target label vocabulary. Source examples are unavailable during target fitting. For a procedure $a$ and loss $\ell$, write
+\begin{equation}
+ R_t^\ell(a;n)=\E_{D_t^n,\xi,(x,y)}
+ \big[\ell(a(D_t^n;\xi)(x),y)\big],
+\end{equation}
+where $\xi$ includes model randomness, and the evaluation example is independent of support. We condition on the source data and the designated pair. We average over fixed draws and seeds.
+
+\subsection{Conditional value of a frozen source}
+
+Let $B(x)$ concatenate mean-pooled encoder features and the first decoder state of unadapted T5. Let $L_s(x)$ denote scores from a linear source readout fitted to those features or their encoder block. Let $S_s(x)$ be the first decoder state with the source LoRA active. A concatenation such as $BLS$ denotes a \emph{procedure} that selects auxiliary blocks and regularization using target support only. It may discard the added block. Suppressing $t,s,n$, define
+\begin{align}
+ U_\ell &= R^\ell(BL)-R^\ell(BLS), \label{eq:u}\\
+ V_\ell &= R^\ell(BLP)-R^\ell(BLS). \label{eq:v}
+\end{align}
+Here $P_s$ is the state of a separate adapter trained after permuting the source answers across inputs. It matches the dimensionality and number of candidate probes. A positive $V_\ell$ favors the original input--answer correspondence over this permutation. It does not establish that all of $U_\ell$ is due to source supervision.
+
+For classification error we report $U_{\acc}$ and $V_{\acc}$ as accuracy differences in percentage points. We also report $U_{\sq}$ for the sum of squared errors against a one-hot label vector. These quantities can have different signs. A score vector can move closer to a one-hot target while changing the winning class on a small subset of examples.
+
+\subsection{Value of an update}
+
+Let $I$ be independent LoRA training, $H$ a frozen source with a target readout, and $W$ a trainable copy of the source. For an adaptation procedure $a$, define
+\begin{equation}
+ G_\ell(a)=\min\{R^\ell(I), R^\ell(H)\}-R^\ell(a).
+ \label{eq:g}
+\end{equation}
+Positive $G$ requires beating both alternatives. We take the minimum after averaging each risk. Since the minimum of noisy estimates can be biased downwards, we report both paired contrasts.
+
+Writing $A$ for accuracy, the identity
+\begin{align}
+ A(W)-A(I)={}&[A(H)-A(I)] \notag\\
+              &+[A(W)-A(H)] \label{eq:decomp}
+\end{align}
+makes the issue explicit. The second term compares deployable procedures. Since $H$ learns an output head and $W$ optimizes a sequence objective, it does not isolate a causal effect of changing weights. We use a separate readout control to examine that distinction.
+
+\froztable{\textbf{Predictive value of a frozen source.} Accuracy (\%) for five ridge procedures. $B$ is T5, $L$ gives access to a source readout, $S$ to a trained LoRA state and $P$ to a permuted-label state. $U_{\acc}$ and $V_{\acc}$ compare $BLS$ against $BL$ and $BLP$ in points. The interval is for $U_{\acc}$. $U_{\sq}$ is the reduction in summed squared error per example against $BL$. Differences use unrounded means.}{Target}{95\% interval}
+
+\section{Experimental design}\label{sec:design}
+
+\paragraph{Tasks and model.}
+We study IMDb to Yelp, Yelp to Amazon, and MNLI to each of RTE and CommitmentBank (CB). All sources precede their targets in the selected Long Sequence order \cite{pp,sapt}. The reviews span binary and five-level judgments. The entailment tasks span three and two labels. We use the benchmark's label strings, including \emph{contradiction} for RTE's negative class. This convention collapses non-entailment into a single verbalizer. All four pairs are fixed by the experimenter. The Yelp source for Amazon is an independently trained adapter, not the outcome of the IMDb transfer.
+
+The backbone is T5-Large \cite{t5}. Each source fits a rank-eight LoRA on 144 query and value projections using 128 labeled source examples. The linear control uses the same labeled source examples as the adapter. We verify training indices and checkpoint hashes. The control is reconstructed offline, then only its coefficients and normalization statistics are needed on the target. No source test label enters the fit.
+
+\paragraph{Samples and uncertainty.}
+Two target draws of 128 examples are crossed with model seeds 7 and 27. Each draw contains all classes within its first 16 examples. The support prefixes are nested. Draws are disjoint except for six overlapping CB examples. The full evaluation sets have 192 examples per target except CB, which has 56. The budget comparison for updates uses the same 96 examples at each budget, or all 56 for CB. We separately report all available examples at $n=128$.
+
+Each paired interval resamples evaluation examples after averaging the four paired outcomes for each example. We use percentile intervals with 4,000 replicates for the ridge probes and 10,000 for update comparisons. Intervals describe test-item variability conditional on the fitted models. They omit uncertainty from the choice of task, source set, permutation and training draw. We have previously inspected these evaluation sets. All results are exploratory.
+
+\subsection{Frozen-feature experiment}
+
+For $n\in\{32,64,128\}$, we fit multiclass ridge regressions on centered blocks, with a separate scale for each auxiliary block. The target learner chooses block weights and penalty by a leave-one-out criterion on support. The $BL$ search can choose the encoder-only or joint source classifier. Both $BLS$ and $BLP$ have 45 feature configurations. No extra unlabeled target pool or learned target adapter is used. Appendix~\ref{app:fit} gives the exact search.
+
+\figblock{fig1_en.pdf}{\textbf{Conditional accuracy gain in percentage points.} Circles compare $BLS$ against $BL$. Diamonds replace the control with $BLP$, which has the same search space size as $BLS$. Bars are paired 95\% item-bootstrap intervals. The two MNLI transfers share the source adapter within each seed.}{fig:frozen}
+
+\warmtable{\textbf{Updating versus reading a frozen adapter.} Accuracy (\%) on all evaluation items at 128 target labels. $I$ learns independently, $D$ scores labels directly, $H$ adds a target readout to $D$, and $W$ updates a copy of the source. Both differences are in percentage points with paired item-bootstrap intervals.}{Target}{95\% interval}
+
+\figblock{fig2_en.pdf}{\textbf{The comparator changes the apparent benefit of updating.} Vertical axes give warm-start accuracy minus that of independent training (solid) or a frozen source with a target head (dashed), in percentage points. The evaluation subset is held fixed across budgets, so 128-label endpoints can differ from Table~\ref{tab:warm}. Both curves must exceed zero to favor the warm start over both alternatives.}{fig:warm}
+
+\subsection{Update experiment}
+
+Independent training $I$ starts with one random factor and one zero factor. The warm start $W$ copies both source factors into a new branch and resets the optimizer. Both train for two epochs on the same target examples with the same minibatches. Direct reuse $D$ chooses the most likely valid target label under the frozen adapter. The head $H$ corrects its label scores using the decoder state. If $z_c$ is the log probability of label string $c$ including the end token, then
+\begin{equation}
+ \hat y_H(x)=\arg\max_c\{z_c(x)+w_c^\top S_s(x)+b_c\}.
+\end{equation}
+Cross-validation may retain the uncorrected scores. All four arms predict over the same valid label set. The head has access to complete label-string scores, whereas the ridge experiment uses hidden states and source readouts. We keep the two comparisons separate.
+
+\section{Results}
+
+\subsection{The source matters beyond its linear readout}
+
+In Table~\ref{tab:frozen}, access to $S_s$ improves mean accuracy over $BL$ in 11 of the 12 task--budget cells. At $n=32$, IMDb to Yelp gains 9.90 points. Replacing the linear control with the permuted-label adapter reduces this contrast to 4.69 points. The difference between the two controls is material. A larger search space and an adapter trained on the same input distribution can account for part of an apparent gain even after breaking the original label pairing.
+
+At $n=128$, the RTE gain is 7.42 points over $BL$ and 7.81 over $BLP$. In the same setting the Amazon gain over $BL$ is 3.65 points, with an interval spanning zero. RTE provides evidence of useful transfer outside sentiment for this selected pair and representation. Neither the sign nor the ordering of these gains supports a categorical distinction between sentiment and inference.
+
+\newpage
+\paragraph{A reversal within one source.}
+With the MNLI adapter fixed, CB gains 6.70 points at 32 labels but loses 4.46 points at 128 (Figure~\ref{fig:frozen}). At 128 labels the $BL$ search selects the backbone alone in all four fits and reaches 96.43\%. All four $BLS$ fits select the adapter. They lower squared error by 0.033 on average, yet predict 2.5 fewer of the 56 evaluation items correctly per fit. The improvement in squared error thus survives on held-out examples. A better fit under the selection loss can still cost correct decisions.
+
+\paragraph{What the source classifier contributes.}
+On Yelp at 128 labels, adding access to $L$ on top of $BS$ moves accuracy from 58.59\% to 59.38\%. On RTE it moves from 84.51\% to 85.29\%. These small reverse contrasts are compatible with overlapping predictive signals. They do not identify which internal component produced the signal.
+
+\subsection{A warm start rarely beats both alternatives}
+
+Figure~\ref{fig:warm} shows the 16 comparisons on a common subset within each target. The warm start beats independent training in 12 cells. In ten of those, the frozen source with a readout has higher accuracy than the warm start. The two remaining cells are CB at 16 and 64 labels. Their advantages over the frozen head are 1.34 points $[-3.57,6.25]$ and 3.57 points $[-0.45,8.04]$. Neither interval rules out a reversal. These counts summarize dependent point estimates, not 16 independent trials.
+
+The full evaluation at 128 labels (Table~\ref{tab:warm}) reveals two distinct failure modes. On Amazon, the frozen readout gains 14.71 points over independent training. Updating a copy instead gives up 3.52 points relative to the readout. On CB, updating gains 11.16 points over direct scoring but only 0.45 over the readout and falls 0.45 below independent training. The direct source is a weak comparator when a change in label interpretation can be handled by a small classifier.
+
+\subsection{Does updating damage the representation?}
+
+We separate a change of readout coordinates from a change in predictive quality. A copy of each source receives 16 updates on the first 64 target examples. Using only the other 64, we fit a linear classifier to the original source state, apply it unchanged to the updated state, and finally refit on the updated state using identical folds. No label-string scores enter these classifiers.
+
+\shift{\textbf{Readout sensitivity to updating.} Accuracy (\%). The original readout is first evaluated on the original state, then transferred unchanged. The last column compares a refitted readout with the original pair.}{Target}{Original}{Fixed}{Refit}
+
+On Yelp, accuracy falls 24.61 points under the unchanged classifier. Refitting recovers 19.01 points. The remaining deficit (Table~\ref{tab:shift}) is 5.60 points $[-9.77,-1.30]$. On Amazon, refitting changes the apparent loss of 5.21 points into a gain of 1.04 points $[-1.69,3.78]$. Thus a fixed readout can substantially overstate the loss of accessible information. Even the refitted comparison concerns a specific decoder state and a finite classifier budget. Neither intervention measures forgetting on the source task.
+
+
+\subsection{Sensitivity to the scoring rule}
+
+\nlltable{\textbf{Conditional log loss.} Nats per example at 128 labels on the full test sets. Lower loss is better. The final column reports Eq.~\eqref{eq:g} for $W$, with positive values favoring the update.}{Target}
+
+We renormalize the log probabilities over valid label strings for $I,D,W$, and use the corrected logits for $H$. On the common evaluation subsets, $W$ lowers negative log-likelihood (NLL) relative to $I$ in ten cells and relative to both $I$ and $H$ in four. All four are CB. At 128 labels, its NLL advantage over $I$ on CB is 0.038 nats $[-0.031,0.125]$ (Table~\ref{tab:nll}). Accuracy and conditional log loss therefore offer distinct evidence even when the candidate predictions and examples are held fixed.
+
+\section{When is a residual justified?}\label{sec:theory}
+
+The warm start moves both source factors. A different design would preserve the original transformation and allocate a small correction. At projection $j$ this gives
+\begin{equation}
+ W_{t,j}=W_{0,j}+\alpha M_{s,j}+B_{t,j}A_{t,j},
+ \qquad 0\leq\alpha\leq1,
+ \label{eq:res}
+\end{equation}
+where $M_{s,j}$ includes the source scaling. One shared scalar gates the source and each new product has rank at most two. Switching the gate off recovers a rank-two independent update. Comparing with an independent rank-eight update is a stricter capacity test. The preceding experiments update a copy, so they do not evaluate Eq.~\eqref{eq:res}.
+
+\subsection{What frozen utility leaves unidentified}
+
+Consider a linear prediction problem with target map $T$, zero base update and input second moment $\Sigma\succ0$. With a fixed identity readout the squared loss of map $M$ is $\frob{(T-M)\Sigma^{1/2}}$. For a source $S$ and residual rank $r$, the best attainable risk is
+\begin{equation}
+ \min_{\alpha\in[0,1]}\sum_{k>r}
+ \sigma_k^2\big((T-\alpha S)\Sigma^{1/2}\big).
+ \label{eq:spectrum}
+\end{equation}
+Indeed, right multiplication by $\Sigma^{1/2}$ preserves rank and is invertible. For fixed $\alpha$, the best low-rank approximation theorem \cite{ey} then gives the tail energy. The frozen loss at $\alpha=1$ measures \emph{total} energy. It leaves its distribution across singular directions unspecified.
+
+\begin{prop}\label{prop:equal}
+Two targets can have equal gain from a frozen source, equal distance and equal Frobenius cosine to it, yet opposite signs of $G$ for a gated rank-two residual against frozen reuse and independent rank-eight training.
+\end{prop}
+\begin{proof}
+Take $\Sigma=I_{10}$ and $S=\diag(1,\ldots,1,0,0)$ with eight ones. Let $E_i=e_ie_i^\top$ and $0<\epsilon<1/2$. Set
+\begin{align*}
+ T_a &= S+\epsilon(E_9+E_{10}),\\
+ T_b &= S+\tfrac{\epsilon}{\sqrt{3}}(E_1+E_2-2E_3).
+\end{align*}
+Both perturbations are orthogonal to $S$ in the Frobenius inner product and have squared norm $2\epsilon^2$. Thus both targets have squared norm $8+2\epsilon^2$, frozen loss $2\epsilon^2$ and gain $8$ over the zero map. Their source cosines coincide.
+
+The residual fits $T_a$ exactly at $\alpha=1$. Independent rank eight incurs error $2\epsilon^2$, so $G>0$. In contrast, $T_b$ has rank eight and independent training attains zero error. At $\alpha=1$ the difference $T_b-\alpha S$ has rank three. At any other gate value, entries four through eight alone give rank at least five. The continuous tail energy has a positive minimum on the compact gate interval. Hence $G<0$ for $T_b$.
+\end{proof}
+
+This is an existence result for population approximation with a fixed readout. In a transformer the target map is unknown, the head can compensate for changes, and the data determine which directions are observable. Computing a distance between trained checkpoints would also require training the target first. The construction gives a reason to measure the response to a small update directly.
+
+\subsection{A prospective decision at task arrival}\label{sec:policy}
+
+We propose to test the following policy in a separate study. Reserve one quarter of target examples as grouped validation data. On the remainder, rank earlier sources by three-fold NLL of $BL$, evaluate at most the two best adapters and select a source by cross-validated $BLS$ loss. Fix the best frozen procedure $F$ among $B$, $BL$, and $BLS$ before using validation labels. A low frozen score can exclude a source with a useful residual. An exhaustive comparison on a fixed library would measure the resulting cost.
+
+Run the residual $C$ of Eq.~\eqref{eq:res} and independent $I_8$ for the same short schedule on matched minibatches. For validation group $g$ and comparator $a$, define
+\begin{equation}
+ d_g(a,C)=\ell_g(a)-\ell_g(C).
+\end{equation}
+Select $C$ if its mean benefit exceeds one paired standard error against \emph{each} of $F$ and $I_8$. Otherwise select $I_8$ if its benefit over $F$ passes the same threshold, and retain $F$ in the remaining cases. This is a preference for a simpler frozen path under uncertainty. It carries no significance guarantee. Refit only the selected procedure from its initial state on the full support.
+
+The central prediction is that short paired updates reduce final selection regret relative to a policy that observes only frozen features. Regret is the final risk of the selected action minus the lowest final risk among all fully trained candidates for that library. To evaluate the prediction, one must also charge the cost of source screening, discarded updates and refitting. Appendix~\ref{app:future} describes a test that can reject the proposed policy.
+
+\section{Discussion and limitations}
+
+A frozen adapter can be useful in two senses. It can expose a predictive direction that is difficult to learn from a small support set. It can also leave an approximation error that a low-rank correction can remove. The first property is observed on several of our pairs. Proposition~\ref{prop:equal} shows why it cannot by itself establish the second. In particular, a successful feature probe provides no general rule for allocating a new rank budget.
+
+The experiments condition on a deliberately selected related source. They therefore exclude the cost and errors of finding that source. They use one backbone, one source draw per task, two model seeds, and an output vocabulary supplied at evaluation. The small CB set makes even the sign of an effect sensitive to a few predictions. Using a single permutation per seed also leaves chance source-label correlations. The linear baseline controls for one economical way of retaining old supervision. Stronger nonlinear source classifiers could reduce the measured advantage.
+
+The support sets use label information to guarantee class coverage at 16 examples. An online learner might lack this information. The source adapter also used geometry-weighted supervision. Matching examples leaves the objective and computational budget unmatched.
+
+Finally, maintaining old weights preserves a prediction function only if its entire computation, including its readout and normalization, remains unchanged and the correct path is invoked. A growing adapter library can alter a router's choices. The present results concern task acquisition under correct routing. They cannot establish zero forgetting or lower deployment cost.
+
+\section{Conclusion}
+
+On the same Amazon examples, a warm start gains 11.20 points over independent LoRA training while trailing a frozen source with a target head by 3.52 points. More generally, ten of twelve apparent warm-start wins disappear when frozen reuse must also be beaten. The evidence supports including a trained readout on a frozen source whenever the claim concerns the benefit of updating. Whether a small residual earns its cost remains a separate experimental question.
+
+\input{references}
+
+\clearpage
+\appendix
+\section{Estimation details}\label{app:fit}
+\subsection{Source checkpoints and target training}
+
+The continual benchmark repackages sentiment reviews \cite{maas,zhang} and inference examples \cite{mnli,super}. We use its prompts and local filtered evaluation splits. Source adapters use two epochs, batch size eight, with 32 updates. Each query or value update is scaled by four. The original training pipeline weights source examples by a component frequency and a boundary score derived from frozen embeddings. Given component mass $\pi_i$ and the maximum $b_i$ of boundary proximity and component entropy, it sets
+\begin{align*}
+ u_i &= \operatorname{clip}((\pi_i+10^{-8})^{-0.6},0.5,3)(1+b_i),\\
+ w_i &= \operatorname{clip}(0.5+0.5u_i/\bar u,0.5,3).
+\end{align*}
+Bars denote minibatch means. The smoothed cross-entropy uses smoothing $0.05\bar b$ and weights normalized by their batch sum. A shuffled run permutes answer strings among the same inputs once per seed, preserving label counts, initial factors, example ordering and this weighting scheme. It may change token lengths.
+
+The target update experiment uses unweighted cross-entropy averaged over tokens within each example, then over examples. We reset Adam moments and use learning rates $3\cdot10^{-4}$ and $2.4\cdot10^{-3}$ for $A$ and $B$, dropout 0.1 and norm clipping at one. At each prefix we branch from the first epoch to train a second epoch on exactly that prefix. The four budgets use 4, 8, 16 and 32 updates. These are separate fits. We do not select a checkpoint on test data.
+
+\subsection{Readouts and normalization}
+
+We center each block and divide by its root mean squared Euclidean norm on the fit set. The two normalized T5 blocks receive equal weight. We fit two multiclass ridge maps from the 128 source rows to one-hot source labels. The target search may omit these scores or include one map at scale $0.5,1,2$ or $4$. The LoRA block independently takes one of those four scales or zero. This gives nine configurations for $BL$, five for $BS$ and 45 for each of $BLS$ and $BLP$. Encoder features are extracted in float32 and cached decoder features come from the original bfloat16 pipeline.
+
+We normalize each centered Gram matrix to unit mean diagonal and search 13 penalties $10^{-4+j/2}$ for $j=0,\ldots,12$. Selection uses the analytic leave-one-out squared residual $(y_i-\hat y_i)/(1-h_{ii})$ with leverage $h_{ii}$ including the intercept. This criterion holds the support feature scales fixed across deletions. Test items do not affect any scale. The logistic output heads instead select an uncorrected score or an $L_2$ penalty from $10^0$ through $10^{-5}$ in powers of ten using three stratified folds.
+
+\subsection{Why a linear source score can help}
+
+For a centered feature vector $x$, adding $aM^\top x$ to a linear probe preserves its class of linear predictors. The effective coefficient is $w=u+aMv$. Set $D=[I,\ aM]$. The minimum-norm solution of $D\theta=w$ is $D^\top(DD^\top)^{-1}w$. Its squared norm is
+\begin{equation}
+ \min_{u+aMv=w}(\|u\|^2+\|v\|^2)
+ = w^\top(I+a^2MM^\top)^{-1}w.
+\end{equation}
+A trained source score can therefore favor particular predictive directions through the penalty alone. This argument holds for a fixed map and scale. A decoder state produced by a LoRA forward pass need not be linear in $B$.
+
+\section{Prospective evaluation}\label{app:future}
+
+This protocol has not been run. At 128 labels the proposed full schedule is four epochs, batch size eight, or 64 steps. Each pilot uses eight steps on the fit partition. A decision to keep a frozen path incurs 16 pilot updates. A trainable choice incurs 80 updates including refitting. Training both alternatives fully would use 128. These counts exclude feature extraction and fitting the heads. They are not latency measurements.
+
+Fit the same softmax head family on fixed backbone blocks, optional source scores and the current branch state for all alternatives. Compare independent ranks two, eight and ten, a warm start, and the rank-two correction with a learned gate or the gate fixed to zero or one. The rank-ten arm controls for total rank, while rank two controls for newly allocated rank. The rank-eight source has 2,359,296 adapter parameters. The correction adds 589,824 plus the gate. Total storage must also include readouts, statistics and cached copies. Only independent branches can serve as parents. No path depends on a recursive stack of corrections.
+
+For the acquisition test, evaluate both margins at the full budget across three model seeds and three support draws. Compare selection by frozen utility, lowest pilot loss, and the paired rule. Repeating an experiment on the same test inputs would leave it exploratory. A confirmatory study requires examples withheld before any source training or policy tuning.
+
+For the continual test, build each library chronologically from scratch. Carry forward parameters, labels, normalizers and aggregate routing statistics only. Compare the accuracy of a known path with that of nearest-centroid routing under a shared shrinkage covariance on frozen encoder features. Score the answer emitted by the selected path in its own label vocabulary. Track mean accuracy, backward transfer, parameter growth, wall time and inference latency. A local choice that saves parameters today can deprive later tasks of a useful independent source. Only this sequential evaluation can reveal that cost.
+\end{document}

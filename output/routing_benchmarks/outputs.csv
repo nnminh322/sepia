@@ -1,0 +1,751 @@
+body,cross,done_body,done_instruction,gold,index,instruction,pred_body,pred_instruction,source_gold,truncated
+imdb,0,1,1,bad,4030,imdb,bad,bad,Bad,1
+imdb,0,1,1,good,7345,imdb,good,good,Good,0
+imdb,0,1,1,good,81,imdb,good,good,Good,0
+imdb,0,1,1,bad,1138,imdb,bad,bad,Bad,0
+imdb,0,1,1,good,5664,imdb,good,good,Good,0
+imdb,0,1,1,good,2382,imdb,good,good,Good,0
+imdb,0,1,1,bad,4486,imdb,bad,bad,Bad,0
+imdb,0,1,1,good,772,imdb,good,good,Good,0
+imdb,0,1,1,bad,3681,imdb,bad,bad,Bad,1
+imdb,0,1,1,bad,4591,imdb,bad,bad,Bad,0
+imdb,0,1,1,good,1445,imdb,good,good,Good,1
+imdb,0,1,1,bad,837,imdb,bad,bad,Bad,0
+imdb,0,1,1,good,5063,imdb,good,good,Good,0
+imdb,0,1,1,good,2482,imdb,good,good,Good,0
+imdb,0,1,1,good,7397,imdb,good,good,Good,0
+imdb,0,1,1,good,3854,imdb,good,good,Good,0
+imdb,0,1,1,bad,3941,imdb,bad,bad,Bad,0
+imdb,0,1,1,good,1843,imdb,good,good,Good,0
+imdb,0,1,1,bad,4580,imdb,bad,bad,Bad,0
+imdb,0,1,1,bad,7599,imdb,good,good,Bad,0
+imdb,0,1,1,bad,3264,imdb,bad,bad,Bad,0
+imdb,0,1,1,bad,5570,imdb,bad,bad,Bad,0
+imdb,0,1,1,bad,7202,imdb,bad,bad,Bad,0
+imdb,0,1,1,bad,6624,imdb,bad,bad,Bad,0
+imdb,0,1,1,bad,3957,imdb,bad,bad,Bad,0
+imdb,0,1,1,bad,3122,imdb,bad,bad,Bad,0
+imdb,0,1,1,good,639,imdb,good,good,Good,0
+imdb,0,1,1,good,632,imdb,good,good,Good,1
+imdb,0,1,1,good,1426,imdb,good,good,Good,1
+imdb,0,1,1,bad,2896,imdb,bad,bad,Bad,1
+sst2,0,1,1,bad,819,imdb,bad,bad,Bad,0
+sst2,0,1,1,good,310,imdb,bad,good,Good,0
+sst2,0,1,1,bad,628,imdb,bad,bad,Bad,0
+sst2,0,1,1,good,192,imdb,good,good,Good,0
+sst2,0,1,1,bad,105,imdb,bad,bad,Bad,0
+sst2,0,1,1,bad,401,imdb,bad,good,Bad,0
+sst2,0,1,1,good,248,imdb,good,good,Good,0
+sst2,0,1,1,good,768,imdb,good,good,Good,0
+sst2,0,1,1,good,713,imdb,good,good,Good,0
+sst2,0,1,1,bad,694,imdb,bad,bad,Bad,0
+sst2,0,1,1,good,630,imdb,good,good,Good,0
+sst2,0,1,1,good,621,imdb,good,good,Good,0
+sst2,0,1,1,bad,313,imdb,bad,good,Bad,0
+sst2,0,1,1,bad,683,imdb,bad,bad,Bad,0
+sst2,0,1,1,bad,860,imdb,bad,bad,Bad,0
+sst2,0,1,1,bad,109,imdb,bad,good,Bad,0
+sst2,0,1,1,good,637,imdb,good,good,Good,0
+sst2,0,1,1,good,38,imdb,good,good,Good,0
+sst2,0,1,1,good,281,imdb,good,good,Good,0
+sst2,0,1,1,good,512,imdb,good,good,Good,0
+sst2,0,1,1,bad,117,imdb,bad,bad,Bad,0
+sst2,0,1,1,bad,203,imdb,bad,bad,Bad,0
+sst2,0,1,1,bad,730,imdb,bad,bad,Bad,0
+sst2,0,1,1,bad,70,imdb,bad,bad,Bad,0
+sst2,0,1,1,good,678,imdb,good,good,Good,0
+sst2,0,1,1,bad,30,imdb,bad,bad,Bad,0
+sst2,0,1,1,bad,75,imdb,bad,bad,Bad,0
+sst2,0,1,1,good,300,imdb,good,good,Good,0
+sst2,0,1,1,good,188,imdb,good,good,Good,0
+sst2,0,1,1,good,355,imdb,good,good,Good,0
+amazon,1,1,1,bad,3061,imdb,neutral,bad,negative,0
+amazon,1,1,1,bad,4712,imdb,negative,bad,very negative,0
+amazon,1,1,1,good,4569,imdb,very positive,good,very positive,0
+amazon,1,1,1,bad,485,imdb,very negative,bad,very negative,0
+amazon,1,1,1,good,5,imdb,neutral,good,positive,0
+amazon,1,1,1,,3019,imdb,neutral,good,neutral,0
+amazon,1,1,1,bad,1079,imdb,negative,bad,very negative,0
+amazon,1,1,1,good,2315,imdb,positive,good,positive,0
+amazon,1,1,1,,3893,imdb,positive,good,neutral,0
+amazon,1,1,1,,2582,imdb,negative,bad,neutral,0
+amazon,1,1,1,bad,2680,imdb,negative,bad,negative,0
+amazon,1,1,1,,1612,imdb,neutral,good,neutral,0
+amazon,1,1,1,good,6071,imdb,neutral,good,positive,0
+amazon,1,1,1,bad,4443,imdb,negative,bad,negative,0
+amazon,1,1,1,bad,5193,imdb,negative,bad,negative,0
+amazon,1,1,1,bad,685,imdb,very negative,bad,very negative,0
+amazon,1,1,1,good,5887,imdb,positive,good,positive,0
+amazon,1,1,1,good,1868,imdb,very positive,good,very positive,0
+amazon,1,1,1,bad,7529,imdb,negative,bad,negative,0
+amazon,1,1,1,,3054,imdb,positive,good,neutral,0
+amazon,1,1,1,bad,1427,imdb,negative,bad,negative,0
+amazon,1,1,1,,6696,imdb,negative,good,neutral,0
+amazon,1,1,1,good,2558,imdb,positive,good,positive,0
+amazon,1,1,1,bad,6707,imdb,neutral,good,negative,0
+amazon,1,1,1,good,4651,imdb,positive,good,very positive,0
+amazon,1,1,1,bad,6228,imdb,negative,bad,negative,0
+amazon,1,1,1,good,3317,imdb,very positive,good,very positive,0
+amazon,1,1,1,bad,114,imdb,very negative,bad,very negative,0
+amazon,1,1,1,bad,7367,imdb,negative,bad,negative,0
+amazon,1,1,1,,3832,imdb,very negative,bad,neutral,0
+yelp,1,1,1,good,3061,imdb,very positive,good,positive,0
+yelp,1,1,1,,4712,imdb,neutral,good,neutral,0
+yelp,1,1,1,good,4569,imdb,very positive,good,positive,0
+yelp,1,1,1,good,485,imdb,positive,good,positive,0
+yelp,1,1,1,good,5,imdb,positive,good,positive,0
+yelp,1,1,1,bad,3019,imdb,very negative,bad,very negative,0
+yelp,1,1,1,bad,1079,imdb,neutral,bad,negative,0
+yelp,1,1,1,,2315,imdb,neutral,bad,neutral,0
+yelp,1,1,1,good,3893,imdb,negative,bad,very positive,0
+yelp,1,1,1,good,2582,imdb,positive,good,positive,0
+yelp,1,1,1,,2680,imdb,neutral,good,neutral,0
+yelp,1,1,1,,1612,imdb,neutral,good,neutral,0
+yelp,1,1,1,,6071,imdb,negative,bad,neutral,0
+yelp,1,1,1,bad,4443,imdb,negative,bad,negative,0
+yelp,1,1,1,good,5193,imdb,positive,good,positive,0
+yelp,1,1,1,bad,685,imdb,neutral,bad,negative,0
+yelp,1,1,1,,5887,imdb,positive,good,neutral,0
+yelp,1,1,1,bad,1868,imdb,negative,bad,negative,0
+yelp,1,1,1,good,7529,imdb,positive,good,positive,0
+yelp,1,1,1,good,3054,imdb,positive,good,very positive,0
+yelp,1,1,1,good,1427,imdb,very positive,good,very positive,0
+yelp,1,1,1,bad,6696,imdb,negative,bad,negative,0
+yelp,1,1,1,,2558,imdb,neutral,good,neutral,0
+yelp,1,1,1,good,6707,imdb,very positive,good,positive,0
+yelp,1,1,1,bad,4651,imdb,negative,bad,very negative,0
+yelp,1,1,1,bad,6228,imdb,very negative,bad,very negative,0
+yelp,1,1,1,,3317,imdb,neutral,good,neutral,1
+yelp,1,1,1,bad,114,imdb,negative,bad,very negative,0
+yelp,1,1,1,,7367,imdb,neutral,good,neutral,0
+yelp,1,1,1,good,3832,imdb,very positive,good,very positive,0
+imdb,0,1,1,bad,4030,sst2,bad,bad,Bad,1
+imdb,0,1,1,good,7345,sst2,good,good,Good,0
+imdb,0,1,1,good,81,sst2,good,good,Good,0
+imdb,0,1,1,bad,1138,sst2,bad,bad,Bad,0
+imdb,0,1,1,good,5664,sst2,good,good,Good,0
+imdb,0,1,1,good,2382,sst2,good,good,Good,0
+imdb,0,1,1,bad,4486,sst2,bad,bad,Bad,0
+imdb,0,1,1,good,772,sst2,good,good,Good,0
+imdb,0,1,1,bad,3681,sst2,bad,bad,Bad,1
+imdb,0,1,1,bad,4591,sst2,bad,bad,Bad,0
+imdb,0,1,1,good,1445,sst2,good,bad,Good,1
+imdb,0,1,1,bad,837,sst2,bad,bad,Bad,0
+imdb,0,1,1,good,5063,sst2,good,good,Good,0
+imdb,0,1,1,good,2482,sst2,good,good,Good,0
+imdb,0,1,1,good,7397,sst2,good,good,Good,0
+imdb,0,1,1,good,3854,sst2,good,good,Good,0
+imdb,0,1,1,bad,3941,sst2,bad,bad,Bad,0
+imdb,0,1,1,good,1843,sst2,good,good,Good,0
+imdb,0,1,1,bad,4580,sst2,bad,bad,Bad,0
+imdb,0,1,1,bad,7599,sst2,good,good,Bad,0
+imdb,0,1,1,bad,3264,sst2,bad,bad,Bad,0
+imdb,0,1,1,bad,5570,sst2,bad,bad,Bad,0
+imdb,0,1,1,bad,7202,sst2,bad,bad,Bad,0
+imdb,0,1,1,bad,6624,sst2,bad,bad,Bad,0
+imdb,0,1,1,bad,3957,sst2,bad,bad,Bad,0
+imdb,0,1,1,bad,3122,sst2,bad,bad,Bad,0
+imdb,0,1,1,good,639,sst2,good,good,Good,0
+imdb,0,1,0,good,632,sst2,good,this is from the 1947 film carne,Good,1
+imdb,0,1,1,good,1426,sst2,good,good,Good,1
+imdb,0,1,0,bad,2896,sst2,bad,and then hes back on the next flight,Bad,1
+sst2,0,1,1,bad,819,sst2,bad,bad,Bad,0
+sst2,0,1,1,good,310,sst2,good,good,Good,0
+sst2,0,1,1,bad,628,sst2,bad,bad,Bad,0
+sst2,0,1,1,good,192,sst2,good,good,Good,0
+sst2,0,1,1,bad,105,sst2,bad,bad,Bad,0
+sst2,0,1,1,bad,401,sst2,good,good,Bad,0
+sst2,0,1,1,good,248,sst2,good,good,Good,0
+sst2,0,1,1,good,768,sst2,good,good,Good,0
+sst2,0,1,1,good,713,sst2,good,good,Good,0
+sst2,0,1,1,bad,694,sst2,bad,bad,Bad,0
+sst2,0,1,1,good,630,sst2,good,good,Good,0
+sst2,0,1,1,good,621,sst2,good,good,Good,0
+sst2,0,1,1,bad,313,sst2,bad,bad,Bad,0
+sst2,0,1,1,bad,683,sst2,bad,bad,Bad,0
+sst2,0,1,1,bad,860,sst2,bad,bad,Bad,0
+sst2,0,1,1,bad,109,sst2,bad,bad,Bad,0
+sst2,0,1,1,good,637,sst2,good,good,Good,0
+sst2,0,1,1,good,38,sst2,good,good,Good,0
+sst2,0,1,1,good,281,sst2,good,good,Good,0
+sst2,0,1,1,good,512,sst2,good,good,Good,0
+sst2,0,1,1,bad,117,sst2,bad,bad,Bad,0
+sst2,0,1,1,bad,203,sst2,bad,bad,Bad,0
+sst2,0,1,1,bad,730,sst2,bad,bad,Bad,0
+sst2,0,1,1,bad,70,sst2,bad,bad,Bad,0
+sst2,0,1,1,good,678,sst2,good,good,Good,0
+sst2,0,1,1,bad,30,sst2,bad,bad,Bad,0
+sst2,0,1,1,bad,75,sst2,bad,bad,Bad,0
+sst2,0,1,1,good,300,sst2,good,good,Good,0
+sst2,0,1,1,good,188,sst2,good,good,Good,0
+sst2,0,1,1,good,355,sst2,good,good,Good,0
+amazon,1,1,1,bad,3061,sst2,neutral,bad,negative,0
+amazon,1,1,1,bad,4712,sst2,negative,bad,very negative,0
+amazon,1,1,1,good,4569,sst2,very positive,good,very positive,0
+amazon,1,1,1,bad,485,sst2,very negative,bad,very negative,0
+amazon,1,1,1,good,5,sst2,neutral,bad,positive,0
+amazon,1,1,1,,3019,sst2,neutral,good,neutral,0
+amazon,1,1,1,bad,1079,sst2,negative,bad,very negative,0
+amazon,1,1,1,good,2315,sst2,positive,good,positive,0
+amazon,1,1,1,,3893,sst2,positive,good,neutral,0
+amazon,1,1,1,,2582,sst2,negative,bad,neutral,0
+amazon,1,1,1,bad,2680,sst2,negative,bad,negative,0
+amazon,1,1,1,,1612,sst2,neutral,good,neutral,0
+amazon,1,1,1,good,6071,sst2,neutral,good,positive,0
+amazon,1,1,1,bad,4443,sst2,negative,bad,negative,0
+amazon,1,1,1,bad,5193,sst2,negative,bad,negative,0
+amazon,1,1,1,bad,685,sst2,very negative,bad,very negative,0
+amazon,1,1,1,good,5887,sst2,positive,good,positive,0
+amazon,1,1,1,good,1868,sst2,very positive,good,very positive,0
+amazon,1,1,1,bad,7529,sst2,negative,bad,negative,0
+amazon,1,1,1,,3054,sst2,positive,good,neutral,0
+amazon,1,1,1,bad,1427,sst2,negative,bad,negative,0
+amazon,1,1,1,,6696,sst2,negative,bad,neutral,0
+amazon,1,1,1,good,2558,sst2,positive,good,positive,0
+amazon,1,1,1,bad,6707,sst2,neutral,bad,negative,0
+amazon,1,1,1,good,4651,sst2,positive,good,very positive,0
+amazon,1,1,1,bad,6228,sst2,negative,bad,negative,0
+amazon,1,1,1,good,3317,sst2,very positive,good,very positive,0
+amazon,1,1,1,bad,114,sst2,very negative,bad,very negative,0
+amazon,1,1,1,bad,7367,sst2,negative,bad,negative,0
+amazon,1,1,1,,3832,sst2,negative,bad,neutral,0
+yelp,1,1,1,good,3061,sst2,very positive,good,positive,0
+yelp,1,1,1,,4712,sst2,neutral,good,neutral,0
+yelp,1,1,1,good,4569,sst2,very positive,good,positive,0
+yelp,1,1,1,good,485,sst2,positive,good,positive,0
+yelp,1,1,1,good,5,sst2,positive,bad,positive,0
+yelp,1,1,1,bad,3019,sst2,very negative,bad,very negative,0
+yelp,1,1,1,bad,1079,sst2,neutral,good,negative,0
+yelp,1,1,1,,2315,sst2,neutral,bad,neutral,0
+yelp,1,1,1,good,3893,sst2,negative,bad,very positive,0
+yelp,1,1,1,good,2582,sst2,positive,good,positive,0
+yelp,1,1,1,,2680,sst2,neutral,bad,neutral,0
+yelp,1,1,1,,1612,sst2,neutral,bad,neutral,0
+yelp,1,1,1,,6071,sst2,negative,bad,neutral,0
+yelp,1,1,1,bad,4443,sst2,negative,bad,negative,0
+yelp,1,1,1,good,5193,sst2,positive,good,positive,0
+yelp,1,1,1,bad,685,sst2,neutral,bad,negative,0
+yelp,1,1,1,,5887,sst2,positive,bad,neutral,0
+yelp,1,1,1,bad,1868,sst2,negative,bad,negative,0
+yelp,1,1,1,good,7529,sst2,positive,good,positive,0
+yelp,1,1,1,good,3054,sst2,positive,good,very positive,0
+yelp,1,1,1,good,1427,sst2,very positive,good,very positive,0
+yelp,1,1,1,bad,6696,sst2,negative,bad,negative,0
+yelp,1,1,1,,2558,sst2,neutral,bad,neutral,0
+yelp,1,1,1,good,6707,sst2,very positive,good,positive,0
+yelp,1,1,1,bad,4651,sst2,negative,bad,very negative,0
+yelp,1,1,1,bad,6228,sst2,very negative,bad,very negative,0
+yelp,1,1,1,,3317,sst2,neutral,good,neutral,1
+yelp,1,1,1,bad,114,sst2,negative,bad,very negative,0
+yelp,1,1,1,,7367,sst2,neutral,good,neutral,0
+yelp,1,1,1,good,3832,sst2,very positive,good,very positive,0
+imdb,1,1,1,,4030,amazon,bad,very negative,Bad,1
+imdb,1,1,1,,7345,amazon,good,very positive,Good,1
+imdb,1,1,1,,81,amazon,good,very positive,Good,0
+imdb,1,1,1,,1138,amazon,bad,very negative,Bad,0
+imdb,1,1,1,,5664,amazon,good,very positive,Good,0
+imdb,1,1,1,,2382,amazon,good,positive,Good,0
+imdb,1,1,1,,4486,amazon,bad,very negative,Bad,0
+imdb,1,1,1,,772,amazon,good,very positive,Good,0
+imdb,1,1,1,,3681,amazon,bad,very negative,Bad,1
+imdb,1,1,1,,4591,amazon,bad,negative,Bad,0
+imdb,1,1,1,,1445,amazon,good,very positive,Good,1
+imdb,1,1,1,,837,amazon,bad,very negative,Bad,0
+imdb,1,1,1,,5063,amazon,good,very positive,Good,0
+imdb,1,1,1,,2482,amazon,good,very positive,Good,0
+imdb,1,1,1,,7397,amazon,good,positive,Good,0
+imdb,1,1,1,,3854,amazon,good,very positive,Good,0
+imdb,1,1,1,,3941,amazon,bad,very negative,Bad,0
+imdb,1,1,1,,1843,amazon,good,very positive,Good,0
+imdb,1,1,1,,4580,amazon,bad,very negative,Bad,0
+imdb,1,1,1,,7599,amazon,good,neutral,Bad,0
+imdb,1,1,1,,3264,amazon,bad,very negative,Bad,0
+imdb,1,1,1,,5570,amazon,bad,very negative,Bad,0
+imdb,1,1,1,,7202,amazon,bad,neutral,Bad,0
+imdb,1,1,1,,6624,amazon,bad,very negative,Bad,0
+imdb,1,1,1,,3957,amazon,bad,neutral,Bad,0
+imdb,1,1,1,,3122,amazon,bad,negative,Bad,1
+imdb,1,1,1,,639,amazon,good,very positive,Good,0
+imdb,1,1,1,,632,amazon,good,very positive,Good,1
+imdb,1,1,1,,1426,amazon,good,positive,Good,1
+imdb,1,1,1,,2896,amazon,bad,negative,Bad,1
+sst2,1,1,1,,819,amazon,bad,very negative,Bad,0
+sst2,1,1,1,,310,amazon,good,neutral,Good,0
+sst2,1,1,1,,628,amazon,bad,very negative,Bad,0
+sst2,1,1,1,,192,amazon,good,positive,Good,0
+sst2,1,1,1,,105,amazon,bad,neutral,Bad,0
+sst2,1,1,1,,401,amazon,bad,very positive,Bad,0
+sst2,1,1,1,,248,amazon,good,very positive,Good,0
+sst2,1,1,1,,768,amazon,good,very positive,Good,0
+sst2,1,1,1,,713,amazon,good,very positive,Good,0
+sst2,1,1,1,,694,amazon,bad,negative,Bad,0
+sst2,1,1,1,,630,amazon,good,very negative,Good,0
+sst2,1,1,1,,621,amazon,good,neutral,Good,0
+sst2,1,1,1,,313,amazon,bad,very negative,Bad,0
+sst2,1,1,1,,683,amazon,bad,very negative,Bad,0
+sst2,1,1,1,,860,amazon,bad,neutral,Bad,0
+sst2,1,1,1,,109,amazon,bad,very positive,Bad,0
+sst2,1,1,1,,637,amazon,good,very positive,Good,0
+sst2,1,1,1,,38,amazon,bad,neutral,Good,0
+sst2,1,1,1,,281,amazon,good,positive,Good,0
+sst2,1,1,1,,512,amazon,good,very positive,Good,0
+sst2,1,1,1,,117,amazon,bad,negative,Bad,0
+sst2,1,1,1,,203,amazon,bad,very negative,Bad,0
+sst2,1,1,1,,730,amazon,bad,very negative,Bad,0
+sst2,1,1,1,,70,amazon,bad,very negative,Bad,0
+sst2,1,1,1,,678,amazon,good,very positive,Good,0
+sst2,1,1,1,,30,amazon,bad,negative,Bad,0
+sst2,1,1,1,,75,amazon,bad,negative,Bad,0
+sst2,1,1,1,,300,amazon,good,positive,Good,0
+sst2,1,1,1,,188,amazon,good,neutral,Good,0
+sst2,1,1,1,,355,amazon,good,very positive,Good,0
+amazon,0,1,1,negative,3061,amazon,neutral,neutral,negative,0
+amazon,0,1,1,very negative,4712,amazon,very negative,very negative,very negative,0
+amazon,0,1,1,very positive,4569,amazon,very positive,very positive,very positive,0
+amazon,0,1,1,very negative,485,amazon,very negative,very negative,very negative,0
+amazon,0,1,1,positive,5,amazon,neutral,neutral,positive,0
+amazon,0,1,1,neutral,3019,amazon,neutral,neutral,neutral,0
+amazon,0,1,1,very negative,1079,amazon,very negative,very negative,very negative,0
+amazon,0,1,1,positive,2315,amazon,positive,positive,positive,0
+amazon,0,1,1,neutral,3893,amazon,positive,positive,neutral,0
+amazon,0,1,1,neutral,2582,amazon,negative,negative,neutral,0
+amazon,0,1,1,negative,2680,amazon,very negative,very negative,negative,0
+amazon,0,1,1,neutral,1612,amazon,neutral,neutral,neutral,0
+amazon,0,1,1,positive,6071,amazon,neutral,neutral,positive,0
+amazon,0,1,1,negative,4443,amazon,negative,negative,negative,0
+amazon,0,1,1,negative,5193,amazon,negative,negative,negative,0
+amazon,0,1,1,very negative,685,amazon,very negative,very negative,very negative,0
+amazon,0,1,1,positive,5887,amazon,very positive,very positive,positive,0
+amazon,0,1,1,very positive,1868,amazon,very positive,very positive,very positive,0
+amazon,0,1,1,negative,7529,amazon,negative,negative,negative,0
+amazon,0,1,1,neutral,3054,amazon,positive,positive,neutral,0
+amazon,0,1,1,negative,1427,amazon,negative,negative,negative,0
+amazon,0,1,1,neutral,6696,amazon,negative,negative,neutral,0
+amazon,0,1,1,positive,2558,amazon,positive,positive,positive,0
+amazon,0,1,1,negative,6707,amazon,neutral,neutral,negative,0
+amazon,0,1,1,very positive,4651,amazon,very positive,very positive,very positive,0
+amazon,0,1,1,negative,6228,amazon,negative,negative,negative,0
+amazon,0,1,1,very positive,3317,amazon,very positive,very positive,very positive,0
+amazon,0,1,1,very negative,114,amazon,very negative,very negative,very negative,0
+amazon,0,1,1,negative,7367,amazon,neutral,neutral,negative,0
+amazon,0,1,1,neutral,3832,amazon,negative,negative,neutral,0
+yelp,0,1,1,positive,3061,amazon,very positive,very positive,positive,0
+yelp,0,1,1,neutral,4712,amazon,neutral,negative,neutral,0
+yelp,0,1,1,positive,4569,amazon,very positive,very positive,positive,0
+yelp,0,1,1,positive,485,amazon,positive,positive,positive,0
+yelp,0,1,1,positive,5,amazon,positive,positive,positive,0
+yelp,0,1,1,very negative,3019,amazon,very negative,very negative,very negative,0
+yelp,0,1,1,negative,1079,amazon,neutral,negative,negative,0
+yelp,0,1,1,neutral,2315,amazon,neutral,neutral,neutral,0
+yelp,0,1,1,very positive,3893,amazon,negative,negative,very positive,0
+yelp,0,1,1,positive,2582,amazon,very positive,very positive,positive,0
+yelp,0,1,1,neutral,2680,amazon,neutral,neutral,neutral,0
+yelp,0,1,1,neutral,1612,amazon,neutral,neutral,neutral,0
+yelp,0,1,1,neutral,6071,amazon,negative,neutral,neutral,0
+yelp,0,1,1,negative,4443,amazon,negative,negative,negative,0
+yelp,0,1,1,positive,5193,amazon,positive,positive,positive,0
+yelp,0,1,1,negative,685,amazon,neutral,neutral,negative,0
+yelp,0,1,1,neutral,5887,amazon,positive,positive,neutral,0
+yelp,0,1,1,negative,1868,amazon,negative,neutral,negative,0
+yelp,0,1,1,positive,7529,amazon,very positive,very positive,positive,0
+yelp,0,1,1,very positive,3054,amazon,very positive,very positive,very positive,0
+yelp,0,1,1,very positive,1427,amazon,very positive,very positive,very positive,0
+yelp,0,1,1,negative,6696,amazon,negative,negative,negative,0
+yelp,0,1,1,neutral,2558,amazon,neutral,negative,neutral,0
+yelp,0,1,1,positive,6707,amazon,very positive,very positive,positive,0
+yelp,0,1,1,very negative,4651,amazon,negative,negative,very negative,0
+yelp,0,1,1,very negative,6228,amazon,very negative,very negative,very negative,0
+yelp,0,1,1,neutral,3317,amazon,neutral,neutral,neutral,1
+yelp,0,1,1,very negative,114,amazon,negative,negative,very negative,0
+yelp,0,1,1,neutral,7367,amazon,neutral,neutral,neutral,0
+yelp,0,1,1,very positive,3832,amazon,very positive,very positive,very positive,0
+imdb,1,1,1,,4030,yelp,bad,very negative,Bad,1
+imdb,1,1,1,,7345,yelp,good,very positive,Good,1
+imdb,1,1,1,,81,yelp,good,very positive,Good,0
+imdb,1,1,1,,1138,yelp,bad,very negative,Bad,0
+imdb,1,1,1,,5664,yelp,good,very positive,Good,0
+imdb,1,1,1,,2382,yelp,good,very positive,Good,0
+imdb,1,1,1,,4486,yelp,bad,very negative,Bad,0
+imdb,1,1,1,,772,yelp,good,very negative,Good,0
+imdb,1,1,1,,3681,yelp,bad,very negative,Bad,1
+imdb,1,1,1,,4591,yelp,bad,negative,Bad,0
+imdb,1,1,1,,1445,yelp,good,very positive,Good,1
+imdb,1,1,1,,837,yelp,bad,very negative,Bad,0
+imdb,1,1,1,,5063,yelp,good,positive,Good,0
+imdb,1,1,1,,2482,yelp,good,very positive,Good,0
+imdb,1,1,1,,7397,yelp,good,positive,Good,0
+imdb,1,1,1,,3854,yelp,good,very positive,Good,0
+imdb,1,1,1,,3941,yelp,bad,very negative,Bad,0
+imdb,1,1,1,,1843,yelp,good,very positive,Good,0
+imdb,1,1,1,,4580,yelp,bad,very negative,Bad,0
+imdb,1,1,1,,7599,yelp,good,neutral,Bad,0
+imdb,1,1,1,,3264,yelp,bad,very negative,Bad,0
+imdb,1,1,1,,5570,yelp,bad,very negative,Bad,0
+imdb,1,1,1,,7202,yelp,bad,negative,Bad,0
+imdb,1,1,1,,6624,yelp,bad,very negative,Bad,0
+imdb,1,1,1,,3957,yelp,bad,negative,Bad,0
+imdb,1,1,1,,3122,yelp,bad,negative,Bad,1
+imdb,1,1,1,,639,yelp,good,very positive,Good,0
+imdb,1,1,1,,632,yelp,good,very positive,Good,1
+imdb,1,1,1,,1426,yelp,good,very positive,Good,1
+imdb,1,1,1,,2896,yelp,bad,negative,Bad,1
+sst2,1,1,1,,819,yelp,bad,very negative,Bad,0
+sst2,1,1,1,,310,yelp,good,positive,Good,0
+sst2,1,1,1,,628,yelp,bad,very negative,Bad,0
+sst2,1,1,1,,192,yelp,good,positive,Good,0
+sst2,1,1,1,,105,yelp,bad,negative,Bad,0
+sst2,1,1,1,,401,yelp,bad,very negative,Bad,0
+sst2,1,1,1,,248,yelp,good,very positive,Good,0
+sst2,1,1,1,,768,yelp,good,very positive,Good,0
+sst2,1,1,1,,713,yelp,good,very positive,Good,0
+sst2,1,1,1,,694,yelp,bad,very negative,Bad,0
+sst2,1,1,1,,630,yelp,good,very negative,Good,0
+sst2,1,1,1,,621,yelp,good,neutral,Good,0
+sst2,1,1,1,,313,yelp,bad,very negative,Bad,0
+sst2,1,1,1,,683,yelp,bad,very negative,Bad,0
+sst2,1,1,1,,860,yelp,bad,negative,Bad,0
+sst2,1,1,1,,109,yelp,bad,negative,Bad,0
+sst2,1,1,1,,637,yelp,good,very positive,Good,0
+sst2,1,1,1,,38,yelp,bad,neutral,Good,0
+sst2,1,1,1,,281,yelp,good,very positive,Good,0
+sst2,1,1,1,,512,yelp,good,very positive,Good,0
+sst2,1,1,1,,117,yelp,bad,negative,Bad,0
+sst2,1,1,1,,203,yelp,bad,very negative,Bad,0
+sst2,1,1,1,,730,yelp,bad,very negative,Bad,0
+sst2,1,1,1,,70,yelp,bad,very negative,Bad,0
+sst2,1,1,1,,678,yelp,good,very positive,Good,0
+sst2,1,1,1,,30,yelp,bad,neutral,Bad,0
+sst2,1,1,1,,75,yelp,bad,negative,Bad,0
+sst2,1,1,1,,300,yelp,good,very positive,Good,0
+sst2,1,1,1,,188,yelp,bad,neutral,Good,0
+sst2,1,1,1,,355,yelp,good,very positive,Good,0
+amazon,0,1,1,negative,3061,yelp,neutral,negative,negative,0
+amazon,0,1,1,very negative,4712,yelp,very negative,very negative,very negative,0
+amazon,0,1,1,very positive,4569,yelp,very positive,very positive,very positive,0
+amazon,0,1,1,very negative,485,yelp,very negative,very negative,very negative,0
+amazon,0,1,1,positive,5,yelp,neutral,neutral,positive,0
+amazon,0,1,1,neutral,3019,yelp,neutral,neutral,neutral,0
+amazon,0,1,1,very negative,1079,yelp,very negative,very negative,very negative,0
+amazon,0,1,1,positive,2315,yelp,positive,neutral,positive,0
+amazon,0,1,1,neutral,3893,yelp,positive,neutral,neutral,0
+amazon,0,1,1,neutral,2582,yelp,negative,negative,neutral,0
+amazon,0,1,1,negative,2680,yelp,very negative,very negative,negative,0
+amazon,0,1,1,neutral,1612,yelp,neutral,negative,neutral,0
+amazon,0,1,1,positive,6071,yelp,neutral,neutral,positive,0
+amazon,0,1,1,negative,4443,yelp,negative,negative,negative,0
+amazon,0,1,1,negative,5193,yelp,negative,negative,negative,0
+amazon,0,1,1,very negative,685,yelp,very negative,very negative,very negative,0
+amazon,0,1,1,positive,5887,yelp,very positive,positive,positive,0
+amazon,0,1,1,very positive,1868,yelp,very positive,very positive,very positive,0
+amazon,0,1,1,negative,7529,yelp,negative,negative,negative,0
+amazon,0,1,1,neutral,3054,yelp,positive,positive,neutral,0
+amazon,0,1,1,negative,1427,yelp,negative,negative,negative,0
+amazon,0,1,1,neutral,6696,yelp,negative,negative,neutral,0
+amazon,0,1,1,positive,2558,yelp,positive,neutral,positive,0
+amazon,0,1,1,negative,6707,yelp,neutral,negative,negative,0
+amazon,0,1,1,very positive,4651,yelp,very positive,very positive,very positive,0
+amazon,0,1,1,negative,6228,yelp,negative,very negative,negative,0
+amazon,0,1,1,very positive,3317,yelp,very positive,positive,very positive,0
+amazon,0,1,1,very negative,114,yelp,very negative,very negative,very negative,0
+amazon,0,1,1,negative,7367,yelp,negative,negative,negative,0
+amazon,0,1,1,neutral,3832,yelp,very negative,very negative,neutral,0
+yelp,0,1,1,positive,3061,yelp,very positive,very positive,positive,0
+yelp,0,1,1,neutral,4712,yelp,neutral,neutral,neutral,0
+yelp,0,1,1,positive,4569,yelp,very positive,very positive,positive,0
+yelp,0,1,1,positive,485,yelp,positive,positive,positive,0
+yelp,0,1,1,positive,5,yelp,positive,positive,positive,0
+yelp,0,1,1,very negative,3019,yelp,very negative,very negative,very negative,0
+yelp,0,1,1,negative,1079,yelp,negative,negative,negative,0
+yelp,0,1,1,neutral,2315,yelp,neutral,neutral,neutral,0
+yelp,0,1,1,very positive,3893,yelp,negative,negative,very positive,0
+yelp,0,1,1,positive,2582,yelp,very positive,very positive,positive,0
+yelp,0,1,1,neutral,2680,yelp,neutral,neutral,neutral,0
+yelp,0,1,1,neutral,1612,yelp,neutral,neutral,neutral,0
+yelp,0,1,1,neutral,6071,yelp,negative,negative,neutral,0
+yelp,0,1,1,negative,4443,yelp,negative,negative,negative,0
+yelp,0,1,1,positive,5193,yelp,positive,positive,positive,0
+yelp,0,1,1,negative,685,yelp,neutral,neutral,negative,0
+yelp,0,1,1,neutral,5887,yelp,neutral,neutral,neutral,0
+yelp,0,1,1,negative,1868,yelp,negative,negative,negative,0
+yelp,0,1,1,positive,7529,yelp,very positive,very positive,positive,0
+yelp,0,1,1,very positive,3054,yelp,very positive,very positive,very positive,0
+yelp,0,1,1,very positive,1427,yelp,very positive,very positive,very positive,0
+yelp,0,1,1,negative,6696,yelp,negative,negative,negative,0
+yelp,0,1,1,neutral,2558,yelp,neutral,neutral,neutral,0
+yelp,0,1,1,positive,6707,yelp,very positive,very positive,positive,0
+yelp,0,1,1,very negative,4651,yelp,negative,negative,very negative,0
+yelp,0,1,1,very negative,6228,yelp,very negative,very negative,very negative,0
+yelp,0,1,1,neutral,3317,yelp,neutral,neutral,neutral,1
+yelp,0,1,1,very negative,114,yelp,negative,negative,very negative,0
+yelp,0,1,1,neutral,7367,yelp,neutral,neutral,neutral,0
+yelp,0,1,1,very positive,3832,yelp,very positive,very positive,very positive,0
+mnli,0,1,1,neutral,5626,mnli,neutral,neutral,neutral,0
+mnli,0,1,1,,1609,mnli,entailment,entailment,-,0
+mnli,0,1,1,neutral,2553,mnli,neutral,neutral,neutral,0
+mnli,0,1,1,neutral,6032,mnli,neutral,neutral,neutral,0
+mnli,0,1,1,contradiction,1991,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,1695,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,neutral,105,mnli,neutral,neutral,neutral,0
+mnli,0,1,1,neutral,5878,mnli,neutral,neutral,neutral,0
+mnli,0,1,1,entailment,529,mnli,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,7547,mnli,neutral,neutral,neutral,0
+mnli,0,1,1,contradiction,1851,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,entailment,2683,mnli,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,3551,mnli,neutral,neutral,neutral,0
+mnli,0,1,1,entailment,5608,mnli,entailment,entailment,entailment,0
+mnli,0,1,1,contradiction,1334,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,entailment,2873,mnli,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,3758,mnli,neutral,neutral,neutral,0
+mnli,0,1,1,contradiction,3692,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,6892,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,4817,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,2245,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,5755,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,3694,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,entailment,4713,mnli,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,3916,mnli,neutral,neutral,neutral,0
+mnli,0,1,1,entailment,7141,mnli,entailment,entailment,entailment,0
+mnli,0,1,1,entailment,980,mnli,entailment,entailment,entailment,0
+mnli,0,1,1,contradiction,2352,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,entailment,5554,mnli,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,3266,mnli,neutral,neutral,neutral,0
+cb,0,1,1,entailment,2,mnli,entailment,entailment,entailment,0
+cb,0,1,1,entailment,6,mnli,entailment,entailment,entailment,0
+cb,0,1,1,entailment,18,mnli,entailment,entailment,entailment,0
+cb,0,1,1,entailment,20,mnli,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,23,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,4,mnli,contradiction,neutral,contradiction,0
+cb,0,1,1,entailment,51,mnli,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,21,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,entailment,7,mnli,entailment,entailment,entailment,0
+cb,0,1,1,entailment,38,mnli,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,0,mnli,neutral,neutral,contradiction,0
+cb,0,1,1,neutral,52,mnli,neutral,neutral,neutral,0
+cb,0,1,1,contradiction,32,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,54,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,neutral,25,mnli,entailment,entailment,neutral,0
+cb,0,1,1,entailment,55,mnli,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,3,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,entailment,22,mnli,entailment,entailment,entailment,0
+cb,0,1,1,entailment,35,mnli,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,16,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,46,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,entailment,29,mnli,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,37,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,9,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,44,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,entailment,49,mnli,entailment,entailment,entailment,0
+cb,0,1,1,neutral,15,mnli,neutral,neutral,neutral,0
+cb,0,1,1,contradiction,14,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,42,mnli,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,36,mnli,contradiction,contradiction,contradiction,0
+rte,1,1,1,entailment,138,mnli,entailment,entailment,entailment,0
+rte,1,1,1,,240,mnli,entailment,entailment,contradiction,0
+rte,1,1,1,,136,mnli,contradiction,contradiction,contradiction,0
+rte,1,1,1,,72,mnli,contradiction,neutral,contradiction,0
+rte,1,1,1,entailment,90,mnli,entailment,entailment,entailment,0
+rte,1,1,1,,9,mnli,contradiction,neutral,contradiction,0
+rte,1,1,1,,211,mnli,contradiction,contradiction,contradiction,0
+rte,1,1,1,,70,mnli,contradiction,neutral,contradiction,0
+rte,1,1,1,,53,mnli,contradiction,contradiction,contradiction,0
+rte,1,1,1,entailment,185,mnli,entailment,entailment,entailment,0
+rte,1,1,1,entailment,92,mnli,entailment,entailment,entailment,0
+rte,1,1,1,entailment,63,mnli,entailment,entailment,entailment,0
+rte,1,1,1,,206,mnli,entailment,entailment,contradiction,0
+rte,1,1,1,,64,mnli,contradiction,entailment,contradiction,0
+rte,1,1,1,entailment,126,mnli,entailment,entailment,entailment,0
+rte,1,1,1,entailment,228,mnli,entailment,entailment,entailment,0
+rte,1,1,1,entailment,113,mnli,entailment,entailment,entailment,0
+rte,1,1,1,,61,mnli,contradiction,contradiction,contradiction,0
+rte,1,1,1,entailment,109,mnli,entailment,entailment,entailment,0
+rte,1,1,1,entailment,76,mnli,entailment,entailment,entailment,0
+rte,1,1,1,entailment,0,mnli,entailment,entailment,entailment,0
+rte,1,1,1,entailment,78,mnli,contradiction,entailment,entailment,0
+rte,1,1,1,,141,mnli,contradiction,neutral,contradiction,0
+rte,1,1,1,entailment,54,mnli,entailment,neutral,entailment,0
+rte,1,1,1,entailment,28,mnli,contradiction,contradiction,entailment,0
+rte,1,1,1,,269,mnli,contradiction,neutral,contradiction,0
+rte,1,1,1,entailment,186,mnli,entailment,entailment,entailment,0
+rte,1,1,1,,213,mnli,contradiction,neutral,contradiction,0
+rte,1,1,1,entailment,162,mnli,entailment,entailment,entailment,0
+rte,1,1,1,,36,mnli,contradiction,contradiction,contradiction,0
+mnli,0,1,1,neutral,5626,cb,neutral,entailment,neutral,0
+mnli,0,1,1,,1609,cb,entailment,entailment,-,0
+mnli,0,1,1,neutral,2553,cb,neutral,entailment,neutral,0
+mnli,0,1,1,neutral,6032,cb,neutral,entailment,neutral,0
+mnli,0,1,1,contradiction,1991,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,1695,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,neutral,105,cb,neutral,entailment,neutral,0
+mnli,0,1,1,neutral,5878,cb,neutral,entailment,neutral,0
+mnli,0,1,1,entailment,529,cb,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,7547,cb,neutral,entailment,neutral,0
+mnli,0,1,1,contradiction,1851,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,entailment,2683,cb,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,3551,cb,neutral,neutral,neutral,0
+mnli,0,1,1,entailment,5608,cb,entailment,entailment,entailment,0
+mnli,0,1,1,contradiction,1334,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,entailment,2873,cb,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,3758,cb,neutral,entailment,neutral,0
+mnli,0,1,1,contradiction,3692,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,6892,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,4817,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,2245,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,5755,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,contradiction,3694,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,entailment,4713,cb,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,3916,cb,neutral,entailment,neutral,0
+mnli,0,1,1,entailment,7141,cb,entailment,entailment,entailment,0
+mnli,0,1,1,entailment,980,cb,entailment,entailment,entailment,0
+mnli,0,1,1,contradiction,2352,cb,contradiction,contradiction,contradiction,0
+mnli,0,1,1,entailment,5554,cb,entailment,entailment,entailment,0
+mnli,0,1,1,neutral,3266,cb,neutral,entailment,neutral,0
+cb,0,1,1,entailment,2,cb,entailment,entailment,entailment,0
+cb,0,1,1,entailment,6,cb,entailment,entailment,entailment,0
+cb,0,1,1,entailment,18,cb,entailment,entailment,entailment,0
+cb,0,1,1,entailment,20,cb,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,23,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,4,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,entailment,51,cb,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,21,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,entailment,7,cb,entailment,entailment,entailment,0
+cb,0,1,1,entailment,38,cb,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,0,cb,neutral,neutral,contradiction,0
+cb,0,1,1,neutral,52,cb,neutral,neutral,neutral,0
+cb,0,1,1,contradiction,32,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,54,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,neutral,25,cb,entailment,entailment,neutral,0
+cb,0,1,1,entailment,55,cb,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,3,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,entailment,22,cb,entailment,entailment,entailment,0
+cb,0,1,1,entailment,35,cb,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,16,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,46,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,entailment,29,cb,entailment,entailment,entailment,0
+cb,0,1,1,contradiction,37,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,9,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,44,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,entailment,49,cb,entailment,entailment,entailment,0
+cb,0,1,1,neutral,15,cb,neutral,neutral,neutral,0
+cb,0,1,1,contradiction,14,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,42,cb,contradiction,contradiction,contradiction,0
+cb,0,1,1,contradiction,36,cb,contradiction,contradiction,contradiction,0
+rte,1,1,1,entailment,138,cb,entailment,entailment,entailment,0
+rte,1,1,1,,240,cb,entailment,entailment,contradiction,0
+rte,1,1,1,,136,cb,contradiction,contradiction,contradiction,0
+rte,1,1,1,,72,cb,contradiction,entailment,contradiction,0
+rte,1,1,1,entailment,90,cb,entailment,entailment,entailment,0
+rte,1,1,1,,9,cb,contradiction,neutral,contradiction,0
+rte,1,1,1,,211,cb,contradiction,entailment,contradiction,0
+rte,1,1,1,,70,cb,contradiction,entailment,contradiction,0
+rte,1,1,1,,53,cb,contradiction,entailment,contradiction,0
+rte,1,1,1,entailment,185,cb,entailment,entailment,entailment,0
+rte,1,1,1,entailment,92,cb,entailment,entailment,entailment,0
+rte,1,1,1,entailment,63,cb,entailment,entailment,entailment,0
+rte,1,1,1,,206,cb,entailment,entailment,contradiction,0
+rte,1,1,1,,64,cb,contradiction,entailment,contradiction,0
+rte,1,1,1,entailment,126,cb,entailment,entailment,entailment,0
+rte,1,1,1,entailment,228,cb,entailment,entailment,entailment,0
+rte,1,1,1,entailment,113,cb,entailment,entailment,entailment,0
+rte,1,1,1,,61,cb,contradiction,contradiction,contradiction,0
+rte,1,1,1,entailment,109,cb,entailment,entailment,entailment,0
+rte,1,1,1,entailment,76,cb,entailment,entailment,entailment,0
+rte,1,1,1,entailment,0,cb,entailment,entailment,entailment,0
+rte,1,1,1,entailment,78,cb,contradiction,entailment,entailment,0
+rte,1,1,1,,141,cb,contradiction,entailment,contradiction,0
+rte,1,1,1,entailment,54,cb,entailment,entailment,entailment,0
+rte,1,1,1,entailment,28,cb,contradiction,entailment,entailment,0
+rte,1,1,1,,269,cb,contradiction,entailment,contradiction,0
+rte,1,1,1,entailment,186,cb,entailment,entailment,entailment,0
+rte,1,1,1,,213,cb,contradiction,entailment,contradiction,0
+rte,1,1,1,entailment,162,cb,entailment,entailment,entailment,0
+rte,1,1,1,,36,cb,contradiction,contradiction,contradiction,0
+mnli,1,1,1,,5626,rte,neutral,contradiction,neutral,0
+mnli,1,1,1,,1609,rte,entailment,entailment,-,0
+mnli,1,1,1,,2553,rte,entailment,contradiction,neutral,0
+mnli,1,1,1,,6032,rte,neutral,contradiction,neutral,0
+mnli,1,1,1,contradiction,1991,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,contradiction,1695,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,,105,rte,neutral,contradiction,neutral,0
+mnli,1,1,1,,5878,rte,neutral,contradiction,neutral,0
+mnli,1,1,1,entailment,529,rte,entailment,entailment,entailment,0
+mnli,1,1,1,,7547,rte,neutral,contradiction,neutral,0
+mnli,1,1,1,contradiction,1851,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,entailment,2683,rte,entailment,entailment,entailment,0
+mnli,1,1,1,,3551,rte,neutral,contradiction,neutral,0
+mnli,1,1,1,entailment,5608,rte,entailment,entailment,entailment,0
+mnli,1,1,1,contradiction,1334,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,entailment,2873,rte,entailment,entailment,entailment,0
+mnli,1,1,1,,3758,rte,neutral,contradiction,neutral,0
+mnli,1,1,1,contradiction,3692,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,contradiction,6892,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,contradiction,4817,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,contradiction,2245,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,contradiction,5755,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,contradiction,3694,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,entailment,4713,rte,entailment,entailment,entailment,0
+mnli,1,1,1,,3916,rte,neutral,contradiction,neutral,0
+mnli,1,1,1,entailment,7141,rte,entailment,entailment,entailment,0
+mnli,1,1,1,entailment,980,rte,entailment,entailment,entailment,0
+mnli,1,1,1,contradiction,2352,rte,contradiction,contradiction,contradiction,0
+mnli,1,1,1,entailment,5554,rte,entailment,entailment,entailment,0
+mnli,1,1,1,,3266,rte,neutral,contradiction,neutral,0
+cb,1,1,1,entailment,2,rte,entailment,entailment,entailment,0
+cb,1,1,1,entailment,6,rte,entailment,contradiction,entailment,0
+cb,1,1,1,entailment,18,rte,entailment,entailment,entailment,0
+cb,1,1,1,entailment,20,rte,entailment,entailment,entailment,0
+cb,1,1,1,contradiction,23,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,contradiction,4,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,entailment,51,rte,entailment,contradiction,entailment,0
+cb,1,1,1,contradiction,21,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,entailment,7,rte,entailment,entailment,entailment,0
+cb,1,1,1,entailment,38,rte,entailment,entailment,entailment,0
+cb,1,1,1,contradiction,0,rte,neutral,contradiction,contradiction,0
+cb,1,1,1,,52,rte,neutral,entailment,neutral,0
+cb,1,1,1,contradiction,32,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,contradiction,54,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,,25,rte,entailment,entailment,neutral,0
+cb,1,1,1,entailment,55,rte,entailment,entailment,entailment,0
+cb,1,1,1,contradiction,3,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,entailment,22,rte,entailment,entailment,entailment,0
+cb,1,1,1,entailment,35,rte,entailment,contradiction,entailment,0
+cb,1,1,1,contradiction,16,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,contradiction,46,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,entailment,29,rte,entailment,entailment,entailment,0
+cb,1,1,1,contradiction,37,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,contradiction,9,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,contradiction,44,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,entailment,49,rte,entailment,entailment,entailment,0
+cb,1,1,1,,15,rte,neutral,contradiction,neutral,0
+cb,1,1,1,contradiction,14,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,contradiction,42,rte,contradiction,contradiction,contradiction,0
+cb,1,1,1,contradiction,36,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,entailment,138,rte,entailment,entailment,entailment,0
+rte,0,1,1,contradiction,240,rte,entailment,entailment,contradiction,0
+rte,0,1,1,contradiction,136,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,contradiction,72,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,entailment,90,rte,entailment,entailment,entailment,0
+rte,0,1,1,contradiction,9,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,contradiction,211,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,contradiction,70,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,contradiction,53,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,entailment,185,rte,entailment,entailment,entailment,0
+rte,0,1,1,entailment,92,rte,entailment,entailment,entailment,0
+rte,0,1,1,entailment,63,rte,entailment,entailment,entailment,0
+rte,0,1,1,contradiction,206,rte,entailment,entailment,contradiction,0
+rte,0,1,1,contradiction,64,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,entailment,126,rte,entailment,entailment,entailment,0
+rte,0,1,1,entailment,228,rte,entailment,entailment,entailment,0
+rte,0,1,1,entailment,113,rte,entailment,entailment,entailment,0
+rte,0,1,1,contradiction,61,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,entailment,109,rte,entailment,entailment,entailment,0
+rte,0,1,1,entailment,76,rte,entailment,entailment,entailment,0
+rte,0,1,1,entailment,0,rte,entailment,entailment,entailment,0
+rte,0,1,1,entailment,78,rte,contradiction,contradiction,entailment,0
+rte,0,1,1,contradiction,141,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,entailment,54,rte,entailment,entailment,entailment,0
+rte,0,1,1,entailment,28,rte,contradiction,contradiction,entailment,0
+rte,0,1,1,contradiction,269,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,entailment,186,rte,entailment,entailment,entailment,0
+rte,0,1,1,contradiction,213,rte,contradiction,contradiction,contradiction,0
+rte,0,1,1,entailment,162,rte,entailment,entailment,entailment,0
+rte,0,1,1,contradiction,36,rte,contradiction,contradiction,contradiction,0

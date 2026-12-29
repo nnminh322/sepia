@@ -1,0 +1,3 @@
+## Đối chứng bổ sung sau khi xem kết quả lựa chọn bằng CV trên hai nhánh
+
+Vì mốc không lịch sử đang chỉ dùng trạng thái cuối decoder, kiểm tra một biểu diễn miễn phí khác của backbone. Giữ đúng đầu vào đã token hóa, thay bằng trung bình token không đệm ở tầng cuối encoder đóng băng, đúng kiểu pooling của router. Vẫn dùng head tuyến tính, 128 mẫu, cùng grid và ba fold. So lựa chọn không lịch sử (encoder hoặc decoder) với có lịch sử (thêm decoder MNLI). Hòa ưu tiên decoder gốc, encoder gốc, rồi MNLI. Báo riêng điểm từng nguồn. Hai tập lựa chọn khác nhau về số ứng viên. Đây là kiểm tra độ nhạy của mốc so sánh, không phải đánh giá nhân quả hay đề xuất thêm router.

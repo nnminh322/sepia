@@ -1,0 +1,5 @@
+# Đổi mẫu học trong ngân sách 128 câu
+
+Phép bổ sung sau khi xem kết quả chính, do 11/14 task chọn cùng độ phạt qua ba seed chia fold. Giữ nguyên nguồn chính O4 seed 7, đúng 32 câu chọn nguồn và tập chấm của mỗi task. Ở mỗi task tạo hai lần rút mới, lấy 96 câu không hoàn lại từ phần train còn lại theo hai hoán vị độc lập. Dùng seed 210000 + 1000 × seed student + vị trí task tính từ 0. Loại câu trùng nhóm với pilot, 32 câu cố định hoặc test. Chọn lần rút đầu có ít nhất ba câu cho mỗi nhãn trong 128 mẫu để chia ba fold. Các bộ có thể giao nhau ngoài 32 câu cố định. Báo mức trùng thực tế.
+
+Học lại lớp hiệu chỉnh chính và LoRA B không KD trên cùng mỗi bộ với seed 27 hoặc 47 tương ứng. Giữ nguyên các điều kiện của phép chính, fit lại Geometry chỉ từ 128 mẫu ở mỗi lần rút và prefix cũ. Mức 1–2 giữ cố định vì nguồn và tập test giữ nguyên. Chấm cả 15 task, MNLI chỉ là đối chứng. Báo riêng hai lượt mới và trung bình ba cặp gồm seed 7 trên bộ gốc, seed 27 và 47 trên hai bộ bổ sung. Không giả định đây là ba bộ độc lập hay ba lần chọn nguồn.

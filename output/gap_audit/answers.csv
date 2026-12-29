@@ -1,0 +1,3129 @@
+task,index,prompt,expert,gold,prediction,em
+cb,23,shared,mnli,contradiction,contradiction,1
+cb,50,shared,mnli,contradiction,contradiction,1
+cb,23,original,mnli,contradiction,contradiction,1
+cb,23,A,mnli,contradiction,contradiction,1
+cb,50,original,mnli,contradiction,contradiction,1
+cb,50,A,mnli,contradiction,contradiction,1
+mnli,349,original,mnli,contradiction,contradiction,1
+mnli,349,B,mnli,contradiction,contradiction,1
+mnli,349,shared,mnli,contradiction,contradiction,1
+mnli,349,A,mnli,contradiction,contradiction,1
+cb,42,shared,mnli,contradiction,contradiction,1
+cb,20,shared,mnli,entailment,entailment,1
+cb,8,shared,mnli,neutral,entailment,0
+cb,42,original,mnli,contradiction,contradiction,1
+cb,42,A,mnli,contradiction,contradiction,1
+cb,42,B,mnli,contradiction,contradiction,1
+cb,20,original,mnli,entailment,entailment,1
+cb,8,original,mnli,neutral,entailment,0
+cb,20,A,mnli,entailment,entailment,1
+cb,8,A,mnli,neutral,entailment,0
+cb,5,shared,mnli,contradiction,neutral,0
+cb,5,original,mnli,contradiction,neutral,0
+cb,4,shared,mnli,contradiction,neutral,0
+cb,5,A,mnli,contradiction,entailment,0
+cb,3,shared,mnli,contradiction,contradiction,1
+cb,18,shared,mnli,entailment,entailment,1
+cb,48,shared,mnli,entailment,neutral,0
+cb,4,original,mnli,contradiction,neutral,0
+cb,17,shared,mnli,contradiction,neutral,0
+cb,3,original,mnli,contradiction,contradiction,1
+cb,4,A,mnli,contradiction,neutral,0
+cb,16,shared,mnli,contradiction,contradiction,1
+cb,33,shared,mnli,contradiction,contradiction,1
+cb,3,A,mnli,contradiction,contradiction,1
+cb,18,original,mnli,entailment,entailment,1
+cb,48,original,mnli,entailment,neutral,0
+cb,18,A,mnli,entailment,entailment,1
+cb,17,original,mnli,contradiction,neutral,0
+cb,26,shared,mnli,contradiction,contradiction,1
+cb,48,A,mnli,entailment,entailment,1
+cb,46,shared,mnli,contradiction,contradiction,1
+cb,16,original,mnli,contradiction,contradiction,1
+cb,17,A,mnli,contradiction,entailment,0
+cb,33,original,mnli,contradiction,contradiction,1
+cb,19,shared,mnli,entailment,entailment,1
+cb,44,shared,mnli,contradiction,contradiction,1
+cb,16,A,mnli,contradiction,contradiction,1
+cb,33,A,mnli,contradiction,contradiction,1
+cb,22,shared,mnli,entailment,entailment,1
+cb,41,shared,mnli,entailment,entailment,1
+cb,10,shared,mnli,contradiction,contradiction,1
+cb,24,shared,mnli,contradiction,entailment,0
+cb,6,shared,mnli,entailment,entailment,1
+cb,26,original,mnli,contradiction,contradiction,1
+cb,46,original,mnli,contradiction,contradiction,1
+cb,55,shared,mnli,entailment,entailment,1
+cb,2,shared,mnli,entailment,entailment,1
+cb,19,original,mnli,entailment,entailment,1
+cb,26,A,mnli,contradiction,contradiction,1
+cb,44,original,mnli,contradiction,contradiction,1
+cb,46,A,mnli,contradiction,contradiction,1
+cb,53,shared,mnli,contradiction,contradiction,1
+cb,15,shared,mnli,neutral,neutral,1
+cb,32,shared,mnli,contradiction,contradiction,1
+mnli,5166,original,mnli,contradiction,contradiction,1
+cb,19,A,mnli,entailment,entailment,1
+cb,22,original,mnli,entailment,entailment,1
+cb,41,original,mnli,entailment,entailment,1
+cb,10,original,mnli,contradiction,contradiction,1
+cb,24,original,mnli,contradiction,entailment,0
+cb,44,A,mnli,contradiction,contradiction,1
+cb,6,original,mnli,entailment,entailment,1
+cb,54,shared,mnli,contradiction,contradiction,1
+cb,7,shared,mnli,entailment,entailment,1
+cb,22,A,mnli,entailment,entailment,1
+cb,41,A,mnli,entailment,entailment,1
+mnli,5166,B,mnli,contradiction,contradiction,1
+cb,10,A,mnli,contradiction,contradiction,1
+cb,24,A,mnli,contradiction,entailment,0
+cb,55,original,mnli,entailment,entailment,1
+mnli,1275,original,mnli,contradiction,contradiction,1
+cb,6,A,mnli,entailment,entailment,1
+mnli,5166,shared,mnli,contradiction,contradiction,1
+cb,2,original,mnli,entailment,entailment,1
+mnli,469,original,mnli,entailment,entailment,1
+cb,11,shared,mnli,contradiction,neutral,0
+cb,49,shared,mnli,entailment,entailment,1
+cb,52,shared,mnli,neutral,neutral,1
+cb,13,shared,mnli,entailment,entailment,1
+cb,30,shared,mnli,entailment,entailment,1
+cb,40,shared,mnli,entailment,entailment,1
+cb,43,shared,mnli,entailment,entailment,1
+cb,53,original,mnli,contradiction,contradiction,1
+cb,55,A,mnli,entailment,entailment,1
+mnli,2148,original,mnli,entailment,entailment,1
+mnli,1275,B,mnli,contradiction,contradiction,1
+cb,15,original,mnli,neutral,neutral,1
+cb,32,original,mnli,contradiction,contradiction,1
+cb,34,shared,mnli,entailment,entailment,1
+cb,2,A,mnli,entailment,entailment,1
+mnli,469,B,mnli,entailment,entailment,1
+mnli,1275,shared,mnli,contradiction,contradiction,1
+mnli,2578,original,mnli,contradiction,contradiction,1
+mnli,5166,A,mnli,contradiction,contradiction,1
+cb,53,A,mnli,contradiction,contradiction,1
+mnli,6232,original,mnli,contradiction,neutral,0
+mnli,1912,original,mnli,entailment,entailment,1
+mnli,2148,B,mnli,entailment,entailment,1
+cb,15,A,mnli,neutral,neutral,1
+cb,32,A,mnli,contradiction,contradiction,1
+cb,54,original,mnli,contradiction,contradiction,1
+mnli,469,shared,mnli,entailment,entailment,1
+cb,7,original,mnli,entailment,entailment,1
+mnli,2148,shared,mnli,entailment,entailment,1
+mnli,2578,B,mnli,contradiction,contradiction,1
+mnli,1275,A,mnli,contradiction,contradiction,1
+mnli,1595,original,mnli,contradiction,contradiction,1
+mnli,6232,B,mnli,contradiction,neutral,0
+mnli,7122,original,mnli,contradiction,contradiction,1
+cb,36,shared,mnli,contradiction,contradiction,1
+cb,54,A,mnli,contradiction,contradiction,1
+mnli,1912,B,mnli,entailment,neutral,0
+cb,21,shared,mnli,contradiction,contradiction,1
+cb,29,shared,mnli,entailment,entailment,1
+cb,47,shared,mnli,entailment,entailment,1
+mnli,2578,shared,mnli,contradiction,contradiction,1
+cb,7,A,mnli,entailment,entailment,1
+cb,11,original,mnli,contradiction,contradiction,1
+cb,49,original,mnli,entailment,entailment,1
+cb,52,original,mnli,neutral,neutral,1
+mnli,469,A,mnli,entailment,entailment,1
+mnli,6232,shared,mnli,contradiction,neutral,0
+cb,9,shared,mnli,contradiction,contradiction,1
+cb,13,original,mnli,entailment,entailment,1
+cb,30,original,mnli,entailment,entailment,1
+cb,40,original,mnli,entailment,entailment,1
+cb,43,original,mnli,entailment,entailment,1
+mnli,1912,shared,mnli,entailment,entailment,1
+mnli,2148,A,mnli,entailment,entailment,1
+cb,34,original,mnli,entailment,entailment,1
+mnli,1595,B,mnli,contradiction,contradiction,1
+mnli,4241,original,mnli,entailment,entailment,1
+mnli,7122,B,mnli,contradiction,contradiction,1
+mnli,5491,original,mnli,entailment,entailment,1
+cb,11,A,mnli,contradiction,contradiction,1
+cb,49,A,mnli,entailment,entailment,1
+cb,52,A,mnli,neutral,neutral,1
+cb,13,A,mnli,entailment,entailment,1
+cb,30,A,mnli,entailment,entailment,1
+cb,40,A,mnli,entailment,entailment,1
+cb,43,A,mnli,entailment,entailment,1
+mnli,1595,shared,mnli,contradiction,contradiction,1
+mnli,2578,A,mnli,contradiction,contradiction,1
+mnli,4356,original,mnli,entailment,entailment,1
+mnli,4917,original,mnli,neutral,entailment,0
+mnli,7122,shared,mnli,contradiction,contradiction,1
+cb,0,shared,mnli,contradiction,neutral,0
+mnli,2614,original,mnli,entailment,entailment,1
+mnli,4441,original,mnli,neutral,neutral,1
+mnli,6232,A,mnli,contradiction,neutral,0
+cb,34,A,mnli,entailment,entailment,1
+mnli,1912,A,mnli,entailment,entailment,1
+cb,27,shared,mnli,contradiction,contradiction,1
+mnli,79,original,mnli,neutral,contradiction,0
+mnli,4241,B,mnli,entailment,entailment,1
+mnli,5179,original,mnli,contradiction,contradiction,1
+mnli,6527,original,mnli,neutral,neutral,1
+mnli,4297,original,mnli,entailment,entailment,1
+mnli,5001,original,mnli,contradiction,contradiction,1
+mnli,5491,B,mnli,entailment,entailment,1
+mnli,7312,original,mnli,contradiction,neutral,0
+mnli,2751,original,mnli,contradiction,contradiction,1
+mnli,6363,original,mnli,contradiction,contradiction,1
+mnli,3707,original,mnli,contradiction,contradiction,1
+mnli,4232,original,mnli,entailment,entailment,1
+mnli,4241,shared,mnli,entailment,entailment,1
+mnli,4356,B,mnli,entailment,entailment,1
+mnli,4917,B,mnli,neutral,entailment,0
+mnli,5317,original,mnli,contradiction,contradiction,1
+cb,36,original,mnli,contradiction,contradiction,1
+mnli,1595,A,mnli,contradiction,contradiction,1
+mnli,2060,original,mnli,neutral,neutral,1
+mnli,2614,B,mnli,entailment,entailment,1
+mnli,4441,B,mnli,neutral,neutral,1
+mnli,5491,shared,mnli,entailment,entailment,1
+mnli,7122,A,mnli,contradiction,contradiction,1
+cb,21,original,mnli,contradiction,contradiction,1
+cb,28,shared,mnli,contradiction,contradiction,1
+cb,29,original,mnli,entailment,contradiction,0
+cb,47,original,mnli,entailment,entailment,1
+mnli,5997,original,mnli,entailment,entailment,1
+mnli,79,B,mnli,neutral,contradiction,0
+mnli,4356,shared,mnli,entailment,entailment,1
+mnli,4917,shared,mnli,neutral,entailment,0
+mnli,5179,B,mnli,contradiction,contradiction,1
+mnli,6527,B,mnli,neutral,neutral,1
+cb,9,original,mnli,contradiction,contradiction,1
+mnli,2614,shared,mnli,entailment,entailment,1
+mnli,4297,B,mnli,entailment,entailment,1
+mnli,4441,shared,mnli,neutral,neutral,1
+mnli,5001,B,mnli,contradiction,contradiction,1
+mnli,7312,B,mnli,contradiction,neutral,0
+mnli,1122,original,mnli,contradiction,contradiction,1
+mnli,2751,B,mnli,contradiction,contradiction,1
+mnli,4521,original,mnli,entailment,entailment,1
+mnli,6363,B,mnli,contradiction,contradiction,1
+cb,36,A,mnli,contradiction,contradiction,1
+mnli,79,shared,mnli,neutral,contradiction,0
+mnli,3707,B,mnli,contradiction,contradiction,1
+mnli,4232,B,mnli,entailment,entailment,1
+mnli,5179,shared,mnli,contradiction,contradiction,1
+mnli,5317,B,mnli,contradiction,contradiction,1
+mnli,6527,shared,mnli,neutral,neutral,1
+cb,21,A,mnli,contradiction,contradiction,1
+cb,29,A,mnli,entailment,entailment,1
+cb,47,A,mnli,entailment,entailment,1
+mnli,2060,B,mnli,neutral,neutral,1
+mnli,4241,A,mnli,entailment,entailment,1
+mnli,4297,shared,mnli,entailment,entailment,1
+mnli,5001,shared,mnli,contradiction,contradiction,1
+mnli,7312,shared,mnli,contradiction,neutral,0
+cb,39,shared,mnli,contradiction,contradiction,1
+mnli,2751,shared,mnli,contradiction,contradiction,1
+mnli,4817,original,mnli,contradiction,contradiction,1
+mnli,5491,A,mnli,entailment,entailment,1
+mnli,5997,B,mnli,entailment,entailment,1
+mnli,6363,shared,mnli,contradiction,contradiction,1
+cb,9,A,mnli,contradiction,contradiction,1
+mnli,3707,shared,mnli,contradiction,contradiction,1
+mnli,4232,shared,mnli,entailment,entailment,1
+mnli,4773,original,mnli,neutral,neutral,1
+mnli,5317,shared,mnli,contradiction,contradiction,1
+cb,0,original,mnli,contradiction,neutral,0
+mnli,2060,shared,mnli,neutral,neutral,1
+mnli,4356,A,mnli,entailment,entailment,1
+mnli,4917,A,mnli,neutral,entailment,0
+mnli,1122,B,mnli,contradiction,contradiction,1
+mnli,2614,A,mnli,entailment,entailment,1
+mnli,4441,A,mnli,neutral,neutral,1
+mnli,4521,B,mnli,entailment,entailment,1
+mnli,5997,shared,mnli,entailment,entailment,1
+cb,1,shared,mnli,neutral,entailment,0
+cb,27,original,mnli,contradiction,contradiction,1
+mnli,4152,original,mnli,entailment,entailment,1
+mnli,5149,original,mnli,neutral,neutral,1
+mnli,79,A,mnli,neutral,contradiction,0
+mnli,5179,A,mnli,contradiction,contradiction,1
+mnli,5716,original,mnli,contradiction,contradiction,1
+mnli,6527,A,mnli,neutral,neutral,1
+mnli,7543,original,mnli,contradiction,contradiction,1
+mnli,1122,shared,mnli,contradiction,contradiction,1
+mnli,4297,A,mnli,entailment,entailment,1
+mnli,4521,shared,mnli,entailment,entailment,1
+mnli,4817,B,mnli,contradiction,contradiction,1
+mnli,5001,A,mnli,contradiction,contradiction,1
+mnli,7312,A,mnli,contradiction,neutral,0
+cb,0,A,mnli,contradiction,contradiction,1
+mnli,2751,A,mnli,contradiction,contradiction,1
+mnli,4773,B,mnli,neutral,neutral,1
+mnli,6363,A,mnli,contradiction,contradiction,1
+mnli,3707,A,mnli,contradiction,contradiction,1
+mnli,4232,A,mnli,entailment,entailment,1
+mnli,5317,A,mnli,contradiction,contradiction,1
+mnli,5477,original,mnli,contradiction,contradiction,1
+cb,27,A,mnli,contradiction,contradiction,1
+cb,28,original,mnli,contradiction,contradiction,1
+mnli,2060,A,mnli,neutral,neutral,1
+mnli,4817,shared,mnli,contradiction,contradiction,1
+mnli,6961,original,mnli,contradiction,contradiction,1
+mnli,4152,B,mnli,entailment,entailment,1
+mnli,4773,shared,mnli,neutral,neutral,1
+mnli,5149,B,mnli,neutral,neutral,1
+mnli,5997,A,mnli,entailment,entailment,1
+cb,14,shared,mnli,contradiction,contradiction,1
+mnli,3120,original,mnli,neutral,neutral,1
+mnli,5716,B,mnli,contradiction,contradiction,1
+mnli,7543,B,mnli,contradiction,contradiction,1
+mnli,1122,A,mnli,contradiction,contradiction,1
+mnli,1570,original,mnli,entailment,entailment,1
+mnli,4152,shared,mnli,entailment,entailment,1
+mnli,4521,A,mnli,entailment,entailment,1
+mnli,5149,shared,mnli,neutral,neutral,1
+cb,28,A,mnli,contradiction,contradiction,1
+mnli,738,original,mnli,contradiction,contradiction,1
+mnli,1350,original,mnli,entailment,entailment,1
+mnli,5477,B,mnli,contradiction,contradiction,1
+mnli,5716,shared,mnli,contradiction,neutral,0
+mnli,7543,shared,mnli,contradiction,contradiction,1
+cb,39,original,mnli,contradiction,contradiction,1
+mnli,6961,B,mnli,contradiction,contradiction,1
+copa,10,original,mnli,a,contradiction,0
+mnli,1628,original,mnli,entailment,entailment,1
+mnli,4470,original,mnli,contradiction,contradiction,1
+mnli,4817,A,mnli,contradiction,contradiction,1
+mnli,3120,B,mnli,neutral,neutral,1
+mnli,4773,A,mnli,neutral,neutral,1
+mnli,5477,shared,mnli,contradiction,contradiction,1
+mnli,6870,original,mnli,entailment,entailment,1
+copa,50,original,mnli,a,contradiction,0
+mnli,3447,original,mnli,contradiction,contradiction,1
+mnli,6961,shared,mnli,contradiction,contradiction,1
+cb,1,original,mnli,neutral,entailment,0
+mnli,1570,B,mnli,entailment,entailment,1
+cb,39,A,mnli,contradiction,contradiction,1
+mnli,297,original,mnli,entailment,neutral,0
+mnli,738,B,mnli,contradiction,contradiction,1
+mnli,1350,B,mnli,entailment,entailment,1
+mnli,3120,shared,mnli,neutral,neutral,1
+mnli,4152,A,mnli,entailment,entailment,1
+mnli,5149,A,mnli,neutral,neutral,1
+mnli,5716,A,mnli,contradiction,contradiction,1
+mnli,7543,A,mnli,contradiction,contradiction,1
+mnli,1570,shared,mnli,entailment,entailment,1
+mnli,1628,B,mnli,entailment,entailment,1
+mnli,4470,B,mnli,contradiction,contradiction,1
+mnli,738,shared,mnli,contradiction,contradiction,1
+mnli,1350,shared,mnli,entailment,entailment,1
+mnli,6870,B,mnli,entailment,entailment,1
+cb,1,A,mnli,neutral,entailment,0
+copa,11,original,mnli,b,neutral,0
+copa,16,original,mnli,b,contradiction,0
+copa,19,original,mnli,a,contradiction,0
+copa,76,original,mnli,b,contradiction,0
+mnli,3447,B,mnli,contradiction,contradiction,1
+mnli,5477,A,mnli,contradiction,contradiction,1
+mnli,1628,shared,mnli,entailment,entailment,1
+mnli,4470,shared,mnli,contradiction,contradiction,1
+mnli,6961,A,mnli,contradiction,contradiction,1
+cb,14,original,mnli,contradiction,contradiction,1
+copa,3,original,mnli,b,contradiction,0
+copa,35,original,mnli,b,contradiction,0
+mnli,297,B,mnli,entailment,neutral,0
+mnli,6870,shared,mnli,entailment,entailment,1
+copa,23,original,mnli,a,neutral,0
+copa,26,original,mnli,b,contradiction,0
+copa,99,original,mnli,b,contradiction,0
+mnli,3120,A,mnli,neutral,neutral,1
+mnli,3447,shared,mnli,contradiction,contradiction,1
+copa,47,original,mnli,a,contradiction,0
+copa,49,original,mnli,a,neutral,0
+copa,83,original,mnli,b,neutral,0
+copa,88,original,mnli,a,contradiction,0
+mnli,297,shared,mnli,entailment,neutral,0
+mnli,1570,A,mnli,entailment,entailment,1
+copa,82,original,mnli,a,neutral,0
+mnli,738,A,mnli,contradiction,contradiction,1
+mnli,1350,A,mnli,entailment,entailment,1
+cb,14,A,mnli,contradiction,contradiction,1
+copa,1,original,mnli,b,contradiction,0
+copa,14,original,mnli,a,neutral,0
+copa,17,original,mnli,a,contradiction,0
+copa,29,original,mnli,b,contradiction,0
+copa,52,original,mnli,b,contradiction,0
+copa,67,original,mnli,b,contradiction,0
+copa,71,original,mnli,a,neutral,0
+copa,90,original,mnli,a,contradiction,0
+copa,92,original,mnli,b,neutral,0
+copa,94,original,mnli,a,contradiction,0
+mnli,1628,A,mnli,entailment,entailment,1
+mnli,4470,A,mnli,contradiction,contradiction,1
+copa,54,original,mnli,a,contradiction,0
+copa,57,original,mnli,a,neutral,0
+copa,59,original,mnli,a,neutral,0
+copa,62,original,mnli,a,neutral,0
+copa,73,original,mnli,b,neutral,0
+mnli,6870,A,mnli,entailment,entailment,1
+copa,18,original,mnli,b,contradiction,0
+copa,60,original,mnli,b,neutral,0
+copa,78,original,mnli,b,contradiction,0
+copa,81,original,mnli,a,contradiction,0
+mnli,3447,A,mnli,contradiction,contradiction,1
+copa,70,original,mnli,a,contradiction,0
+copa,97,original,mnli,a,contradiction,0
+mnli,297,A,mnli,entailment,neutral,0
+copa,36,original,mnli,a,entailment,0
+copa,39,original,mnli,a,contradiction,0
+copa,2,original,mnli,a,neutral,0
+copa,89,original,mnli,a,contradiction,0
+copa,93,original,mnli,a,neutral,0
+cb,23,shared,cb,contradiction,contradiction,1
+cb,50,shared,cb,contradiction,contradiction,1
+cb,23,original,cb,contradiction,contradiction,1
+cb,23,A,cb,contradiction,contradiction,1
+cb,50,original,cb,contradiction,contradiction,1
+cb,23,B,cb,contradiction,contradiction,1
+cb,50,A,cb,contradiction,contradiction,1
+cb,50,B,cb,contradiction,contradiction,1
+cb,42,shared,cb,contradiction,contradiction,1
+cb,20,shared,cb,entailment,entailment,1
+cb,8,shared,cb,neutral,neutral,1
+cb,42,original,cb,contradiction,contradiction,1
+cb,42,A,cb,contradiction,contradiction,1
+cb,42,B,cb,contradiction,contradiction,1
+cb,20,original,cb,entailment,entailment,1
+cb,8,original,cb,neutral,neutral,1
+cb,20,A,cb,entailment,entailment,1
+cb,8,A,cb,neutral,neutral,1
+cb,20,B,cb,entailment,entailment,1
+cb,8,B,cb,neutral,neutral,1
+cb,5,shared,cb,contradiction,contradiction,1
+cb,5,original,cb,contradiction,contradiction,1
+cb,4,shared,cb,contradiction,contradiction,1
+cb,5,A,cb,contradiction,contradiction,1
+cb,3,shared,cb,contradiction,contradiction,1
+cb,5,B,cb,contradiction,contradiction,1
+cb,18,shared,cb,entailment,entailment,1
+cb,48,shared,cb,entailment,entailment,1
+cb,4,original,cb,contradiction,contradiction,1
+cb,17,shared,cb,contradiction,contradiction,1
+cb,3,original,cb,contradiction,contradiction,1
+cb,4,A,cb,contradiction,contradiction,1
+cb,4,B,cb,contradiction,contradiction,1
+cb,16,shared,cb,contradiction,contradiction,1
+cb,33,shared,cb,contradiction,contradiction,1
+cb,3,A,cb,contradiction,contradiction,1
+cb,18,original,cb,entailment,entailment,1
+cb,3,B,cb,contradiction,contradiction,1
+cb,48,original,cb,entailment,entailment,1
+cb,18,A,cb,entailment,entailment,1
+cb,17,original,cb,contradiction,contradiction,1
+cb,18,B,cb,entailment,entailment,1
+cb,26,shared,cb,contradiction,contradiction,1
+cb,48,A,cb,entailment,entailment,1
+cb,46,shared,cb,contradiction,contradiction,1
+cb,48,B,cb,entailment,entailment,1
+cb,16,original,cb,contradiction,contradiction,1
+cb,17,A,cb,contradiction,contradiction,1
+cb,33,original,cb,contradiction,contradiction,1
+cb,17,B,cb,contradiction,contradiction,1
+cb,19,shared,cb,entailment,entailment,1
+cb,44,shared,cb,contradiction,contradiction,1
+cb,16,A,cb,contradiction,contradiction,1
+cb,33,A,cb,contradiction,contradiction,1
+cb,16,B,cb,contradiction,contradiction,1
+cb,22,shared,cb,entailment,entailment,1
+cb,33,B,cb,contradiction,contradiction,1
+cb,41,shared,cb,entailment,entailment,1
+cb,10,shared,cb,contradiction,contradiction,1
+cb,24,shared,cb,contradiction,contradiction,1
+cb,6,shared,cb,entailment,entailment,1
+cb,26,original,cb,contradiction,contradiction,1
+cb,46,original,cb,contradiction,contradiction,1
+cb,55,shared,cb,entailment,entailment,1
+cb,2,shared,cb,entailment,entailment,1
+cb,19,original,cb,entailment,entailment,1
+cb,26,A,cb,contradiction,contradiction,1
+cb,26,B,cb,contradiction,contradiction,1
+cb,44,original,cb,contradiction,contradiction,1
+cb,46,A,cb,contradiction,contradiction,1
+cb,53,shared,cb,contradiction,contradiction,1
+cb,46,B,cb,contradiction,contradiction,1
+cb,15,shared,cb,neutral,neutral,1
+cb,32,shared,cb,contradiction,contradiction,1
+cb,19,A,cb,entailment,entailment,1
+cb,22,original,cb,entailment,entailment,1
+cb,41,original,cb,entailment,entailment,1
+cb,10,original,cb,contradiction,contradiction,1
+cb,19,B,cb,entailment,entailment,1
+cb,24,original,cb,contradiction,contradiction,1
+cb,44,A,cb,contradiction,contradiction,1
+cb,44,B,cb,contradiction,contradiction,1
+cb,6,original,cb,entailment,entailment,1
+cb,54,shared,cb,contradiction,contradiction,1
+cb,7,shared,cb,entailment,entailment,1
+cb,22,A,cb,entailment,entailment,1
+cb,41,A,cb,entailment,entailment,1
+cb,10,A,cb,contradiction,contradiction,1
+cb,22,B,cb,entailment,entailment,1
+cb,24,A,cb,contradiction,contradiction,1
+cb,41,B,cb,entailment,entailment,1
+cb,55,original,cb,entailment,entailment,1
+mnli,1275,original,cb,contradiction,entailment,0
+cb,10,B,cb,contradiction,contradiction,1
+cb,24,B,cb,contradiction,contradiction,1
+cb,6,A,cb,entailment,entailment,1
+cb,2,original,cb,entailment,entailment,1
+cb,6,B,cb,entailment,entailment,1
+cb,11,shared,cb,contradiction,contradiction,1
+cb,49,shared,cb,entailment,entailment,1
+cb,52,shared,cb,neutral,neutral,1
+cb,13,shared,cb,entailment,entailment,1
+cb,30,shared,cb,entailment,entailment,1
+cb,40,shared,cb,entailment,entailment,1
+cb,43,shared,cb,entailment,entailment,1
+cb,53,original,cb,contradiction,contradiction,1
+cb,55,A,cb,entailment,entailment,1
+cb,55,B,cb,entailment,entailment,1
+mnli,1275,B,cb,contradiction,entailment,0
+cb,15,original,cb,neutral,neutral,1
+cb,32,original,cb,contradiction,contradiction,1
+cb,34,shared,cb,entailment,entailment,1
+cb,2,A,cb,entailment,entailment,1
+cb,2,B,cb,entailment,entailment,1
+mnli,1275,shared,cb,contradiction,entailment,0
+cb,53,A,cb,contradiction,contradiction,1
+cb,53,B,cb,contradiction,contradiction,1
+cb,15,A,cb,neutral,neutral,1
+cb,32,A,cb,contradiction,contradiction,1
+cb,54,original,cb,contradiction,contradiction,1
+cb,15,B,cb,neutral,neutral,1
+cb,32,B,cb,contradiction,contradiction,1
+cb,7,original,cb,entailment,entailment,1
+mnli,1275,A,cb,contradiction,entailment,0
+cb,36,shared,cb,contradiction,contradiction,1
+cb,54,A,cb,contradiction,contradiction,1
+cb,21,shared,cb,contradiction,contradiction,1
+cb,29,shared,cb,entailment,entailment,1
+cb,47,shared,cb,entailment,entailment,1
+cb,54,B,cb,contradiction,contradiction,1
+cb,7,A,cb,entailment,entailment,1
+cb,11,original,cb,contradiction,contradiction,1
+cb,49,original,cb,entailment,entailment,1
+cb,52,original,cb,neutral,neutral,1
+cb,7,B,cb,entailment,entailment,1
+cb,9,shared,cb,contradiction,contradiction,1
+cb,13,original,cb,entailment,entailment,1
+cb,30,original,cb,entailment,entailment,1
+cb,40,original,cb,entailment,entailment,1
+cb,43,original,cb,entailment,entailment,1
+cb,34,original,cb,entailment,entailment,1
+cb,11,A,cb,contradiction,contradiction,1
+cb,49,A,cb,entailment,entailment,1
+cb,52,A,cb,neutral,neutral,1
+cb,11,B,cb,contradiction,contradiction,1
+cb,13,A,cb,entailment,entailment,1
+cb,30,A,cb,entailment,entailment,1
+cb,40,A,cb,entailment,entailment,1
+cb,43,A,cb,entailment,entailment,1
+cb,49,B,cb,entailment,entailment,1
+cb,52,B,cb,neutral,neutral,1
+cb,0,shared,cb,contradiction,neutral,0
+cb,13,B,cb,entailment,entailment,1
+cb,30,B,cb,entailment,entailment,1
+cb,40,B,cb,entailment,entailment,1
+cb,43,B,cb,entailment,entailment,1
+cb,34,A,cb,entailment,entailment,1
+cb,27,shared,cb,contradiction,contradiction,1
+cb,34,B,cb,entailment,entailment,1
+cb,36,original,cb,contradiction,contradiction,1
+mnli,2060,original,cb,neutral,entailment,0
+cb,21,original,cb,contradiction,contradiction,1
+cb,28,shared,cb,contradiction,contradiction,1
+cb,29,original,cb,entailment,entailment,1
+cb,47,original,cb,entailment,entailment,1
+cb,9,original,cb,contradiction,contradiction,1
+cb,36,A,cb,contradiction,contradiction,1
+cb,21,A,cb,contradiction,contradiction,1
+cb,29,A,cb,entailment,entailment,1
+cb,36,B,cb,contradiction,contradiction,1
+cb,47,A,cb,entailment,entailment,1
+mnli,2060,B,cb,neutral,entailment,0
+cb,21,B,cb,contradiction,contradiction,1
+cb,29,B,cb,entailment,entailment,1
+cb,39,shared,cb,contradiction,contradiction,1
+cb,47,B,cb,entailment,entailment,1
+cb,9,A,cb,contradiction,contradiction,1
+cb,0,original,cb,contradiction,neutral,0
+cb,9,B,cb,contradiction,contradiction,1
+mnli,2060,shared,cb,neutral,entailment,0
+cb,1,shared,cb,neutral,neutral,1
+cb,27,original,cb,contradiction,contradiction,1
+mnli,5716,original,cb,contradiction,contradiction,1
+mnli,7543,original,cb,contradiction,contradiction,1
+cb,0,A,cb,contradiction,neutral,0
+cb,0,B,cb,contradiction,neutral,0
+mnli,5477,original,cb,contradiction,contradiction,1
+cb,27,A,cb,contradiction,contradiction,1
+cb,28,original,cb,contradiction,contradiction,1
+mnli,2060,A,cb,neutral,entailment,0
+mnli,6961,original,cb,contradiction,entailment,0
+cb,27,B,cb,contradiction,contradiction,1
+cb,14,shared,cb,contradiction,contradiction,1
+mnli,1570,original,cb,entailment,entailment,1
+cb,28,A,cb,contradiction,contradiction,1
+mnli,7543,shared,cb,contradiction,contradiction,1
+cb,28,B,cb,contradiction,contradiction,1
+cb,39,original,cb,contradiction,contradiction,1
+mnli,1628,original,cb,entailment,entailment,1
+mnli,5477,shared,cb,contradiction,contradiction,1
+cb,1,original,cb,neutral,neutral,1
+cb,39,A,cb,contradiction,contradiction,1
+cb,39,B,cb,contradiction,contradiction,1
+mnli,5716,A,cb,contradiction,contradiction,1
+mnli,7543,A,cb,contradiction,contradiction,1
+mnli,1570,shared,cb,entailment,entailment,1
+cb,1,A,cb,neutral,neutral,1
+mnli,5477,A,cb,contradiction,contradiction,1
+cb,1,B,cb,neutral,neutral,1
+mnli,6961,A,cb,contradiction,entailment,0
+cb,14,original,cb,contradiction,contradiction,1
+copa,42,original,cb,b,entailment,0
+cb,14,A,cb,contradiction,contradiction,1
+cb,14,B,cb,contradiction,contradiction,1
+mnli,1628,A,cb,entailment,entailment,1
+cb,23,original,wic,contradiction,true,0
+cb,50,original,wic,contradiction,true,0
+cb,23,B,wic,contradiction,true,0
+cb,50,B,wic,contradiction,true,0
+cb,42,original,wic,contradiction,true,0
+cb,42,B,wic,contradiction,true,0
+cb,20,original,wic,entailment,true,0
+cb,8,original,wic,neutral,true,0
+cb,20,B,wic,entailment,true,0
+cb,8,B,wic,neutral,true,0
+cb,5,original,wic,contradiction,true,0
+cb,5,B,wic,contradiction,true,0
+cb,4,original,wic,contradiction,true,0
+cb,3,original,wic,contradiction,true,0
+cb,4,B,wic,contradiction,true,0
+cb,18,original,wic,entailment,true,0
+cb,3,B,wic,contradiction,true,0
+cb,48,original,wic,entailment,true,0
+cb,17,original,wic,contradiction,true,0
+cb,18,B,wic,entailment,true,0
+cb,48,B,wic,entailment,true,0
+cb,16,original,wic,contradiction,true,0
+cb,33,original,wic,contradiction,true,0
+cb,17,B,wic,contradiction,true,0
+cb,16,B,wic,contradiction,true,0
+cb,33,B,wic,contradiction,true,0
+cb,26,original,wic,contradiction,true,0
+cb,46,original,wic,contradiction,true,0
+cb,19,original,wic,entailment,true,0
+cb,26,B,wic,contradiction,true,0
+cb,44,original,wic,contradiction,true,0
+cb,46,B,wic,contradiction,true,0
+cb,22,original,wic,entailment,true,0
+cb,41,original,wic,entailment,true,0
+cb,10,original,wic,contradiction,true,0
+cb,19,B,wic,entailment,true,0
+cb,24,original,wic,contradiction,true,0
+cb,44,B,wic,contradiction,true,0
+cb,6,original,wic,entailment,false,0
+cb,22,B,wic,entailment,true,0
+cb,41,B,wic,entailment,true,0
+cb,55,original,wic,entailment,true,0
+cb,10,B,wic,contradiction,true,0
+cb,24,B,wic,contradiction,true,0
+cb,2,original,wic,entailment,true,0
+cb,6,B,wic,entailment,false,0
+cb,53,original,wic,contradiction,true,0
+cb,55,B,wic,entailment,true,0
+cb,15,original,wic,neutral,false,0
+cb,32,original,wic,contradiction,true,0
+cb,2,B,wic,entailment,true,0
+cb,53,B,wic,contradiction,true,0
+cb,54,original,wic,contradiction,true,0
+cb,15,B,wic,neutral,true,0
+cb,32,B,wic,contradiction,true,0
+cb,7,original,wic,entailment,true,0
+cb,54,B,wic,contradiction,true,0
+cb,11,original,wic,contradiction,true,0
+cb,49,original,wic,entailment,true,0
+cb,52,original,wic,neutral,true,0
+cb,7,B,wic,entailment,true,0
+cb,13,original,wic,entailment,true,0
+cb,30,original,wic,entailment,true,0
+cb,40,original,wic,entailment,true,0
+cb,43,original,wic,entailment,true,0
+cb,34,original,wic,entailment,true,0
+cb,11,B,wic,contradiction,true,0
+cb,49,B,wic,entailment,true,0
+cb,52,B,wic,neutral,true,0
+cb,13,B,wic,entailment,true,0
+cb,30,B,wic,entailment,true,0
+cb,40,B,wic,entailment,true,0
+cb,43,B,wic,entailment,true,0
+cb,34,B,wic,entailment,true,0
+cb,36,original,wic,contradiction,true,0
+cb,21,original,wic,contradiction,true,0
+cb,29,original,wic,entailment,true,0
+cb,47,original,wic,entailment,true,0
+cb,9,original,wic,contradiction,true,0
+cb,36,B,wic,contradiction,true,0
+cb,21,B,wic,contradiction,true,0
+cb,29,B,wic,entailment,true,0
+cb,47,B,wic,entailment,true,0
+cb,0,original,wic,contradiction,true,0
+cb,9,B,wic,contradiction,true,0
+cb,27,original,wic,contradiction,true,0
+wic,301,original,wic,false,false,1
+cb,0,B,wic,contradiction,true,0
+wic,33,original,wic,true,true,1
+cb,28,original,wic,contradiction,true,0
+cb,27,B,wic,contradiction,true,0
+wic,619,original,wic,false,false,1
+cb,28,B,wic,contradiction,true,0
+cb,39,original,wic,contradiction,true,0
+wic,241,original,wic,true,false,0
+wic,67,original,wic,false,true,0
+cb,1,original,wic,neutral,true,0
+cb,39,B,wic,contradiction,true,0
+wic,484,original,wic,false,false,1
+wic,530,original,wic,true,false,0
+wic,271,original,wic,true,true,1
+wic,368,original,wic,false,false,1
+wic,84,original,wic,false,false,1
+wic,188,original,wic,false,false,1
+wic,274,original,wic,true,true,1
+cb,1,B,wic,neutral,false,0
+wic,16,original,wic,false,false,1
+wic,134,original,wic,false,false,1
+wic,419,original,wic,true,true,1
+wic,563,original,wic,true,true,1
+cb,14,original,wic,contradiction,true,0
+wic,323,original,wic,true,true,1
+wic,582,original,wic,true,false,0
+wic,51,original,wic,false,false,1
+wic,1,original,wic,false,false,1
+wic,220,original,wic,false,false,1
+wic,330,original,wic,false,true,0
+wic,454,original,wic,false,false,1
+wic,488,original,wic,true,true,1
+wic,495,original,wic,true,false,0
+wic,12,original,wic,true,true,1
+wic,114,original,wic,true,true,1
+wic,468,original,wic,false,false,1
+wic,153,original,wic,true,false,0
+wic,223,original,wic,false,false,1
+wic,376,original,wic,true,false,0
+wic,17,original,wic,true,false,0
+wic,195,original,wic,false,false,1
+wic,206,original,wic,true,false,0
+wic,272,original,wic,true,true,1
+wic,417,original,wic,true,false,0
+cb,14,B,wic,contradiction,false,0
+wic,531,original,wic,false,false,1
+wic,231,original,wic,true,true,1
+wic,602,original,wic,true,true,1
+wic,182,original,wic,false,false,1
+wic,428,original,wic,false,true,0
+wic,29,original,wic,false,false,1
+wic,30,original,wic,true,true,1
+wic,290,original,wic,true,true,1
+wic,18,original,wic,true,false,0
+wic,83,original,wic,false,false,1
+wic,314,original,wic,true,true,1
+wic,444,original,wic,true,true,1
+copa,10,original,copa,a,a,1
+copa,50,original,copa,a,a,1
+copa,11,original,copa,b,b,1
+copa,16,original,copa,b,a,0
+copa,19,original,copa,a,a,1
+copa,76,original,copa,b,a,0
+copa,3,original,copa,b,a,0
+copa,35,original,copa,b,a,0
+copa,23,original,copa,a,a,1
+copa,26,original,copa,b,b,1
+copa,99,original,copa,b,a,0
+copa,8,original,copa,a,a,1
+copa,42,original,copa,b,b,1
+copa,47,original,copa,a,a,1
+copa,49,original,copa,a,a,1
+copa,83,original,copa,b,a,0
+copa,88,original,copa,a,a,1
+copa,82,original,copa,a,a,1
+copa,1,original,copa,b,a,0
+copa,14,original,copa,a,a,1
+copa,17,original,copa,a,a,1
+copa,29,original,copa,b,a,0
+copa,34,original,copa,a,a,1
+copa,52,original,copa,b,a,0
+copa,67,original,copa,b,a,0
+copa,71,original,copa,a,a,1
+copa,90,original,copa,a,a,1
+copa,92,original,copa,b,a,0
+copa,94,original,copa,a,a,1
+copa,27,original,copa,b,a,0
+copa,54,original,copa,a,b,0
+copa,57,original,copa,a,a,1
+copa,59,original,copa,a,a,1
+copa,62,original,copa,a,a,1
+copa,73,original,copa,b,a,0
+copa,18,original,copa,b,a,0
+copa,51,original,copa,b,a,0
+copa,60,original,copa,b,a,0
+copa,78,original,copa,b,a,0
+copa,81,original,copa,a,a,1
+copa,70,original,copa,a,a,1
+copa,72,original,copa,b,a,0
+copa,97,original,copa,a,a,1
+copa,36,original,copa,a,a,1
+copa,39,original,copa,a,a,1
+copa,2,original,copa,a,a,1
+copa,89,original,copa,a,a,1
+copa,93,original,copa,a,a,1
+mnli,349,original,qqp,contradiction,no,0
+mnli,349,B,qqp,contradiction,no,0
+qqp,2995,original,qqp,yes,yes,1
+mnli,5166,original,qqp,contradiction,no,0
+mnli,5166,B,qqp,contradiction,no,0
+mnli,1275,original,qqp,contradiction,no,0
+mnli,469,original,qqp,entailment,no,0
+mnli,2148,original,qqp,entailment,no,0
+mnli,1275,B,qqp,contradiction,no,0
+mnli,469,B,qqp,entailment,no,0
+mnli,2578,original,qqp,contradiction,no,0
+qqp,4311,original,qqp,no,no,1
+mnli,6232,original,qqp,contradiction,no,0
+mnli,1912,original,qqp,entailment,no,0
+mnli,2148,B,qqp,entailment,no,0
+mnli,2578,B,qqp,contradiction,no,0
+mnli,1595,original,qqp,contradiction,no,0
+mnli,6232,B,qqp,contradiction,no,0
+mnli,7122,original,qqp,contradiction,no,0
+mnli,1912,B,qqp,entailment,no,0
+qqp,2385,original,qqp,no,no,1
+mnli,1595,B,qqp,contradiction,no,0
+mnli,4241,original,qqp,entailment,no,0
+mnli,7122,B,qqp,contradiction,no,0
+qqp,2765,original,qqp,yes,yes,1
+mnli,5491,original,qqp,entailment,no,0
+qqp,1856,original,qqp,no,no,1
+qqp,5700,original,qqp,no,no,1
+mnli,4356,original,qqp,entailment,yes,0
+mnli,4917,original,qqp,neutral,no,0
+mnli,2614,original,qqp,entailment,no,0
+mnli,4441,original,qqp,neutral,no,0
+mnli,79,original,qqp,neutral,no,0
+mnli,4241,B,qqp,entailment,yes,0
+mnli,5179,original,qqp,contradiction,no,0
+mnli,6527,original,qqp,neutral,no,0
+mnli,4297,original,qqp,entailment,no,0
+mnli,5001,original,qqp,contradiction,no,0
+mnli,5491,B,qqp,entailment,no,0
+mnli,7312,original,qqp,contradiction,no,0
+mnli,2751,original,qqp,contradiction,no,0
+mnli,6363,original,qqp,contradiction,no,0
+qqp,3534,original,qqp,no,no,1
+qqp,5678,original,qqp,no,no,1
+mnli,3707,original,qqp,contradiction,no,0
+mnli,4232,original,qqp,entailment,no,0
+mnli,4356,B,qqp,entailment,yes,0
+mnli,4917,B,qqp,neutral,no,0
+mnli,5317,original,qqp,contradiction,no,0
+qqp,3196,original,qqp,no,no,1
+mnli,2060,original,qqp,neutral,no,0
+mnli,2614,B,qqp,entailment,no,0
+mnli,4441,B,qqp,neutral,no,0
+mnli,5997,original,qqp,entailment,no,0
+qqp,2823,original,qqp,no,no,1
+mnli,79,B,qqp,neutral,no,0
+mnli,5179,B,qqp,contradiction,no,0
+mnli,6527,B,qqp,neutral,no,0
+mnli,4297,B,qqp,entailment,no,0
+mnli,5001,B,qqp,contradiction,no,0
+mnli,7312,B,qqp,contradiction,no,0
+mnli,1122,original,qqp,contradiction,yes,0
+mnli,2751,B,qqp,contradiction,no,0
+mnli,4521,original,qqp,entailment,no,0
+mnli,6363,B,qqp,contradiction,no,0
+qqp,4736,original,qqp,no,no,1
+mnli,3707,B,qqp,contradiction,no,0
+mnli,4232,B,qqp,entailment,no,0
+mnli,5317,B,qqp,contradiction,yes,0
+qqp,1045,original,qqp,no,no,1
+qqp,4285,original,qqp,no,no,1
+mnli,2060,B,qqp,neutral,no,0
+mnli,4817,original,qqp,contradiction,no,0
+mnli,5997,B,qqp,entailment,no,0
+mnli,4773,original,qqp,neutral,no,0
+qqp,1067,original,qqp,no,yes,0
+qqp,144,original,qqp,no,no,1
+qqp,3999,original,qqp,no,no,1
+mnli,1122,B,qqp,contradiction,yes,0
+mnli,4521,B,qqp,entailment,yes,0
+mnli,4152,original,qqp,entailment,no,0
+mnli,5149,original,qqp,neutral,no,0
+mnli,5716,original,qqp,contradiction,no,0
+mnli,7543,original,qqp,contradiction,no,0
+mnli,4817,B,qqp,contradiction,no,0
+mnli,4773,B,qqp,neutral,no,0
+mnli,5477,original,qqp,contradiction,no,0
+mnli,6961,original,qqp,contradiction,no,0
+qqp,3634,original,qqp,no,no,1
+mnli,4152,B,qqp,entailment,no,0
+mnli,5149,B,qqp,neutral,no,0
+qqp,2052,original,qqp,yes,yes,1
+qqp,2276,original,qqp,no,no,1
+qqp,5782,original,qqp,yes,yes,1
+mnli,3120,original,qqp,neutral,no,0
+mnli,5716,B,qqp,contradiction,no,0
+mnli,7543,B,qqp,contradiction,no,0
+qqp,4965,original,qqp,yes,yes,1
+qqp,554,original,qqp,yes,yes,1
+qqp,2166,original,qqp,yes,yes,1
+mnli,1570,original,qqp,entailment,no,0
+qqp,2547,original,qqp,yes,yes,1
+qqp,4679,original,qqp,no,no,1
+mnli,738,original,qqp,contradiction,no,0
+mnli,1350,original,qqp,entailment,no,0
+mnli,5477,B,qqp,contradiction,no,0
+mnli,6961,B,qqp,contradiction,no,0
+qqp,4408,original,qqp,no,yes,0
+mnli,1628,original,qqp,entailment,no,0
+mnli,4470,original,qqp,contradiction,no,0
+qqp,1315,original,qqp,no,no,1
+mnli,3120,B,qqp,neutral,no,0
+mnli,6870,original,qqp,entailment,no,0
+qqp,1591,original,qqp,yes,yes,1
+qqp,2713,original,qqp,no,no,1
+qqp,3533,original,qqp,yes,yes,1
+qqp,4216,original,qqp,no,no,1
+qqp,5054,original,qqp,yes,yes,1
+mnli,3447,original,qqp,contradiction,no,0
+qqp,466,original,qqp,no,yes,0
+qqp,1816,original,qqp,no,no,1
+qqp,1820,original,qqp,no,no,1
+mnli,1570,B,qqp,entailment,no,0
+qqp,1602,original,qqp,yes,yes,1
+qqp,3291,original,qqp,yes,yes,1
+qqp,4837,original,qqp,yes,yes,1
+mnli,297,original,qqp,entailment,no,0
+mnli,738,B,qqp,contradiction,no,0
+mnli,1350,B,qqp,entailment,no,0
+qqp,4394,original,qqp,yes,yes,1
+qqp,2489,original,qqp,no,no,1
+qqp,5285,original,qqp,yes,yes,1
+qqp,6479,original,qqp,no,no,1
+mnli,1628,B,qqp,entailment,no,0
+mnli,4470,B,qqp,contradiction,no,0
+qqp,1239,original,qqp,no,no,1
+qqp,1889,original,qqp,no,yes,0
+qqp,6631,original,qqp,no,yes,0
+mnli,6870,B,qqp,entailment,no,0
+qqp,957,original,qqp,no,no,1
+qqp,2782,original,qqp,no,no,1
+qqp,6498,original,qqp,no,no,1
+mnli,3447,B,qqp,contradiction,no,0
+mnli,297,B,qqp,entailment,no,0
+boolq,225,original,boolq,false,true,0
+boolq,102,original,boolq,true,true,1
+boolq,2932,original,boolq,false,false,1
+boolq,2104,original,boolq,true,true,1
+boolq,1808,original,boolq,true,true,1
+boolq,3186,original,boolq,true,true,1
+boolq,82,original,boolq,false,false,1
+boolq,1319,original,boolq,true,true,1
+boolq,3061,original,boolq,false,false,1
+boolq,888,original,boolq,true,true,1
+boolq,1996,original,boolq,true,true,1
+boolq,800,original,boolq,false,false,1
+boolq,1000,original,boolq,true,true,1
+boolq,2141,original,boolq,false,false,1
+boolq,881,original,boolq,true,false,0
+boolq,2140,original,boolq,true,true,1
+boolq,119,original,boolq,true,false,0
+boolq,354,original,boolq,false,false,1
+boolq,158,original,boolq,true,true,1
+boolq,1061,original,boolq,true,true,1
+boolq,1232,original,boolq,true,true,1
+boolq,1391,original,boolq,false,true,0
+boolq,267,original,boolq,true,false,0
+boolq,3077,original,boolq,true,true,1
+boolq,171,original,boolq,false,false,1
+boolq,1928,original,boolq,true,true,1
+boolq,34,original,boolq,true,true,1
+boolq,1247,original,boolq,true,true,1
+boolq,519,original,boolq,true,true,1
+boolq,628,original,boolq,true,true,1
+boolq,2277,original,boolq,false,false,1
+boolq,2556,original,boolq,true,true,1
+boolq,266,original,boolq,true,true,1
+boolq,2543,original,boolq,true,true,1
+boolq,656,original,boolq,true,true,1
+boolq,2976,original,boolq,true,true,1
+boolq,2550,original,boolq,true,true,1
+boolq,2482,original,boolq,true,true,1
+boolq,2611,original,boolq,true,true,1
+boolq,525,original,boolq,false,false,1
+boolq,2817,original,boolq,true,false,0
+boolq,2190,original,boolq,true,true,1
+boolq,1150,original,boolq,false,false,1
+boolq,1288,original,boolq,false,true,0
+boolq,2654,original,boolq,true,false,0
+boolq,1555,original,boolq,true,true,1
+boolq,2804,original,boolq,true,true,1
+boolq,1306,original,boolq,true,true,1
+copa,51,original,boolq,b,my subscription to the magazine expired which sentence is the effect of my subscription to the magazine expired which sentence is the effect of my subscription to the magazine expired which sentence is the effect of,0
+copa,72,original,boolq,b,which sentence is the effect of the teacher assigned homework to the students which sentence is the effect of the teacher assigned homework to the students which sentence which sentence which sentence which sentence which sentence,0
+cb,20,shared,rte,entailment,entailment,1
+cb,20,original,rte,entailment,entailment,1
+cb,20,A,rte,entailment,entailment,1
+cb,20,B,rte,entailment,entailment,1
+rte,64,original,rte,contradiction,contradiction,1
+rte,53,original,rte,contradiction,contradiction,1
+cb,5,original,rte,contradiction,contradiction,1
+rte,160,original,rte,entailment,entailment,1
+cb,5,A,rte,contradiction,contradiction,1
+cb,3,shared,rte,contradiction,contradiction,1
+cb,5,B,rte,contradiction,contradiction,1
+cb,18,shared,rte,entailment,entailment,1
+cb,48,shared,rte,entailment,contradiction,0
+cb,17,shared,rte,contradiction,contradiction,1
+cb,3,original,rte,contradiction,contradiction,1
+rte,262,original,rte,contradiction,contradiction,1
+rte,266,original,rte,entailment,entailment,1
+cb,18,original,rte,entailment,entailment,1
+cb,48,original,rte,entailment,contradiction,0
+rte,107,original,rte,entailment,entailment,1
+rte,170,original,rte,contradiction,contradiction,1
+cb,18,A,rte,entailment,entailment,1
+cb,17,original,rte,contradiction,contradiction,1
+cb,18,B,rte,entailment,entailment,1
+cb,26,shared,rte,contradiction,contradiction,1
+cb,46,shared,rte,contradiction,contradiction,1
+cb,19,shared,rte,entailment,entailment,1
+cb,44,shared,rte,contradiction,contradiction,1
+cb,22,shared,rte,entailment,entailment,1
+cb,41,shared,rte,entailment,entailment,1
+cb,10,shared,rte,contradiction,contradiction,1
+cb,24,shared,rte,contradiction,entailment,0
+cb,6,shared,rte,entailment,contradiction,0
+rte,102,original,rte,entailment,entailment,1
+cb,26,original,rte,contradiction,contradiction,1
+cb,46,original,rte,contradiction,contradiction,1
+cb,55,shared,rte,entailment,entailment,1
+cb,2,shared,rte,entailment,entailment,1
+cb,19,original,rte,entailment,entailment,1
+cb,26,A,rte,contradiction,contradiction,1
+cb,26,B,rte,contradiction,contradiction,1
+cb,44,original,rte,contradiction,contradiction,1
+cb,46,A,rte,contradiction,contradiction,1
+cb,53,shared,rte,contradiction,contradiction,1
+cb,46,B,rte,contradiction,contradiction,1
+cb,15,shared,rte,neutral,contradiction,0
+mnli,5166,original,rte,contradiction,contradiction,1
+cb,22,original,rte,entailment,entailment,1
+cb,41,original,rte,entailment,entailment,1
+cb,10,original,rte,contradiction,contradiction,1
+cb,24,original,rte,contradiction,entailment,0
+cb,6,original,rte,entailment,contradiction,0
+cb,54,shared,rte,contradiction,contradiction,1
+cb,7,shared,rte,entailment,entailment,1
+cb,22,A,rte,entailment,entailment,1
+mnli,5166,B,rte,contradiction,contradiction,1
+cb,10,A,rte,contradiction,contradiction,1
+cb,22,B,rte,entailment,entailment,1
+cb,24,A,rte,contradiction,entailment,0
+cb,55,original,rte,entailment,entailment,1
+mnli,1275,original,rte,contradiction,contradiction,1
+cb,10,B,rte,contradiction,contradiction,1
+cb,24,B,rte,contradiction,entailment,0
+mnli,5166,shared,rte,contradiction,contradiction,1
+rte,139,original,rte,entailment,entailment,1
+cb,2,original,rte,entailment,entailment,1
+mnli,469,original,rte,entailment,entailment,1
+cb,11,shared,rte,contradiction,contradiction,1
+cb,49,shared,rte,entailment,entailment,1
+cb,52,shared,rte,neutral,contradiction,0
+rte,250,original,rte,contradiction,contradiction,1
+cb,13,shared,rte,entailment,entailment,1
+cb,30,shared,rte,entailment,entailment,1
+cb,40,shared,rte,entailment,entailment,1
+cb,43,shared,rte,entailment,entailment,1
+cb,53,original,rte,contradiction,contradiction,1
+mnli,2148,original,rte,entailment,entailment,1
+mnli,1275,B,rte,contradiction,contradiction,1
+cb,15,original,rte,neutral,contradiction,0
+cb,34,shared,rte,entailment,contradiction,0
+rte,51,original,rte,entailment,entailment,1
+cb,2,A,rte,entailment,entailment,1
+mnli,469,B,rte,entailment,entailment,1
+mnli,1275,shared,rte,contradiction,contradiction,1
+mnli,2578,original,rte,contradiction,contradiction,1
+mnli,5166,A,rte,contradiction,contradiction,1
+mnli,6232,original,rte,contradiction,contradiction,1
+mnli,1912,original,rte,entailment,contradiction,0
+mnli,2148,B,rte,entailment,entailment,1
+cb,54,original,rte,contradiction,contradiction,1
+mnli,469,shared,rte,entailment,entailment,1
+cb,7,original,rte,entailment,entailment,1
+mnli,2148,shared,rte,entailment,entailment,1
+mnli,2578,B,rte,contradiction,contradiction,1
+rte,142,original,rte,entailment,entailment,1
+mnli,1275,A,rte,contradiction,contradiction,1
+mnli,1595,original,rte,contradiction,contradiction,1
+mnli,6232,B,rte,contradiction,contradiction,1
+mnli,7122,original,rte,contradiction,contradiction,1
+cb,36,shared,rte,contradiction,contradiction,1
+mnli,1912,B,rte,entailment,contradiction,0
+cb,21,shared,rte,contradiction,contradiction,1
+cb,29,shared,rte,entailment,entailment,1
+cb,47,shared,rte,entailment,entailment,1
+mnli,2578,shared,rte,contradiction,contradiction,1
+cb,11,original,rte,contradiction,contradiction,1
+cb,49,original,rte,entailment,entailment,1
+cb,52,original,rte,neutral,contradiction,0
+mnli,469,A,rte,entailment,entailment,1
+mnli,6232,shared,rte,contradiction,contradiction,1
+cb,9,shared,rte,contradiction,contradiction,1
+cb,13,original,rte,entailment,entailment,1
+cb,30,original,rte,entailment,entailment,1
+cb,40,original,rte,entailment,entailment,1
+cb,43,original,rte,entailment,entailment,1
+mnli,1912,shared,rte,entailment,contradiction,0
+mnli,2148,A,rte,entailment,entailment,1
+rte,210,original,rte,contradiction,contradiction,1
+cb,34,original,rte,entailment,contradiction,0
+mnli,1595,B,rte,contradiction,contradiction,1
+mnli,4241,original,rte,entailment,entailment,1
+mnli,7122,B,rte,contradiction,contradiction,1
+rte,101,original,rte,entailment,entailment,1
+mnli,5491,original,rte,entailment,entailment,1
+rte,231,original,rte,contradiction,contradiction,1
+cb,13,A,rte,entailment,entailment,1
+mnli,1595,shared,rte,contradiction,contradiction,1
+mnli,2578,A,rte,contradiction,contradiction,1
+mnli,4356,original,rte,entailment,entailment,1
+mnli,4917,original,rte,neutral,contradiction,0
+mnli,7122,shared,rte,contradiction,contradiction,1
+cb,0,shared,rte,contradiction,contradiction,1
+mnli,2614,original,rte,entailment,entailment,1
+mnli,4441,original,rte,neutral,contradiction,0
+mnli,6232,A,rte,contradiction,contradiction,1
+cb,34,A,rte,entailment,contradiction,0
+mnli,1912,A,rte,entailment,contradiction,0
+rte,230,original,rte,entailment,entailment,1
+cb,27,shared,rte,contradiction,contradiction,1
+cb,34,B,rte,entailment,contradiction,0
+mnli,79,original,rte,neutral,contradiction,0
+mnli,4241,B,rte,entailment,entailment,1
+mnli,5179,original,rte,contradiction,contradiction,1
+mnli,6527,original,rte,neutral,contradiction,0
+rte,4,original,rte,entailment,entailment,1
+mnli,4297,original,rte,entailment,entailment,1
+mnli,5001,original,rte,contradiction,contradiction,1
+mnli,5491,B,rte,entailment,contradiction,0
+mnli,7312,original,rte,contradiction,contradiction,1
+mnli,2751,original,rte,contradiction,contradiction,1
+mnli,6363,original,rte,contradiction,contradiction,1
+rte,81,original,rte,contradiction,contradiction,1
+mnli,3707,original,rte,contradiction,contradiction,1
+mnli,4232,original,rte,entailment,entailment,1
+mnli,4241,shared,rte,entailment,entailment,1
+mnli,4356,B,rte,entailment,entailment,1
+mnli,4917,B,rte,neutral,contradiction,0
+mnli,5317,original,rte,contradiction,contradiction,1
+sst2,175,B,rte,good,contradiction,0
+cb,36,original,rte,contradiction,contradiction,1
+mnli,1595,A,rte,contradiction,contradiction,1
+mnli,2060,original,rte,neutral,contradiction,0
+mnli,2614,B,rte,entailment,entailment,1
+mnli,4441,B,rte,neutral,contradiction,0
+mnli,5491,shared,rte,entailment,entailment,1
+mnli,7122,A,rte,contradiction,contradiction,1
+rte,33,original,rte,entailment,entailment,1
+rte,57,original,rte,entailment,contradiction,0
+cb,21,original,rte,contradiction,contradiction,1
+cb,28,shared,rte,contradiction,contradiction,1
+cb,29,original,rte,entailment,entailment,1
+cb,47,original,rte,entailment,entailment,1
+mnli,5997,original,rte,entailment,entailment,1
+rte,153,original,rte,entailment,contradiction,0
+mnli,79,B,rte,neutral,contradiction,0
+mnli,4356,shared,rte,entailment,entailment,1
+mnli,4917,shared,rte,neutral,contradiction,0
+mnli,5179,B,rte,contradiction,contradiction,1
+mnli,6527,B,rte,neutral,contradiction,0
+rte,32,original,rte,contradiction,contradiction,1
+cb,9,original,rte,contradiction,contradiction,1
+mnli,2614,shared,rte,entailment,entailment,1
+mnli,4297,B,rte,entailment,entailment,1
+mnli,4441,shared,rte,neutral,contradiction,0
+mnli,5001,B,rte,contradiction,contradiction,1
+mnli,7312,B,rte,contradiction,contradiction,1
+mnli,1122,original,rte,contradiction,contradiction,1
+mnli,2751,B,rte,contradiction,contradiction,1
+mnli,4521,original,rte,entailment,entailment,1
+mnli,6363,B,rte,contradiction,contradiction,1
+mnli,79,shared,rte,neutral,contradiction,0
+mnli,3707,B,rte,contradiction,contradiction,1
+mnli,4232,B,rte,entailment,entailment,1
+mnli,5179,shared,rte,contradiction,contradiction,1
+mnli,5317,B,rte,contradiction,contradiction,1
+mnli,6527,shared,rte,neutral,contradiction,0
+sst2,175,original,rte,good,contradiction,0
+cb,29,A,rte,entailment,entailment,1
+cb,47,A,rte,entailment,entailment,1
+mnli,2060,B,rte,neutral,contradiction,0
+mnli,4241,A,rte,entailment,entailment,1
+mnli,4297,shared,rte,entailment,entailment,1
+mnli,5001,shared,rte,contradiction,contradiction,1
+mnli,7312,shared,rte,contradiction,contradiction,1
+cb,29,B,rte,entailment,entailment,1
+cb,39,shared,rte,contradiction,contradiction,1
+mnli,2751,shared,rte,contradiction,contradiction,1
+mnli,4817,original,rte,contradiction,contradiction,1
+mnli,5491,A,rte,entailment,contradiction,0
+mnli,5997,B,rte,entailment,entailment,1
+mnli,6363,shared,rte,contradiction,contradiction,1
+rte,133,original,rte,entailment,entailment,1
+rte,257,original,rte,contradiction,contradiction,1
+sst2,297,B,rte,bad,contradiction,0
+sst2,413,B,rte,bad,contradiction,0
+mnli,3707,shared,rte,contradiction,contradiction,1
+mnli,4232,shared,rte,entailment,entailment,1
+mnli,4773,original,rte,neutral,contradiction,0
+mnli,5317,shared,rte,contradiction,contradiction,1
+rte,38,original,rte,entailment,entailment,1
+cb,0,original,rte,contradiction,contradiction,1
+mnli,2060,shared,rte,neutral,contradiction,0
+mnli,4356,A,rte,entailment,entailment,1
+mnli,4917,A,rte,neutral,contradiction,0
+sst2,450,B,rte,bad,contradiction,0
+mnli,1122,B,rte,contradiction,contradiction,1
+mnli,2614,A,rte,entailment,entailment,1
+mnli,4441,A,rte,neutral,contradiction,0
+mnli,4521,B,rte,entailment,entailment,1
+mnli,5997,shared,rte,entailment,entailment,1
+rte,192,original,rte,contradiction,entailment,0
+cb,1,shared,rte,neutral,contradiction,0
+cb,27,original,rte,contradiction,contradiction,1
+mnli,4152,original,rte,entailment,entailment,1
+mnli,5149,original,rte,neutral,contradiction,0
+rte,243,original,rte,entailment,entailment,1
+mnli,79,A,rte,neutral,contradiction,0
+mnli,5179,A,rte,contradiction,contradiction,1
+mnli,5716,original,rte,contradiction,contradiction,1
+mnli,6527,A,rte,neutral,contradiction,0
+mnli,7543,original,rte,contradiction,contradiction,1
+mnli,1122,shared,rte,contradiction,contradiction,1
+mnli,4297,A,rte,entailment,entailment,1
+mnli,4521,shared,rte,entailment,entailment,1
+mnli,4817,B,rte,contradiction,contradiction,1
+mnli,5001,A,rte,contradiction,contradiction,1
+mnli,7312,A,rte,contradiction,contradiction,1
+rte,44,original,rte,contradiction,contradiction,1
+sst2,297,original,rte,bad,contradiction,0
+sst2,413,original,rte,bad,contradiction,0
+sst2,807,B,rte,bad,contradiction,0
+cb,0,A,rte,contradiction,contradiction,1
+mnli,2751,A,rte,contradiction,contradiction,1
+mnli,4773,B,rte,neutral,contradiction,0
+mnli,6363,A,rte,contradiction,contradiction,1
+rte,128,original,rte,contradiction,contradiction,1
+sst2,12,B,rte,good,contradiction,0
+cb,0,B,rte,contradiction,contradiction,1
+mnli,3707,A,rte,contradiction,contradiction,1
+mnli,4232,A,rte,entailment,entailment,1
+mnli,5317,A,rte,contradiction,contradiction,1
+mnli,5477,original,rte,contradiction,contradiction,1
+sst2,450,original,rte,bad,contradiction,0
+sst2,836,B,rte,good,contradiction,0
+cb,28,original,rte,contradiction,contradiction,1
+mnli,2060,A,rte,neutral,contradiction,0
+mnli,4817,shared,rte,contradiction,contradiction,1
+mnli,6961,original,rte,contradiction,contradiction,1
+rte,191,original,rte,contradiction,contradiction,1
+mnli,4152,B,rte,entailment,entailment,1
+mnli,4773,shared,rte,neutral,contradiction,0
+mnli,5149,B,rte,neutral,contradiction,0
+mnli,5997,A,rte,entailment,entailment,1
+cb,14,shared,rte,contradiction,contradiction,1
+mnli,3120,original,rte,neutral,contradiction,0
+mnli,5716,B,rte,contradiction,contradiction,1
+mnli,7543,B,rte,contradiction,contradiction,1
+rte,111,original,rte,entailment,entailment,1
+sst2,857,B,rte,good,contradiction,0
+rte,30,original,rte,contradiction,contradiction,1
+rte,154,original,rte,contradiction,contradiction,1
+rte,237,original,rte,entailment,entailment,1
+rte,272,original,rte,contradiction,contradiction,1
+sst2,462,B,rte,bad,contradiction,0
+sst2,807,original,rte,bad,contradiction,0
+mnli,1122,A,rte,contradiction,contradiction,1
+mnli,1570,original,rte,entailment,contradiction,0
+mnli,4152,shared,rte,entailment,entailment,1
+mnli,4521,A,rte,entailment,entailment,1
+mnli,5149,shared,rte,neutral,contradiction,0
+rte,61,original,rte,contradiction,contradiction,1
+rte,167,original,rte,contradiction,contradiction,1
+sst2,12,original,rte,good,contradiction,0
+mnli,738,original,rte,contradiction,contradiction,1
+mnli,1350,original,rte,entailment,entailment,1
+mnli,5477,B,rte,contradiction,contradiction,1
+mnli,5716,shared,rte,contradiction,contradiction,1
+mnli,7543,shared,rte,contradiction,contradiction,1
+sst2,836,original,rte,good,contradiction,0
+cb,39,original,rte,contradiction,contradiction,1
+mnli,6961,B,rte,contradiction,contradiction,1
+rte,214,original,rte,contradiction,contradiction,1
+mnli,1628,original,rte,entailment,entailment,1
+mnli,4470,original,rte,contradiction,contradiction,1
+mnli,4817,A,rte,contradiction,contradiction,1
+rte,149,original,rte,contradiction,contradiction,1
+sst2,376,B,rte,bad,contradiction,0
+mnli,3120,B,rte,neutral,contradiction,0
+mnli,4773,A,rte,neutral,contradiction,0
+mnli,5477,shared,rte,contradiction,contradiction,1
+mnli,6870,original,rte,entailment,entailment,1
+rte,36,original,rte,contradiction,contradiction,1
+rte,69,original,rte,contradiction,contradiction,1
+rte,120,original,rte,contradiction,contradiction,1
+rte,206,original,rte,contradiction,entailment,0
+sst2,857,original,rte,good,contradiction,0
+mnli,3447,original,rte,contradiction,contradiction,1
+mnli,6961,shared,rte,contradiction,contradiction,1
+rte,213,original,rte,contradiction,contradiction,1
+sst2,462,original,rte,bad,contradiction,0
+sst2,812,B,rte,good,contradiction,0
+cb,1,original,rte,neutral,entailment,0
+mnli,1570,B,rte,entailment,contradiction,0
+sst2,483,B,rte,bad,contradiction,0
+mnli,297,original,rte,entailment,contradiction,0
+mnli,738,B,rte,contradiction,contradiction,1
+mnli,1350,B,rte,entailment,entailment,1
+mnli,3120,shared,rte,neutral,contradiction,0
+mnli,4152,A,rte,entailment,entailment,1
+mnli,5149,A,rte,neutral,contradiction,0
+sst2,29,B,rte,good,contradiction,0
+sst2,348,B,rte,good,contradiction,0
+mnli,5716,A,rte,contradiction,contradiction,1
+mnli,7543,A,rte,contradiction,contradiction,1
+sst2,19,B,rte,good,contradiction,0
+mnli,1570,shared,rte,entailment,entailment,1
+mnli,1628,B,rte,entailment,entailment,1
+mnli,4470,B,rte,contradiction,contradiction,1
+sst2,72,B,rte,good,contradiction,0
+sst2,98,B,rte,good,contradiction,0
+sst2,232,B,rte,good,contradiction,0
+sst2,376,original,rte,bad,contradiction,0
+sst2,484,B,rte,good,contradiction,0
+sst2,514,B,rte,good,contradiction,0
+sst2,762,B,rte,bad,contradiction,0
+mnli,738,shared,rte,contradiction,contradiction,1
+mnli,1350,shared,rte,entailment,entailment,1
+mnli,6870,B,rte,entailment,entailment,1
+sst2,21,B,rte,good,contradiction,0
+sst2,492,B,rte,good,contradiction,0
+cb,1,A,rte,neutral,entailment,0
+mnli,3447,B,rte,contradiction,contradiction,1
+mnli,5477,A,rte,contradiction,contradiction,1
+sst2,474,B,rte,bad,contradiction,0
+sst2,812,original,rte,good,contradiction,0
+cb,1,B,rte,neutral,entailment,0
+mnli,1628,shared,rte,entailment,entailment,1
+mnli,4470,shared,rte,contradiction,contradiction,1
+mnli,6961,A,rte,contradiction,contradiction,1
+rte,87,original,rte,contradiction,contradiction,1
+sst2,208,B,rte,good,contradiction,0
+sst2,472,B,rte,bad,contradiction,0
+sst2,483,original,rte,bad,contradiction,0
+cb,14,original,rte,contradiction,contradiction,1
+mnli,297,B,rte,entailment,contradiction,0
+mnli,6870,shared,rte,entailment,entailment,1
+rte,22,original,rte,contradiction,contradiction,1
+sst2,29,original,rte,good,contradiction,0
+sst2,348,original,rte,good,contradiction,0
+mnli,3120,A,rte,neutral,contradiction,0
+mnli,3447,shared,rte,contradiction,contradiction,1
+sst2,19,original,rte,good,contradiction,0
+sst2,55,B,rte,bad,contradiction,0
+sst2,178,B,rte,good,contradiction,0
+sst2,72,original,rte,good,contradiction,0
+sst2,98,original,rte,good,contradiction,0
+sst2,232,original,rte,good,contradiction,0
+sst2,484,original,rte,good,contradiction,0
+sst2,514,original,rte,good,contradiction,0
+sst2,709,B,rte,bad,contradiction,0
+sst2,762,original,rte,bad,contradiction,0
+sst2,774,B,rte,bad,contradiction,0
+mnli,297,shared,rte,entailment,contradiction,0
+mnli,1570,A,rte,entailment,contradiction,0
+sst2,21,original,rte,good,contradiction,0
+sst2,311,B,rte,good,contradiction,0
+sst2,492,original,rte,good,contradiction,0
+mnli,738,A,rte,contradiction,contradiction,1
+mnli,1350,A,rte,entailment,entailment,1
+sst2,124,B,rte,good,contradiction,0
+sst2,363,B,rte,good,contradiction,0
+sst2,474,original,rte,bad,contradiction,0
+rte,93,original,rte,entailment,entailment,1
+sst2,208,original,rte,good,contradiction,0
+sst2,416,B,rte,good,contradiction,0
+sst2,472,original,rte,bad,contradiction,0
+sst2,482,B,rte,bad,contradiction,0
+mnli,1628,A,rte,entailment,entailment,1
+mnli,4470,A,rte,contradiction,contradiction,1
+sst2,2,B,rte,bad,contradiction,0
+sst2,287,B,rte,good,contradiction,0
+mnli,6870,A,rte,entailment,entailment,1
+sst2,55,original,rte,bad,contradiction,0
+sst2,178,original,rte,good,contradiction,0
+sst2,532,B,rte,good,contradiction,0
+sst2,662,B,rte,bad,contradiction,0
+mnli,3447,A,rte,contradiction,contradiction,1
+sst2,709,original,rte,bad,contradiction,0
+sst2,774,original,rte,bad,contradiction,0
+sst2,184,B,rte,good,contradiction,0
+sst2,311,original,rte,good,contradiction,0
+sst2,624,B,rte,good,contradiction,0
+mnli,297,A,rte,entailment,contradiction,0
+rte,5,original,rte,contradiction,entailment,0
+sst2,124,original,rte,good,contradiction,0
+sst2,363,original,rte,good,contradiction,0
+sst2,487,B,rte,bad,contradiction,0
+sst2,416,original,rte,good,contradiction,0
+sst2,482,original,rte,bad,contradiction,0
+sst2,2,original,rte,bad,contradiction,0
+sst2,287,original,rte,good,contradiction,0
+sst2,533,B,rte,good,contradiction,0
+sst2,532,original,rte,good,contradiction,0
+sst2,662,original,rte,bad,contradiction,0
+sst2,84,B,rte,bad,contradiction,0
+sst2,145,B,rte,bad,contradiction,0
+sst2,184,original,rte,good,contradiction,0
+sst2,624,original,rte,good,contradiction,0
+sst2,487,original,rte,bad,contradiction,0
+sst2,328,B,rte,good,contradiction,0
+sst2,533,original,rte,good,contradiction,0
+sst2,22,B,rte,bad,contradiction,0
+sst2,84,original,rte,bad,contradiction,0
+sst2,145,original,rte,bad,contradiction,0
+sst2,419,B,rte,good,contradiction,0
+sst2,328,original,rte,good,contradiction,0
+sst2,22,original,rte,bad,contradiction,0
+sst2,419,original,rte,good,contradiction,0
+imdb,7342,A,imdb,bad,bad,1
+imdb,7342,B,imdb,bad,bad,1
+imdb,7342,original,imdb,bad,bad,1
+imdb,7342,shared,imdb,bad,bad,1
+imdb,3874,A,imdb,good,good,1
+imdb,3874,B,imdb,good,good,1
+imdb,3874,original,imdb,good,good,1
+imdb,3874,shared,imdb,good,good,1
+imdb,6004,A,imdb,good,good,1
+imdb,6004,B,imdb,good,good,1
+imdb,6004,original,imdb,good,good,1
+imdb,6004,shared,imdb,good,good,1
+imdb,7191,A,imdb,good,good,1
+imdb,7191,B,imdb,good,good,1
+imdb,7191,original,imdb,good,good,1
+imdb,7191,shared,imdb,good,good,1
+imdb,2543,A,imdb,good,good,1
+imdb,2543,B,imdb,good,good,1
+imdb,2543,original,imdb,good,good,1
+imdb,2543,shared,imdb,good,good,1
+imdb,4529,A,imdb,good,good,1
+imdb,4529,B,imdb,good,good,1
+imdb,4529,original,imdb,good,good,1
+imdb,4529,shared,imdb,good,good,1
+imdb,224,B,imdb,bad,bad,1
+imdb,224,original,imdb,bad,bad,1
+imdb,224,shared,imdb,bad,bad,1
+imdb,224,A,imdb,bad,bad,1
+imdb,7254,A,imdb,bad,bad,1
+imdb,7254,B,imdb,bad,bad,1
+imdb,7254,original,imdb,bad,bad,1
+imdb,7254,shared,imdb,bad,bad,1
+imdb,2153,B,imdb,bad,bad,1
+imdb,2153,shared,imdb,bad,bad,1
+imdb,2153,original,imdb,bad,bad,1
+imdb,2153,A,imdb,bad,bad,1
+imdb,1442,B,imdb,bad,good,0
+imdb,1442,shared,imdb,bad,bad,1
+imdb,1442,original,imdb,bad,bad,1
+imdb,1442,A,imdb,bad,bad,1
+imdb,7557,B,imdb,good,good,1
+imdb,7557,shared,imdb,good,good,1
+imdb,7557,original,imdb,good,good,1
+imdb,7557,A,imdb,good,good,1
+imdb,1136,B,imdb,bad,bad,1
+imdb,1136,shared,imdb,bad,bad,1
+imdb,1136,original,imdb,bad,bad,1
+imdb,1136,A,imdb,bad,bad,1
+imdb,1785,B,imdb,bad,bad,1
+imdb,1785,shared,imdb,bad,bad,1
+imdb,1785,original,imdb,bad,bad,1
+imdb,1785,A,imdb,bad,bad,1
+imdb,1305,B,imdb,bad,good,0
+imdb,1305,shared,imdb,bad,good,0
+imdb,1305,original,imdb,bad,good,0
+imdb,1305,A,imdb,bad,good,0
+imdb,2271,B,imdb,good,good,1
+imdb,2271,shared,imdb,good,good,1
+imdb,2271,original,imdb,good,good,1
+amazon,3043,original,imdb,very positive,good,0
+imdb,2271,A,imdb,good,good,1
+imdb,1319,B,imdb,bad,bad,1
+imdb,1319,shared,imdb,bad,bad,1
+imdb,1319,original,imdb,bad,bad,1
+imdb,1319,A,imdb,bad,bad,1
+amazon,3043,A,imdb,very positive,good,0
+amazon,3043,shared,imdb,very positive,good,0
+imdb,824,B,imdb,good,good,1
+imdb,824,shared,imdb,good,good,1
+imdb,824,original,imdb,good,good,1
+imdb,824,A,imdb,good,good,1
+imdb,6726,B,imdb,good,good,1
+imdb,6726,shared,imdb,good,good,1
+imdb,6726,original,imdb,good,good,1
+imdb,7028,B,imdb,good,bad,0
+imdb,7028,shared,imdb,good,bad,0
+imdb,2361,B,imdb,bad,bad,1
+imdb,6726,A,imdb,good,good,1
+imdb,7028,original,imdb,good,bad,0
+imdb,757,B,imdb,good,good,1
+imdb,2361,shared,imdb,bad,bad,1
+imdb,757,shared,imdb,good,good,1
+imdb,2361,original,imdb,bad,bad,1
+imdb,7028,A,imdb,good,bad,0
+imdb,757,original,imdb,good,good,1
+imdb,2361,A,imdb,bad,bad,1
+imdb,757,A,imdb,good,good,1
+imdb,2456,B,imdb,good,good,1
+imdb,2456,shared,imdb,good,good,1
+imdb,2456,original,imdb,good,good,1
+imdb,2456,A,imdb,good,good,1
+imdb,6144,B,imdb,bad,bad,1
+imdb,6144,shared,imdb,bad,bad,1
+imdb,6144,original,imdb,bad,bad,1
+imdb,6144,A,imdb,bad,bad,1
+imdb,2428,B,imdb,good,good,1
+imdb,2428,shared,imdb,good,good,1
+imdb,2428,original,imdb,good,good,1
+imdb,2428,A,imdb,good,good,1
+imdb,7051,B,imdb,bad,bad,1
+imdb,7051,shared,imdb,bad,bad,1
+imdb,7051,original,imdb,bad,bad,1
+imdb,7051,A,imdb,bad,bad,1
+imdb,6195,B,imdb,good,good,1
+imdb,6195,shared,imdb,good,good,1
+imdb,6195,original,imdb,good,good,1
+imdb,6195,A,imdb,good,good,1
+imdb,2802,B,imdb,good,good,1
+imdb,2802,shared,imdb,good,good,1
+imdb,2802,original,imdb,good,good,1
+imdb,6174,B,imdb,bad,bad,1
+imdb,6174,shared,imdb,bad,bad,1
+imdb,2802,A,imdb,good,good,1
+imdb,4358,B,imdb,bad,bad,1
+imdb,5713,B,imdb,bad,bad,1
+imdb,6174,original,imdb,bad,bad,1
+imdb,4358,shared,imdb,bad,bad,1
+imdb,5713,shared,imdb,bad,bad,1
+imdb,4358,original,imdb,bad,bad,1
+imdb,5713,original,imdb,bad,bad,1
+imdb,6174,A,imdb,bad,bad,1
+imdb,4575,B,imdb,bad,bad,1
+imdb,4358,A,imdb,bad,bad,1
+imdb,4575,shared,imdb,bad,bad,1
+imdb,5713,A,imdb,bad,bad,1
+imdb,4575,original,imdb,bad,bad,1
+amazon,4007,original,imdb,neutral,good,0
+imdb,4575,A,imdb,bad,bad,1
+imdb,6766,B,imdb,good,good,1
+imdb,6766,shared,imdb,good,good,1
+imdb,6766,original,imdb,good,good,1
+imdb,2026,B,imdb,bad,bad,1
+imdb,2026,shared,imdb,bad,bad,1
+imdb,6766,A,imdb,good,good,1
+imdb,2026,original,imdb,bad,bad,1
+imdb,301,B,imdb,bad,bad,1
+imdb,2026,A,imdb,bad,bad,1
+imdb,301,shared,imdb,bad,bad,1
+imdb,301,original,imdb,bad,bad,1
+imdb,301,A,imdb,bad,bad,1
+imdb,1911,B,imdb,good,good,1
+imdb,1911,shared,imdb,good,good,1
+imdb,4683,B,imdb,bad,bad,1
+imdb,1911,original,imdb,good,good,1
+imdb,4222,B,imdb,bad,bad,1
+imdb,4683,shared,imdb,bad,bad,1
+imdb,4222,shared,imdb,bad,bad,1
+imdb,4683,original,imdb,bad,bad,1
+amazon,4007,A,imdb,neutral,good,0
+imdb,1911,A,imdb,good,good,1
+imdb,4222,original,imdb,bad,bad,1
+imdb,2725,B,imdb,good,good,1
+imdb,4683,A,imdb,bad,bad,1
+imdb,2725,shared,imdb,good,good,1
+imdb,4222,A,imdb,bad,bad,1
+amazon,6072,original,imdb,very negative,bad,0
+imdb,2725,original,imdb,good,good,1
+imdb,2725,A,imdb,good,good,1
+imdb,832,B,imdb,bad,bad,1
+imdb,832,shared,imdb,bad,bad,1
+imdb,832,original,imdb,bad,bad,1
+amazon,6072,B,imdb,very negative,bad,0
+imdb,832,A,imdb,bad,bad,1
+imdb,1635,B,imdb,bad,bad,1
+imdb,1635,shared,imdb,bad,bad,1
+imdb,1635,original,imdb,bad,bad,1
+imdb,1635,A,imdb,bad,bad,1
+amazon,6072,A,imdb,very negative,bad,0
+amazon,6072,shared,imdb,very negative,bad,0
+imdb,5771,B,imdb,bad,bad,1
+imdb,5771,shared,imdb,bad,bad,1
+imdb,5771,original,imdb,bad,bad,1
+imdb,5771,A,imdb,bad,bad,1
+imdb,7251,B,imdb,good,good,1
+imdb,7251,shared,imdb,good,good,1
+imdb,7251,original,imdb,good,good,1
+imdb,7251,A,imdb,good,good,1
+imdb,6872,B,imdb,good,good,1
+imdb,6872,shared,imdb,good,good,1
+imdb,6872,original,imdb,good,good,1
+imdb,7523,B,imdb,good,bad,0
+imdb,6872,A,imdb,good,good,1
+imdb,7523,shared,imdb,good,bad,0
+imdb,7523,original,imdb,good,bad,0
+imdb,7523,A,imdb,good,bad,0
+imdb,5900,B,imdb,bad,bad,1
+imdb,5900,shared,imdb,bad,bad,1
+imdb,5900,original,imdb,bad,bad,1
+imdb,5900,A,imdb,bad,bad,1
+imdb,248,B,imdb,good,good,1
+imdb,248,shared,imdb,good,good,1
+imdb,248,original,imdb,good,good,1
+imdb,248,A,imdb,good,good,1
+imdb,4587,B,imdb,bad,bad,1
+imdb,4587,shared,imdb,bad,bad,1
+imdb,4587,original,imdb,bad,bad,1
+imdb,4587,A,imdb,bad,bad,1
+sst2,175,shared,imdb,good,good,1
+sst2,175,original,imdb,good,good,1
+sst2,297,B,imdb,bad,bad,1
+sst2,297,shared,imdb,bad,bad,1
+sst2,413,shared,imdb,bad,good,0
+sst2,450,shared,imdb,bad,good,0
+sst2,297,original,imdb,bad,bad,1
+sst2,413,original,imdb,bad,good,0
+sst2,297,A,imdb,bad,bad,1
+sst2,450,original,imdb,bad,good,0
+sst2,836,B,imdb,good,bad,0
+imdb,4559,B,imdb,good,good,1
+sst2,807,shared,imdb,bad,bad,1
+imdb,4559,shared,imdb,good,good,1
+sst2,12,shared,imdb,good,good,1
+imdb,4559,original,imdb,good,good,1
+sst2,836,shared,imdb,good,bad,0
+sst2,807,original,imdb,bad,bad,1
+imdb,4559,A,imdb,good,good,1
+sst2,12,original,imdb,good,good,1
+sst2,12,A,imdb,good,good,1
+sst2,836,original,imdb,good,bad,0
+sst2,857,shared,imdb,good,good,1
+sst2,462,shared,imdb,bad,bad,1
+sst2,836,A,imdb,good,bad,0
+sst2,376,B,imdb,bad,bad,1
+sst2,857,original,imdb,good,good,1
+sst2,462,original,imdb,bad,bad,1
+sst2,812,B,imdb,good,good,1
+sst2,376,shared,imdb,bad,bad,1
+sst2,483,B,imdb,bad,bad,1
+sst2,29,B,imdb,good,good,1
+sst2,19,B,imdb,good,good,1
+sst2,812,shared,imdb,good,good,1
+sst2,72,B,imdb,good,good,1
+sst2,98,B,imdb,good,good,1
+sst2,232,B,imdb,good,good,1
+sst2,376,original,imdb,bad,bad,1
+sst2,483,shared,imdb,bad,bad,1
+sst2,484,B,imdb,good,good,1
+sst2,514,B,imdb,good,good,1
+sst2,762,B,imdb,bad,bad,1
+sst2,21,B,imdb,good,good,1
+sst2,29,shared,imdb,good,good,1
+sst2,348,shared,imdb,good,good,1
+sst2,19,shared,imdb,good,good,1
+sst2,812,original,imdb,good,good,1
+sst2,72,shared,imdb,good,good,1
+sst2,98,shared,imdb,good,good,1
+sst2,208,B,imdb,good,good,1
+sst2,232,shared,imdb,good,good,1
+sst2,472,B,imdb,bad,bad,1
+sst2,483,original,imdb,bad,bad,1
+sst2,484,shared,imdb,good,good,1
+sst2,514,shared,imdb,good,good,1
+sst2,762,shared,imdb,bad,bad,1
+sst2,812,A,imdb,good,good,1
+sst2,21,shared,imdb,good,good,1
+sst2,29,original,imdb,good,good,1
+sst2,348,original,imdb,good,good,1
+sst2,483,A,imdb,bad,bad,1
+sst2,492,shared,imdb,good,good,1
+sst2,19,original,imdb,good,good,1
+sst2,29,A,imdb,good,good,1
+sst2,55,B,imdb,bad,bad,1
+sst2,474,shared,imdb,bad,good,0
+sst2,19,A,imdb,good,good,1
+sst2,72,original,imdb,good,good,1
+sst2,98,original,imdb,good,good,1
+sst2,208,shared,imdb,good,good,1
+sst2,232,original,imdb,good,good,1
+sst2,472,shared,imdb,bad,bad,1
+sst2,484,original,imdb,good,good,1
+sst2,514,original,imdb,good,good,1
+sst2,762,original,imdb,bad,bad,1
+sst2,21,original,imdb,good,good,1
+sst2,98,A,imdb,good,good,1
+sst2,232,A,imdb,good,good,1
+sst2,492,original,imdb,good,good,1
+sst2,514,A,imdb,good,good,1
+sst2,55,shared,imdb,bad,bad,1
+sst2,178,shared,imdb,good,good,1
+sst2,363,B,imdb,good,good,1
+sst2,474,original,imdb,bad,good,0
+sst2,208,original,imdb,good,good,1
+sst2,472,original,imdb,bad,bad,1
+sst2,709,shared,imdb,bad,bad,1
+sst2,774,shared,imdb,bad,bad,1
+sst2,208,A,imdb,good,good,1
+sst2,287,B,imdb,good,good,1
+sst2,311,shared,imdb,good,good,1
+sst2,55,original,imdb,bad,bad,1
+sst2,124,shared,imdb,good,good,1
+sst2,178,original,imdb,good,good,1
+sst2,363,shared,imdb,good,good,1
+sst2,532,B,imdb,good,good,1
+sst2,662,B,imdb,bad,bad,1
+sst2,55,A,imdb,bad,bad,1
+sst2,178,A,imdb,good,good,1
+sst2,416,shared,imdb,good,good,1
+sst2,482,shared,imdb,bad,bad,1
+sst2,709,original,imdb,bad,bad,1
+sst2,774,original,imdb,bad,bad,1
+sst2,2,shared,imdb,bad,bad,1
+sst2,184,B,imdb,good,good,1
+sst2,287,shared,imdb,good,good,1
+sst2,311,original,imdb,good,good,1
+sst2,124,original,imdb,good,good,1
+sst2,363,original,imdb,good,good,1
+sst2,532,shared,imdb,good,good,1
+sst2,662,shared,imdb,bad,bad,1
+sst2,124,A,imdb,good,good,1
+sst2,416,original,imdb,good,good,1
+sst2,482,original,imdb,bad,bad,1
+sst2,2,original,imdb,bad,bad,1
+sst2,287,original,imdb,good,good,1
+sst2,533,B,imdb,good,good,1
+sst2,624,shared,imdb,good,good,1
+sst2,287,A,imdb,good,good,1
+sst2,487,shared,imdb,bad,bad,1
+sst2,532,original,imdb,good,good,1
+sst2,662,original,imdb,bad,bad,1
+sst2,145,B,imdb,bad,bad,1
+sst2,184,original,imdb,good,good,1
+sst2,533,shared,imdb,good,good,1
+sst2,624,original,imdb,good,good,1
+sst2,487,original,imdb,bad,bad,1
+sst2,84,shared,imdb,bad,bad,1
+sst2,328,B,imdb,good,good,1
+sst2,145,shared,imdb,bad,bad,1
+sst2,533,original,imdb,good,good,1
+sst2,22,B,imdb,bad,bad,1
+sst2,84,original,imdb,bad,bad,1
+sst2,328,shared,imdb,good,good,1
+sst2,145,original,imdb,bad,bad,1
+sst2,22,shared,imdb,bad,good,0
+sst2,328,original,imdb,good,good,1
+sst2,419,shared,imdb,good,good,1
+sst2,22,original,imdb,bad,bad,1
+sst2,419,original,imdb,good,good,1
+yelp,316,A,yelp,negative,neutral,0
+yelp,316,B,yelp,negative,neutral,0
+yelp,316,original,yelp,negative,neutral,0
+yelp,316,shared,yelp,negative,neutral,0
+yelp,2420,A,yelp,negative,very negative,0
+yelp,2420,B,yelp,negative,very negative,0
+yelp,2420,original,yelp,negative,very negative,0
+yelp,2420,shared,yelp,negative,very negative,0
+yelp,4664,A,yelp,negative,neutral,0
+yelp,4664,B,yelp,negative,neutral,0
+yelp,4664,original,yelp,negative,negative,1
+yelp,4664,shared,yelp,negative,neutral,0
+yelp,3857,original,yelp,very positive,very positive,1
+yelp,124,A,yelp,very negative,very negative,1
+yelp,124,B,yelp,very negative,very negative,1
+yelp,124,original,yelp,very negative,very negative,1
+yelp,124,shared,yelp,very negative,very negative,1
+yelp,3857,A,yelp,very positive,very positive,1
+yelp,3857,B,yelp,very positive,very positive,1
+yelp,3857,shared,yelp,very positive,very positive,1
+yelp,844,original,yelp,negative,negative,1
+yelp,844,B,yelp,negative,negative,1
+yelp,844,A,yelp,negative,negative,1
+yelp,844,shared,yelp,negative,negative,1
+yelp,85,original,yelp,neutral,neutral,1
+yelp,85,B,yelp,neutral,neutral,1
+yelp,85,A,yelp,neutral,neutral,1
+yelp,85,shared,yelp,neutral,neutral,1
+yelp,2884,original,yelp,very positive,positive,0
+yelp,2884,B,yelp,very positive,positive,0
+yelp,2884,A,yelp,very positive,positive,0
+yelp,2884,shared,yelp,very positive,positive,0
+yelp,7263,original,yelp,neutral,neutral,1
+yelp,7263,B,yelp,neutral,neutral,1
+yelp,7263,A,yelp,neutral,neutral,1
+yelp,7263,shared,yelp,neutral,neutral,1
+yelp,5094,original,yelp,very positive,very positive,1
+yelp,5094,B,yelp,very positive,very positive,1
+yelp,4500,original,yelp,very positive,positive,0
+yelp,5094,A,yelp,very positive,very positive,1
+yelp,5094,shared,yelp,very positive,very positive,1
+yelp,349,original,yelp,neutral,very positive,0
+yelp,6005,original,yelp,very positive,very positive,1
+amazon,3043,original,yelp,very positive,neutral,0
+yelp,4500,B,yelp,very positive,positive,0
+yelp,349,B,yelp,neutral,very positive,0
+yelp,6005,B,yelp,very positive,very positive,1
+amazon,2236,original,yelp,neutral,negative,0
+yelp,4500,A,yelp,very positive,positive,0
+yelp,4500,shared,yelp,very positive,positive,0
+yelp,349,A,yelp,neutral,very positive,0
+yelp,349,shared,yelp,neutral,very positive,0
+yelp,6005,A,yelp,very positive,very positive,1
+yelp,6005,shared,yelp,very positive,very positive,1
+amazon,3043,B,yelp,very positive,neutral,0
+yelp,4024,original,yelp,neutral,neutral,1
+amazon,2236,B,yelp,neutral,negative,0
+yelp,4024,B,yelp,neutral,neutral,1
+yelp,4024,A,yelp,neutral,neutral,1
+yelp,4024,shared,yelp,neutral,neutral,1
+amazon,2265,original,yelp,negative,negative,1
+yelp,6068,original,yelp,very negative,very negative,1
+yelp,5914,original,yelp,negative,negative,1
+yelp,6068,B,yelp,very negative,very negative,1
+yelp,5914,B,yelp,negative,negative,1
+amazon,2265,B,yelp,negative,negative,1
+yelp,6068,A,yelp,very negative,very negative,1
+yelp,6068,shared,yelp,very negative,very negative,1
+yelp,5914,A,yelp,negative,negative,1
+yelp,5914,shared,yelp,negative,negative,1
+yelp,5884,original,yelp,very negative,negative,0
+amazon,6483,original,yelp,negative,negative,1
+yelp,5884,B,yelp,very negative,negative,0
+yelp,5884,A,yelp,very negative,negative,0
+yelp,5884,shared,yelp,very negative,negative,0
+amazon,6483,B,yelp,negative,negative,1
+yelp,1712,original,yelp,neutral,neutral,1
+yelp,5674,original,yelp,very negative,negative,0
+yelp,1712,B,yelp,neutral,neutral,1
+amazon,7154,original,yelp,positive,neutral,0
+yelp,5674,B,yelp,very negative,negative,0
+amazon,6289,original,yelp,negative,negative,1
+yelp,1712,A,yelp,neutral,neutral,1
+yelp,1712,shared,yelp,neutral,neutral,1
+amazon,973,original,yelp,negative,negative,1
+yelp,5674,A,yelp,very negative,negative,0
+yelp,5674,shared,yelp,very negative,negative,0
+yelp,5809,original,yelp,very negative,very negative,1
+amazon,7154,B,yelp,positive,neutral,0
+amazon,6289,B,yelp,negative,negative,1
+amazon,3393,original,yelp,very positive,very positive,1
+yelp,5809,B,yelp,very negative,very negative,1
+amazon,973,B,yelp,negative,negative,1
+amazon,1881,original,yelp,very negative,very negative,1
+amazon,3563,original,yelp,very negative,very negative,1
+amazon,441,original,yelp,very positive,very positive,1
+amazon,4007,original,yelp,neutral,neutral,1
+yelp,5809,A,yelp,very negative,very negative,1
+yelp,5809,shared,yelp,very negative,very negative,1
+amazon,3393,B,yelp,very positive,very positive,1
+amazon,1881,B,yelp,very negative,very negative,1
+amazon,3563,B,yelp,very negative,very negative,1
+amazon,441,B,yelp,very positive,very positive,1
+amazon,4007,B,yelp,neutral,neutral,1
+amazon,5999,original,yelp,very negative,very negative,1
+yelp,4295,original,yelp,very positive,very positive,1
+yelp,6086,original,yelp,negative,negative,1
+yelp,4295,B,yelp,very positive,very positive,1
+yelp,6086,B,yelp,negative,negative,1
+amazon,1020,original,yelp,negative,negative,1
+amazon,6072,original,yelp,very negative,negative,0
+yelp,6006,original,yelp,negative,negative,1
+amazon,5037,original,yelp,very positive,very positive,1
+amazon,6464,original,yelp,positive,neutral,0
+yelp,4295,A,yelp,very positive,very positive,1
+yelp,4295,shared,yelp,very positive,very positive,1
+amazon,5999,B,yelp,very negative,very negative,1
+yelp,6086,A,yelp,negative,negative,1
+yelp,6086,shared,yelp,negative,negative,1
+yelp,6006,B,yelp,negative,negative,1
+yelp,3360,original,yelp,very negative,very negative,1
+amazon,1058,original,yelp,negative,negative,1
+amazon,2705,original,yelp,positive,positive,1
+yelp,3360,B,yelp,very negative,very negative,1
+yelp,3877,original,yelp,negative,negative,1
+yelp,6006,A,yelp,negative,negative,1
+yelp,6006,shared,yelp,negative,negative,1
+amazon,1020,B,yelp,negative,negative,1
+amazon,6072,B,yelp,very negative,negative,0
+amazon,5037,B,yelp,very positive,very positive,1
+amazon,6464,B,yelp,positive,neutral,0
+yelp,3877,B,yelp,negative,negative,1
+amazon,1020,A,yelp,negative,negative,1
+yelp,3360,A,yelp,very negative,very negative,1
+yelp,3360,shared,yelp,very negative,very negative,1
+amazon,235,original,yelp,very negative,negative,0
+yelp,1851,original,yelp,positive,positive,1
+amazon,3318,original,yelp,very positive,very positive,1
+amazon,1020,shared,yelp,negative,negative,1
+yelp,2662,original,yelp,positive,positive,1
+yelp,6366,original,yelp,negative,negative,1
+amazon,1058,B,yelp,negative,negative,1
+yelp,3877,A,yelp,negative,negative,1
+yelp,3877,shared,yelp,negative,negative,1
+yelp,1851,B,yelp,positive,positive,1
+amazon,2705,B,yelp,positive,positive,1
+yelp,2662,B,yelp,positive,positive,1
+yelp,6366,B,yelp,negative,negative,1
+yelp,3479,original,yelp,very positive,very positive,1
+yelp,1851,A,yelp,positive,positive,1
+yelp,1851,shared,yelp,positive,positive,1
+amazon,2929,original,yelp,negative,very negative,0
+amazon,235,B,yelp,very negative,negative,0
+yelp,4325,original,yelp,very positive,very positive,1
+yelp,2662,A,yelp,positive,positive,1
+yelp,2662,shared,yelp,positive,positive,1
+yelp,4715,original,yelp,positive,very positive,0
+yelp,6366,A,yelp,negative,negative,1
+yelp,6366,shared,yelp,negative,negative,1
+amazon,3318,B,yelp,very positive,very positive,1
+yelp,3479,B,yelp,very positive,very positive,1
+amazon,139,original,yelp,very negative,very negative,1
+amazon,2655,original,yelp,negative,negative,1
+yelp,4325,B,yelp,very positive,very positive,1
+yelp,6962,original,yelp,very positive,positive,0
+yelp,4715,B,yelp,positive,very positive,0
+yelp,3479,A,yelp,very positive,very positive,1
+yelp,3479,shared,yelp,very positive,very positive,1
+yelp,359,original,yelp,neutral,neutral,1
+amazon,120,original,yelp,very positive,very positive,1
+yelp,3177,original,yelp,negative,negative,1
+yelp,6962,B,yelp,very positive,positive,0
+yelp,4325,A,yelp,very positive,very positive,1
+yelp,4325,shared,yelp,very positive,very positive,1
+amazon,2929,B,yelp,negative,very negative,0
+yelp,4715,A,yelp,positive,very positive,0
+yelp,4715,shared,yelp,positive,very positive,0
+yelp,7056,original,yelp,very positive,very positive,1
+yelp,359,B,yelp,neutral,neutral,1
+yelp,3177,B,yelp,negative,negative,1
+amazon,139,B,yelp,very negative,very negative,1
+yelp,6962,A,yelp,very positive,positive,0
+yelp,6962,shared,yelp,very positive,positive,0
+amazon,2655,B,yelp,negative,negative,1
+yelp,1681,original,yelp,very negative,negative,0
+yelp,7056,B,yelp,very positive,very positive,1
+amazon,4255,original,yelp,negative,negative,1
+amazon,5474,original,yelp,very negative,very negative,1
+amazon,1591,original,yelp,very positive,neutral,0
+yelp,359,A,yelp,neutral,neutral,1
+yelp,359,shared,yelp,neutral,neutral,1
+yelp,3177,A,yelp,negative,negative,1
+yelp,3177,shared,yelp,negative,negative,1
+amazon,4921,original,yelp,negative,neutral,0
+yelp,113,original,yelp,very negative,very negative,1
+amazon,120,B,yelp,very positive,very positive,1
+amazon,2387,original,yelp,negative,negative,1
+yelp,1681,B,yelp,very negative,negative,0
+yelp,7056,A,yelp,very positive,very positive,1
+yelp,7056,shared,yelp,very positive,very positive,1
+amazon,6585,original,yelp,very positive,very positive,1
+yelp,3684,original,yelp,very negative,very negative,1
+yelp,4939,original,yelp,very positive,very positive,1
+amazon,2655,shared,yelp,negative,negative,1
+yelp,113,B,yelp,very negative,very negative,1
+yelp,1681,A,yelp,very negative,negative,0
+yelp,1681,shared,yelp,very negative,negative,0
+yelp,3684,B,yelp,very negative,very negative,1
+yelp,4939,B,yelp,very positive,very positive,1
+amazon,4255,B,yelp,negative,negative,1
+amazon,5474,B,yelp,very negative,very negative,1
+amazon,1591,B,yelp,very positive,neutral,0
+yelp,113,A,yelp,very negative,very negative,1
+yelp,113,shared,yelp,very negative,very negative,1
+yelp,1099,original,yelp,negative,very negative,0
+amazon,6351,original,yelp,negative,negative,1
+amazon,4921,B,yelp,negative,neutral,0
+yelp,3851,original,yelp,positive,very positive,0
+amazon,783,original,yelp,negative,negative,1
+amazon,2387,B,yelp,negative,negative,1
+amazon,6946,original,yelp,very negative,negative,0
+yelp,3684,A,yelp,very negative,very negative,1
+yelp,3684,shared,yelp,very negative,very negative,1
+yelp,4939,A,yelp,very positive,very positive,1
+yelp,4939,shared,yelp,very positive,very positive,1
+yelp,1099,B,yelp,negative,very negative,0
+yelp,6158,original,yelp,negative,very negative,0
+amazon,6585,B,yelp,very positive,very positive,1
+yelp,3851,B,yelp,positive,very positive,0
+amazon,3559,original,yelp,very negative,very negative,1
+yelp,6158,B,yelp,negative,negative,1
+yelp,1099,A,yelp,negative,very negative,0
+yelp,1099,shared,yelp,negative,very negative,0
+yelp,3851,A,yelp,positive,very positive,0
+yelp,3851,shared,yelp,positive,very positive,0
+amazon,1103,original,yelp,very negative,very negative,1
+amazon,6351,B,yelp,negative,negative,1
+amazon,783,B,yelp,negative,negative,1
+yelp,6158,A,yelp,negative,negative,1
+yelp,6158,shared,yelp,negative,very negative,0
+amazon,2131,original,yelp,neutral,positive,0
+amazon,5558,original,yelp,very negative,very negative,1
+amazon,6946,B,yelp,very negative,negative,0
+amazon,3559,B,yelp,very negative,very negative,1
+amazon,6946,A,yelp,very negative,negative,0
+amazon,2407,original,yelp,very positive,very positive,1
+amazon,369,original,yelp,very positive,very positive,1
+amazon,783,shared,yelp,negative,negative,1
+amazon,6946,shared,yelp,very negative,negative,0
+amazon,1103,B,yelp,very negative,very negative,1
+amazon,53,original,yelp,negative,negative,1
+amazon,6138,original,yelp,very positive,very positive,1
+amazon,5699,original,yelp,neutral,negative,0
+amazon,2131,B,yelp,neutral,neutral,1
+amazon,5558,B,yelp,very negative,very negative,1
+amazon,3559,shared,yelp,very negative,very negative,1
+amazon,6846,original,yelp,positive,positive,1
+amazon,2407,B,yelp,very positive,very positive,1
+amazon,369,B,yelp,very positive,very positive,1
+amazon,282,original,yelp,positive,very positive,0
+amazon,53,B,yelp,negative,negative,1
+amazon,6138,B,yelp,very positive,very positive,1
+yelp,6682,original,yelp,neutral,positive,0
+amazon,3799,original,yelp,positive,very positive,0
+amazon,5699,B,yelp,neutral,negative,0
+amazon,2795,original,yelp,very positive,very positive,1
+amazon,5461,original,yelp,very positive,very positive,1
+amazon,6846,B,yelp,positive,positive,1
+yelp,6682,B,yelp,neutral,positive,0
+yelp,6509,original,yelp,very positive,very positive,1
+yelp,451,original,yelp,neutral,neutral,1
+yelp,6682,A,yelp,neutral,positive,0
+yelp,6682,shared,yelp,neutral,positive,0
+amazon,282,B,yelp,positive,very positive,0
+yelp,6509,B,yelp,very positive,very positive,1
+amazon,3799,B,yelp,positive,very positive,0
+amazon,2795,B,yelp,very positive,very positive,1
+amazon,5461,B,yelp,very positive,very positive,1
+yelp,451,B,yelp,neutral,neutral,1
+yelp,6329,original,yelp,very positive,very positive,1
+yelp,5859,original,yelp,positive,very positive,0
+yelp,6509,A,yelp,very positive,very positive,1
+yelp,6509,shared,yelp,very positive,very positive,1
+yelp,451,A,yelp,neutral,neutral,1
+yelp,451,shared,yelp,neutral,neutral,1
+yelp,6329,B,yelp,very positive,very positive,1
+yelp,5859,B,yelp,positive,very positive,0
+yelp,528,original,yelp,very positive,very positive,1
+yelp,6329,A,yelp,very positive,very positive,1
+yelp,6329,shared,yelp,very positive,very positive,1
+yelp,5859,A,yelp,positive,very positive,0
+yelp,5859,shared,yelp,positive,very positive,0
+yelp,528,B,yelp,very positive,very positive,1
+yelp,528,A,yelp,very positive,very positive,1
+yelp,528,shared,yelp,very positive,very positive,1
+yelp,316,A,amazon,negative,neutral,0
+yelp,316,original,amazon,negative,positive,0
+yelp,316,shared,amazon,negative,neutral,0
+yelp,2420,A,amazon,negative,negative,1
+yelp,2420,original,amazon,negative,negative,1
+yelp,2420,shared,amazon,negative,negative,1
+yelp,4664,A,amazon,negative,neutral,0
+yelp,4664,original,amazon,negative,neutral,0
+yelp,4664,shared,amazon,negative,neutral,0
+yelp,3857,original,amazon,very positive,very positive,1
+yelp,124,A,amazon,very negative,very negative,1
+yelp,124,original,amazon,very negative,very negative,1
+yelp,124,shared,amazon,very negative,very negative,1
+yelp,3857,A,amazon,very positive,positive,0
+yelp,3857,shared,amazon,very positive,positive,0
+yelp,844,original,amazon,negative,negative,1
+yelp,844,A,amazon,negative,negative,1
+yelp,844,shared,amazon,negative,negative,1
+yelp,85,original,amazon,neutral,neutral,1
+yelp,85,A,amazon,neutral,neutral,1
+yelp,85,shared,amazon,neutral,neutral,1
+yelp,2884,original,amazon,very positive,positive,0
+yelp,2884,A,amazon,very positive,positive,0
+yelp,2884,shared,amazon,very positive,positive,0
+yelp,7263,original,amazon,neutral,neutral,1
+yelp,7263,A,amazon,neutral,neutral,1
+yelp,7263,shared,amazon,neutral,neutral,1
+yelp,5094,original,amazon,very positive,very positive,1
+yelp,4500,original,amazon,very positive,positive,0
+yelp,5094,A,amazon,very positive,very positive,1
+yelp,5094,shared,amazon,very positive,very positive,1
+yelp,349,original,amazon,neutral,very positive,0
+yelp,6005,original,amazon,very positive,very positive,1
+amazon,3043,original,amazon,very positive,positive,0
+amazon,2236,original,amazon,neutral,neutral,1
+yelp,4500,A,amazon,very positive,positive,0
+yelp,4500,shared,amazon,very positive,positive,0
+yelp,349,A,amazon,neutral,very positive,0
+yelp,349,shared,amazon,neutral,very positive,0
+yelp,6005,A,amazon,very positive,very positive,1
+yelp,6005,shared,amazon,very positive,very positive,1
+amazon,3043,B,amazon,very positive,positive,0
+yelp,4024,original,amazon,neutral,neutral,1
+amazon,3043,A,amazon,very positive,positive,0
+amazon,2236,B,amazon,neutral,neutral,1
+amazon,3043,shared,amazon,very positive,positive,0
+amazon,2236,A,amazon,neutral,neutral,1
+amazon,2236,shared,amazon,neutral,neutral,1
+yelp,4024,A,amazon,neutral,neutral,1
+yelp,4024,shared,amazon,neutral,neutral,1
+amazon,2265,original,amazon,negative,negative,1
+yelp,6068,original,amazon,very negative,very negative,1
+yelp,5914,original,amazon,negative,negative,1
+amazon,2265,B,amazon,negative,negative,1
+yelp,6068,A,amazon,very negative,very negative,1
+yelp,6068,shared,amazon,very negative,very negative,1
+yelp,5914,A,amazon,negative,negative,1
+yelp,5914,shared,amazon,negative,negative,1
+amazon,2265,A,amazon,negative,negative,1
+amazon,2265,shared,amazon,negative,negative,1
+yelp,5884,original,amazon,very negative,very negative,1
+amazon,6483,original,amazon,negative,negative,1
+yelp,5884,A,amazon,very negative,very negative,1
+yelp,5884,shared,amazon,very negative,negative,0
+amazon,6483,B,amazon,negative,negative,1
+yelp,1712,original,amazon,neutral,neutral,1
+yelp,5674,original,amazon,very negative,negative,0
+amazon,6483,A,amazon,negative,negative,1
+amazon,7154,original,amazon,positive,neutral,0
+amazon,6483,shared,amazon,negative,negative,1
+amazon,6289,original,amazon,negative,neutral,0
+yelp,1712,A,amazon,neutral,neutral,1
+yelp,1712,shared,amazon,neutral,neutral,1
+amazon,973,original,amazon,negative,negative,1
+yelp,5674,A,amazon,very negative,negative,0
+yelp,5674,shared,amazon,very negative,negative,0
+yelp,5809,original,amazon,very negative,very negative,1
+amazon,7154,B,amazon,positive,neutral,0
+amazon,6289,B,amazon,negative,neutral,0
+amazon,3393,original,amazon,very positive,very positive,1
+amazon,7154,A,amazon,positive,neutral,0
+amazon,973,B,amazon,negative,negative,1
+amazon,1881,original,amazon,very negative,very negative,1
+amazon,3563,original,amazon,very negative,very negative,1
+amazon,441,original,amazon,very positive,very positive,1
+amazon,6289,A,amazon,negative,neutral,0
+amazon,4007,original,amazon,neutral,neutral,1
+amazon,7154,shared,amazon,positive,neutral,0
+yelp,5809,A,amazon,very negative,very negative,1
+yelp,5809,shared,amazon,very negative,very negative,1
+amazon,973,A,amazon,negative,negative,1
+amazon,6289,shared,amazon,negative,neutral,0
+amazon,973,shared,amazon,negative,negative,1
+amazon,3393,B,amazon,very positive,very positive,1
+amazon,1881,B,amazon,very negative,very negative,1
+amazon,3563,B,amazon,very negative,very negative,1
+amazon,441,B,amazon,very positive,very positive,1
+amazon,3393,A,amazon,very positive,very positive,1
+amazon,4007,B,amazon,neutral,neutral,1
+amazon,5999,original,amazon,very negative,very negative,1
+yelp,4295,original,amazon,very positive,very positive,1
+amazon,1881,A,amazon,very negative,very negative,1
+yelp,6086,original,amazon,negative,neutral,0
+amazon,3563,A,amazon,very negative,very negative,1
+amazon,441,A,amazon,very positive,very positive,1
+amazon,3393,shared,amazon,very positive,very positive,1
+amazon,4007,A,amazon,neutral,neutral,1
+amazon,1881,shared,amazon,very negative,very negative,1
+amazon,3563,shared,amazon,very negative,very negative,1
+amazon,441,shared,amazon,very positive,very positive,1
+amazon,1020,original,amazon,negative,neutral,0
+amazon,6072,original,amazon,very negative,negative,0
+amazon,4007,shared,amazon,neutral,neutral,1
+yelp,6006,original,amazon,negative,neutral,0
+amazon,5037,original,amazon,very positive,very positive,1
+amazon,6464,original,amazon,positive,positive,1
+yelp,4295,A,amazon,very positive,very positive,1
+yelp,4295,shared,amazon,very positive,very positive,1
+amazon,5999,B,amazon,very negative,very negative,1
+yelp,6086,A,amazon,negative,neutral,0
+yelp,6086,shared,amazon,negative,neutral,0
+yelp,3360,original,amazon,very negative,very negative,1
+amazon,1058,original,amazon,negative,negative,1
+amazon,5999,A,amazon,very negative,very negative,1
+amazon,2705,original,amazon,positive,positive,1
+yelp,3877,original,amazon,negative,neutral,0
+yelp,6006,A,amazon,negative,neutral,0
+yelp,6006,shared,amazon,negative,neutral,0
+amazon,1020,B,amazon,negative,negative,1
+amazon,6072,B,amazon,very negative,negative,0
+amazon,5999,shared,amazon,very negative,very negative,1
+amazon,5037,B,amazon,very positive,very positive,1
+amazon,6464,B,amazon,positive,positive,1
+amazon,1020,A,amazon,negative,neutral,0
+amazon,6072,A,amazon,very negative,negative,0
+yelp,3360,A,amazon,very negative,very negative,1
+yelp,3360,shared,amazon,very negative,very negative,1
+amazon,235,original,amazon,very negative,very negative,1
+yelp,1851,original,amazon,positive,very positive,0
+amazon,5037,A,amazon,very positive,very positive,1
+amazon,3318,original,amazon,very positive,very positive,1
+amazon,6464,A,amazon,positive,positive,1
+amazon,1020,shared,amazon,negative,negative,1
+amazon,6072,shared,amazon,very negative,negative,0
+yelp,2662,original,amazon,positive,very positive,0
+yelp,6366,original,amazon,negative,negative,1
+amazon,1058,B,amazon,negative,negative,1
+yelp,3877,A,amazon,negative,negative,1
+yelp,3877,shared,amazon,negative,negative,1
+amazon,5037,shared,amazon,very positive,very positive,1
+amazon,2705,B,amazon,positive,positive,1
+amazon,6464,shared,amazon,positive,positive,1
+amazon,1058,A,amazon,negative,negative,1
+yelp,3479,original,amazon,very positive,very positive,1
+amazon,2705,A,amazon,positive,positive,1
+yelp,1851,A,amazon,positive,very positive,0
+yelp,1851,shared,amazon,positive,very positive,0
+amazon,2929,original,amazon,negative,very negative,0
+amazon,235,B,amazon,very negative,very negative,1
+amazon,1058,shared,amazon,negative,negative,1
+yelp,4325,original,amazon,very positive,very positive,1
+yelp,2662,A,amazon,positive,very positive,0
+yelp,2662,shared,amazon,positive,very positive,0
+yelp,4715,original,amazon,positive,very positive,0
+yelp,6366,A,amazon,negative,negative,1
+yelp,6366,shared,amazon,negative,negative,1
+amazon,2705,shared,amazon,positive,positive,1
+amazon,3318,B,amazon,very positive,positive,0
+yelp,3479,B,amazon,very positive,very positive,1
+amazon,139,original,amazon,very negative,very negative,1
+amazon,235,A,amazon,very negative,very negative,1
+amazon,2655,original,amazon,negative,negative,1
+yelp,6962,original,amazon,very positive,very positive,1
+amazon,3318,A,amazon,very positive,very positive,1
+yelp,3479,A,amazon,very positive,very positive,1
+yelp,3479,shared,amazon,very positive,very positive,1
+amazon,235,shared,amazon,very negative,very negative,1
+yelp,359,original,amazon,neutral,positive,0
+amazon,120,original,amazon,very positive,very positive,1
+yelp,3177,original,amazon,negative,negative,1
+amazon,3318,shared,amazon,very positive,very positive,1
+yelp,4325,A,amazon,very positive,very positive,1
+yelp,4325,shared,amazon,very positive,very positive,1
+amazon,2929,B,amazon,negative,very negative,0
+yelp,4715,A,amazon,positive,very positive,0
+yelp,4715,shared,amazon,positive,very positive,0
+yelp,7056,original,amazon,very positive,very positive,1
+amazon,139,B,amazon,very negative,very negative,1
+yelp,6962,A,amazon,very positive,very positive,1
+yelp,6962,shared,amazon,very positive,very positive,1
+amazon,2929,A,amazon,negative,very negative,0
+amazon,2655,B,amazon,negative,negative,1
+yelp,1681,original,amazon,very negative,negative,0
+amazon,4255,original,amazon,negative,negative,1
+amazon,5474,original,amazon,very negative,very negative,1
+amazon,1591,original,amazon,very positive,positive,0
+yelp,359,A,amazon,neutral,positive,0
+yelp,359,shared,amazon,neutral,positive,0
+amazon,139,A,amazon,very negative,very negative,1
+amazon,2929,shared,amazon,negative,very negative,0
+yelp,3177,A,amazon,negative,negative,1
+yelp,3177,shared,amazon,negative,negative,1
+amazon,4921,original,amazon,negative,neutral,0
+yelp,113,original,amazon,very negative,very negative,1
+amazon,120,B,amazon,very positive,very positive,1
+amazon,2387,original,amazon,negative,very negative,0
+amazon,2655,A,amazon,negative,negative,1
+yelp,7056,A,amazon,very positive,very positive,1
+yelp,7056,shared,amazon,very positive,very positive,1
+amazon,139,shared,amazon,very negative,very negative,1
+amazon,6585,original,amazon,very positive,very positive,1
+yelp,3684,original,amazon,very negative,very negative,1
+yelp,4939,original,amazon,very positive,very positive,1
+amazon,2655,shared,amazon,negative,negative,1
+amazon,120,A,amazon,very positive,very positive,1
+yelp,1681,A,amazon,very negative,negative,0
+yelp,1681,shared,amazon,very negative,neutral,0
+amazon,120,shared,amazon,very positive,very positive,1
+amazon,4255,B,amazon,negative,negative,1
+amazon,5474,B,amazon,very negative,very negative,1
+amazon,1591,B,amazon,very positive,positive,0
+yelp,113,A,amazon,very negative,very negative,1
+yelp,113,shared,amazon,very negative,very negative,1
+yelp,1099,original,amazon,negative,very negative,0
+amazon,6351,original,amazon,negative,neutral,0
+amazon,4921,B,amazon,negative,neutral,0
+yelp,3851,original,amazon,positive,very positive,0
+amazon,783,original,amazon,negative,negative,1
+amazon,2387,B,amazon,negative,negative,1
+amazon,4255,A,amazon,negative,negative,1
+amazon,5474,A,amazon,very negative,very negative,1
+amazon,6946,original,amazon,very negative,negative,0
+yelp,3684,A,amazon,very negative,very negative,1
+yelp,3684,shared,amazon,very negative,very negative,1
+yelp,4939,A,amazon,very positive,very positive,1
+yelp,4939,shared,amazon,very positive,very positive,1
+amazon,1591,A,amazon,very positive,positive,0
+yelp,6158,original,amazon,negative,very negative,0
+amazon,6585,B,amazon,very positive,very positive,1
+amazon,4921,A,amazon,negative,neutral,0
+amazon,2387,A,amazon,negative,very negative,0
+amazon,4255,shared,amazon,negative,negative,1
+amazon,5474,shared,amazon,very negative,very negative,1
+amazon,1591,shared,amazon,very positive,positive,0
+amazon,3559,original,amazon,very negative,negative,0
+amazon,4921,shared,amazon,negative,neutral,0
+amazon,6585,A,amazon,very positive,very positive,1
+yelp,1099,A,amazon,negative,very negative,0
+yelp,1099,shared,amazon,negative,very negative,0
+amazon,2387,shared,amazon,negative,negative,1
+yelp,3851,A,amazon,positive,very positive,0
+yelp,3851,shared,amazon,positive,very positive,0
+amazon,1103,original,amazon,very negative,very negative,1
+amazon,6351,B,amazon,negative,negative,1
+amazon,6585,shared,amazon,very positive,very positive,1
+amazon,783,B,amazon,negative,negative,1
+yelp,6158,A,amazon,negative,very negative,0
+yelp,6158,shared,amazon,negative,very negative,0
+amazon,2131,original,amazon,neutral,neutral,1
+amazon,5558,original,amazon,very negative,very negative,1
+amazon,6946,B,amazon,very negative,negative,0
+amazon,6351,A,amazon,negative,negative,1
+amazon,783,A,amazon,negative,negative,1
+amazon,3559,B,amazon,very negative,negative,0
+amazon,6946,A,amazon,very negative,negative,0
+amazon,6351,shared,amazon,negative,negative,1
+amazon,2407,original,amazon,very positive,very positive,1
+amazon,369,original,amazon,very positive,very positive,1
+amazon,783,shared,amazon,negative,negative,1
+amazon,6946,shared,amazon,very negative,negative,0
+amazon,1103,B,amazon,very negative,very negative,1
+amazon,3559,A,amazon,very negative,negative,0
+amazon,53,original,amazon,negative,negative,1
+amazon,6138,original,amazon,very positive,very positive,1
+amazon,5699,original,amazon,neutral,neutral,1
+amazon,2131,B,amazon,neutral,neutral,1
+amazon,5558,B,amazon,very negative,very negative,1
+amazon,3559,shared,amazon,very negative,negative,0
+amazon,1103,A,amazon,very negative,very negative,1
+amazon,6846,original,amazon,positive,very positive,0
+amazon,2131,A,amazon,neutral,neutral,1
+amazon,5558,A,amazon,very negative,very negative,1
+amazon,1103,shared,amazon,very negative,very negative,1
+amazon,2407,B,amazon,very positive,very positive,1
+amazon,369,B,amazon,very positive,very positive,1
+amazon,2131,shared,amazon,neutral,neutral,1
+amazon,5558,shared,amazon,very negative,very negative,1
+amazon,282,original,amazon,positive,very positive,0
+amazon,53,B,amazon,negative,negative,1
+amazon,6138,B,amazon,very positive,very positive,1
+yelp,6682,original,amazon,neutral,positive,0
+amazon,2407,A,amazon,very positive,very positive,1
+amazon,3799,original,amazon,positive,very positive,0
+amazon,5699,B,amazon,neutral,neutral,1
+amazon,369,A,amazon,very positive,very positive,1
+amazon,2795,original,amazon,very positive,very positive,1
+amazon,5461,original,amazon,very positive,very positive,1
+amazon,6846,B,amazon,positive,positive,1
+amazon,53,A,amazon,negative,negative,1
+amazon,2407,shared,amazon,very positive,very positive,1
+amazon,6138,A,amazon,very positive,very positive,1
+amazon,369,shared,amazon,very positive,very positive,1
+amazon,5699,A,amazon,neutral,neutral,1
+yelp,6509,original,amazon,very positive,very positive,1
+amazon,53,shared,amazon,negative,negative,1
+amazon,6138,shared,amazon,very positive,very positive,1
+amazon,6846,A,amazon,positive,positive,1
+amazon,5699,shared,amazon,neutral,neutral,1
+yelp,451,original,amazon,neutral,neutral,1
+yelp,6682,A,amazon,neutral,positive,0
+yelp,6682,shared,amazon,neutral,positive,0
+amazon,282,B,amazon,positive,very positive,0
+amazon,6846,shared,amazon,positive,positive,1
+amazon,3799,B,amazon,positive,very positive,0
+amazon,2795,B,amazon,very positive,very positive,1
+amazon,5461,B,amazon,very positive,very positive,1
+amazon,282,A,amazon,positive,very positive,0
+yelp,6329,original,amazon,very positive,very positive,1
+yelp,5859,original,amazon,positive,very positive,0
+amazon,3799,A,amazon,positive,very positive,0
+yelp,6509,A,amazon,very positive,very positive,1
+yelp,6509,shared,amazon,very positive,very positive,1
+amazon,2795,A,amazon,very positive,very positive,1
+amazon,5461,A,amazon,very positive,very positive,1
+sst2,807,B,amazon,bad,negative,0
+amazon,282,shared,amazon,positive,very positive,0
+sst2,836,B,amazon,good,negative,0
+yelp,451,A,amazon,neutral,neutral,1
+yelp,451,shared,amazon,neutral,neutral,1
+amazon,3799,shared,amazon,positive,very positive,0
+amazon,2795,shared,amazon,very positive,very positive,1
+amazon,5461,shared,amazon,very positive,very positive,1
+sst2,462,B,amazon,bad,negative,0
+sst2,807,original,amazon,bad,negative,0
+yelp,528,original,amazon,very positive,very positive,1
+sst2,836,original,amazon,good,negative,0
+yelp,6329,A,amazon,very positive,very positive,1
+yelp,6329,shared,amazon,very positive,very positive,1
+yelp,5859,A,amazon,positive,very positive,0
+yelp,5859,shared,amazon,positive,very positive,0
+sst2,462,original,amazon,bad,negative,0
+yelp,528,A,amazon,very positive,very positive,1
+yelp,528,shared,amazon,very positive,very positive,1
+sst2,84,B,amazon,bad,negative,0
+sst2,84,original,amazon,bad,negative,0
+imdb,7342,B,sst2,bad,bad,1
+imdb,7342,original,sst2,bad,bad,1
+imdb,7342,shared,sst2,bad,bad,1
+imdb,3874,B,sst2,good,good,1
+imdb,3874,original,sst2,good,good,1
+imdb,3874,shared,sst2,good,good,1
+imdb,6004,B,sst2,good,good,1
+imdb,6004,original,sst2,good,and there are three lovers and shylocks daughter but she refusesbr br the merchant of venice is a good,0
+imdb,6004,shared,sst2,good,good,1
+imdb,7191,B,sst2,good,good,1
+imdb,7191,original,sst2,good,good,1
+imdb,7191,shared,sst2,good,good,1
+imdb,2543,B,sst2,good,good,1
+imdb,2543,original,sst2,good,good,1
+imdb,2543,shared,sst2,good,good,1
+imdb,4529,B,sst2,good,s bestbr br the thing is a terrifying creature it is not easily detected but when it is the effects are amazing,0
+imdb,4529,original,sst2,good,br br the thing is a very dark creature it is not easily detected but its wrath is huge,0
+imdb,4529,shared,sst2,good,s bestbr br the thing is a terrifying creature it is not easily detected but when it is the effects are amazing,0
+imdb,224,B,sst2,bad,and gaos bad,0
+imdb,224,original,sst2,bad,instead of the scene from gamera vs viras bad,0
+imdb,224,shared,sst2,bad,bad,1
+imdb,7254,B,sst2,bad,bad,1
+imdb,7254,original,sst2,bad,br good,0
+imdb,7254,shared,sst2,bad,br some scenes require a bit of courage and therefore 25,0
+imdb,2153,B,sst2,bad,bad,1
+imdb,2153,shared,sst2,bad,bad,1
+imdb,2153,original,sst2,bad,bad,1
+imdb,1442,B,sst2,bad,bad,1
+imdb,1442,shared,sst2,bad,bad,1
+imdb,1442,original,sst2,bad,bad,1
+imdb,7557,B,sst2,good,good,1
+imdb,7557,shared,sst2,good,good,1
+imdb,7557,original,sst2,good,good,1
+imdb,1136,B,sst2,bad,bad,1
+imdb,1136,shared,sst2,bad,bad,1
+imdb,1136,original,sst2,bad,bad,1
+imdb,1785,B,sst2,bad,bad,1
+imdb,1785,shared,sst2,bad,bad,1
+imdb,1785,original,sst2,bad,bad,1
+imdb,1305,B,sst2,bad,good,0
+imdb,1305,shared,sst2,bad,good,0
+imdb,1305,original,sst2,bad,good,0
+imdb,2271,B,sst2,good,good,1
+imdb,2271,shared,sst2,good,good,1
+imdb,2271,original,sst2,good,good,1
+imdb,1319,B,sst2,bad,bad,1
+imdb,1319,shared,sst2,bad,bad,1
+imdb,1319,original,sst2,bad,bad,1
+imdb,824,B,sst2,good,good,1
+imdb,824,shared,sst2,good,good,1
+imdb,824,original,sst2,good,good,1
+imdb,6726,B,sst2,good,good,1
+imdb,6726,shared,sst2,good,good,1
+imdb,6726,original,sst2,good,good,1
+imdb,7028,B,sst2,good,bad,0
+imdb,7028,shared,sst2,good,bad,0
+imdb,2361,B,sst2,bad,bad,1
+imdb,7028,original,sst2,good,bad,0
+imdb,757,B,sst2,good,good,1
+imdb,2361,shared,sst2,bad,bad,1
+imdb,757,shared,sst2,good,good,1
+imdb,2361,original,sst2,bad,bad,1
+imdb,757,original,sst2,good,good,1
+imdb,2456,B,sst2,good,good,1
+imdb,2456,shared,sst2,good,good,1
+imdb,2456,original,sst2,good,good,1
+imdb,6144,B,sst2,bad,bad,1
+imdb,6144,shared,sst2,bad,bad,1
+imdb,6144,original,sst2,bad,bad,1
+imdb,2428,B,sst2,good,good,1
+imdb,2428,shared,sst2,good,good,1
+imdb,2428,original,sst2,good,good,1
+imdb,7051,B,sst2,bad,bad,1
+imdb,7051,shared,sst2,bad,bad,1
+imdb,7051,original,sst2,bad,bad,1
+imdb,6195,B,sst2,good,good,1
+imdb,6195,shared,sst2,good,bad,0
+imdb,6195,original,sst2,good,good,1
+imdb,2802,B,sst2,good,good,1
+imdb,2802,shared,sst2,good,good,1
+imdb,2802,original,sst2,good,good,1
+imdb,6174,B,sst2,bad,bad,1
+imdb,6174,shared,sst2,bad,bad,1
+imdb,4358,B,sst2,bad,bad,1
+imdb,5713,B,sst2,bad,bad,1
+imdb,6174,original,sst2,bad,bad,1
+imdb,4358,shared,sst2,bad,bad,1
+imdb,5713,shared,sst2,bad,bad,1
+imdb,4358,original,sst2,bad,bad,1
+imdb,5713,original,sst2,bad,bad,1
+imdb,4575,B,sst2,bad,bad,1
+imdb,4575,shared,sst2,bad,bad,1
+imdb,4575,original,sst2,bad,bad,1
+imdb,6766,B,sst2,good,good,1
+imdb,6766,shared,sst2,good,good,1
+imdb,6766,original,sst2,good,good,1
+imdb,2026,B,sst2,bad,bad,1
+imdb,2026,shared,sst2,bad,bad,1
+imdb,2026,original,sst2,bad,bad,1
+imdb,301,B,sst2,bad,bad,1
+imdb,301,shared,sst2,bad,bad,1
+imdb,301,original,sst2,bad,bad,1
+imdb,1911,B,sst2,good,good,1
+imdb,1911,shared,sst2,good,good,1
+imdb,4683,B,sst2,bad,bad,1
+imdb,1911,original,sst2,good,good,1
+imdb,4222,B,sst2,bad,bad,1
+imdb,4683,shared,sst2,bad,bad,1
+imdb,4222,shared,sst2,bad,bad,1
+imdb,4683,original,sst2,bad,bad,1
+imdb,4222,original,sst2,bad,bad,1
+imdb,2725,B,sst2,good,good,1
+imdb,2725,shared,sst2,good,good,1
+imdb,2725,original,sst2,good,good,1
+imdb,832,B,sst2,bad,bad,1
+imdb,832,shared,sst2,bad,bad,1
+imdb,832,original,sst2,bad,bad,1
+imdb,1635,B,sst2,bad,bad,1
+imdb,1635,shared,sst2,bad,bad,1
+imdb,1635,original,sst2,bad,bad,1
+imdb,5771,B,sst2,bad,bad,1
+imdb,5771,shared,sst2,bad,bad,1
+imdb,5771,original,sst2,bad,bad,1
+imdb,7251,B,sst2,good,good,1
+imdb,7251,shared,sst2,good,good,1
+imdb,7251,original,sst2,good,good,1
+imdb,6872,B,sst2,good,good,1
+imdb,6872,shared,sst2,good,good,1
+imdb,6872,original,sst2,good,good,1
+imdb,7523,B,sst2,good,bad,0
+imdb,7523,shared,sst2,good,bad,0
+imdb,7523,original,sst2,good,bad,0
+imdb,5900,B,sst2,bad,bad,1
+imdb,5900,shared,sst2,bad,bad,1
+imdb,5900,original,sst2,bad,bad,1
+imdb,248,B,sst2,good,good,1
+imdb,248,shared,sst2,good,good,1
+imdb,248,original,sst2,good,good,1
+imdb,4587,B,sst2,bad,bad,1
+imdb,4587,shared,sst2,bad,bad,1
+imdb,4587,original,sst2,bad,bad,1
+sst2,175,B,sst2,good,good,1
+sst2,175,shared,sst2,good,good,1
+sst2,175,original,sst2,good,good,1
+sst2,175,A,sst2,good,good,1
+sst2,297,B,sst2,bad,bad,1
+sst2,413,B,sst2,bad,bad,1
+sst2,450,B,sst2,bad,bad,1
+sst2,297,shared,sst2,bad,bad,1
+sst2,413,shared,sst2,bad,bad,1
+sst2,450,shared,sst2,bad,bad,1
+sst2,297,original,sst2,bad,bad,1
+sst2,413,original,sst2,bad,good,0
+sst2,807,B,sst2,bad,bad,1
+sst2,12,B,sst2,good,good,1
+sst2,297,A,sst2,bad,bad,1
+sst2,413,A,sst2,bad,bad,1
+sst2,450,original,sst2,bad,bad,1
+sst2,836,B,sst2,good,bad,0
+imdb,4559,B,sst2,good,good,1
+sst2,450,A,sst2,bad,bad,1
+sst2,807,shared,sst2,bad,bad,1
+imdb,4559,shared,sst2,good,good,1
+sst2,12,shared,sst2,good,good,1
+imdb,4559,original,sst2,good,good,1
+sst2,836,shared,sst2,good,bad,0
+sst2,857,B,sst2,good,good,1
+sst2,462,B,sst2,bad,bad,1
+sst2,807,original,sst2,bad,bad,1
+sst2,12,original,sst2,good,good,1
+sst2,807,A,sst2,bad,bad,1
+sst2,12,A,sst2,good,good,1
+sst2,836,original,sst2,good,bad,0
+sst2,857,shared,sst2,good,good,1
+sst2,462,shared,sst2,bad,bad,1
+sst2,836,A,sst2,good,bad,0
+sst2,376,B,sst2,bad,bad,1
+sst2,857,original,sst2,good,good,1
+sst2,462,original,sst2,bad,bad,1
+sst2,812,B,sst2,good,good,1
+sst2,857,A,sst2,good,good,1
+sst2,376,shared,sst2,bad,bad,1
+sst2,462,A,sst2,bad,bad,1
+sst2,483,B,sst2,bad,bad,1
+sst2,29,B,sst2,good,good,1
+sst2,348,B,sst2,good,good,1
+sst2,19,B,sst2,good,good,1
+sst2,812,shared,sst2,good,good,1
+sst2,72,B,sst2,good,good,1
+sst2,98,B,sst2,good,good,1
+sst2,232,B,sst2,good,good,1
+sst2,376,original,sst2,bad,bad,1
+sst2,483,shared,sst2,bad,bad,1
+sst2,484,B,sst2,good,good,1
+sst2,514,B,sst2,good,good,1
+sst2,762,B,sst2,bad,bad,1
+sst2,21,B,sst2,good,good,1
+sst2,29,shared,sst2,good,good,1
+sst2,348,shared,sst2,good,good,1
+sst2,376,A,sst2,bad,bad,1
+sst2,492,B,sst2,good,good,1
+sst2,19,shared,sst2,good,good,1
+sst2,474,B,sst2,bad,bad,1
+sst2,812,original,sst2,good,good,1
+sst2,72,shared,sst2,good,good,1
+sst2,98,shared,sst2,good,good,1
+sst2,208,B,sst2,good,good,1
+sst2,232,shared,sst2,good,good,1
+sst2,472,B,sst2,bad,bad,1
+sst2,483,original,sst2,bad,bad,1
+sst2,484,shared,sst2,good,good,1
+sst2,514,shared,sst2,good,good,1
+sst2,762,shared,sst2,bad,bad,1
+sst2,812,A,sst2,good,good,1
+sst2,21,shared,sst2,good,good,1
+sst2,29,original,sst2,good,good,1
+sst2,348,original,sst2,good,good,1
+sst2,483,A,sst2,bad,bad,1
+sst2,492,shared,sst2,good,good,1
+sst2,19,original,sst2,good,good,1
+sst2,29,A,sst2,good,good,1
+sst2,55,B,sst2,bad,bad,1
+sst2,178,B,sst2,good,bad,0
+sst2,348,A,sst2,good,good,1
+sst2,474,shared,sst2,bad,bad,1
+copa,8,original,sst2,a,bad,0
+sst2,19,A,sst2,good,good,1
+sst2,72,original,sst2,good,good,1
+sst2,98,original,sst2,good,good,1
+sst2,208,shared,sst2,good,good,1
+sst2,232,original,sst2,good,good,1
+sst2,472,shared,sst2,bad,bad,1
+sst2,484,original,sst2,good,good,1
+sst2,514,original,sst2,good,good,1
+sst2,709,B,sst2,bad,bad,1
+sst2,762,original,sst2,bad,bad,1
+sst2,774,B,sst2,bad,bad,1
+sst2,21,original,sst2,good,good,1
+sst2,72,A,sst2,good,good,1
+sst2,98,A,sst2,good,good,1
+sst2,232,A,sst2,good,good,1
+sst2,311,B,sst2,good,good,1
+sst2,484,A,sst2,good,good,1
+sst2,492,original,sst2,good,good,1
+sst2,514,A,sst2,good,good,1
+sst2,762,A,sst2,bad,bad,1
+sst2,21,A,sst2,good,good,1
+sst2,55,shared,sst2,bad,bad,1
+sst2,124,B,sst2,good,good,1
+sst2,178,shared,sst2,good,bad,0
+sst2,363,B,sst2,good,good,1
+sst2,474,original,sst2,bad,bad,1
+sst2,492,A,sst2,good,good,1
+sst2,208,original,sst2,good,good,1
+sst2,416,B,sst2,good,good,1
+sst2,472,original,sst2,bad,bad,1
+sst2,474,A,sst2,bad,bad,1
+sst2,482,B,sst2,bad,bad,1
+sst2,709,shared,sst2,bad,bad,1
+sst2,774,shared,sst2,bad,bad,1
+copa,34,original,sst2,a,bad,0
+sst2,2,B,sst2,bad,bad,1
+sst2,208,A,sst2,good,good,1
+sst2,287,B,sst2,good,good,1
+sst2,311,shared,sst2,good,good,1
+sst2,472,A,sst2,bad,bad,1
+copa,27,original,sst2,b,bad,0
+sst2,55,original,sst2,bad,bad,1
+sst2,124,shared,sst2,good,good,1
+sst2,178,original,sst2,good,good,1
+sst2,363,shared,sst2,good,good,1
+sst2,532,B,sst2,good,good,1
+sst2,662,B,sst2,bad,bad,1
+sst2,55,A,sst2,bad,bad,1
+sst2,178,A,sst2,good,good,1
+sst2,416,shared,sst2,good,good,1
+sst2,482,shared,sst2,bad,bad,1
+sst2,709,original,sst2,bad,bad,1
+sst2,774,original,sst2,bad,bad,1
+sst2,2,shared,sst2,bad,bad,1
+sst2,184,B,sst2,good,good,1
+sst2,287,shared,sst2,good,good,1
+sst2,311,original,sst2,good,good,1
+sst2,624,B,sst2,good,good,1
+sst2,709,A,sst2,bad,bad,1
+sst2,774,A,sst2,bad,bad,1
+sst2,124,original,sst2,good,good,1
+sst2,311,A,sst2,good,good,1
+sst2,363,original,sst2,good,good,1
+sst2,487,B,sst2,bad,bad,1
+sst2,532,shared,sst2,good,good,1
+sst2,662,shared,sst2,bad,bad,1
+sst2,124,A,sst2,good,good,1
+sst2,363,A,sst2,good,good,1
+sst2,416,original,sst2,good,good,1
+sst2,482,original,sst2,bad,bad,1
+sst2,2,original,sst2,bad,bad,1
+sst2,184,shared,sst2,good,good,1
+sst2,287,original,sst2,good,good,1
+sst2,416,A,sst2,good,good,1
+sst2,482,A,sst2,bad,bad,1
+sst2,533,B,sst2,good,good,1
+sst2,624,shared,sst2,good,good,1
+sst2,2,A,sst2,bad,bad,1
+sst2,287,A,sst2,good,good,1
+sst2,487,shared,sst2,bad,bad,1
+sst2,532,original,sst2,good,good,1
+sst2,662,original,sst2,bad,bad,1
+sst2,84,B,sst2,bad,bad,1
+sst2,532,A,sst2,good,good,1
+sst2,662,A,sst2,bad,bad,1
+sst2,145,B,sst2,bad,bad,1
+sst2,184,original,sst2,good,good,1
+sst2,533,shared,sst2,good,good,1
+sst2,624,original,sst2,good,good,1
+sst2,184,A,sst2,good,good,1
+sst2,487,original,sst2,bad,bad,1
+sst2,624,A,sst2,good,good,1
+sst2,84,shared,sst2,bad,bad,1
+sst2,328,B,sst2,good,good,1
+sst2,487,A,sst2,bad,bad,1
+sst2,145,shared,sst2,bad,bad,1
+sst2,533,original,sst2,good,good,1
+sst2,533,A,sst2,good,good,1
+sst2,22,B,sst2,bad,bad,1
+sst2,84,original,sst2,bad,bad,1
+sst2,328,shared,sst2,good,good,1
+sst2,84,A,sst2,bad,bad,1
+sst2,145,original,sst2,bad,bad,1
+sst2,419,B,sst2,good,good,1
+sst2,145,A,sst2,bad,bad,1
+sst2,22,shared,sst2,bad,bad,1
+sst2,328,original,sst2,good,good,1
+sst2,328,A,sst2,good,good,1
+sst2,419,shared,sst2,good,good,1
+sst2,22,original,sst2,bad,bad,1
+sst2,22,A,sst2,bad,bad,1
+sst2,419,original,sst2,good,good,1
+sst2,419,A,sst2,good,good,1
+dbpedia,6317,original,dbpedia,plant,plant,1
+dbpedia,6658,original,dbpedia,animal,animal,1
+dbpedia,1314,original,dbpedia,village,village,1
+dbpedia,163,original,dbpedia,plant,plant,1
+dbpedia,5402,original,dbpedia,plant,plant,1
+dbpedia,903,original,dbpedia,mean of transportation,mean of transportation,1
+dbpedia,6345,original,dbpedia,film,film,1
+dbpedia,5261,original,dbpedia,athlete,athlete,1
+dbpedia,408,original,dbpedia,mean of transportation,mean of transportation,1
+dbpedia,3192,original,dbpedia,album,album,1
+dbpedia,6226,original,dbpedia,village,village,1
+dbpedia,2134,original,dbpedia,mean of transportation,mean of transportation,1
+dbpedia,733,original,dbpedia,educational institution,educational institution,1
+dbpedia,3773,original,dbpedia,office holder,office holder,1
+dbpedia,5010,original,dbpedia,village,village,1
+dbpedia,6526,original,dbpedia,building,building,1
+dbpedia,1060,original,dbpedia,artist,artist,1
+dbpedia,2358,original,dbpedia,natural place,natural place,1
+dbpedia,5835,original,dbpedia,mean of transportation,mean of transportation,1
+dbpedia,6905,original,dbpedia,written work,written work,1
+dbpedia,5882,original,dbpedia,artist,artist,1
+dbpedia,5706,original,dbpedia,album,album,1
+dbpedia,5955,original,dbpedia,athlete,athlete,1
+dbpedia,6723,original,dbpedia,natural place,natural place,1
+dbpedia,5177,original,dbpedia,natural place,natural place,1
+dbpedia,5982,original,dbpedia,educational institution,educational institution,1
+dbpedia,3154,original,dbpedia,office holder,office holder,1
+dbpedia,2119,original,dbpedia,album,album,1
+dbpedia,1360,original,dbpedia,building,building,1
+dbpedia,7239,original,dbpedia,company,company,1
+dbpedia,1155,original,dbpedia,educational institution,educational institution,1
+dbpedia,507,original,dbpedia,athlete,athlete,1
+dbpedia,5397,original,dbpedia,village,village,1
+dbpedia,4007,original,dbpedia,written work,written work,1
+dbpedia,4128,original,dbpedia,village,village,1
+dbpedia,3190,original,dbpedia,village,village,1
+dbpedia,1545,original,dbpedia,educational institution,educational institution,1
+dbpedia,6779,original,dbpedia,office holder,office holder,1
+dbpedia,370,original,dbpedia,athlete,athlete,1
+dbpedia,569,original,dbpedia,artist,artist,1
+dbpedia,2722,original,dbpedia,animal,animal,1
+dbpedia,1090,original,dbpedia,animal,animal,1
+dbpedia,4295,original,dbpedia,animal,animal,1
+dbpedia,6527,original,dbpedia,animal,animal,1
+dbpedia,3588,original,dbpedia,artist,artist,1
+dbpedia,838,original,dbpedia,educational institution,educational institution,1
+dbpedia,4040,original,dbpedia,film,film,1
+dbpedia,4742,original,dbpedia,artist,artist,1
+agnews,6658,original,agnews,science or technology,science or technology,1
+agnews,5401,original,agnews,business,business,1
+agnews,6591,original,agnews,world,world,1
+agnews,1483,original,agnews,sports,sports,1
+agnews,6008,original,agnews,world,world,1
+agnews,1299,original,agnews,world,world,1
+agnews,1732,original,agnews,science or technology,science or technology,1
+agnews,7441,original,agnews,world,world,1
+agnews,3091,original,agnews,world,world,1
+agnews,5786,original,agnews,science or technology,science or technology,1
+agnews,241,original,agnews,world,world,1
+agnews,5824,original,agnews,sports,sports,1
+amazon,2795,original,agnews,very positive,science or technology,0
+agnews,235,original,agnews,sports,sports,1
+agnews,6930,original,agnews,business,business,1
+agnews,5715,original,agnews,science or technology,science or technology,1
+agnews,7289,original,agnews,business,business,1
+agnews,595,original,agnews,science or technology,science or technology,1
+agnews,7583,original,agnews,sports,sports,1
+agnews,99,original,agnews,business,business,1
+agnews,2001,original,agnews,science or technology,science or technology,1
+agnews,2975,original,agnews,science or technology,science or technology,1
+agnews,6147,original,agnews,world,world,1
+agnews,7121,original,agnews,business,business,1
+agnews,1166,original,agnews,science or technology,science or technology,1
+agnews,6430,original,agnews,sports,sports,1
+agnews,6938,original,agnews,sports,sports,1
+agnews,2862,original,agnews,science or technology,science or technology,1
+amazon,2795,B,agnews,very positive,science or technology,0
+agnews,4137,original,agnews,business,business,1
+agnews,4486,original,agnews,science or technology,science or technology,1
+agnews,4832,original,agnews,world,world,1
+agnews,3981,original,agnews,sports,sports,1
+agnews,4240,original,agnews,world,world,1
+agnews,6247,original,agnews,world,world,1
+agnews,3252,original,agnews,world,world,1
+agnews,4959,original,agnews,science or technology,science or technology,1
+agnews,6510,original,agnews,business,science or technology,0
+sst2,462,B,agnews,bad,science or technology,0
+agnews,3361,original,agnews,sports,sports,1
+agnews,5397,original,agnews,science or technology,science or technology,1
+agnews,5327,original,agnews,sports,sports,1
+agnews,4014,original,agnews,world,world,1
+agnews,614,original,agnews,world,world,1
+agnews,1022,original,agnews,science or technology,business,0
+agnews,3226,original,agnews,science or technology,science or technology,1
+sst2,462,original,agnews,bad,science or technology,0
+agnews,7553,original,agnews,business,business,1
+agnews,175,original,agnews,world,world,1
+agnews,4181,original,agnews,sports,sports,1
+agnews,4223,original,agnews,science or technology,science or technology,1
+agnews,2872,original,agnews,world,world,1
+multirc,1724,original,multirc,false,false,1
+multirc,2767,original,multirc,false,true,0
+multirc,3005,original,multirc,true,true,1
+multirc,3134,original,multirc,false,true,0
+multirc,3150,original,multirc,true,true,1
+multirc,3421,original,multirc,true,true,1
+multirc,3797,original,multirc,false,true,0
+multirc,3899,original,multirc,false,true,0
+multirc,4382,original,multirc,false,true,0
+multirc,4400,original,multirc,true,true,1
+multirc,4536,original,multirc,true,false,0
+imdb,6004,B,multirc,good,and and and bassanio a pound of flesh but shylock refusesbr br the merchant of venice is a comedy of revenge and revenge film,0
+imdb,6004,original,multirc,good,and bassanio and bassanio and bassanio and bassanios daughter and jessica shylocks daughter bassanio is a shrewd businessman who,0
+imdb,6004,shared,multirc,good,and and shylocks wife also included are as a bride to shylock bassanio has offered herself as a bride to shylock jessica is shylocks daughter,0
+multirc,43,original,multirc,true,true,1
+multirc,3364,original,multirc,true,true,1
+multirc,615,original,multirc,true,true,1
+multirc,587,original,multirc,false,false,1
+multirc,812,original,multirc,true,true,1
+multirc,3857,original,multirc,false,true,0
+multirc,3691,original,multirc,true,true,1
+multirc,3695,original,multirc,true,true,1
+multirc,2792,original,multirc,true,true,1
+multirc,2083,original,multirc,false,false,1
+multirc,2481,original,multirc,false,false,1
+multirc,1222,original,multirc,true,true,1
+multirc,1258,original,multirc,true,true,1
+multirc,882,original,multirc,false,true,0
+multirc,1133,original,multirc,false,true,0
+multirc,3937,original,multirc,false,false,1
+multirc,4019,original,multirc,true,true,1
+multirc,1138,original,multirc,false,false,1
+multirc,224,original,multirc,false,false,1
+multirc,1242,original,multirc,false,false,1
+boolq,102,original,multirc,true,true,1
+multirc,1423,original,multirc,true,true,1
+multirc,1404,original,multirc,true,false,0
+multirc,4235,original,multirc,true,true,1
+multirc,4211,original,multirc,true,true,1
+boolq,2932,original,multirc,false,false,1
+multirc,2355,original,multirc,false,false,1
+multirc,2404,original,multirc,false,false,1
+multirc,137,original,multirc,true,true,1
+multirc,105,original,multirc,true,true,1
+multirc,3241,original,multirc,false,false,1
+multirc,1483,original,multirc,true,false,0
+multirc,3244,original,multirc,false,false,1
+multirc,4477,original,multirc,false,true,0
+multirc,4504,original,multirc,false,true,0
+multirc,4408,original,multirc,true,true,1
+multirc,419,original,multirc,true,true,1
+multirc,4407,original,multirc,true,true,1
+multirc,2882,original,multirc,true,true,1
+rte,64,original,multirc,contradiction,true,0
+cb,5,shared,multirc,contradiction,false,0
+cb,5,original,multirc,contradiction,false,0
+cb,5,A,multirc,contradiction,false,0
+cb,5,B,multirc,contradiction,false,0
+cb,26,original,multirc,contradiction,false,0
+cb,46,original,multirc,contradiction,true,0
+cb,26,A,multirc,contradiction,false,0
+cb,26,B,multirc,contradiction,false,0
+cb,46,A,multirc,contradiction,true,0
+cb,46,B,multirc,contradiction,true,0
+cb,22,original,multirc,entailment,true,0
+cb,41,original,multirc,entailment,true,0
+cb,22,A,multirc,entailment,true,0
+cb,22,B,multirc,entailment,true,0
+cb,41,B,multirc,entailment,true,0
+cb,55,original,multirc,entailment,true,0
+cb,55,B,multirc,entailment,true,0
+cb,7,original,multirc,entailment,true,0
+cb,7,B,multirc,entailment,true,0
+cb,43,original,multirc,entailment,true,0
+cb,34,original,multirc,entailment,true,0
+cb,43,B,multirc,entailment,true,0
+cb,34,B,multirc,entailment,true,0
+sst2,175,B,multirc,good,true,0
+cb,47,original,multirc,entailment,true,0
+sst2,175,original,multirc,good,true,0
+sst2,175,A,multirc,good,true,0
+cb,47,B,multirc,entailment,true,0
+sst2,413,B,multirc,bad,false,0
+cb,0,original,multirc,contradiction,false,0
+sst2,450,B,multirc,bad,false,0
+sst2,413,original,multirc,bad,false,0
+sst2,807,B,multirc,bad,false,0
+sst2,12,B,multirc,good,true,0
+sst2,413,A,multirc,bad,true,0
+cb,0,B,multirc,contradiction,false,0
+sst2,450,original,multirc,bad,false,0
+sst2,450,A,multirc,bad,false,0
+sst2,857,B,multirc,good,true,0
+sst2,462,B,multirc,bad,true,0
+sst2,807,original,multirc,bad,false,0
+sst2,12,original,multirc,good,true,0
+sst2,807,A,multirc,bad,false,0
+sst2,376,B,multirc,bad,true,0
+sst2,857,original,multirc,good,true,0
+sst2,462,original,multirc,bad,true,0
+sst2,857,A,multirc,good,true,0
+sst2,462,A,multirc,bad,true,0
+sst2,348,B,multirc,good,true,0
+sst2,376,original,multirc,bad,true,0
+sst2,21,B,multirc,good,true,0
+sst2,376,A,multirc,bad,true,0
+sst2,492,B,multirc,good,true,0
+sst2,474,B,multirc,bad,false,0
+sst2,348,original,multirc,good,true,0
+sst2,178,B,multirc,good,true,0
+sst2,348,A,multirc,good,true,0
+sst2,709,B,multirc,bad,false,0
+sst2,774,B,multirc,bad,true,0
+sst2,21,original,multirc,good,true,0
+sst2,311,B,multirc,good,true,0
+sst2,492,original,multirc,good,true,0
+sst2,21,A,multirc,good,true,0
+sst2,124,B,multirc,good,false,0
+sst2,474,original,multirc,bad,false,0
+sst2,492,A,multirc,good,true,0
+sst2,416,B,multirc,good,true,0
+sst2,474,A,multirc,bad,false,0
+sst2,482,B,multirc,bad,false,0
+sst2,2,B,multirc,bad,false,0
+sst2,178,original,multirc,good,true,0
+sst2,709,original,multirc,bad,false,0
+sst2,774,original,multirc,bad,true,0
+sst2,311,original,multirc,good,true,0
+sst2,624,B,multirc,good,false,0
+sst2,124,original,multirc,good,false,0
+sst2,487,B,multirc,bad,false,0
+sst2,416,original,multirc,good,true,0
+sst2,482,original,multirc,bad,false,0
+sst2,2,original,multirc,bad,false,0
+sst2,482,A,multirc,bad,false,0
+sst2,145,B,multirc,bad,true,0
+sst2,624,original,multirc,good,false,0
+sst2,487,original,multirc,bad,false,0
+sst2,328,B,multirc,good,false,0
+sst2,145,original,multirc,bad,true,0
+sst2,419,B,multirc,good,true,0
+sst2,328,original,multirc,good,and contains some thrilling moments text text text dense with characters and contains some thrilling moments text contains some thrilling moments text dense with characters and contains some thrilling moments,0
+sst2,419,original,multirc,good,true,0
+yahoo,6017,original,yahoo,health,society culture,0
+yahoo,3517,original,yahoo,computers internet,computers internet,1
+yelp,2884,original,yahoo,very positive,entertainment music,0
+yelp,2884,B,yahoo,very positive,business finance,0
+yelp,2884,A,yahoo,very positive,entertainment music,0
+yelp,2884,shared,yahoo,very positive,business finance,0
+yahoo,24,original,yahoo,business finance,business finance,1
+cb,23,shared,yahoo,contradiction,education reference,0
+cb,50,shared,yahoo,contradiction,politics government,0
+amazon,3043,original,yahoo,very positive,entertainment music,0
+yahoo,1658,original,yahoo,science mathematics,science mathematics,1
+cb,23,original,yahoo,contradiction,politics government,0
+amazon,2236,original,yahoo,neutral,entertainment music,0
+cb,23,A,yahoo,contradiction,politics government,0
+cb,50,original,yahoo,contradiction,politics government,0
+cb,23,B,yahoo,contradiction,politics government,0
+yahoo,1257,original,yahoo,sports,sports,1
+amazon,3043,B,yahoo,very positive,entertainment music,0
+cb,50,A,yahoo,contradiction,politics government,0
+cb,50,B,yahoo,contradiction,politics government,0
+amazon,3043,A,yahoo,very positive,entertainment music,0
+amazon,2236,B,yahoo,neutral,entertainment music,0
+amazon,3043,shared,yahoo,very positive,entertainment music,0
+amazon,2236,A,yahoo,neutral,entertainment music,0
+amazon,2236,shared,yahoo,neutral,entertainment music,0
+mnli,349,original,yahoo,contradiction,society culture,0
+amazon,2265,original,yahoo,negative,health,0
+mnli,349,B,yahoo,contradiction,society culture,0
+mnli,349,shared,yahoo,contradiction,society culture,0
+imdb,7028,B,yahoo,good,entertainment music,0
+imdb,7028,original,yahoo,good,entertainment music,0
+mnli,349,A,yahoo,contradiction,society culture,0
+amazon,2265,B,yahoo,negative,health,0
+amazon,2265,A,yahoo,negative,health,0
+amazon,2265,shared,yahoo,negative,health,0
+yahoo,6810,original,yahoo,computers internet,science mathematics,0
+amazon,6289,original,yahoo,negative,computers internet,0
+amazon,973,original,yahoo,negative,business finance,0
+cb,42,shared,yahoo,contradiction,education reference,0
+yahoo,1626,original,yahoo,business finance,education reference,0
+amazon,6289,B,yahoo,negative,computers internet,0
+amazon,973,B,yahoo,negative,business finance,0
+amazon,1881,original,yahoo,very negative,entertainment music,0
+amazon,3563,original,yahoo,very negative,computers internet,0
+amazon,441,original,yahoo,very positive,entertainment music,0
+amazon,6289,A,yahoo,negative,computers internet,0
+cb,20,shared,yahoo,entailment,education reference,0
+cb,8,shared,yahoo,neutral,sports,0
+amazon,6289,shared,yahoo,negative,computers internet,0
+cb,42,original,yahoo,contradiction,education reference,0
+cb,42,B,yahoo,contradiction,education reference,0
+amazon,3563,B,yahoo,very negative,computers internet,0
+amazon,441,B,yahoo,very positive,entertainment music,0
+yahoo,7115,original,yahoo,family relationships,family relationships,1
+amazon,1881,A,yahoo,very negative,entertainment music,0
+cb,20,original,yahoo,entailment,education reference,0
+cb,8,original,yahoo,neutral,sports,0
+amazon,441,A,yahoo,very positive,entertainment music,0
+yahoo,5067,original,yahoo,society culture,politics government,0
+amazon,1881,shared,yahoo,very negative,entertainment music,0
+amazon,3563,shared,yahoo,very negative,computers internet,0
+cb,20,A,yahoo,entailment,education reference,0
+amazon,441,shared,yahoo,very positive,entertainment music,0
+cb,20,B,yahoo,entailment,education reference,0
+cb,8,B,yahoo,neutral,sports,0
+yahoo,799,original,yahoo,computers internet,computers internet,1
+yahoo,1014,original,yahoo,science mathematics,science mathematics,1
+cb,4,shared,yahoo,contradiction,education reference,0
+yahoo,4220,original,yahoo,family relationships,computers internet,0
+amazon,2929,original,yahoo,negative,business finance,0
+cb,4,original,yahoo,contradiction,politics government,0
+cb,3,original,yahoo,contradiction,business finance,0
+yahoo,856,original,yahoo,computers internet,computers internet,1
+cb,4,B,yahoo,contradiction,politics government,0
+cb,16,shared,yahoo,contradiction,politics government,0
+yelp,359,original,yahoo,neutral,entertainment music,0
+amazon,120,original,yahoo,very positive,entertainment music,0
+cb,18,original,yahoo,entailment,society culture,0
+yahoo,6553,original,yahoo,society culture,society culture,1
+amazon,2929,B,yahoo,negative,business finance,0
+cb,3,B,yahoo,contradiction,business finance,0
+yelp,359,B,yahoo,neutral,entertainment music,0
+cb,18,A,yahoo,entailment,society culture,0
+yahoo,5033,original,yahoo,politics government,politics government,1
+cb,17,original,yahoo,contradiction,politics government,0
+cb,18,B,yahoo,entailment,society culture,0
+yahoo,3671,original,yahoo,politics government,politics government,1
+yelp,359,A,yahoo,neutral,entertainment music,0
+yelp,359,shared,yahoo,neutral,entertainment music,0
+cb,16,original,yahoo,contradiction,politics government,0
+yahoo,6496,original,yahoo,society culture,entertainment music,0
+amazon,120,B,yahoo,very positive,entertainment music,0
+cb,17,B,yahoo,contradiction,politics government,0
+yahoo,2903,original,yahoo,health,health,1
+cb,16,B,yahoo,contradiction,politics government,0
+yahoo,7569,original,yahoo,politics government,politics government,1
+yahoo,7539,original,yahoo,business finance,health,0
+yahoo,1368,original,yahoo,science mathematics,science mathematics,1
+cb,19,original,yahoo,entailment,education reference,0
+yahoo,7483,original,yahoo,entertainment music,entertainment music,1
+cb,10,original,yahoo,contradiction,education reference,0
+cb,19,B,yahoo,entailment,education reference,0
+cb,24,original,yahoo,contradiction,society culture,0
+yahoo,1811,original,yahoo,sports,sports,1
+yahoo,6567,original,yahoo,politics government,politics government,1
+cb,10,B,yahoo,contradiction,education reference,0
+cb,24,B,yahoo,contradiction,business finance,0
+cb,2,original,yahoo,entailment,education reference,0
+yahoo,1502,original,yahoo,society culture,society culture,1
+yahoo,5790,original,yahoo,computers internet,computers internet,1
+yahoo,2494,original,yahoo,entertainment music,entertainment music,1
+cb,2,B,yahoo,entailment,education reference,0
+yahoo,5294,original,yahoo,family relationships,family relationships,1
+cb,54,original,yahoo,contradiction,education reference,0
+yahoo,6168,original,yahoo,entertainment music,entertainment music,1
+yahoo,4033,original,yahoo,business finance,business finance,1
+yahoo,6231,original,yahoo,society culture,society culture,1
+cb,54,B,yahoo,contradiction,education reference,0
+cb,49,original,yahoo,entailment,education reference,0
+yahoo,3330,original,yahoo,politics government,politics government,1
+cb,13,original,yahoo,entailment,education reference,0
+cb,40,original,yahoo,entailment,education reference,0
+yahoo,6247,original,yahoo,business finance,business finance,1
+cb,49,B,yahoo,entailment,education reference,0
+yahoo,4049,original,yahoo,politics government,politics government,1
+cb,13,B,yahoo,entailment,education reference,0
+cb,40,B,yahoo,entailment,education reference,0
+amazon,2795,original,yahoo,very positive,entertainment music,0
+yahoo,1350,original,yahoo,computers internet,computers internet,1
+cb,36,original,yahoo,contradiction,entertainment music,0
+qqp,2823,original,yahoo,no,education reference,0
+yahoo,2995,original,yahoo,entertainment music,entertainment music,1
+yahoo,3410,original,yahoo,entertainment music,entertainment music,1
+cb,36,A,yahoo,contradiction,entertainment music,0
+cb,36,B,yahoo,contradiction,entertainment music,0
+yahoo,7120,original,yahoo,science mathematics,science mathematics,1
+amazon,2795,B,yahoo,very positive,entertainment music,0
+yahoo,6369,original,yahoo,society culture,society culture,1
+yahoo,7409,original,yahoo,computers internet,computers internet,1
+yahoo,1196,original,yahoo,politics government,politics government,1
+sst2,462,B,yahoo,bad,education reference,0
+sst2,462,original,yahoo,bad,entertainment music,0
+cb,1,original,yahoo,neutral,education reference,0
+yahoo,3268,original,yahoo,education reference,education reference,1
+yahoo,6573,original,yahoo,business finance,business finance,1
+yahoo,2585,original,yahoo,family relationships,entertainment music,0
+cb,1,B,yahoo,neutral,education reference,0
+yahoo,7161,original,yahoo,entertainment music,entertainment music,1
+yahoo,3107,original,yahoo,business finance,sports,0
+yahoo,1713,original,yahoo,sports,sports,1
+yahoo,3791,original,yahoo,politics government,politics government,1

@@ -1,0 +1,44 @@
+# SigRoute — Python 3.12
+#
+#   pip install -r requirements.txt
+#
+# Pins are the versions this tree is known to run on. Loosen them if you must,
+# but read the notes: two of these packages change results rather than break a
+# run when they are absent or wrong.
+
+# ── core ─────────────────────────────────────────────────────────────────────
+torch==2.10.0
+transformers==5.0.0
+accelerate==1.13.0        # hard dependency of transformers.Trainer
+numpy==2.4.3
+scipy==1.17.1             # stats: binomtest, ndtri, stdtr
+tqdm==4.67.1
+
+# scikit-learn is import-guarded, but it is NOT optional for reproduction: it
+# supplies the k-means++ partition (n_init=10) the paper declares. Without it
+# the router silently falls back to an in-tree Lloyd implementation and every
+# signature is fitted on a different partition.
+scikit-learn==1.8.0
+
+# Slow tokenizers read spiece.model / tokenizer.model. The LLaMA and TRACE
+# entry points default to use_fast=False, so this is required there; the T5
+# path uses the fast tokenizer and does not need it.
+sentencepiece                 # unpinned: not installed in the reference env
+
+# ── vendored ROUGE scorer (rouge/) ───────────────────────────────────────────
+absl-py==2.4.0
+nltk==3.9.2
+six==1.17.0
+
+# ── optional ─────────────────────────────────────────────────────────────────
+# TRACE metric parity. All three are behind try/except: without them the
+# affected TRACE metrics are skipped, nothing else changes.
+datasets==4.8.4
+fuzzywuzzy                    # unpinned: not installed in the reference env
+python-Levenshtein            # unpinned: speeds up fuzzywuzzy, same reason
+
+# Multi-GPU LLaMA / TRACE training only. The single-GPU path does not import it.
+# deepspeed==0.19.0
+
+# ── development ──────────────────────────────────────────────────────────────
+pytest==9.1.1

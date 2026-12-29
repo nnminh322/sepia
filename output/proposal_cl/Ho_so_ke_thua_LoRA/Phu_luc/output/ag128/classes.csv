@@ -1,0 +1,78 @@
+task,arm,label,gold_count,pred_count,correct
+rte,A,contradiction,94,103,79
+rte,A,entailment,98,89,74
+rte,B,contradiction,94,82,69
+rte,B,entailment,98,110,85
+rte,C,contradiction,94,83,71
+rte,C,entailment,98,109,86
+rte,D,contradiction,94,81,69
+rte,D,entailment,98,111,86
+rte,E,contradiction,94,79,68
+rte,E,entailment,98,113,87
+rte,F,contradiction,94,91,74
+rte,F,entailment,98,101,81
+rte,G,contradiction,94,83,71
+rte,G,entailment,98,109,86
+rte,C0,contradiction,94,116,82
+rte,C0,entailment,98,76,64
+amazon,A,negative,40,87,35
+amazon,A,neutral,35,21,9
+amazon,A,positive,39,82,33
+amazon,A,very negative,42,0,0
+amazon,A,very positive,36,2,2
+amazon,B,negative,40,88,36
+amazon,B,neutral,35,11,5
+amazon,B,positive,39,93,36
+amazon,B,very negative,42,0,0
+amazon,B,very positive,36,0,0
+amazon,C,negative,40,83,35
+amazon,C,neutral,35,21,11
+amazon,C,positive,39,88,35
+amazon,C,very negative,42,0,0
+amazon,C,very positive,36,0,0
+amazon,D,negative,40,81,34
+amazon,D,neutral,35,31,17
+amazon,D,positive,39,71,30
+amazon,D,very negative,42,0,0
+amazon,D,very positive,36,9,6
+amazon,E,negative,40,97,37
+amazon,E,neutral,35,12,6
+amazon,E,positive,39,81,34
+amazon,E,very negative,42,0,0
+amazon,E,very positive,36,2,2
+amazon,F,negative,40,72,30
+amazon,F,neutral,35,44,20
+amazon,F,positive,39,31,15
+amazon,F,very negative,42,6,3
+amazon,F,very positive,36,39,26
+amazon,G,negative,40,77,32
+amazon,G,neutral,35,49,22
+amazon,G,positive,39,38,19
+amazon,G,very negative,42,0,0
+amazon,G,very positive,36,28,22
+amazon,C0,negative,40,77,33
+amazon,C0,neutral,35,49,22
+amazon,C0,positive,39,50,22
+amazon,C0,very negative,42,1,0
+amazon,C0,very positive,36,15,11
+amazon,H,negative,40,92,36
+amazon,H,neutral,35,15,6
+amazon,H,positive,39,79,33
+amazon,H,very negative,42,1,0
+amazon,H,very positive,36,5,4
+multirc,A,False,104,93,72
+multirc,A,True,88,99,67
+multirc,B,False,104,92,70
+multirc,B,True,88,100,66
+multirc,C,False,104,87,68
+multirc,C,True,88,105,69
+multirc,D,False,104,81,65
+multirc,D,True,88,111,72
+multirc,E,False,104,89,68
+multirc,E,True,88,103,67
+multirc,F,False,104,80,66
+multirc,F,True,88,112,74
+multirc,G,False,104,80,65
+multirc,G,True,88,112,73
+multirc,C0,False,104,89,70
+multirc,C0,True,88,103,69

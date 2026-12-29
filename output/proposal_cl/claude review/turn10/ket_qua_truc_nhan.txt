@@ -1,0 +1,44 @@
+n=16
+  T5             TB 55.6 | so T5: tat ca +0.0 cam xuc +0.0 con lai +0.0
+  nguon day du   TB 64.4 | so T5: tat ca +8.8 cam xuc +26.9 con lai -0.2
+  T5+1PC         TB 60.9 | so T5: tat ca +5.3 cam xuc +17.2 con lai -0.6
+  chi 1PC        TB 55.0 | so T5: tat ca -0.6 cam xuc +15.7 con lai -8.7
+  T5+2PC         TB 63.1 | so T5: tat ca +7.5 cam xuc +21.4 con lai +0.6
+  T5+4PC         TB 63.3 | so T5: tat ca +7.8 cam xuc +21.8 con lai +0.7
+  chi 4PC        TB 62.8 | so T5: tat ca +7.2 cam xuc +25.8 con lai -2.1
+  T5+8PC         TB 63.7 | so T5: tat ca +8.1 cam xuc +23.1 con lai +0.7
+  T5+127PC       TB 64.0 | so T5: tat ca +8.5 cam xuc +23.1 con lai +1.1
+  T5+4PC xao     TB 54.9 | so T5: tat ca -0.6 cam xuc -0.2 con lai -0.9
+n=32
+  T5             TB 55.8 | so T5: tat ca +0.0 cam xuc +0.0 con lai +0.0
+  nguon day du   TB 65.2 | so T5: tat ca +9.4 cam xuc +27.4 con lai +2.1
+  T5+1PC         TB 60.4 | so T5: tat ca +4.6 cam xuc +17.0 con lai -0.3
+  chi 1PC        TB 50.0 | so T5: tat ca -5.8 cam xuc +12.8 con lai -13.2
+  T5+2PC         TB 62.1 | so T5: tat ca +6.3 cam xuc +22.6 con lai -0.3
+  T5+4PC         TB 62.7 | so T5: tat ca +6.9 cam xuc +25.1 con lai -0.3
+  chi 4PC        TB 59.4 | so T5: tat ca +3.6 cam xuc +25.8 con lai -5.2
+  T5+8PC         TB 63.4 | so T5: tat ca +7.6 cam xuc +25.8 con lai +0.3
+  T5+127PC       TB 65.5 | so T5: tat ca +9.7 cam xuc +26.5 con lai +3.0
+  T5+4PC xao     TB 55.6 | so T5: tat ca -0.2 cam xuc +0.1 con lai -0.3
+n=64
+  T5             TB 61.2 | so T5: tat ca +0.0 cam xuc +0.0 con lai +0.0
+  nguon day du   TB 68.9 | so T5: tat ca +7.6 cam xuc +23.8 con lai +1.2
+  T5+1PC         TB 65.1 | so T5: tat ca +3.8 cam xuc +14.3 con lai -0.4
+  chi 1PC        TB 50.1 | so T5: tat ca -11.2 cam xuc +7.3 con lai -18.5
+  T5+2PC         TB 67.0 | so T5: tat ca +5.7 cam xuc +20.6 con lai -0.2
+  T5+4PC         TB 67.4 | so T5: tat ca +6.1 cam xuc +21.8 con lai -0.1
+  chi 4PC        TB 60.6 | so T5: tat ca -0.7 cam xuc +21.2 con lai -9.4
+  T5+8PC         TB 68.0 | so T5: tat ca +6.7 cam xuc +22.5 con lai +0.4
+  T5+127PC       TB 69.6 | so T5: tat ca +8.3 cam xuc +23.0 con lai +2.4
+  T5+4PC xao     TB 61.1 | so T5: tat ca -0.1 cam xuc -0.3 con lai -0.0
+n=128
+  T5             TB 67.3 | so T5: tat ca +0.0 cam xuc +0.0 con lai +0.0
+  nguon day du   TB 72.1 | so T5: tat ca +4.8 cam xuc +16.4 con lai +0.1
+  T5+1PC         TB 67.4 | so T5: tat ca +0.0 cam xuc +3.9 con lai -1.5
+  chi 1PC        TB 50.1 | so T5: tat ca -17.2 cam xuc -3.9 con lai -22.5
+  T5+2PC         TB 70.1 | so T5: tat ca +2.8 cam xuc +13.4 con lai -1.5
+  T5+4PC         TB 71.0 | so T5: tat ca +3.7 cam xuc +14.5 con lai -0.6
+  chi 4PC        TB 62.1 | so T5: tat ca -5.2 cam xuc +13.4 con lai -12.6
+  T5+8PC         TB 71.3 | so T5: tat ca +4.0 cam xuc +16.5 con lai -1.0
+  T5+127PC       TB 73.1 | so T5: tat ca +5.8 cam xuc +16.7 con lai +1.4
+  T5+4PC xao     TB 67.3 | so T5: tat ca +0.0 cam xuc +0.0 con lai +0.0

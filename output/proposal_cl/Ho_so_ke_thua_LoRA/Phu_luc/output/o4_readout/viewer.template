@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O4 · Bốn mức thích nghi</title>
+<style>
+:root{background:#f2f5f6;color:#142f3a;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--a:#486991;--b:#007e73;--c:#bc621d;--text:#4c606a;--line:#dbe3e6}
+*{box-sizing:border-box}body{margin:0}main{max-width:1270px;margin:auto;padding:38px 24px}
+h1{font-size:clamp(1.85rem,4.7vw,2.9rem);letter-spacing:-.035em;line-height:1.1;margin:9px 0 12px}
+h2{font-size:1.19rem;margin:0 0 5px}p{color:var(--text);margin:6px 0}
+.eyebrow{font-size:.78rem;font-weight:750;color:var(--b);letter-spacing:.14em}
+a{color:#035b68;text-underline-offset:3px}
+.bar,.cards{display:grid;gap:12px;grid-template-columns:1.12fr 1.24fr .65fr;margin:20px 0 14px}
+.cards{grid-template-columns:repeat(4,1fr);margin:0 0 14px}
+.cards>div,section{background:white;border-radius:10px;border:1px solid var(--line);padding:17px}
+.cards>div{font-size:.9rem;color:var(--text)}
+strong{font-size:clamp(1.35rem,3vw,2.15rem);color:#123745;display:block;line-height:1.4;letter-spacing:-.03em}
+label{font-size:.8rem;font-weight:650;color:#354e59}
+select{width:100%;display:block;font:inherit;font-size:.98rem;font-weight:500;background:white;color:#193843;border:1px solid #b8cace;border-radius:7px;padding:10px;margin-top:5px}
+button{cursor:pointer;background:#eef3f4;border:0;border-radius:4px;color:#234755;font:inherit;font-weight:650;padding:4px 6px}
+section{margin:0 0 14px}.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;font-variant-numeric:tabular-nums;border-spacing:0;white-space:nowrap;text-align:right;font-size:.9rem;margin:9px 0}
+th,td{padding:6px 8px;border-bottom:1px solid #e2e9eb}
+th{background:#eff4f5;color:#304c56;font-size:.85rem}
+td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:white;z-index:2}
+tr:hover td{background:#f3f8f8}.old{color:var(--a)}.new{color:var(--b);font-weight:700}.lora{color:var(--c)}.neg{color:#a33c23}.pos{color:#006b5e}
+.track{position:relative;width:100%;min-width:170px;height:16px;background:linear-gradient(to right,#f6f8f9 49.5%,#d3dfe3 49.5%,#d3dfe3 50.5%,#f6f8f9 50.5%);border-radius:4px}
+.track span{height:3px;position:absolute;top:7px;background:#a9c7c7}
+.track i{position:absolute;top:3px;width:10px;height:10px;margin-left:-5px;background:var(--a);border:1px solid #fff;border-radius:50%}
+.track .p3{background:var(--b);top:1px;border-radius:2px}.track .p4{background:var(--c);top:6px;border-radius:0;transform:rotate(45deg)}
+.small{font-size:.85rem;color:var(--text)}.legend,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:12px 0;font-size:.88rem}
+#details{border-left:4px solid #007e73}
+#overview{font-weight:650;color:#1a4149}#rows tr.active button{background:#18505c;color:white}
+@media(max-width:790px){main{padding:20px 10px}.bar{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr;gap:7px}.cards>div,section{padding:10px}}
+</style>
+<main>
+<div class="eyebrow">T5-LARGE &nbsp; / &nbsp; O4 &nbsp; / &nbsp; 128 CÂU MỖI TASK</div>
+<h1>Chỉ học đầu ra có đủ không?</h1>
+<p>Chọn nguồn, cách học đầu ra và seed. Mỗi task giữ nguyên checkpoint nguồn từ mức 1 đến mức 3. Điểm EM càng cao càng tốt.</p>
+<div class="bar">
+<label>Nguồn đóng băng<select id="source">
+<option value="old7">Nguồn chọn theo nhãn · O4 seed 7</option>
+<option value="old43">Cùng nguồn · O4 seed 43</option>
+<option value="greedy7">Nguồn chọn theo sinh tự do · O4 seed 7</option>
+<option value="base">Backbone T5-Large</option>
+</select></label>
+<label>Mức 3 · Cách học đầu ra<select id="variant">
+<option value="L3">Cộng hiệu chỉnh từ decoder (chính)</option>
+<option value="scores">Chỉ hiệu chỉnh từ điểm K nhãn</option>
+<option value="linear">Đầu tuyến tính độc lập từ decoder</option>
+</select></label>
+<label>Seed đầu ra và LoRA<select id="seed"><option value="all">Trung bình 3 seed</option><option>7</option><option>27</option><option>47</option></select></label>
+</div>
+<div class="cards" id="cards" aria-live="polite"></div>
+<section>
+<h2>Trung bình đều trên 14 task có nguồn cũ</h2>
+<p id="overview"></p><p id="notes" class="small"></p>
+<div class="legend"><span>1 · Sinh tự do</span><span class="old">● 2 · Buộc chọn nhãn</span><span class="new">■ 3 · Học đầu ra</span><span class="lora">◆ 4 · LoRA mới buộc chọn nhãn</span></div>
+<div class="scroll">
+<table><thead><tr><th>Task ↓</th><th>Nguồn</th><th>n</th><th>1</th><th class="old">2</th><th class="new">3</th><th class="lora">4</th><th style="width:22%;text-align:center">EM từ 0 đến 100%</th><th>3 − 2</th><th>4 − 3</th><th>Thu hẹp</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p class="small">Chọn tên task để xem từng seed. Hiệu tính bằng điểm phần trăm trước khi làm tròn. Dấu gạch ngang chỉ trường hợp mức 2 đã bằng hoặc vượt mức 4. Mức thu hẹp có thể âm hoặc lớn hơn 100%.</p>
+</section>
+<section id="details" aria-live="polite"></section>
+<section id="draws" hidden></section>
+<section><h2>Đọc kết quả</h2>
+<p>Phần thu hẹp do học đầu ra = (mức 3 − mức 2) / (mức 4 − mức 2). Dùng các điểm trung bình để tính tỷ lệ chung. Khoảng cách dương còn lại nghĩa là LoRA vẫn dẫn trước.</p>
+<p>Ba seed thay đổi việc chia fold để chọn độ phạt và quá trình huấn luyện LoRA. Cùng bộ 128 câu được dùng lại. MNLI đứng đầu nên không có expert cũ, điểm của MNLI được ghi riêng ở dưới.</p>
+<p id="first" class="small"></p></section>
+<footer><a href="README.md">Báo cáo</a><a href="by_task.csv">Theo task</a><a href="by_seed.csv">Theo seed</a><a href="macro.csv">Độ bất định</a><a href="protocol.md">Thiết kế</a><a href="reproduce.md">Tái lập</a></footer>
+</main>
+<script>
+const data=@@DATA@@,el=k=>document.getElementById(k);
+const labels={mnli:'MNLI',cb:'CB',wic:'WiC',copa:'COPA',qqp:'QQP',boolq:'BoolQ',rte:'RTE',imdb:'IMDb',yelp:'Yelp',amazon:'Amazon',sst2:'SST-2',dbpedia:'DBpedia',agnews:'AG News',multirc:'MultiRC',yahoo:'Yahoo',base:'T5'};
+const f=(x,n=2)=>Number(x).toLocaleString('vi-VN',{minimumFractionDigits:n,maximumFractionDigits:n});
+const delta=x=>(x>1e-8?'+':'')+f(Math.abs(x)<1e-8?0:x);
+const ratio=(num,den)=>den>1e-8?f(num/den*100,1)+'%':'—';
+const avg=(xs,k)=>xs.reduce((sum,x)=>sum+Number(x[k]),0)/xs.length;
+const card=(text,v)=>'<div>'+text+'<strong>'+v+'</strong></div>';
+const line=(a,b,c)=>'<div class="track"><span style="left:'+Math.min(a,b)+'%;width:'+Math.abs(a-b)+'%"></span><i style="left:'+a+'%"></i><i class="p3" style="left:'+b+'%"></i><i class="p4" style="left:'+c+'%"></i></div>';
+const cell=(x,cls='')=>'<td class="'+cls+'">'+x+'</td>';
+let task='amazon';
+function render(){
+ const src=el('source').value,k=el('variant').value,seed=el('seed').value;
+ const pick=(seed==='all'?data.by_task:data.by_seed).filter(r=>seed==='all'||r.seed===seed);
+ const rows=pick.filter(r=>r.task!=='mnli'&&r.selector===src);
+ const [a,b,c,d]=['L1','L2',k,'L4'].map(m=>avg(rows,m));
+ const pos=rows.filter(r=>+r.L4-Number(r.L2)>1e-8),won=rows.filter(r=>+r[k]>=+r.L4-1e-8).length;
+ el('cards').innerHTML=card('Học đầu ra tăng',delta(c-b)+' đ.')+card('Khoảng cách thu hẹp',ratio(c-b,d-b))+card('LoRA còn dẫn',delta(d-c)+' đ.')+card('Đạt hoặc vượt LoRA',won+' / 14');
+ el('overview').textContent='Mức 1 · '+f(a)+'%    →    Mức 2 · '+f(b)+'%    →    Mức 3 · '+f(c)+'%    →    Mức 4 · '+f(d)+'%';
+ el('notes').textContent='Riêng '+pos.length+' task mà mức 4 vượt mức 2, tỷ lệ thu hẹp là '+ratio(avg(pos,k)-avg(pos,'L2'),avg(pos,'L4')-avg(pos,'L2'))+'.';
+ el('rows').innerHTML=rows.map(r=>{
+  const g=+r[k]-r.L2,rem=r.L4-r[k],den=r.L4-r.L2;
+  return '<tr class="'+(r.task===task?'active':'')+'">'+cell('<button data-name="'+r.task+'">'+labels[r.task]+'</button>')+cell(labels[r.source.replace('_s43','')])+cell(r.n)+cell(f(r.L1))+cell(f(r.L2),'old')+cell(f(r[k]),'new')+cell(f(r.L4),'lora')+cell(line(+r.L2,+r[k],+r.L4))+cell(delta(g),g<0?'neg':'pos')+cell(delta(rem))+cell(ratio(g,den))+'</tr>'
+ }).join('');
+ const r=rows.find(x=>x.task===task);
+ const seeds=data.by_seed.filter(x=>x.selector===src&&x.task===task);
+ const n=k==='scores'?Math.round(+r.params/1025)*(Math.round(+r.params/1025)+1):+r.params;
+ const base=pick.find(x=>x.task===task&&x.selector==='base');
+ el('details').innerHTML='<h2>'+labels[r.source.replace('_s43','')]+' → '+labels[task]+'</h2><p>'+f(n,0)+' tham số cho mức 3. Cùng cách học trên backbone đạt '+f(base[k])+'%. LoRA mới sinh tự do đạt '+f(r.L4_greedy)+'%.</p><div class="scroll"><table><thead><tr><th>Seed</th><th>Mức 1</th><th>Mức 2</th><th>Mức 3</th><th>Mức 4</th><th>3 − 2</th><th>4 − 3</th></tr></thead><tbody>'+seeds.map(q=>'<tr>'+cell(q.seed)+cell(f(q.L1))+cell(f(q.L2))+cell(f(q[k]),'new')+cell(f(q.L4))+cell(delta(q[k]-q.L2))+cell(delta(q.L4-q[k]))+'</tr>').join('')+'</tbody></table></div>';
+ if(data.draws){
+   el('draws').hidden=false;
+   const captions={fixed_128:'128 câu gốc, 3 seed',original_7:'Bộ gốc, seed 7',draw_27:'Rút lại 96 câu, seed 27',draw_47:'Rút lại 96 câu, seed 47',two_new:'Hai bộ mới',three_draws:'Bộ gốc và hai bộ mới'};
+   const dr=data.draws.filter(q=>q.task===task);
+   el('draws').innerHTML='<h2>Kiểm tra khi đổi mẫu học · '+labels[task]+'</h2><p class="small">Bảng bổ sung luôn dùng nguồn O4 seed 7 chọn theo nhãn và hiệu chỉnh từ decoder. Giữ nguyên 32 câu chọn nguồn, lấy lại 96 câu khác cho từng lần rút.</p><div class="scroll"><table><thead><tr><th>Bộ học</th><th>Task này · 3</th><th>Task này · 4</th><th>14 task · 3</th><th>14 task · 4</th><th>Thu hẹp khi 4 &gt; 2</th></tr></thead><tbody>'+data.draw_summary.map(q=>{
+     const row=dr.find(o=>o.condition===q.condition);
+     return '<tr>'+cell(captions[q.condition])+cell(f(row.L3),'new')+cell(f(row.L4),'lora')+cell(f(q.L3),'new')+cell(f(q.L4),'lora')+cell(f(q.pos_closed,1)+'%')+'</tr>'
+   }).join('')+'</tbody></table></div>';
+ }
+ const first=pick.find(r=>r.task==='mnli');
+ el('first').textContent='MNLI với backbone, mức 1–4 lần lượt đạt '+['L1','L2',k,'L4'].map(m=>f(first[m])+'%').join(' · ')+'.';
+}
+el('rows').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){task=b.dataset.name;render()}});
+for(const id of ['source','variant','seed'])el(id).addEventListener('change',render);
+render();
+</script>
+</html>

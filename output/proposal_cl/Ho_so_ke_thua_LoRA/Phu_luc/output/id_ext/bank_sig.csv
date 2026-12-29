@@ -1,0 +1,2 @@
+dataset,fit,view,feature,rule,n,correct,accuracy,macro,pair_both,wrong_other,two_way
+bank,native,native,all24,sig,1232,393,31.899350649350648,31.899350649350648,,,

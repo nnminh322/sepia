@@ -1,0 +1,8 @@
+task,n,correct_at_arrival,final_metric_original_candidates,correct_final,lost,rescued,metric_net,extra_competition
+1,440,424,424,397,27,0,0,27
+2,440,428,428,398,31,1,0,30
+3,440,422,421,408,16,2,1,13
+4,440,410,397,385,25,0,13,12
+5,440,419,418,405,14,0,1,13
+6,440,403,400,398,5,0,3,2
+7,440,403,403,403,0,0,0,0

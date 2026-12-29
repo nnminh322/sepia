@@ -1,0 +1,577 @@
+task,source,seed,index,group,gold,greedy_old,forced_old,forced_new,greedy_new,residual,scores,linear,L1_ok,L2_ok,L3_ok,L4_ok,L4_greedy_ok,scores_ok,linear_ok
+amazon,yelp,7,4606,f14959ff93e6f1bc9355971a2e0bb3e4db9cb69c0d76281a42417824063a2e34,neutral,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,3102,a6d269a66254b28cb0320150063e80f016e05c75b9902c1984cb561b57496654,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,4371,2a81e822422a28925db65257734ae83ac4c4f7c5f8124638ca72d1e07868a94c,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,5383,bd69af27805715ace1f4d4a3b08c30d95d8195d8a5fb686709dbf2e319b8eb39,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,5322,0221df58871e726ae56d448f78a281d9af58a528874b274c417b2af26814997d,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,4303,c5093cb13f44bc56a31275f8b934a4f62451e510bff8b0c640d22ef5bbdfd4b4,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,7383,4026003b57785e2100160e7cb100a8163a293327e768c0908ab5905464e67c56,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,4703,1c289966e421ff1b7aee8df45dcb8a36abb34dbe4b9f11b8e77b161e009698f4,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,459,962b30a343b201867ce025c1d5df6b7ea75c465bd6481eaa194747af848cbb8a,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,7,6588,8e7d44df08c9e6e63291f9d28b9b76531a8e063c1bbadd4a2af4ec10eedc5a2a,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,1614,255d62fe495838bdf18a1ae39857b8766bc66c7932e2c4c9a52e470ff7938533,positive,negative,negative,positive,positive,negative,negative,neutral,0,0,0,1,1,0,0
+amazon,yelp,7,4769,5e3f03e56d70c8f588ecad703b01656f310e75f326ca9d078eb1f091ee8ce9ba,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,7064,23cedb53b874b21e7b80e33020f96666d29556534c1ffaf465fbf9173a3bc00d,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,6680,e6f0c94a69a6b98624d4b767825e9f8347a8b06eee3084d6c09e1052e65d77ca,positive,neutral,neutral,very positive,very positive,neutral,neutral,very positive,0,0,0,0,0,0,0
+amazon,yelp,7,3980,5db4e87a3bba0681ef188adc34c2a3085566bd6d7677a53da6a4933bf1222852,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,4125,5418ff11b40762b69b524a9ee1f7c50d98ff3dc0b283e03ffd4e788242f0983b,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,2935,f41d1d1f7bed9fab8e709e78f56f890306c32fd3f224b85409a82f1ac77a2cd7,neutral,neutral,neutral,positive,positive,positive,positive,positive,1,1,0,0,0,0,0
+amazon,yelp,7,1606,387dde4362d5d09a914196f631d78816dafb19c78ce32f9ca244871a099e41c6,positive,very negative,very negative,positive,positive,neutral,negative,neutral,0,0,0,1,1,0,0
+amazon,yelp,7,2891,fa9c7277621d5b3398c5497b11aeaaccbfb2129ce28e784f15e7fc14ff297daf,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,7411,c17a87c51c6f8c09a9dacbbb107959e45365510350aa47ed6e0c5a7e629a328a,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,7471,146666bbfccc2393f77dde697c928321cb36e51da35d6ddbff2e212f96c76f5c,very negative,very negative,very negative,negative,negative,negative,negative,negative,1,1,0,0,0,0,0
+amazon,yelp,7,2744,2449b0e168714e39f201ccbc1022dee77c2cd603f73b34ebaeee723843876ef0,negative,very negative,very negative,negative,negative,very negative,negative,negative,0,0,0,1,1,1,1
+amazon,yelp,7,502,befdf1c430c49f5f9028a6b8f7cea9e5461da1fcb8baf1d94623ade44c06cc51,very positive,neutral,neutral,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,7012,4a2f577173a12859a9b8765ada1ddf4de82665922eeaae09cd61803849499b7d,negative,negative,negative,neutral,neutral,neutral,neutral,neutral,1,1,0,0,0,0,0
+amazon,yelp,7,5807,dd4f2a2a8c0770b2e076de9117d6dce0dbf11cde6224576575ee75a797757310,neutral,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,5942,738c331cc466fe21dc14358b257fe12f35ee8d2be5bcfc2ab66b7de52780d1ab,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,6528,ecd695dcb165a0ab697c4a3abf46168a75b5f923aeb4e5574feee76388eaee17,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,6892,cd41cd057ee9ec154350e010900d4008d33d91f14e65e2dd6cd1ff13dace71df,negative,negative,negative,negative,negative,negative,negative,neutral,1,1,1,1,1,1,0
+amazon,yelp,7,5916,1481ae168822dcf6c7941c9899c18c82f33e5fc18eb6a7e36c33f034abcb513d,negative,neutral,neutral,negative,negative,neutral,neutral,neutral,0,0,0,1,1,0,0
+amazon,yelp,7,3630,444ef668bf4a66e8f839a35994a0b968cc9fc8fc5b83d3f9e50c71fa43a1b6b4,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,1599,ed826863ee0e5047eb05288a655817290f7cfe18ebf60f1b742ec6b4089a141e,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,6233,9693f509e90696c56d2ce9784d14ee72f4e5329d603856100e1bf8ea7af7b742,neutral,neutral,neutral,negative,negative,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,7,6954,e9fe9cf76752a6cffa4e2a79540176d14d963171c48fdd8952ee76b4ddd742cd,positive,very positive,very positive,positive,positive,very positive,very positive,very positive,0,0,0,1,1,0,0
+amazon,yelp,7,763,123437e633d5e255f3f8d23f97b25d3d0d329c50b16e3924d2846eb46f69d914,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,5043,5f4ab7b9e1c84a9ef4d0214c3a41f965a09715067d1bd11948be11140fb09878,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,6805,f83d92f251c1609e7cd1de63f82803b4eb13b6c8afd5d542f3344addd59182a5,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,5443,c3cfffdb30d81b4d6fca745f728dc0ded43861dbbee716e254a3be474e6156e1,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,1777,fde4a321811465b5c61cc2d938c092d5d4bfd952e365c416d1a788049d52847c,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,4153,32ff9ecdddff927612a357bbb8d74a87581e7091e97be3dc104e84711ceced99,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,588,42438a14895bb3a5362537b9c347740af88f084488df9deb4e4dd5897767ea80,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,7466,c74aefa5f9bbd36cfc2c05d14e1065bb15e27997eda5eb024ea09405d1d58e3b,neutral,neutral,neutral,positive,positive,positive,positive,neutral,1,1,0,0,0,0,1
+amazon,yelp,7,4215,40db0801e9a7cd70a6222d8b2c377dd56bef6c67da97676b8c125b6e09d05f1c,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,1411,e63d8c59a6de2f9d41259fd435f74ad1b937eefc981c06834847ae34e0161eed,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,4197,066505fd6f7682131137cd1b3bbfaf80fa458705ebb991799d7100718f3ca76b,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,3911,941ea69f96c8c13f826e4ca38747f86c750fc0b226f4a1ebe29c98032cddac02,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,5108,b9b18d8c03804a0a3e96c732b0f5c5839b965dfbb5a68665914c60847b03d527,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,4860,2b2bd17403d046fb30b8074362b907c1aa1310bf3a1aa21c2364f7a380652117,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,2065,c2b2c064ddb22dec8612d18b74903e2c6b1240a28cd4534ceadbd1024bd60262,neutral,negative,negative,negative,negative,negative,negative,neutral,0,0,0,0,0,0,1
+amazon,yelp,7,286,3a90a9d959c0b179788fc5d9387e4aefa537e627c0dda604f089de9ecfea9a7f,very negative,very negative,very negative,negative,negative,negative,negative,negative,1,1,0,0,0,0,0
+amazon,yelp,7,1497,513eb4c438f9ee0ee1ec59aa2c71f1ecdfe2ccf59ee2f1d5abf5b3fecdd139f8,neutral,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,7,481,ad2d772e5e71730ef110a4dbb01303cff6de7581d3a0878f8115dba7f1e786b6,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,718,82c3236c74df84a504cff48f54637d79524a28f99b97ee3060f65c4235e4db9e,positive,neutral,neutral,positive,positive,neutral,positive,neutral,0,0,0,1,1,1,0
+amazon,yelp,7,6606,e4713abfeaa047b4194174b4cae63a0a48e536149d2edff3d20c4134f177f134,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,6626,862e34b4fab64a2d6938a278b6df3c42a45e2a5c09a3c1138a1915a8c4f27f3b,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,2970,5e6039910dc46b5c00650b0360684860b7a55ca9023ea54ae9912a5b810d6bf0,neutral,neutral,neutral,positive,positive,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,7,406,ca04230711d60af6c2111a779e0a47c221af52ff097a194c204c9db8354f3a10,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,5084,eb7a106575274ca8f2cc48f61fa86765abf29ae8883c7493d041df6c2002233d,neutral,very positive,very positive,neutral,neutral,very positive,very positive,very positive,0,0,0,1,1,0,0
+amazon,yelp,7,95,6caf0c671506a667000f520a9da26b1d68796e26399ee7e2423713c8461ff199,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,1703,ddc6fefbc7577566a4434316252d289982b2c45705102d26d4ef9aedb5815c3e,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,6574,b6270530c0cb707057390d2ecbe7864aac2ffa5cb8802de27a6efdbae8830884,negative,neutral,neutral,positive,positive,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,7,3875,a8a77ea7db892d3252ff7485c562a2f54b37b479b762bc0c4e9c8e0da9e1b9b2,positive,positive,positive,positive,positive,positive,positive,very positive,1,1,1,1,1,1,0
+amazon,yelp,7,3520,87fb5a24e442bd6675931559114047f7e7ffb24e140b3d41f940304d04fdc224,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,1714,86fd1f69da3edd6f9585a9eac42e0c6f3710abb4a2ef93e8da0409b2739ccf0c,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,6412,afc708ab9b5f407f81fdba16515bb6ab485c71af645b60ce10b3edad312e0cb3,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,5169,5d0f705dc2428292a8e348a0b49bfca0eaaf28d5b0b56cfe31653ff5aaefc102,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,4697,2924522feba0c6cd1a09bd79e1d3e3c8dc1a15f4758b277b0407c74570c61bab,positive,neutral,neutral,positive,positive,positive,positive,positive,0,0,1,1,1,1,1
+amazon,yelp,7,4721,6279e0254c517b06c6f6dc2bbdd89445bfdf484e51f00f8e60595af858a1ac13,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,846,7fb0b29c08f01fc5adaaa310f34f101e2f679d783a3df06c7da0fbe7f9ae954a,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,7,115,d683b481ad889ce47ddc50b93576a6a0125d69ed21fcc2d04c6243c7198d260a,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,1154,162daeb8dfc0def5cb8ddc0a6c5c2e5e173e53a216a136dc3348d14883393298,positive,very positive,very positive,positive,positive,positive,very positive,very positive,0,0,1,1,1,0,0
+amazon,yelp,7,1937,a69934ed6baf14ece22e6b1e9d0419a0a7c2c5bf152c8da124330900cb0e57cb,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,7,1466,91cdadf4819a2c1e274bc2223e0695cb197359012f2dbca786622108ae8bfc91,neutral,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,22,a5a9bd59f6395f13dd545e941abb470fee2caf07780cfd09f425757b29ee01b7,negative,negative,negative,negative,negative,negative,negative,neutral,1,1,1,1,1,1,0
+amazon,yelp,7,5973,726d512d16608ec34dd02fa589e49e0956a5e296644fe191a1b8cf798e7a83f1,neutral,negative,negative,negative,negative,neutral,neutral,neutral,0,0,1,0,0,1,1
+amazon,yelp,7,6066,f3f90689914ba73232cd4848f9fb4eff2c375681672f7581bcb26edb54223c92,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,4401,24192322bd0b80aa0f1813f06457f045dd32ea5e2d03f27f4a97a13d533ee372,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,6229,0c6594c351919011a05926847cc77b05f374b3cdeac839a2160f198caf734dc6,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,6897,71df4f0a4e1b11f3f246a27b6f979f5f5326ec3b3fe157d6edef1bd63374de16,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,3067,278aac7ccf146ceae6741c4d63723215530584f55c1049cebd9aca90c02a00e6,neutral,very positive,very positive,positive,positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,7,608,0ce2db6d73c1c526103d57d6d47814b98cb8428a8e713f89dfcd49c752289f99,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,6,01ea996cb9c69c8f20ec713e4fa4ef4ad0289633063c2c38524f0bfd241eef8a,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,7,4869,a8d91d1818ece6bba551a46ef65a26e0498b39f68eced8671efbc270a1c6606d,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,6564,b7cc4e47297a305da916400bc5b68134ba6ee72e75fd9aa585695ff332560f83,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,5868,916f1ae7c3a7b25e4a4202f1d24e22db9a5a98393a57d51d76d11f9a4f299e07,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,6660,4ca51b9fb3439e2282a62111940f1bb5db5fc73fdd4e5713599dfaf643f10f10,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,3255,f72eea8fc8654607dc4f8a5f35c8ebdfeb1ef27ef5138e1d7f2d7694d14211da,very positive,very positive,very positive,positive,positive,positive,very positive,very positive,1,1,0,0,0,1,1
+amazon,yelp,7,6725,d52019ee783a1dbc57ed451d0badd06adce83a431836e6bbffc0307e91607d05,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,5909,2d7d8b3beca08ee4f9463f88e7541bef7812c1812d65c83968be64a36d3a8068,very positive,very positive,very positive,positive,positive,very positive,very positive,positive,1,1,1,0,0,1,0
+amazon,yelp,7,1346,fc30474b437807572561853acd91da91124c092f809597b6a66806b136f34733,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,5823,a989ea1bf1eff3df25bb0e722885d481910d912fab9ac64a807c1abda906c8f8,positive,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,7,133,300556bb9260e7302371e65551ebb322094372270c39a26344e8656d2da949a3,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,7016,b860daf8cad900e1f958ee6c641099acf78ce60fd5ff0c0c4f8545cba3204a57,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,4306,dcde45b3f302937db66f1b9fde99ce3ce9bfe69c8e6692829fbc8e4e6b3362a8,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,3131,ae706cd0440c38e68cfa16dd85ef1566786f35ae5091240000dc97d400365943,positive,neutral,neutral,positive,positive,positive,positive,positive,0,0,1,1,1,1,1
+amazon,yelp,7,7338,4ac3116f71eaed2ffdffb3497305d192ce2d1e620e80d16f00c646c6c21aadf1,positive,positive,positive,positive,positive,very positive,positive,very positive,1,1,0,1,1,1,0
+amazon,yelp,7,33,e9e735a92fdd455b1f031166847e10dbeca52c902887c480c494b33c3daaa760,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,6945,e244e80b9c96674a93aed24970f9d68978e40e240768cdbf345eb0c87099c54c,neutral,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,7,4874,6a64bbaf750c3c76a8e4e10e25abf78a2c9c2e847c1b5f09725ef14b279550c7,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,3990,a8f6ea5f8ed91829caf32162f9ea2c22ef1dc56577239c8373b38f2398a522eb,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,1506,8b282b382610e28ef5be4968dec8aac3218211d2bf10fb8be3a002a2827ca58f,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,5252,b0eb755a627fbe841379a0aa99583c523610c91864eab320a78657e4bdbd2b1e,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,594,1ef7a23049dfa5ec7fa9f2621ed63a7948a4e01d67024eb7baa2bc62c9898371,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,7,643,97bc7f3556ebd28de607127c0c36226b795962c93a6a91d85771b93307bc1cd8,positive,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,7,7303,ffaae33b3532b6e10b964284e55793b630a012fbc9f33d2282ed296c343bd373,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,4341,8643d64de32d6ba0b87ef74b94b7d53f428fb27af91ec88002bb5ce5168f703f,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,3534,76782831aafc933a2f1f9fc91183c2a409486b5272c7147831296777e749c1e7,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,2095,e6143a616f57160b748f8c481c4789d77a8b3abac204e37c84f480699a228e48,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,4259,93f58c04fce9c050538c5f77a68b6a5f713ae4605292a19e46933af47efc846a,negative,neutral,neutral,positive,positive,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,7,5889,d09670cb7dca466b69abdb169266ac47530372c950144f0f699b65d0d2f98230,positive,neutral,neutral,positive,positive,positive,positive,positive,0,0,1,1,1,1,1
+amazon,yelp,7,5091,c2985994bbef3bfa6a727189e4df4e1bbdae8b9ec3e9a48b5c43286a2b60b2af,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,6368,c929d7821135d52d808d3e2d6093d88fa6cbe5171fa48b1e55463c1c14555ea5,very negative,very negative,very negative,negative,negative,negative,negative,negative,1,1,0,0,0,0,0
+amazon,yelp,7,2643,b79b126a6068fdb02c2b0c4b3fe942a77b1fb58288d943c112ef53e1fefa0d03,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,7131,75e4bc572443818f9fbddaeb1e999ee319fa515622ceefae688768b1c7c10c25,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,4397,1307f32e33cd474398863cbf70500ed0c095f37b9d7c498523a5c282c80f6538,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,5799,a255d097f341987508fc8fcb063385c24167463095c171f361fbcb6febe6a244,neutral,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,7,5720,dada995f1999d834f28db76195d88e58bc4242b350c78e370c4d76e3aef2b2d3,neutral,neutral,neutral,negative,negative,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,7,3124,ba61d6b100bd9039a6e134439b3146f3f2f9af2c63e8e570d65765ec7f782c8a,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,1587,e5f406a45aac6ac5ca68e801893b9c00c094b0ca748117686a90d19eaf40991d,positive,very positive,very positive,positive,positive,very positive,very positive,very positive,0,0,0,1,1,0,0
+amazon,yelp,7,2653,ea22e2a5367615b6c0d316a28dfe385b14b5115aac476841bff93a3a10d47b98,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,4135,97d8f9b50d46144dd4e9adf72f41f55bc2570b00e6812dabdac7c0811c65f6a2,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,7,1074,9b13d3ba8de7f854d1e367b9c9d4592232c638820bce076588b96cd35152e049,neutral,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,4282,636d6e7f00edac29e0aaea2c23be1a4f807f9b19fa9184eeb2c52ffe0b95db1c,positive,neutral,neutral,positive,positive,neutral,neutral,neutral,0,0,0,1,1,0,0
+amazon,yelp,7,4539,4a80cd5f26120db62eda121fb426eb2d06a4826b62683d5c8da8dcaac0ee3277,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,2756,1261a220521f62aa78539e5703a571456136e873d5fe77a488251ebf9916af63,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,4851,8f73ba2e31bc2ea7e34dcb99dcbcdf280200f65167d2abdd05e858b654ccb1bc,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,7,1780,dd86edb7d9c52195d7afde272ed80d42d4ed113816d9e36f5dc18438ab9007da,very negative,very negative,very negative,negative,negative,negative,negative,negative,1,1,0,0,0,0,0
+amazon,yelp,7,5163,736c55c692bea2b2a9bef7702b35fe5a546953ca228caa14f4adeb174a834fdb,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,358,1c660e15904be91b2f1dfef933ecc0e23d7c8082c4c41128f9087d654ae63ac0,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,5210,546b027d7504f7ac0c39ec76f0f93e2e523b03ce5f101ed9f2069812445db23d,positive,very positive,very positive,positive,positive,very positive,very positive,very positive,0,0,0,1,1,0,0
+amazon,yelp,7,6182,4934f6cd4611264b463d12fb4361e83cc9af853b5b17797c91f80f225fabc484,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,5478,78e3c9d19203075f789b79467c466e76806a43d01aec0f1b2abde901d2813796,very negative,very negative,very negative,positive,positive,negative,negative,very negative,1,1,0,0,0,0,1
+amazon,yelp,7,5154,1499560227efc83a0b7d2552a544b24d4f02980fb037c1b997258798c42a0461,neutral,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,7,7260,09e4d644f6d23fec164cb0ac016f8c0af8c7d1adb1d1f61b3c9598e6bd257866,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,3164,cd81c7e1ac9cbda980396a5e20e7b331a36881063842307a796de5dc4f204103,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,1434,c961cce3ad723b2022d5d416bc93263b3eb9c270d230d2286618e97bbf410c6f,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,7,13,84b28a25654f296ee65199f2743f00e5a69202b52910ed45a09238dab4a5682a,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,6904,e988726fff43076291b0ef5643ac58b21ba16f243d4bc9b993569d1b8bdfd748,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,7,6774,9d6f6e18121000bc1826f4bdcfc2c9819c4d23de1136e39ffa74e296164d053e,positive,neutral,neutral,positive,positive,neutral,neutral,neutral,0,0,0,1,1,0,0
+amazon,yelp,7,5573,d542c8b3c561c2d1f8e8ec88acb41b95dd33713df5b876b0b00ac8df0b84aa89,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,4501,ccadfc59b2af31e583845da96c35cf5e4fbe59b72e533414f99da5b9566c7d7a,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,4129,9f2fda830329809e0f2aa5f1acf8245caa879f780e69949fbb2776056581f21e,negative,neutral,neutral,positive,positive,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,7,2962,70c1e6ace3164e9e4033300f8256aaf53ceee6199085700d625a8352f3fe8ad0,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,5300,2ee5ed5b849a7a53b20436b381f0149b76f97e270617e42be309a8814b156beb,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,2664,8a1adba94fd97bf6affc62aa169c38ac670a206dd2d830754422289415f8c56f,neutral,very positive,very positive,positive,positive,positive,positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,7,6731,77ec8e573ade95a957504a84c367cc0d3e1517f275d525333457a4351c109d08,neutral,neutral,neutral,positive,positive,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,7,2329,e2abbade968797bbc991117532bf96754ec3cabdee48b181986aa9e29472f33f,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,7,5864,57ada637aea864e30a262958c487ea9a1ad829856b4c6a514d85c2ae4842f25c,neutral,neutral,neutral,positive,positive,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,7,6951,5dc5df804da79f085fe6124939d5def9d3d734ca803843831aa8f0b1420aa667,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,3527,3adf1e275f55323a58cd7b6b4df8dbebd9670432777d6d0fd82e5843e75e30d5,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,5416,3d3e8a85a76e97aea9db153230ebc2d458ce7bea89b0b1578aa00e1a189922ae,negative,very negative,very negative,negative,negative,negative,negative,negative,0,0,1,1,1,1,1
+amazon,yelp,7,1208,1d9670a4eaca17801d6530e9a7afc652b7cc4fa00e2f1e9f195d6c2b9ff30358,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,1737,a8e8dbb46c8d53c2c82e007da6e304a5027b5ac0046b4b9682e88cabecbc906c,neutral,neutral,neutral,positive,positive,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,7,6396,4cd2b4a4e273821079f6b4120e1ca2d42e588f464d4c8d319711e534ee895e2d,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,3200,f29e591f1beee95e204def38bcd308dbb0f91045e1ff360fe8e048c4e5f720ca,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,2032,c2d5bddaef9bf336a674dde3e6e11b7ea649901634f7e3455f0b06e544265929,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,6788,312940bde1437db58239dc0daa393db3def674e2e2e9c2f7380fb37f748227aa,positive,very positive,very positive,positive,positive,very positive,very positive,very positive,0,0,0,1,1,0,0
+amazon,yelp,7,1741,baed1520550be15c3e1e799652ae4d8e5aad15e26fe395dd23eeebae7e2a4d33,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,4933,0ebd3e2456d84673cd5a530cebe0576f4fa9c481198371d9229fb2e69f62c1dc,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,3117,66893dd8ce56cec282cdd6fa99182c94a671e11b072ec760dcc6d1c7d07254e6,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,2252,a730ec8adc4dc676751299afccedf2f643dbc76511b0fb1dc3c517270f702cd5,positive,negative,negative,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,7,4278,894947878d7788ede915893d58287dbe09aa614473db057496cc368d165d27d4,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,3954,ea353b3176ce3ff55c71d8c8c64154da18892e10df627cf4d5fdca57d1aa4c9a,very negative,very positive,very positive,positive,positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,7,6515,d5dff027f1992fc37ea239911d4fff691dc062dade0b30a3ec6f6e7f87daff4c,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,7,6571,9aa6a6e9c52c37e64d2877210a929babb2872218a12d51fd56ab64e68f431c6b,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,1467,4ed179f2a1bd117b91415411116d451cf3f33db1c538b323eb8bc6545fe00e12,very negative,very negative,very negative,negative,negative,very negative,very negative,negative,1,1,1,0,0,1,0
+amazon,yelp,7,5708,7d4442269d1f5bb75df5bb47074d031cdec84c4c6e7a1a72b42c42d3681b991d,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,7,5783,1dfd819d090bb452906038e214da3ae538771f0bf8b03f22be2ad955c789381f,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,7,475,4a408101e085aaed4ea662cea7c8067ff7683d5abcea8efa4f240a1cce382894,neutral,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,6221,c933e4f1c6c9853f68f7e1acab20621b1076eab92a01b66b381eeda90a4cde40,neutral,neutral,neutral,positive,positive,positive,positive,positive,1,1,0,0,0,0,0
+amazon,yelp,7,6797,590af59bb2b30340e1463fddcc7335f5f337baf2321a34f661b29930948a6058,positive,positive,positive,positive,positive,positive,positive,very positive,1,1,1,1,1,1,0
+amazon,yelp,7,2505,ab5191e3aaafdaf3102cd1fb6f7f9592cc288b920d6b570e68ad0e3749c9dc29,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,155,eb4107ef1d29ebff9783cfcf11b6d88634a1c4087765684b6905c55e064da5ac,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,2076,0a8ac7949575ab3be2e95b2de4f2abdcc35530aacddafd214d108a6f4ecaeaf2,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,482,1b30929582037ad8829b5e594ea2f5f80e8a072a172da8938d33fc9531c84421,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,2168,228d2cffb202648ee505b6394de5394c93e0d69668ccb6060ee99fb04991ecee,very negative,very negative,very negative,negative,negative,very negative,very negative,negative,1,1,1,0,0,1,0
+amazon,yelp,7,101,d32c785c5dbb8b2646a3ac2956a0548b4a7821317f6450067649a80271709538,very positive,positive,positive,positive,positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,7,5839,1b214c2db2aab84025ec5abe4d8956c0495cebea5eaf2bc187bae4529f5ddcaf,negative,negative,negative,negative,negative,negative,neutral,negative,1,1,1,1,1,0,1
+amazon,yelp,7,137,1f718d1037c8db8925077723012dfac65180ea5c5fe0c2bd089d39e8355faa40,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,7,7574,7d0eecd5d70067d9921435df6835b0cbac479c4bdd9d3b2c57ffc37d4c3fb0e2,negative,negative,negative,neutral,neutral,neutral,neutral,neutral,1,1,0,0,0,0,0
+amazon,yelp,7,5733,ee10c56455fa3a3e9f15920164c22e4f95aba9517a8b0d14ea7b303be6b14c23,very positive,very positive,very positive,positive,positive,very positive,very positive,very positive,1,1,1,0,0,1,1
+amazon,yelp,7,6361,11a27119d20969fabea2d2c0c808c2cff30184d3eb890b6311d90ce23f3224b5,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,6235,74a1cbbadd3584f7e53e74faf9e5b61596dbb5b52d1b4db7af1fc9675204bab8,neutral,negative,negative,negative,negative,neutral,neutral,neutral,0,0,1,0,0,1,1
+amazon,yelp,7,2560,9b72b6b2860c618dc09ca759c5ce3208ff24b7804128530b0275a15b42f3d0a3,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,5324,f92973f6917016e19f85a0fe1fb77beb43e5032e2bca840c96eddd6fe78ad72c,negative,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,7,5364,14214ddb052cd43b96aac940f434a2426fe4e572eeb03306222ffb6418e0c154,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,7297,e0f5b09beaf30cae18cf79e29ada23ae76f5de096b74f1d5e45814a5ed118f89,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,3583,37d7a40ed9e45143896ee18e91aa82fe1988d81b234d6e00448df614d5a39256,neutral,neutral,neutral,positive,positive,positive,positive,positive,1,1,0,0,0,0,0
+amazon,yelp,7,5451,6df242be87b03d4746c38107260d7701c48246d4ec60a2e125995260cd2c6d49,very negative,very negative,very negative,neutral,neutral,very negative,very negative,very positive,1,1,1,0,0,1,0
+amazon,yelp,7,5446,f2433a935aa9af68bff2585def45aa883e962051a1706d6d7938414aa7c96e16,positive,negative,negative,neutral,neutral,negative,negative,neutral,0,0,0,0,0,0,0
+amazon,yelp,7,2948,04e359b139295b010a7f4bb539995ea66c701c3229fcc671e73b363890501dac,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,7,4193,d73e0be64412486744a7b7cbbd4e1339540b6e326c9623478f34a90b3f1b2f34,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,7,847,b5fb2201ed6f8df7a8e77903799eda334ceb0b91af63527a8ac4cc440601eda5,negative,very negative,very negative,negative,negative,negative,very negative,very negative,0,0,1,1,1,0,0
+amazon,yelp,27,4606,f14959ff93e6f1bc9355971a2e0bb3e4db9cb69c0d76281a42417824063a2e34,neutral,positive,positive,neutral,neutral,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,3102,a6d269a66254b28cb0320150063e80f016e05c75b9902c1984cb561b57496654,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,4371,2a81e822422a28925db65257734ae83ac4c4f7c5f8124638ca72d1e07868a94c,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,5383,bd69af27805715ace1f4d4a3b08c30d95d8195d8a5fb686709dbf2e319b8eb39,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,27,5322,0221df58871e726ae56d448f78a281d9af58a528874b274c417b2af26814997d,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,4303,c5093cb13f44bc56a31275f8b934a4f62451e510bff8b0c640d22ef5bbdfd4b4,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,7383,4026003b57785e2100160e7cb100a8163a293327e768c0908ab5905464e67c56,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,4703,1c289966e421ff1b7aee8df45dcb8a36abb34dbe4b9f11b8e77b161e009698f4,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,459,962b30a343b201867ce025c1d5df6b7ea75c465bd6481eaa194747af848cbb8a,very negative,negative,negative,very negative,very negative,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,27,6588,8e7d44df08c9e6e63291f9d28b9b76531a8e063c1bbadd4a2af4ec10eedc5a2a,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,27,1614,255d62fe495838bdf18a1ae39857b8766bc66c7932e2c4c9a52e470ff7938533,positive,negative,negative,neutral,neutral,negative,negative,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,4769,5e3f03e56d70c8f588ecad703b01656f310e75f326ca9d078eb1f091ee8ce9ba,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,7064,23cedb53b874b21e7b80e33020f96666d29556534c1ffaf465fbf9173a3bc00d,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,6680,e6f0c94a69a6b98624d4b767825e9f8347a8b06eee3084d6c09e1052e65d77ca,positive,neutral,neutral,neutral,neutral,neutral,neutral,very positive,0,0,0,0,0,0,0
+amazon,yelp,27,3980,5db4e87a3bba0681ef188adc34c2a3085566bd6d7677a53da6a4933bf1222852,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,4125,5418ff11b40762b69b524a9ee1f7c50d98ff3dc0b283e03ffd4e788242f0983b,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,2935,f41d1d1f7bed9fab8e709e78f56f890306c32fd3f224b85409a82f1ac77a2cd7,neutral,neutral,neutral,neutral,neutral,positive,positive,positive,1,1,0,1,1,0,0
+amazon,yelp,27,1606,387dde4362d5d09a914196f631d78816dafb19c78ce32f9ca244871a099e41c6,positive,very negative,very negative,very positive,very positive,neutral,negative,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,2891,fa9c7277621d5b3398c5497b11aeaaccbfb2129ce28e784f15e7fc14ff297daf,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,7411,c17a87c51c6f8c09a9dacbbb107959e45365510350aa47ed6e0c5a7e629a328a,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,27,7471,146666bbfccc2393f77dde697c928321cb36e51da35d6ddbff2e212f96c76f5c,very negative,very negative,very negative,negative,very negative,negative,negative,negative,1,1,0,0,1,0,0
+amazon,yelp,27,2744,2449b0e168714e39f201ccbc1022dee77c2cd603f73b34ebaeee723843876ef0,negative,very negative,very negative,very negative,very negative,very negative,negative,negative,0,0,0,0,0,1,1
+amazon,yelp,27,502,befdf1c430c49f5f9028a6b8f7cea9e5461da1fcb8baf1d94623ade44c06cc51,very positive,neutral,neutral,neutral,neutral,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,27,7012,4a2f577173a12859a9b8765ada1ddf4de82665922eeaae09cd61803849499b7d,negative,negative,negative,neutral,neutral,neutral,neutral,neutral,1,1,0,0,0,0,0
+amazon,yelp,27,5807,dd4f2a2a8c0770b2e076de9117d6dce0dbf11cde6224576575ee75a797757310,neutral,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,27,5942,738c331cc466fe21dc14358b257fe12f35ee8d2be5bcfc2ab66b7de52780d1ab,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,27,6528,ecd695dcb165a0ab697c4a3abf46168a75b5f923aeb4e5574feee76388eaee17,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,6892,cd41cd057ee9ec154350e010900d4008d33d91f14e65e2dd6cd1ff13dace71df,negative,negative,negative,neutral,neutral,negative,negative,neutral,1,1,1,0,0,1,0
+amazon,yelp,27,5916,1481ae168822dcf6c7941c9899c18c82f33e5fc18eb6a7e36c33f034abcb513d,negative,neutral,neutral,very positive,very positive,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,3630,444ef668bf4a66e8f839a35994a0b968cc9fc8fc5b83d3f9e50c71fa43a1b6b4,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,1599,ed826863ee0e5047eb05288a655817290f7cfe18ebf60f1b742ec6b4089a141e,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,6233,9693f509e90696c56d2ce9784d14ee72f4e5329d603856100e1bf8ea7af7b742,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,6954,e9fe9cf76752a6cffa4e2a79540176d14d963171c48fdd8952ee76b4ddd742cd,positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,27,763,123437e633d5e255f3f8d23f97b25d3d0d329c50b16e3924d2846eb46f69d914,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,5043,5f4ab7b9e1c84a9ef4d0214c3a41f965a09715067d1bd11948be11140fb09878,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,6805,f83d92f251c1609e7cd1de63f82803b4eb13b6c8afd5d542f3344addd59182a5,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,5443,c3cfffdb30d81b4d6fca745f728dc0ded43861dbbee716e254a3be474e6156e1,positive,positive,positive,positive,positive,positive,positive,positive,1,1,1,1,1,1,1
+amazon,yelp,27,1777,fde4a321811465b5c61cc2d938c092d5d4bfd952e365c416d1a788049d52847c,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,4153,32ff9ecdddff927612a357bbb8d74a87581e7091e97be3dc104e84711ceced99,very positive,positive,positive,neutral,neutral,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,27,588,42438a14895bb3a5362537b9c347740af88f084488df9deb4e4dd5897767ea80,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,7466,c74aefa5f9bbd36cfc2c05d14e1065bb15e27997eda5eb024ea09405d1d58e3b,neutral,neutral,neutral,neutral,neutral,positive,positive,neutral,1,1,0,1,1,0,1
+amazon,yelp,27,4215,40db0801e9a7cd70a6222d8b2c377dd56bef6c67da97676b8c125b6e09d05f1c,negative,negative,negative,negative,very negative,negative,negative,negative,1,1,1,1,0,1,1
+amazon,yelp,27,1411,e63d8c59a6de2f9d41259fd435f74ad1b937eefc981c06834847ae34e0161eed,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,4197,066505fd6f7682131137cd1b3bbfaf80fa458705ebb991799d7100718f3ca76b,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,3911,941ea69f96c8c13f826e4ca38747f86c750fc0b226f4a1ebe29c98032cddac02,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,5108,b9b18d8c03804a0a3e96c732b0f5c5839b965dfbb5a68665914c60847b03d527,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,4860,2b2bd17403d046fb30b8074362b907c1aa1310bf3a1aa21c2364f7a380652117,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,2065,c2b2c064ddb22dec8612d18b74903e2c6b1240a28cd4534ceadbd1024bd60262,neutral,negative,negative,neutral,neutral,negative,negative,neutral,0,0,0,1,1,0,1
+amazon,yelp,27,286,3a90a9d959c0b179788fc5d9387e4aefa537e627c0dda604f089de9ecfea9a7f,very negative,very negative,very negative,very negative,very negative,negative,negative,negative,1,1,0,1,1,0,0
+amazon,yelp,27,1497,513eb4c438f9ee0ee1ec59aa2c71f1ecdfe2ccf59ee2f1d5abf5b3fecdd139f8,neutral,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,27,481,ad2d772e5e71730ef110a4dbb01303cff6de7581d3a0878f8115dba7f1e786b6,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,27,718,82c3236c74df84a504cff48f54637d79524a28f99b97ee3060f65c4235e4db9e,positive,neutral,neutral,neutral,neutral,neutral,positive,neutral,0,0,0,0,0,1,0
+amazon,yelp,27,6606,e4713abfeaa047b4194174b4cae63a0a48e536149d2edff3d20c4134f177f134,positive,positive,positive,neutral,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,6626,862e34b4fab64a2d6938a278b6df3c42a45e2a5c09a3c1138a1915a8c4f27f3b,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,2970,5e6039910dc46b5c00650b0360684860b7a55ca9023ea54ae9912a5b810d6bf0,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,406,ca04230711d60af6c2111a779e0a47c221af52ff097a194c204c9db8354f3a10,positive,positive,positive,neutral,neutral,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,5084,eb7a106575274ca8f2cc48f61fa86765abf29ae8883c7493d041df6c2002233d,neutral,very positive,very positive,neutral,very positive,very positive,very positive,very positive,0,0,0,1,0,0,0
+amazon,yelp,27,95,6caf0c671506a667000f520a9da26b1d68796e26399ee7e2423713c8461ff199,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,1703,ddc6fefbc7577566a4434316252d289982b2c45705102d26d4ef9aedb5815c3e,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,27,6574,b6270530c0cb707057390d2ecbe7864aac2ffa5cb8802de27a6efdbae8830884,negative,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,3875,a8a77ea7db892d3252ff7485c562a2f54b37b479b762bc0c4e9c8e0da9e1b9b2,positive,positive,positive,very positive,very positive,positive,positive,very positive,1,1,1,0,0,1,0
+amazon,yelp,27,3520,87fb5a24e442bd6675931559114047f7e7ffb24e140b3d41f940304d04fdc224,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,1714,86fd1f69da3edd6f9585a9eac42e0c6f3710abb4a2ef93e8da0409b2739ccf0c,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,6412,afc708ab9b5f407f81fdba16515bb6ab485c71af645b60ce10b3edad312e0cb3,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,5169,5d0f705dc2428292a8e348a0b49bfca0eaaf28d5b0b56cfe31653ff5aaefc102,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,4697,2924522feba0c6cd1a09bd79e1d3e3c8dc1a15f4758b277b0407c74570c61bab,positive,neutral,neutral,very positive,very positive,positive,positive,positive,0,0,1,0,0,1,1
+amazon,yelp,27,4721,6279e0254c517b06c6f6dc2bbdd89445bfdf484e51f00f8e60595af858a1ac13,positive,positive,positive,positive,very positive,positive,positive,positive,1,1,1,1,0,1,1
+amazon,yelp,27,846,7fb0b29c08f01fc5adaaa310f34f101e2f679d783a3df06c7da0fbe7f9ae954a,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,27,115,d683b481ad889ce47ddc50b93576a6a0125d69ed21fcc2d04c6243c7198d260a,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,1154,162daeb8dfc0def5cb8ddc0a6c5c2e5e173e53a216a136dc3348d14883393298,positive,very positive,very positive,very positive,very positive,positive,very positive,very positive,0,0,1,0,0,0,0
+amazon,yelp,27,1937,a69934ed6baf14ece22e6b1e9d0419a0a7c2c5bf152c8da124330900cb0e57cb,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,27,1466,91cdadf4819a2c1e274bc2223e0695cb197359012f2dbca786622108ae8bfc91,neutral,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,27,22,a5a9bd59f6395f13dd545e941abb470fee2caf07780cfd09f425757b29ee01b7,negative,negative,negative,neutral,neutral,negative,negative,neutral,1,1,1,0,0,1,0
+amazon,yelp,27,5973,726d512d16608ec34dd02fa589e49e0956a5e296644fe191a1b8cf798e7a83f1,neutral,negative,negative,neutral,neutral,neutral,neutral,neutral,0,0,1,1,1,1,1
+amazon,yelp,27,6066,f3f90689914ba73232cd4848f9fb4eff2c375681672f7581bcb26edb54223c92,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,4401,24192322bd0b80aa0f1813f06457f045dd32ea5e2d03f27f4a97a13d533ee372,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,6229,0c6594c351919011a05926847cc77b05f374b3cdeac839a2160f198caf734dc6,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,6897,71df4f0a4e1b11f3f246a27b6f979f5f5326ec3b3fe157d6edef1bd63374de16,very negative,very negative,very negative,negative,very negative,very negative,very negative,very negative,1,1,1,0,1,1,1
+amazon,yelp,27,3067,278aac7ccf146ceae6741c4d63723215530584f55c1049cebd9aca90c02a00e6,neutral,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,27,608,0ce2db6d73c1c526103d57d6d47814b98cb8428a8e713f89dfcd49c752289f99,positive,positive,positive,neutral,neutral,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,6,01ea996cb9c69c8f20ec713e4fa4ef4ad0289633063c2c38524f0bfd241eef8a,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,4869,a8d91d1818ece6bba551a46ef65a26e0498b39f68eced8671efbc270a1c6606d,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,6564,b7cc4e47297a305da916400bc5b68134ba6ee72e75fd9aa585695ff332560f83,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,5868,916f1ae7c3a7b25e4a4202f1d24e22db9a5a98393a57d51d76d11f9a4f299e07,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,6660,4ca51b9fb3439e2282a62111940f1bb5db5fc73fdd4e5713599dfaf643f10f10,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,3255,f72eea8fc8654607dc4f8a5f35c8ebdfeb1ef27ef5138e1d7f2d7694d14211da,very positive,very positive,very positive,very positive,very positive,positive,very positive,very positive,1,1,0,1,1,1,1
+amazon,yelp,27,6725,d52019ee783a1dbc57ed451d0badd06adce83a431836e6bbffc0307e91607d05,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,5909,2d7d8b3beca08ee4f9463f88e7541bef7812c1812d65c83968be64a36d3a8068,very positive,very positive,very positive,very positive,very positive,very positive,very positive,positive,1,1,1,1,1,1,0
+amazon,yelp,27,1346,fc30474b437807572561853acd91da91124c092f809597b6a66806b136f34733,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,5823,a989ea1bf1eff3df25bb0e722885d481910d912fab9ac64a807c1abda906c8f8,positive,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,133,300556bb9260e7302371e65551ebb322094372270c39a26344e8656d2da949a3,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,27,7016,b860daf8cad900e1f958ee6c641099acf78ce60fd5ff0c0c4f8545cba3204a57,positive,positive,positive,neutral,neutral,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,4306,dcde45b3f302937db66f1b9fde99ce3ce9bfe69c8e6692829fbc8e4e6b3362a8,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,3131,ae706cd0440c38e68cfa16dd85ef1566786f35ae5091240000dc97d400365943,positive,neutral,neutral,neutral,neutral,positive,positive,positive,0,0,1,0,0,1,1
+amazon,yelp,27,7338,4ac3116f71eaed2ffdffb3497305d192ce2d1e620e80d16f00c646c6c21aadf1,positive,positive,positive,neutral,very positive,very positive,positive,very positive,1,1,0,0,0,1,0
+amazon,yelp,27,33,e9e735a92fdd455b1f031166847e10dbeca52c902887c480c494b33c3daaa760,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,6945,e244e80b9c96674a93aed24970f9d68978e40e240768cdbf345eb0c87099c54c,neutral,negative,negative,neutral,neutral,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,27,4874,6a64bbaf750c3c76a8e4e10e25abf78a2c9c2e847c1b5f09725ef14b279550c7,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,3990,a8f6ea5f8ed91829caf32162f9ea2c22ef1dc56577239c8373b38f2398a522eb,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,1506,8b282b382610e28ef5be4968dec8aac3218211d2bf10fb8be3a002a2827ca58f,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,5252,b0eb755a627fbe841379a0aa99583c523610c91864eab320a78657e4bdbd2b1e,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,594,1ef7a23049dfa5ec7fa9f2621ed63a7948a4e01d67024eb7baa2bc62c9898371,very negative,negative,negative,negative,very negative,negative,negative,negative,0,0,0,0,1,0,0
+amazon,yelp,27,643,97bc7f3556ebd28de607127c0c36226b795962c93a6a91d85771b93307bc1cd8,positive,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,7303,ffaae33b3532b6e10b964284e55793b630a012fbc9f33d2282ed296c343bd373,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,27,4341,8643d64de32d6ba0b87ef74b94b7d53f428fb27af91ec88002bb5ce5168f703f,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,3534,76782831aafc933a2f1f9fc91183c2a409486b5272c7147831296777e749c1e7,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,2095,e6143a616f57160b748f8c481c4789d77a8b3abac204e37c84f480699a228e48,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,4259,93f58c04fce9c050538c5f77a68b6a5f713ae4605292a19e46933af47efc846a,negative,neutral,neutral,neutral,very positive,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,5889,d09670cb7dca466b69abdb169266ac47530372c950144f0f699b65d0d2f98230,positive,neutral,neutral,neutral,neutral,positive,positive,positive,0,0,1,0,0,1,1
+amazon,yelp,27,5091,c2985994bbef3bfa6a727189e4df4e1bbdae8b9ec3e9a48b5c43286a2b60b2af,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,6368,c929d7821135d52d808d3e2d6093d88fa6cbe5171fa48b1e55463c1c14555ea5,very negative,very negative,very negative,neutral,neutral,negative,negative,negative,1,1,0,0,0,0,0
+amazon,yelp,27,2643,b79b126a6068fdb02c2b0c4b3fe942a77b1fb58288d943c112ef53e1fefa0d03,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,7131,75e4bc572443818f9fbddaeb1e999ee319fa515622ceefae688768b1c7c10c25,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,4397,1307f32e33cd474398863cbf70500ed0c095f37b9d7c498523a5c282c80f6538,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,5799,a255d097f341987508fc8fcb063385c24167463095c171f361fbcb6febe6a244,neutral,negative,negative,neutral,neutral,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,27,5720,dada995f1999d834f28db76195d88e58bc4242b350c78e370c4d76e3aef2b2d3,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,3124,ba61d6b100bd9039a6e134439b3146f3f2f9af2c63e8e570d65765ec7f782c8a,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,27,1587,e5f406a45aac6ac5ca68e801893b9c00c094b0ca748117686a90d19eaf40991d,positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,27,2653,ea22e2a5367615b6c0d316a28dfe385b14b5115aac476841bff93a3a10d47b98,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,4135,97d8f9b50d46144dd4e9adf72f41f55bc2570b00e6812dabdac7c0811c65f6a2,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,1074,9b13d3ba8de7f854d1e367b9c9d4592232c638820bce076588b96cd35152e049,neutral,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,27,4282,636d6e7f00edac29e0aaea2c23be1a4f807f9b19fa9184eeb2c52ffe0b95db1c,positive,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,4539,4a80cd5f26120db62eda121fb426eb2d06a4826b62683d5c8da8dcaac0ee3277,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,2756,1261a220521f62aa78539e5703a571456136e873d5fe77a488251ebf9916af63,positive,positive,positive,neutral,neutral,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,4851,8f73ba2e31bc2ea7e34dcb99dcbcdf280200f65167d2abdd05e858b654ccb1bc,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,1780,dd86edb7d9c52195d7afde272ed80d42d4ed113816d9e36f5dc18438ab9007da,very negative,very negative,very negative,very negative,very negative,negative,negative,negative,1,1,0,1,1,0,0
+amazon,yelp,27,5163,736c55c692bea2b2a9bef7702b35fe5a546953ca228caa14f4adeb174a834fdb,negative,very negative,very negative,neutral,neutral,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,27,358,1c660e15904be91b2f1dfef933ecc0e23d7c8082c4c41128f9087d654ae63ac0,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,5210,546b027d7504f7ac0c39ec76f0f93e2e523b03ce5f101ed9f2069812445db23d,positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,27,6182,4934f6cd4611264b463d12fb4361e83cc9af853b5b17797c91f80f225fabc484,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,5478,78e3c9d19203075f789b79467c466e76806a43d01aec0f1b2abde901d2813796,very negative,very negative,very negative,neutral,neutral,negative,negative,very negative,1,1,0,0,0,0,1
+amazon,yelp,27,5154,1499560227efc83a0b7d2552a544b24d4f02980fb037c1b997258798c42a0461,neutral,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,27,7260,09e4d644f6d23fec164cb0ac016f8c0af8c7d1adb1d1f61b3c9598e6bd257866,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,3164,cd81c7e1ac9cbda980396a5e20e7b331a36881063842307a796de5dc4f204103,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,27,1434,c961cce3ad723b2022d5d416bc93263b3eb9c270d230d2286618e97bbf410c6f,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,13,84b28a25654f296ee65199f2743f00e5a69202b52910ed45a09238dab4a5682a,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,6904,e988726fff43076291b0ef5643ac58b21ba16f243d4bc9b993569d1b8bdfd748,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,6774,9d6f6e18121000bc1826f4bdcfc2c9819c4d23de1136e39ffa74e296164d053e,positive,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,5573,d542c8b3c561c2d1f8e8ec88acb41b95dd33713df5b876b0b00ac8df0b84aa89,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,27,4501,ccadfc59b2af31e583845da96c35cf5e4fbe59b72e533414f99da5b9566c7d7a,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,27,4129,9f2fda830329809e0f2aa5f1acf8245caa879f780e69949fbb2776056581f21e,negative,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,2962,70c1e6ace3164e9e4033300f8256aaf53ceee6199085700d625a8352f3fe8ad0,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,5300,2ee5ed5b849a7a53b20436b381f0149b76f97e270617e42be309a8814b156beb,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,2664,8a1adba94fd97bf6affc62aa169c38ac670a206dd2d830754422289415f8c56f,neutral,very positive,very positive,very positive,very positive,positive,positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,27,6731,77ec8e573ade95a957504a84c367cc0d3e1517f275d525333457a4351c109d08,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,2329,e2abbade968797bbc991117532bf96754ec3cabdee48b181986aa9e29472f33f,very negative,negative,negative,neutral,neutral,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,27,5864,57ada637aea864e30a262958c487ea9a1ad829856b4c6a514d85c2ae4842f25c,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,6951,5dc5df804da79f085fe6124939d5def9d3d734ca803843831aa8f0b1420aa667,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,3527,3adf1e275f55323a58cd7b6b4df8dbebd9670432777d6d0fd82e5843e75e30d5,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,5416,3d3e8a85a76e97aea9db153230ebc2d458ce7bea89b0b1578aa00e1a189922ae,negative,very negative,very negative,very negative,very negative,negative,negative,negative,0,0,1,0,0,1,1
+amazon,yelp,27,1208,1d9670a4eaca17801d6530e9a7afc652b7cc4fa00e2f1e9f195d6c2b9ff30358,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,1737,a8e8dbb46c8d53c2c82e007da6e304a5027b5ac0046b4b9682e88cabecbc906c,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,6396,4cd2b4a4e273821079f6b4120e1ca2d42e588f464d4c8d319711e534ee895e2d,negative,very negative,very negative,negative,negative,very negative,very negative,very negative,0,0,0,1,1,0,0
+amazon,yelp,27,3200,f29e591f1beee95e204def38bcd308dbb0f91045e1ff360fe8e048c4e5f720ca,positive,positive,positive,neutral,neutral,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,2032,c2d5bddaef9bf336a674dde3e6e11b7ea649901634f7e3455f0b06e544265929,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,6788,312940bde1437db58239dc0daa393db3def674e2e2e9c2f7380fb37f748227aa,positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,27,1741,baed1520550be15c3e1e799652ae4d8e5aad15e26fe395dd23eeebae7e2a4d33,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,4933,0ebd3e2456d84673cd5a530cebe0576f4fa9c481198371d9229fb2e69f62c1dc,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,27,3117,66893dd8ce56cec282cdd6fa99182c94a671e11b072ec760dcc6d1c7d07254e6,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,2252,a730ec8adc4dc676751299afccedf2f643dbc76511b0fb1dc3c517270f702cd5,positive,negative,negative,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,4278,894947878d7788ede915893d58287dbe09aa614473db057496cc368d165d27d4,negative,negative,negative,negative,negative,negative,negative,negative,1,1,1,1,1,1,1
+amazon,yelp,27,3954,ea353b3176ce3ff55c71d8c8c64154da18892e10df627cf4d5fdca57d1aa4c9a,very negative,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,27,6515,d5dff027f1992fc37ea239911d4fff691dc062dade0b30a3ec6f6e7f87daff4c,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,27,6571,9aa6a6e9c52c37e64d2877210a929babb2872218a12d51fd56ab64e68f431c6b,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,1467,4ed179f2a1bd117b91415411116d451cf3f33db1c538b323eb8bc6545fe00e12,very negative,very negative,very negative,negative,negative,very negative,very negative,negative,1,1,1,0,0,1,0
+amazon,yelp,27,5708,7d4442269d1f5bb75df5bb47074d031cdec84c4c6e7a1a72b42c42d3681b991d,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,27,5783,1dfd819d090bb452906038e214da3ae538771f0bf8b03f22be2ad955c789381f,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,27,475,4a408101e085aaed4ea662cea7c8067ff7683d5abcea8efa4f240a1cce382894,neutral,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,27,6221,c933e4f1c6c9853f68f7e1acab20621b1076eab92a01b66b381eeda90a4cde40,neutral,neutral,neutral,neutral,neutral,positive,positive,positive,1,1,0,1,1,0,0
+amazon,yelp,27,6797,590af59bb2b30340e1463fddcc7335f5f337baf2321a34f661b29930948a6058,positive,positive,positive,very positive,very positive,positive,positive,very positive,1,1,1,0,0,1,0
+amazon,yelp,27,2505,ab5191e3aaafdaf3102cd1fb6f7f9592cc288b920d6b570e68ad0e3749c9dc29,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,27,155,eb4107ef1d29ebff9783cfcf11b6d88634a1c4087765684b6905c55e064da5ac,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,2076,0a8ac7949575ab3be2e95b2de4f2abdcc35530aacddafd214d108a6f4ecaeaf2,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,482,1b30929582037ad8829b5e594ea2f5f80e8a072a172da8938d33fc9531c84421,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,2168,228d2cffb202648ee505b6394de5394c93e0d69668ccb6060ee99fb04991ecee,very negative,very negative,very negative,very negative,very negative,very negative,very negative,negative,1,1,1,1,1,1,0
+amazon,yelp,27,101,d32c785c5dbb8b2646a3ac2956a0548b4a7821317f6450067649a80271709538,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,27,5839,1b214c2db2aab84025ec5abe4d8956c0495cebea5eaf2bc187bae4529f5ddcaf,negative,negative,negative,very negative,very negative,negative,neutral,negative,1,1,1,0,0,0,1
+amazon,yelp,27,137,1f718d1037c8db8925077723012dfac65180ea5c5fe0c2bd089d39e8355faa40,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,27,7574,7d0eecd5d70067d9921435df6835b0cbac479c4bdd9d3b2c57ffc37d4c3fb0e2,negative,negative,negative,neutral,neutral,neutral,neutral,neutral,1,1,0,0,0,0,0
+amazon,yelp,27,5733,ee10c56455fa3a3e9f15920164c22e4f95aba9517a8b0d14ea7b303be6b14c23,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,27,6361,11a27119d20969fabea2d2c0c808c2cff30184d3eb890b6311d90ce23f3224b5,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,6235,74a1cbbadd3584f7e53e74faf9e5b61596dbb5b52d1b4db7af1fc9675204bab8,neutral,negative,negative,neutral,neutral,neutral,neutral,neutral,0,0,1,1,1,1,1
+amazon,yelp,27,2560,9b72b6b2860c618dc09ca759c5ce3208ff24b7804128530b0275a15b42f3d0a3,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,5324,f92973f6917016e19f85a0fe1fb77beb43e5032e2bca840c96eddd6fe78ad72c,negative,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,5364,14214ddb052cd43b96aac940f434a2426fe4e572eeb03306222ffb6418e0c154,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,27,7297,e0f5b09beaf30cae18cf79e29ada23ae76f5de096b74f1d5e45814a5ed118f89,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,27,3583,37d7a40ed9e45143896ee18e91aa82fe1988d81b234d6e00448df614d5a39256,neutral,neutral,neutral,very positive,very positive,positive,positive,positive,1,1,0,0,0,0,0
+amazon,yelp,27,5451,6df242be87b03d4746c38107260d7701c48246d4ec60a2e125995260cd2c6d49,very negative,very negative,very negative,neutral,neutral,very negative,very negative,very positive,1,1,1,0,0,1,0
+amazon,yelp,27,5446,f2433a935aa9af68bff2585def45aa883e962051a1706d6d7938414aa7c96e16,positive,negative,negative,neutral,neutral,negative,negative,neutral,0,0,0,0,0,0,0
+amazon,yelp,27,2948,04e359b139295b010a7f4bb539995ea66c701c3229fcc671e73b363890501dac,very negative,very negative,very negative,negative,negative,very negative,very negative,very negative,1,1,1,0,0,1,1
+amazon,yelp,27,4193,d73e0be64412486744a7b7cbbd4e1339540b6e326c9623478f34a90b3f1b2f34,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,27,847,b5fb2201ed6f8df7a8e77903799eda334ceb0b91af63527a8ac4cc440601eda5,negative,very negative,very negative,neutral,neutral,negative,very negative,very negative,0,0,1,0,0,0,0
+amazon,yelp,47,4606,f14959ff93e6f1bc9355971a2e0bb3e4db9cb69c0d76281a42417824063a2e34,neutral,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,47,3102,a6d269a66254b28cb0320150063e80f016e05c75b9902c1984cb561b57496654,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,4371,2a81e822422a28925db65257734ae83ac4c4f7c5f8124638ca72d1e07868a94c,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,5383,bd69af27805715ace1f4d4a3b08c30d95d8195d8a5fb686709dbf2e319b8eb39,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,5322,0221df58871e726ae56d448f78a281d9af58a528874b274c417b2af26814997d,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,4303,c5093cb13f44bc56a31275f8b934a4f62451e510bff8b0c640d22ef5bbdfd4b4,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,7383,4026003b57785e2100160e7cb100a8163a293327e768c0908ab5905464e67c56,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,4703,1c289966e421ff1b7aee8df45dcb8a36abb34dbe4b9f11b8e77b161e009698f4,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,459,962b30a343b201867ce025c1d5df6b7ea75c465bd6481eaa194747af848cbb8a,very negative,negative,negative,very negative,very negative,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,47,6588,8e7d44df08c9e6e63291f9d28b9b76531a8e063c1bbadd4a2af4ec10eedc5a2a,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,1614,255d62fe495838bdf18a1ae39857b8766bc66c7932e2c4c9a52e470ff7938533,positive,negative,negative,very positive,very positive,negative,negative,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,4769,5e3f03e56d70c8f588ecad703b01656f310e75f326ca9d078eb1f091ee8ce9ba,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,7064,23cedb53b874b21e7b80e33020f96666d29556534c1ffaf465fbf9173a3bc00d,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,6680,e6f0c94a69a6b98624d4b767825e9f8347a8b06eee3084d6c09e1052e65d77ca,positive,neutral,neutral,very positive,very positive,neutral,neutral,very positive,0,0,0,0,0,0,0
+amazon,yelp,47,3980,5db4e87a3bba0681ef188adc34c2a3085566bd6d7677a53da6a4933bf1222852,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,4125,5418ff11b40762b69b524a9ee1f7c50d98ff3dc0b283e03ffd4e788242f0983b,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,2935,f41d1d1f7bed9fab8e709e78f56f890306c32fd3f224b85409a82f1ac77a2cd7,neutral,neutral,neutral,neutral,neutral,positive,positive,positive,1,1,0,1,1,0,0
+amazon,yelp,47,1606,387dde4362d5d09a914196f631d78816dafb19c78ce32f9ca244871a099e41c6,positive,very negative,very negative,very positive,very positive,neutral,negative,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,2891,fa9c7277621d5b3398c5497b11aeaaccbfb2129ce28e784f15e7fc14ff297daf,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,7411,c17a87c51c6f8c09a9dacbbb107959e45365510350aa47ed6e0c5a7e629a328a,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,7471,146666bbfccc2393f77dde697c928321cb36e51da35d6ddbff2e212f96c76f5c,very negative,very negative,very negative,very negative,very negative,negative,negative,negative,1,1,0,1,1,0,0
+amazon,yelp,47,2744,2449b0e168714e39f201ccbc1022dee77c2cd603f73b34ebaeee723843876ef0,negative,very negative,very negative,very negative,very negative,very negative,negative,negative,0,0,0,0,0,1,1
+amazon,yelp,47,502,befdf1c430c49f5f9028a6b8f7cea9e5461da1fcb8baf1d94623ade44c06cc51,very positive,neutral,neutral,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,7012,4a2f577173a12859a9b8765ada1ddf4de82665922eeaae09cd61803849499b7d,negative,negative,negative,neutral,very negative,neutral,neutral,neutral,1,1,0,0,0,0,0
+amazon,yelp,47,5807,dd4f2a2a8c0770b2e076de9117d6dce0dbf11cde6224576575ee75a797757310,neutral,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,47,5942,738c331cc466fe21dc14358b257fe12f35ee8d2be5bcfc2ab66b7de52780d1ab,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,6528,ecd695dcb165a0ab697c4a3abf46168a75b5f923aeb4e5574feee76388eaee17,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,6892,cd41cd057ee9ec154350e010900d4008d33d91f14e65e2dd6cd1ff13dace71df,negative,negative,negative,neutral,neutral,negative,negative,neutral,1,1,1,0,0,1,0
+amazon,yelp,47,5916,1481ae168822dcf6c7941c9899c18c82f33e5fc18eb6a7e36c33f034abcb513d,negative,neutral,neutral,very negative,very negative,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,3630,444ef668bf4a66e8f839a35994a0b968cc9fc8fc5b83d3f9e50c71fa43a1b6b4,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,1599,ed826863ee0e5047eb05288a655817290f7cfe18ebf60f1b742ec6b4089a141e,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,6233,9693f509e90696c56d2ce9784d14ee72f4e5329d603856100e1bf8ea7af7b742,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,47,6954,e9fe9cf76752a6cffa4e2a79540176d14d963171c48fdd8952ee76b4ddd742cd,positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,47,763,123437e633d5e255f3f8d23f97b25d3d0d329c50b16e3924d2846eb46f69d914,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,5043,5f4ab7b9e1c84a9ef4d0214c3a41f965a09715067d1bd11948be11140fb09878,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,6805,f83d92f251c1609e7cd1de63f82803b4eb13b6c8afd5d542f3344addd59182a5,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,5443,c3cfffdb30d81b4d6fca745f728dc0ded43861dbbee716e254a3be474e6156e1,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,1777,fde4a321811465b5c61cc2d938c092d5d4bfd952e365c416d1a788049d52847c,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,4153,32ff9ecdddff927612a357bbb8d74a87581e7091e97be3dc104e84711ceced99,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,588,42438a14895bb3a5362537b9c347740af88f084488df9deb4e4dd5897767ea80,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,7466,c74aefa5f9bbd36cfc2c05d14e1065bb15e27997eda5eb024ea09405d1d58e3b,neutral,neutral,neutral,neutral,neutral,positive,positive,neutral,1,1,0,1,1,0,1
+amazon,yelp,47,4215,40db0801e9a7cd70a6222d8b2c377dd56bef6c67da97676b8c125b6e09d05f1c,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,1411,e63d8c59a6de2f9d41259fd435f74ad1b937eefc981c06834847ae34e0161eed,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,4197,066505fd6f7682131137cd1b3bbfaf80fa458705ebb991799d7100718f3ca76b,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,3911,941ea69f96c8c13f826e4ca38747f86c750fc0b226f4a1ebe29c98032cddac02,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,5108,b9b18d8c03804a0a3e96c732b0f5c5839b965dfbb5a68665914c60847b03d527,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,4860,2b2bd17403d046fb30b8074362b907c1aa1310bf3a1aa21c2364f7a380652117,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,2065,c2b2c064ddb22dec8612d18b74903e2c6b1240a28cd4534ceadbd1024bd60262,neutral,negative,negative,very negative,very negative,negative,negative,neutral,0,0,0,0,0,0,1
+amazon,yelp,47,286,3a90a9d959c0b179788fc5d9387e4aefa537e627c0dda604f089de9ecfea9a7f,very negative,very negative,very negative,very negative,very negative,negative,negative,negative,1,1,0,1,1,0,0
+amazon,yelp,47,1497,513eb4c438f9ee0ee1ec59aa2c71f1ecdfe2ccf59ee2f1d5abf5b3fecdd139f8,neutral,negative,negative,neutral,neutral,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,47,481,ad2d772e5e71730ef110a4dbb01303cff6de7581d3a0878f8115dba7f1e786b6,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,718,82c3236c74df84a504cff48f54637d79524a28f99b97ee3060f65c4235e4db9e,positive,neutral,neutral,very positive,very positive,neutral,positive,neutral,0,0,0,0,0,1,0
+amazon,yelp,47,6606,e4713abfeaa047b4194174b4cae63a0a48e536149d2edff3d20c4134f177f134,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,6626,862e34b4fab64a2d6938a278b6df3c42a45e2a5c09a3c1138a1915a8c4f27f3b,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,2970,5e6039910dc46b5c00650b0360684860b7a55ca9023ea54ae9912a5b810d6bf0,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,47,406,ca04230711d60af6c2111a779e0a47c221af52ff097a194c204c9db8354f3a10,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,5084,eb7a106575274ca8f2cc48f61fa86765abf29ae8883c7493d041df6c2002233d,neutral,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,47,95,6caf0c671506a667000f520a9da26b1d68796e26399ee7e2423713c8461ff199,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,1703,ddc6fefbc7577566a4434316252d289982b2c45705102d26d4ef9aedb5815c3e,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,6574,b6270530c0cb707057390d2ecbe7864aac2ffa5cb8802de27a6efdbae8830884,negative,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,3875,a8a77ea7db892d3252ff7485c562a2f54b37b479b762bc0c4e9c8e0da9e1b9b2,positive,positive,positive,very positive,very positive,positive,positive,very positive,1,1,1,0,0,1,0
+amazon,yelp,47,3520,87fb5a24e442bd6675931559114047f7e7ffb24e140b3d41f940304d04fdc224,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,1714,86fd1f69da3edd6f9585a9eac42e0c6f3710abb4a2ef93e8da0409b2739ccf0c,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,6412,afc708ab9b5f407f81fdba16515bb6ab485c71af645b60ce10b3edad312e0cb3,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,5169,5d0f705dc2428292a8e348a0b49bfca0eaaf28d5b0b56cfe31653ff5aaefc102,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,4697,2924522feba0c6cd1a09bd79e1d3e3c8dc1a15f4758b277b0407c74570c61bab,positive,neutral,neutral,very positive,very positive,positive,positive,positive,0,0,1,0,0,1,1
+amazon,yelp,47,4721,6279e0254c517b06c6f6dc2bbdd89445bfdf484e51f00f8e60595af858a1ac13,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,846,7fb0b29c08f01fc5adaaa310f34f101e2f679d783a3df06c7da0fbe7f9ae954a,very negative,negative,negative,very negative,very negative,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,47,115,d683b481ad889ce47ddc50b93576a6a0125d69ed21fcc2d04c6243c7198d260a,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,1154,162daeb8dfc0def5cb8ddc0a6c5c2e5e173e53a216a136dc3348d14883393298,positive,very positive,very positive,very positive,very positive,positive,very positive,very positive,0,0,1,0,0,0,0
+amazon,yelp,47,1937,a69934ed6baf14ece22e6b1e9d0419a0a7c2c5bf152c8da124330900cb0e57cb,very negative,negative,negative,negative,negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,47,1466,91cdadf4819a2c1e274bc2223e0695cb197359012f2dbca786622108ae8bfc91,neutral,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,47,22,a5a9bd59f6395f13dd545e941abb470fee2caf07780cfd09f425757b29ee01b7,negative,negative,negative,very negative,very negative,negative,negative,neutral,1,1,1,0,0,1,0
+amazon,yelp,47,5973,726d512d16608ec34dd02fa589e49e0956a5e296644fe191a1b8cf798e7a83f1,neutral,negative,negative,neutral,neutral,neutral,neutral,neutral,0,0,1,1,1,1,1
+amazon,yelp,47,6066,f3f90689914ba73232cd4848f9fb4eff2c375681672f7581bcb26edb54223c92,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,4401,24192322bd0b80aa0f1813f06457f045dd32ea5e2d03f27f4a97a13d533ee372,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,6229,0c6594c351919011a05926847cc77b05f374b3cdeac839a2160f198caf734dc6,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,6897,71df4f0a4e1b11f3f246a27b6f979f5f5326ec3b3fe157d6edef1bd63374de16,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,3067,278aac7ccf146ceae6741c4d63723215530584f55c1049cebd9aca90c02a00e6,neutral,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,47,608,0ce2db6d73c1c526103d57d6d47814b98cb8428a8e713f89dfcd49c752289f99,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,6,01ea996cb9c69c8f20ec713e4fa4ef4ad0289633063c2c38524f0bfd241eef8a,neutral,neutral,neutral,very positive,very positive,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,47,4869,a8d91d1818ece6bba551a46ef65a26e0498b39f68eced8671efbc270a1c6606d,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,6564,b7cc4e47297a305da916400bc5b68134ba6ee72e75fd9aa585695ff332560f83,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,5868,916f1ae7c3a7b25e4a4202f1d24e22db9a5a98393a57d51d76d11f9a4f299e07,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,6660,4ca51b9fb3439e2282a62111940f1bb5db5fc73fdd4e5713599dfaf643f10f10,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,3255,f72eea8fc8654607dc4f8a5f35c8ebdfeb1ef27ef5138e1d7f2d7694d14211da,very positive,very positive,very positive,very positive,very positive,positive,very positive,very positive,1,1,0,1,1,1,1
+amazon,yelp,47,6725,d52019ee783a1dbc57ed451d0badd06adce83a431836e6bbffc0307e91607d05,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,5909,2d7d8b3beca08ee4f9463f88e7541bef7812c1812d65c83968be64a36d3a8068,very positive,very positive,very positive,very positive,very positive,very positive,very positive,positive,1,1,1,1,1,1,0
+amazon,yelp,47,1346,fc30474b437807572561853acd91da91124c092f809597b6a66806b136f34733,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,5823,a989ea1bf1eff3df25bb0e722885d481910d912fab9ac64a807c1abda906c8f8,positive,neutral,neutral,neutral,very positive,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,133,300556bb9260e7302371e65551ebb322094372270c39a26344e8656d2da949a3,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,7016,b860daf8cad900e1f958ee6c641099acf78ce60fd5ff0c0c4f8545cba3204a57,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,4306,dcde45b3f302937db66f1b9fde99ce3ce9bfe69c8e6692829fbc8e4e6b3362a8,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,3131,ae706cd0440c38e68cfa16dd85ef1566786f35ae5091240000dc97d400365943,positive,neutral,neutral,very positive,very positive,positive,positive,positive,0,0,1,0,0,1,1
+amazon,yelp,47,7338,4ac3116f71eaed2ffdffb3497305d192ce2d1e620e80d16f00c646c6c21aadf1,positive,positive,positive,very positive,very positive,very positive,positive,very positive,1,1,0,0,0,1,0
+amazon,yelp,47,33,e9e735a92fdd455b1f031166847e10dbeca52c902887c480c494b33c3daaa760,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,6945,e244e80b9c96674a93aed24970f9d68978e40e240768cdbf345eb0c87099c54c,neutral,negative,negative,neutral,neutral,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,47,4874,6a64bbaf750c3c76a8e4e10e25abf78a2c9c2e847c1b5f09725ef14b279550c7,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,3990,a8f6ea5f8ed91829caf32162f9ea2c22ef1dc56577239c8373b38f2398a522eb,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,1506,8b282b382610e28ef5be4968dec8aac3218211d2bf10fb8be3a002a2827ca58f,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,5252,b0eb755a627fbe841379a0aa99583c523610c91864eab320a78657e4bdbd2b1e,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,594,1ef7a23049dfa5ec7fa9f2621ed63a7948a4e01d67024eb7baa2bc62c9898371,very negative,negative,negative,very negative,very negative,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,47,643,97bc7f3556ebd28de607127c0c36226b795962c93a6a91d85771b93307bc1cd8,positive,neutral,neutral,very positive,very positive,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,7303,ffaae33b3532b6e10b964284e55793b630a012fbc9f33d2282ed296c343bd373,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,4341,8643d64de32d6ba0b87ef74b94b7d53f428fb27af91ec88002bb5ce5168f703f,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,3534,76782831aafc933a2f1f9fc91183c2a409486b5272c7147831296777e749c1e7,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,2095,e6143a616f57160b748f8c481c4789d77a8b3abac204e37c84f480699a228e48,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,4259,93f58c04fce9c050538c5f77a68b6a5f713ae4605292a19e46933af47efc846a,negative,neutral,neutral,very negative,very negative,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,5889,d09670cb7dca466b69abdb169266ac47530372c950144f0f699b65d0d2f98230,positive,neutral,neutral,very positive,very positive,positive,positive,positive,0,0,1,0,0,1,1
+amazon,yelp,47,5091,c2985994bbef3bfa6a727189e4df4e1bbdae8b9ec3e9a48b5c43286a2b60b2af,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,6368,c929d7821135d52d808d3e2d6093d88fa6cbe5171fa48b1e55463c1c14555ea5,very negative,very negative,very negative,very negative,very negative,negative,negative,negative,1,1,0,1,1,0,0
+amazon,yelp,47,2643,b79b126a6068fdb02c2b0c4b3fe942a77b1fb58288d943c112ef53e1fefa0d03,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,7131,75e4bc572443818f9fbddaeb1e999ee319fa515622ceefae688768b1c7c10c25,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,4397,1307f32e33cd474398863cbf70500ed0c095f37b9d7c498523a5c282c80f6538,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,5799,a255d097f341987508fc8fcb063385c24167463095c171f361fbcb6febe6a244,neutral,negative,negative,very negative,very negative,negative,negative,negative,0,0,0,0,0,0,0
+amazon,yelp,47,5720,dada995f1999d834f28db76195d88e58bc4242b350c78e370c4d76e3aef2b2d3,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,47,3124,ba61d6b100bd9039a6e134439b3146f3f2f9af2c63e8e570d65765ec7f782c8a,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,1587,e5f406a45aac6ac5ca68e801893b9c00c094b0ca748117686a90d19eaf40991d,positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,47,2653,ea22e2a5367615b6c0d316a28dfe385b14b5115aac476841bff93a3a10d47b98,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,4135,97d8f9b50d46144dd4e9adf72f41f55bc2570b00e6812dabdac7c0811c65f6a2,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,47,1074,9b13d3ba8de7f854d1e367b9c9d4592232c638820bce076588b96cd35152e049,neutral,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,47,4282,636d6e7f00edac29e0aaea2c23be1a4f807f9b19fa9184eeb2c52ffe0b95db1c,positive,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,4539,4a80cd5f26120db62eda121fb426eb2d06a4826b62683d5c8da8dcaac0ee3277,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,2756,1261a220521f62aa78539e5703a571456136e873d5fe77a488251ebf9916af63,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,4851,8f73ba2e31bc2ea7e34dcb99dcbcdf280200f65167d2abdd05e858b654ccb1bc,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,1780,dd86edb7d9c52195d7afde272ed80d42d4ed113816d9e36f5dc18438ab9007da,very negative,very negative,very negative,very negative,very negative,negative,negative,negative,1,1,0,1,1,0,0
+amazon,yelp,47,5163,736c55c692bea2b2a9bef7702b35fe5a546953ca228caa14f4adeb174a834fdb,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,358,1c660e15904be91b2f1dfef933ecc0e23d7c8082c4c41128f9087d654ae63ac0,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,5210,546b027d7504f7ac0c39ec76f0f93e2e523b03ce5f101ed9f2069812445db23d,positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,47,6182,4934f6cd4611264b463d12fb4361e83cc9af853b5b17797c91f80f225fabc484,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,5478,78e3c9d19203075f789b79467c466e76806a43d01aec0f1b2abde901d2813796,very negative,very negative,very negative,very negative,very negative,negative,negative,very negative,1,1,0,1,1,0,1
+amazon,yelp,47,5154,1499560227efc83a0b7d2552a544b24d4f02980fb037c1b997258798c42a0461,neutral,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,7260,09e4d644f6d23fec164cb0ac016f8c0af8c7d1adb1d1f61b3c9598e6bd257866,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,3164,cd81c7e1ac9cbda980396a5e20e7b331a36881063842307a796de5dc4f204103,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,1434,c961cce3ad723b2022d5d416bc93263b3eb9c270d230d2286618e97bbf410c6f,neutral,neutral,neutral,neutral,very negative,neutral,neutral,neutral,1,1,1,1,0,1,1
+amazon,yelp,47,13,84b28a25654f296ee65199f2743f00e5a69202b52910ed45a09238dab4a5682a,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,6904,e988726fff43076291b0ef5643ac58b21ba16f243d4bc9b993569d1b8bdfd748,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,47,6774,9d6f6e18121000bc1826f4bdcfc2c9819c4d23de1136e39ffa74e296164d053e,positive,neutral,neutral,very positive,very positive,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,5573,d542c8b3c561c2d1f8e8ec88acb41b95dd33713df5b876b0b00ac8df0b84aa89,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,4501,ccadfc59b2af31e583845da96c35cf5e4fbe59b72e533414f99da5b9566c7d7a,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,4129,9f2fda830329809e0f2aa5f1acf8245caa879f780e69949fbb2776056581f21e,negative,neutral,neutral,very positive,very positive,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,2962,70c1e6ace3164e9e4033300f8256aaf53ceee6199085700d625a8352f3fe8ad0,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,5300,2ee5ed5b849a7a53b20436b381f0149b76f97e270617e42be309a8814b156beb,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,2664,8a1adba94fd97bf6affc62aa169c38ac670a206dd2d830754422289415f8c56f,neutral,very positive,very positive,very positive,very positive,positive,positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,47,6731,77ec8e573ade95a957504a84c367cc0d3e1517f275d525333457a4351c109d08,neutral,neutral,neutral,very positive,very positive,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,47,2329,e2abbade968797bbc991117532bf96754ec3cabdee48b181986aa9e29472f33f,very negative,negative,negative,very negative,very negative,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,47,5864,57ada637aea864e30a262958c487ea9a1ad829856b4c6a514d85c2ae4842f25c,neutral,neutral,neutral,very positive,very positive,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,47,6951,5dc5df804da79f085fe6124939d5def9d3d734ca803843831aa8f0b1420aa667,negative,negative,negative,neutral,neutral,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,3527,3adf1e275f55323a58cd7b6b4df8dbebd9670432777d6d0fd82e5843e75e30d5,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,5416,3d3e8a85a76e97aea9db153230ebc2d458ce7bea89b0b1578aa00e1a189922ae,negative,very negative,very negative,very negative,very negative,negative,negative,negative,0,0,1,0,0,1,1
+amazon,yelp,47,1208,1d9670a4eaca17801d6530e9a7afc652b7cc4fa00e2f1e9f195d6c2b9ff30358,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,1737,a8e8dbb46c8d53c2c82e007da6e304a5027b5ac0046b4b9682e88cabecbc906c,neutral,neutral,neutral,neutral,neutral,neutral,neutral,neutral,1,1,1,1,1,1,1
+amazon,yelp,47,6396,4cd2b4a4e273821079f6b4120e1ca2d42e588f464d4c8d319711e534ee895e2d,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,3200,f29e591f1beee95e204def38bcd308dbb0f91045e1ff360fe8e048c4e5f720ca,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,2032,c2d5bddaef9bf336a674dde3e6e11b7ea649901634f7e3455f0b06e544265929,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,6788,312940bde1437db58239dc0daa393db3def674e2e2e9c2f7380fb37f748227aa,positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,47,1741,baed1520550be15c3e1e799652ae4d8e5aad15e26fe395dd23eeebae7e2a4d33,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,4933,0ebd3e2456d84673cd5a530cebe0576f4fa9c481198371d9229fb2e69f62c1dc,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,3117,66893dd8ce56cec282cdd6fa99182c94a671e11b072ec760dcc6d1c7d07254e6,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,2252,a730ec8adc4dc676751299afccedf2f643dbc76511b0fb1dc3c517270f702cd5,positive,negative,negative,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,4278,894947878d7788ede915893d58287dbe09aa614473db057496cc368d165d27d4,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,3954,ea353b3176ce3ff55c71d8c8c64154da18892e10df627cf4d5fdca57d1aa4c9a,very negative,very positive,very positive,very positive,very positive,very positive,very positive,very positive,0,0,0,0,0,0,0
+amazon,yelp,47,6515,d5dff027f1992fc37ea239911d4fff691dc062dade0b30a3ec6f6e7f87daff4c,negative,negative,negative,very negative,very negative,negative,negative,negative,1,1,1,0,0,1,1
+amazon,yelp,47,6571,9aa6a6e9c52c37e64d2877210a929babb2872218a12d51fd56ab64e68f431c6b,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,1467,4ed179f2a1bd117b91415411116d451cf3f33db1c538b323eb8bc6545fe00e12,very negative,very negative,very negative,very negative,very negative,very negative,very negative,negative,1,1,1,1,1,1,0
+amazon,yelp,47,5708,7d4442269d1f5bb75df5bb47074d031cdec84c4c6e7a1a72b42c42d3681b991d,positive,positive,positive,very positive,very positive,positive,positive,positive,1,1,1,0,0,1,1
+amazon,yelp,47,5783,1dfd819d090bb452906038e214da3ae538771f0bf8b03f22be2ad955c789381f,very negative,negative,negative,very negative,very negative,negative,negative,negative,0,0,0,1,1,0,0
+amazon,yelp,47,475,4a408101e085aaed4ea662cea7c8067ff7683d5abcea8efa4f240a1cce382894,neutral,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,0,0,0,0
+amazon,yelp,47,6221,c933e4f1c6c9853f68f7e1acab20621b1076eab92a01b66b381eeda90a4cde40,neutral,neutral,neutral,neutral,neutral,positive,positive,positive,1,1,0,1,1,0,0
+amazon,yelp,47,6797,590af59bb2b30340e1463fddcc7335f5f337baf2321a34f661b29930948a6058,positive,positive,positive,very positive,very positive,positive,positive,very positive,1,1,1,0,0,1,0
+amazon,yelp,47,2505,ab5191e3aaafdaf3102cd1fb6f7f9592cc288b920d6b570e68ad0e3749c9dc29,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,155,eb4107ef1d29ebff9783cfcf11b6d88634a1c4087765684b6905c55e064da5ac,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,2076,0a8ac7949575ab3be2e95b2de4f2abdcc35530aacddafd214d108a6f4ecaeaf2,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,482,1b30929582037ad8829b5e594ea2f5f80e8a072a172da8938d33fc9531c84421,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,2168,228d2cffb202648ee505b6394de5394c93e0d69668ccb6060ee99fb04991ecee,very negative,very negative,very negative,very negative,very negative,very negative,very negative,negative,1,1,1,1,1,1,0
+amazon,yelp,47,101,d32c785c5dbb8b2646a3ac2956a0548b4a7821317f6450067649a80271709538,very positive,positive,positive,very positive,very positive,positive,positive,positive,0,0,0,1,1,0,0
+amazon,yelp,47,5839,1b214c2db2aab84025ec5abe4d8956c0495cebea5eaf2bc187bae4529f5ddcaf,negative,negative,negative,very negative,very negative,negative,neutral,negative,1,1,1,0,0,0,1
+amazon,yelp,47,137,1f718d1037c8db8925077723012dfac65180ea5c5fe0c2bd089d39e8355faa40,neutral,neutral,neutral,very negative,very negative,neutral,neutral,neutral,1,1,1,0,0,1,1
+amazon,yelp,47,7574,7d0eecd5d70067d9921435df6835b0cbac479c4bdd9d3b2c57ffc37d4c3fb0e2,negative,negative,negative,neutral,neutral,neutral,neutral,neutral,1,1,0,0,0,0,0
+amazon,yelp,47,5733,ee10c56455fa3a3e9f15920164c22e4f95aba9517a8b0d14ea7b303be6b14c23,very positive,very positive,very positive,very positive,very positive,very positive,very positive,very positive,1,1,1,1,1,1,1
+amazon,yelp,47,6361,11a27119d20969fabea2d2c0c808c2cff30184d3eb890b6311d90ce23f3224b5,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,6235,74a1cbbadd3584f7e53e74faf9e5b61596dbb5b52d1b4db7af1fc9675204bab8,neutral,negative,negative,very negative,very negative,neutral,neutral,neutral,0,0,1,0,0,1,1
+amazon,yelp,47,2560,9b72b6b2860c618dc09ca759c5ce3208ff24b7804128530b0275a15b42f3d0a3,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,5324,f92973f6917016e19f85a0fe1fb77beb43e5032e2bca840c96eddd6fe78ad72c,negative,neutral,neutral,neutral,neutral,neutral,neutral,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,5364,14214ddb052cd43b96aac940f434a2426fe4e572eeb03306222ffb6418e0c154,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,7297,e0f5b09beaf30cae18cf79e29ada23ae76f5de096b74f1d5e45814a5ed118f89,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,3583,37d7a40ed9e45143896ee18e91aa82fe1988d81b234d6e00448df614d5a39256,neutral,neutral,neutral,very positive,very positive,positive,positive,positive,1,1,0,0,0,0,0
+amazon,yelp,47,5451,6df242be87b03d4746c38107260d7701c48246d4ec60a2e125995260cd2c6d49,very negative,very negative,very negative,very positive,very positive,very negative,very negative,very positive,1,1,1,0,0,1,0
+amazon,yelp,47,5446,f2433a935aa9af68bff2585def45aa883e962051a1706d6d7938414aa7c96e16,positive,negative,negative,neutral,neutral,negative,negative,neutral,0,0,0,0,0,0,0
+amazon,yelp,47,2948,04e359b139295b010a7f4bb539995ea66c701c3229fcc671e73b363890501dac,very negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,1,1,1,1,1,1,1
+amazon,yelp,47,4193,d73e0be64412486744a7b7cbbd4e1339540b6e326c9623478f34a90b3f1b2f34,negative,very negative,very negative,very negative,very negative,very negative,very negative,very negative,0,0,0,0,0,0,0
+amazon,yelp,47,847,b5fb2201ed6f8df7a8e77903799eda334ceb0b91af63527a8ac4cc440601eda5,negative,very negative,very negative,very negative,very negative,negative,very negative,very negative,0,0,1,0,0,0,0

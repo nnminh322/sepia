@@ -1,0 +1,133 @@
+== H1, H2 theo tang
+H2: tung tang, z gop. Mahalanobis 15 task fit tren cau goc: dung ID cau goc | viet lai: dung yeu cau | mau thuan: theo yeu cau | mau thuan + viet lai || logistic hai lop tren cau mau thuan (va viet lai): train cau goc | train ghep cheo
+tang  0   98.6 |  77.2 |  67.8 |  41.2 ||  60.4  43.8 |  97.1  93.8
+tang  2   99.0 |  86.7 |  68.6 |  43.8 ||  55.8  43.3 |  98.3  93.8
+tang  4   99.5 |  82.8 |  59.7 |  38.8 ||  47.5  38.8 |  97.9  95.4
+tang  6   99.5 |  88.3 |  62.2 |  38.3 ||  42.1  36.2 |  98.3  92.1
+tang  9  100.0 |  87.8 |  62.8 |  20.0 ||  38.3  30.4 |  97.5  95.4
+tang 12  100.0 |  92.8 |  55.3 |  25.4 ||  36.2  30.8 |  99.6  94.2
+tang 15  100.0 |  95.6 |  53.6 |  24.6 ||  32.5  27.1 | 100.0  92.1
+tang 18  100.0 |  95.6 |  52.5 |  23.8 ||  31.7  27.9 |  98.8  92.5
+tang 21  100.0 |  95.0 |  49.4 |  19.2 ||  32.5  27.9 |  99.6  93.3
+tang 24  100.0 |  95.0 |  54.4 |  31.7 ||  30.0  28.3 | 100.0  95.8
+
+== H3, w train tren 15 task, seed 0 1 2
+seed 0 mean pooling      dau phan loai                goc 100.0 | viet lai  96.1 | mau thuan: theo yeu cau  36.1 theo noi dung  62.8 | mau thuan + viet lai  24.2
+seed 0 mean pooling      prototype + cosine (muc 5.3) goc  97.6 | viet lai  93.9 | mau thuan: theo yeu cau  23.1 theo noi dung  74.2 | mau thuan + viet lai   7.5
+seed 0 mean pooling      Mahalanobis                  goc 100.0 | viet lai  95.0 | mau thuan: theo yeu cau  54.7 theo noi dung  45.0 | mau thuan + viet lai  31.7
+   trong so dat vao vung chi dan: cau goc 0.22, cau mau thuan 0.22 (ty le token 0.22)
+seed 0 attention pooling dau phan loai                goc 100.0 | viet lai  83.3 | mau thuan: theo yeu cau  99.7 theo noi dung   0.3 | mau thuan + viet lai  87.5
+seed 0 attention pooling prototype + cosine (muc 5.3) goc 100.0 | viet lai  83.3 | mau thuan: theo yeu cau  99.4 theo noi dung   0.6 | mau thuan + viet lai  83.8
+seed 0 attention pooling Mahalanobis                  goc 100.0 | viet lai  82.2 | mau thuan: theo yeu cau 100.0 theo noi dung   0.0 | mau thuan + viet lai  88.8
+   trong so dat vao vung chi dan: cau goc 0.84, cau mau thuan 0.88 (ty le token 0.22)
+seed 1 mean pooling      dau phan loai                goc  99.5 | viet lai  95.6 | mau thuan: theo yeu cau  36.1 theo noi dung  63.3 | mau thuan + viet lai  26.7
+seed 1 mean pooling      prototype + cosine (muc 5.3) goc  98.6 | viet lai  94.4 | mau thuan: theo yeu cau  27.8 theo noi dung  70.6 | mau thuan + viet lai  13.3
+seed 1 mean pooling      Mahalanobis                  goc 100.0 | viet lai  95.0 | mau thuan: theo yeu cau  55.3 theo noi dung  44.4 | mau thuan + viet lai  31.7
+   trong so dat vao vung chi dan: cau goc 0.22, cau mau thuan 0.22 (ty le token 0.22)
+seed 1 attention pooling dau phan loai                goc 100.0 | viet lai  81.1 | mau thuan: theo yeu cau 100.0 theo noi dung   0.0 | mau thuan + viet lai  97.9
+seed 1 attention pooling prototype + cosine (muc 5.3) goc 100.0 | viet lai  88.3 | mau thuan: theo yeu cau 100.0 theo noi dung   0.0 | mau thuan + viet lai  79.6
+seed 1 attention pooling Mahalanobis                  goc 100.0 | viet lai  95.6 | mau thuan: theo yeu cau 100.0 theo noi dung   0.0 | mau thuan + viet lai  98.8
+   trong so dat vao vung chi dan: cau goc 0.96, cau mau thuan 0.96 (ty le token 0.22)
+seed 2 mean pooling      dau phan loai                goc 100.0 | viet lai  96.7 | mau thuan: theo yeu cau  36.4 theo noi dung  63.3 | mau thuan + viet lai  26.2
+seed 2 mean pooling      prototype + cosine (muc 5.3) goc  98.6 | viet lai  94.4 | mau thuan: theo yeu cau  27.8 theo noi dung  70.6 | mau thuan + viet lai  13.3
+seed 2 mean pooling      Mahalanobis                  goc 100.0 | viet lai  95.0 | mau thuan: theo yeu cau  55.3 theo noi dung  44.4 | mau thuan + viet lai  31.7
+   trong so dat vao vung chi dan: cau goc 0.22, cau mau thuan 0.22 (ty le token 0.22)
+seed 2 attention pooling dau phan loai                goc 100.0 | viet lai  79.4 | mau thuan: theo yeu cau  78.6 theo noi dung  21.4 | mau thuan + viet lai  25.8
+seed 2 attention pooling prototype + cosine (muc 5.3) goc  99.5 | viet lai  63.3 | mau thuan: theo yeu cau  67.8 theo noi dung  27.8 | mau thuan + viet lai  19.6
+seed 2 attention pooling Mahalanobis                  goc 100.0 | viet lai  78.9 | mau thuan: theo yeu cau  83.1 theo noi dung  16.9 | mau thuan + viet lai  30.8
+   trong so dat vao vung chi dan: cau goc 0.72, cau mau thuan 0.73 (ty le token 0.22)
+
+== w hoc tren vai task dau, KHONG cap doi chung
+w hoc tren 2 task (dbpedia,qqp), dong bang | prototype + cosine goc  91.0 | viet lai  77.8 | mau thuan  24.2 | mau thuan + viet lai   9.6 | trong so vao chi dan 0.18
+w hoc tren 2 task (dbpedia,qqp), dong bang | Mahalanobis        goc  99.5 | viet lai  90.0 | mau thuan  42.5 | mau thuan + viet lai   2.9 | trong so vao chi dan 0.18
+w hoc tren 2 task (wic,agnews), dong bang | prototype + cosine goc  98.1 | viet lai  90.0 | mau thuan  41.7 | mau thuan + viet lai  27.9 | trong so vao chi dan 0.25
+w hoc tren 2 task (wic,agnews), dong bang | Mahalanobis        goc 100.0 | viet lai  93.3 | mau thuan  53.1 | mau thuan + viet lai  20.4 | trong so vao chi dan 0.25
+w hoc tren 2 task (wic,yahoo), dong bang | prototype + cosine goc  92.9 | viet lai  81.7 | mau thuan  61.9 | mau thuan + viet lai  24.6 | trong so vao chi dan 0.27
+w hoc tren 2 task (wic,yahoo), dong bang | Mahalanobis        goc 100.0 | viet lai  82.8 | mau thuan  67.2 | mau thuan + viet lai  36.2 | trong so vao chi dan 0.27
+w hoc tren 3 task (dbpedia,qqp,multirc), dong bang | prototype + cosine goc  88.1 | viet lai  86.1 | mau thuan  12.2 | mau thuan + viet lai   8.8 | trong so vao chi dan 0.08
+w hoc tren 3 task (dbpedia,qqp,multirc), dong bang | Mahalanobis        goc  99.0 | viet lai  96.1 | mau thuan  25.0 | mau thuan + viet lai   2.5 | trong so vao chi dan 0.08
+w hoc tren 3 task (wic,agnews,boolq), dong bang | prototype + cosine goc 100.0 | viet lai  82.2 | mau thuan  95.3 | mau thuan + viet lai  57.1 | trong so vao chi dan 0.72
+w hoc tren 3 task (wic,agnews,boolq), dong bang | Mahalanobis        goc 100.0 | viet lai  87.2 | mau thuan  91.7 | mau thuan + viet lai  56.2 | trong so vao chi dan 0.72
+w hoc tren 3 task (wic,yahoo,dbpedia), dong bang | prototype + cosine goc 100.0 | viet lai  76.7 | mau thuan  97.2 | mau thuan + viet lai  78.3 | trong so vao chi dan 0.62
+w hoc tren 3 task (wic,yahoo,dbpedia), dong bang | Mahalanobis        goc 100.0 | viet lai  79.4 | mau thuan  87.5 | mau thuan + viet lai  57.5 | trong so vao chi dan 0.62
+w hoc tren 5 task (dbpedia,qqp,multirc,yahoo,wic), dong bang | prototype + cosine goc  93.3 | viet lai  86.7 | mau thuan  36.7 | mau thuan + viet lai  28.7 | trong so vao chi dan 0.25
+w hoc tren 5 task (dbpedia,qqp,multirc,yahoo,wic), dong bang | Mahalanobis        goc 100.0 | viet lai  89.4 | mau thuan  39.7 | mau thuan + viet lai  28.3 | trong so vao chi dan 0.25
+w hoc tren 5 task (wic,agnews,boolq,qqp,dbpedia), dong bang | prototype + cosine goc 100.0 | viet lai  73.9 | mau thuan  98.9 | mau thuan + viet lai  65.0 | trong so vao chi dan 0.78
+w hoc tren 5 task (wic,agnews,boolq,qqp,dbpedia), dong bang | Mahalanobis        goc 100.0 | viet lai  64.4 | mau thuan  94.2 | mau thuan + viet lai  62.1 | trong so vao chi dan 0.78
+w hoc tren 5 task (wic,yahoo,dbpedia,multirc,qqp), dong bang | prototype + cosine goc  99.0 | viet lai  71.1 | mau thuan  70.8 | mau thuan + viet lai  43.8 | trong so vao chi dan 0.53
+w hoc tren 5 task (wic,yahoo,dbpedia,multirc,qqp), dong bang | Mahalanobis        goc 100.0 | viet lai  83.3 | mau thuan  66.1 | mau thuan + viet lai  34.6 | trong so vao chi dan 0.53
+w hoc tren 7 task (dbpedia,qqp,multirc,yahoo,wic,agnews,boolq), dong bang | prototype + cosine goc  89.5 | viet lai  83.9 | mau thuan  15.8 | mau thuan + viet lai  10.8 | trong so vao chi dan 0.12
+w hoc tren 7 task (dbpedia,qqp,multirc,yahoo,wic,agnews,boolq), dong bang | Mahalanobis        goc 100.0 | viet lai  95.0 | mau thuan  31.7 | mau thuan + viet lai   9.6 | trong so vao chi dan 0.12
+w hoc tren 2 task (multirc,qqp), dong bang | prototype + cosine goc  86.7 | viet lai  90.6 | mau thuan  11.4 | mau thuan + viet lai   7.1 | trong so vao chi dan 0.12
+w hoc tren 2 task (multirc,qqp), dong bang | Mahalanobis        goc  97.6 | viet lai  96.7 | mau thuan  33.9 | mau thuan + viet lai  15.0 | trong so vao chi dan 0.12
+w hoc tren 2 task (multirc,boolq), dong bang | prototype + cosine goc  87.6 | viet lai  91.7 | mau thuan  10.6 | mau thuan + viet lai   5.0 | trong so vao chi dan 0.09
+w hoc tren 2 task (multirc,boolq), dong bang | Mahalanobis        goc  98.1 | viet lai  96.1 | mau thuan  27.5 | mau thuan + viet lai  11.7 | trong so vao chi dan 0.09
+w hoc tren 2 task (boolq,wic), dong bang | prototype + cosine goc  94.8 | viet lai  61.1 | mau thuan  70.3 | mau thuan + viet lai  43.8 | trong so vao chi dan 0.39
+w hoc tren 2 task (boolq,wic), dong bang | Mahalanobis        goc 100.0 | viet lai  98.3 | mau thuan  68.3 | mau thuan + viet lai  26.2 | trong so vao chi dan 0.39
+w hoc tren 3 task (multirc,qqp,boolq), dong bang | prototype + cosine goc  88.1 | viet lai  86.7 | mau thuan  13.3 | mau thuan + viet lai  10.4 | trong so vao chi dan 0.10
+w hoc tren 3 task (multirc,qqp,boolq), dong bang | Mahalanobis        goc  99.5 | viet lai  95.0 | mau thuan  34.2 | mau thuan + viet lai  19.6 | trong so vao chi dan 0.10
+w hoc tren 3 task (multirc,boolq,qqp), dong bang | prototype + cosine goc  86.7 | viet lai  90.6 | mau thuan  14.7 | mau thuan + viet lai   8.8 | trong so vao chi dan 0.10
+w hoc tren 3 task (multirc,boolq,qqp), dong bang | Mahalanobis        goc 100.0 | viet lai  94.4 | mau thuan  37.2 | mau thuan + viet lai  11.7 | trong so vao chi dan 0.10
+w hoc tren 3 task (boolq,wic,multirc), dong bang | prototype + cosine goc  84.3 | viet lai  90.0 | mau thuan  14.7 | mau thuan + viet lai  12.9 | trong so vao chi dan 0.10
+w hoc tren 3 task (boolq,wic,multirc), dong bang | Mahalanobis        goc  98.6 | viet lai  96.1 | mau thuan  31.7 | mau thuan + viet lai   5.0 | trong so vao chi dan 0.10
+w hoc tren 5 task (multirc,qqp,boolq,dbpedia,yahoo), dong bang | prototype + cosine goc  89.5 | viet lai  92.2 | mau thuan  17.5 | mau thuan + viet lai   5.4 | trong so vao chi dan 0.19
+w hoc tren 5 task (multirc,qqp,boolq,dbpedia,yahoo), dong bang | Mahalanobis        goc 100.0 | viet lai  97.8 | mau thuan  36.7 | mau thuan + viet lai  14.2 | trong so vao chi dan 0.19
+w hoc tren 5 task (multirc,boolq,qqp,wic,dbpedia), dong bang | prototype + cosine goc  92.4 | viet lai  95.6 | mau thuan  34.7 | mau thuan + viet lai  33.8 | trong so vao chi dan 0.20
+w hoc tren 5 task (multirc,boolq,qqp,wic,dbpedia), dong bang | Mahalanobis        goc 100.0 | viet lai  97.2 | mau thuan  41.1 | mau thuan + viet lai  27.1 | trong so vao chi dan 0.20
+w hoc tren 5 task (boolq,wic,multirc,dbpedia,yahoo), dong bang | prototype + cosine goc 100.0 | viet lai  63.3 | mau thuan  86.9 | mau thuan + viet lai  17.5 | trong so vao chi dan 0.54
+w hoc tren 5 task (boolq,wic,multirc,dbpedia,yahoo), dong bang | Mahalanobis        goc 100.0 | viet lai  81.1 | mau thuan  85.0 | mau thuan + viet lai  29.6 | trong so vao chi dan 0.54
+w hoc tren 7 task (multirc,qqp,boolq,dbpedia,yahoo,wic,agnews), dong bang | prototype + cosine goc 100.0 | viet lai  91.7 | mau thuan  91.7 | mau thuan + viet lai  45.0 | trong so vao chi dan 0.69
+w hoc tren 7 task (multirc,qqp,boolq,dbpedia,yahoo,wic,agnews), dong bang | Mahalanobis        goc 100.0 | viet lai  85.6 | mau thuan  82.8 | mau thuan + viet lai  39.6 | trong so vao chi dan 0.69
+
+== w hoc tren vai task dau, CO cap doi chung
+w hoc tren 2 task (dbpedia,qqp), dong bang | prototype + cosine goc 100.0 | viet lai  88.9 | mau thuan  99.2 | mau thuan + viet lai  60.0 | trong so vao chi dan 0.72
+w hoc tren 2 task (dbpedia,qqp), dong bang | Mahalanobis        goc 100.0 | viet lai  83.3 | mau thuan  97.2 | mau thuan + viet lai  68.3 | trong so vao chi dan 0.72
+w hoc tren 2 task (wic,agnews), dong bang | prototype + cosine goc 100.0 | viet lai  67.2 | mau thuan  95.3 | mau thuan + viet lai  67.9 | trong so vao chi dan 0.69
+w hoc tren 2 task (wic,agnews), dong bang | Mahalanobis        goc 100.0 | viet lai  79.4 | mau thuan  91.9 | mau thuan + viet lai  63.3 | trong so vao chi dan 0.69
+w hoc tren 2 task (wic,yahoo), dong bang | prototype + cosine goc 100.0 | viet lai  68.9 | mau thuan  96.4 | mau thuan + viet lai  71.7 | trong so vao chi dan 0.67
+w hoc tren 2 task (wic,yahoo), dong bang | Mahalanobis        goc 100.0 | viet lai  73.3 | mau thuan  91.7 | mau thuan + viet lai  62.5 | trong so vao chi dan 0.67
+w hoc tren 3 task (dbpedia,qqp,multirc), dong bang | prototype + cosine goc 100.0 | viet lai  76.7 | mau thuan 100.0 | mau thuan + viet lai  37.1 | trong so vao chi dan 0.86
+w hoc tren 3 task (dbpedia,qqp,multirc), dong bang | Mahalanobis        goc 100.0 | viet lai  78.3 | mau thuan  97.2 | mau thuan + viet lai  56.2 | trong so vao chi dan 0.86
+w hoc tren 3 task (wic,agnews,boolq), dong bang | prototype + cosine goc 100.0 | viet lai  99.4 | mau thuan 100.0 | mau thuan + viet lai  91.2 | trong so vao chi dan 0.89
+w hoc tren 3 task (wic,agnews,boolq), dong bang | Mahalanobis        goc 100.0 | viet lai  99.4 | mau thuan  99.7 | mau thuan + viet lai  85.4 | trong so vao chi dan 0.89
+w hoc tren 3 task (wic,yahoo,dbpedia), dong bang | prototype + cosine goc 100.0 | viet lai  68.9 | mau thuan  99.4 | mau thuan + viet lai  79.6 | trong so vao chi dan 0.79
+w hoc tren 3 task (wic,yahoo,dbpedia), dong bang | Mahalanobis        goc 100.0 | viet lai  66.1 | mau thuan  99.2 | mau thuan + viet lai  73.8 | trong so vao chi dan 0.79
+w hoc tren 5 task (dbpedia,qqp,multirc,yahoo,wic), dong bang | prototype + cosine goc 100.0 | viet lai  72.8 | mau thuan 100.0 | mau thuan + viet lai  96.2 | trong so vao chi dan 0.90
+w hoc tren 5 task (dbpedia,qqp,multirc,yahoo,wic), dong bang | Mahalanobis        goc 100.0 | viet lai  83.3 | mau thuan 100.0 | mau thuan + viet lai  99.2 | trong so vao chi dan 0.90
+w hoc tren 5 task (wic,agnews,boolq,qqp,dbpedia), dong bang | prototype + cosine goc 100.0 | viet lai  97.2 | mau thuan 100.0 | mau thuan + viet lai  75.0 | trong so vao chi dan 0.94
+w hoc tren 5 task (wic,agnews,boolq,qqp,dbpedia), dong bang | Mahalanobis        goc 100.0 | viet lai  83.3 | mau thuan 100.0 | mau thuan + viet lai  72.9 | trong so vao chi dan 0.94
+w hoc tren 5 task (wic,yahoo,dbpedia,multirc,qqp), dong bang | prototype + cosine goc 100.0 | viet lai  68.3 | mau thuan  99.4 | mau thuan + viet lai  75.4 | trong so vao chi dan 0.94
+w hoc tren 5 task (wic,yahoo,dbpedia,multirc,qqp), dong bang | Mahalanobis        goc 100.0 | viet lai  66.1 | mau thuan 100.0 | mau thuan + viet lai  86.7 | trong so vao chi dan 0.94
+w hoc tren 7 task (dbpedia,qqp,multirc,yahoo,wic,agnews,boolq), dong bang | prototype + cosine goc 100.0 | viet lai  90.0 | mau thuan 100.0 | mau thuan + viet lai  85.8 | trong so vao chi dan 0.95
+w hoc tren 7 task (dbpedia,qqp,multirc,yahoo,wic,agnews,boolq), dong bang | Mahalanobis        goc 100.0 | viet lai  82.8 | mau thuan 100.0 | mau thuan + viet lai  62.1 | trong so vao chi dan 0.95
+w hoc tren 2 task (multirc,qqp), dong bang | prototype + cosine goc 100.0 | viet lai  68.9 | mau thuan  91.1 | mau thuan + viet lai  25.8 | trong so vao chi dan 0.64
+w hoc tren 2 task (multirc,qqp), dong bang | Mahalanobis        goc 100.0 | viet lai  91.1 | mau thuan  82.8 | mau thuan + viet lai  23.3 | trong so vao chi dan 0.64
+w hoc tren 2 task (multirc,boolq), dong bang | prototype + cosine goc 100.0 | viet lai  95.6 | mau thuan  99.7 | mau thuan + viet lai  82.1 | trong so vao chi dan 0.68
+w hoc tren 2 task (multirc,boolq), dong bang | Mahalanobis        goc 100.0 | viet lai 100.0 | mau thuan  94.4 | mau thuan + viet lai  77.5 | trong so vao chi dan 0.68
+w hoc tren 2 task (boolq,wic), dong bang | prototype + cosine goc 100.0 | viet lai  71.7 | mau thuan 100.0 | mau thuan + viet lai  36.7 | trong so vao chi dan 0.86
+w hoc tren 2 task (boolq,wic), dong bang | Mahalanobis        goc 100.0 | viet lai  64.4 | mau thuan  96.9 | mau thuan + viet lai  20.4 | trong so vao chi dan 0.86
+w hoc tren 3 task (multirc,qqp,boolq), dong bang | prototype + cosine goc  99.0 | viet lai  76.1 | mau thuan  99.2 | mau thuan + viet lai  39.6 | trong so vao chi dan 0.74
+w hoc tren 3 task (multirc,qqp,boolq), dong bang | Mahalanobis        goc 100.0 | viet lai  94.4 | mau thuan  92.5 | mau thuan + viet lai  37.1 | trong so vao chi dan 0.74
+w hoc tren 3 task (multirc,boolq,qqp), dong bang | prototype + cosine goc 100.0 | viet lai  75.0 | mau thuan  95.8 | mau thuan + viet lai  65.8 | trong so vao chi dan 0.67
+w hoc tren 3 task (multirc,boolq,qqp), dong bang | Mahalanobis        goc 100.0 | viet lai  85.0 | mau thuan  89.2 | mau thuan + viet lai  42.1 | trong so vao chi dan 0.67
+w hoc tren 3 task (boolq,wic,multirc), dong bang | prototype + cosine goc 100.0 | viet lai  75.0 | mau thuan  99.7 | mau thuan + viet lai  57.5 | trong so vao chi dan 0.89
+w hoc tren 3 task (boolq,wic,multirc), dong bang | Mahalanobis        goc 100.0 | viet lai  62.2 | mau thuan 100.0 | mau thuan + viet lai  65.8 | trong so vao chi dan 0.89
+w hoc tren 5 task (multirc,qqp,boolq,dbpedia,yahoo), dong bang | prototype + cosine goc 100.0 | viet lai  77.2 | mau thuan 100.0 | mau thuan + viet lai  68.3 | trong so vao chi dan 0.93
+w hoc tren 5 task (multirc,qqp,boolq,dbpedia,yahoo), dong bang | Mahalanobis        goc 100.0 | viet lai  74.4 | mau thuan 100.0 | mau thuan + viet lai  70.8 | trong so vao chi dan 0.93
+w hoc tren 5 task (multirc,boolq,qqp,wic,dbpedia), dong bang | prototype + cosine goc 100.0 | viet lai  82.8 | mau thuan  99.7 | mau thuan + viet lai  92.9 | trong so vao chi dan 0.88
+w hoc tren 5 task (multirc,boolq,qqp,wic,dbpedia), dong bang | Mahalanobis        goc 100.0 | viet lai  85.6 | mau thuan  99.7 | mau thuan + viet lai  77.9 | trong so vao chi dan 0.88
+w hoc tren 5 task (boolq,wic,multirc,dbpedia,yahoo), dong bang | prototype + cosine goc 100.0 | viet lai  80.6 | mau thuan 100.0 | mau thuan + viet lai  90.8 | trong so vao chi dan 0.90
+w hoc tren 5 task (boolq,wic,multirc,dbpedia,yahoo), dong bang | Mahalanobis        goc 100.0 | viet lai  83.9 | mau thuan 100.0 | mau thuan + viet lai  86.2 | trong so vao chi dan 0.90
+w hoc tren 7 task (multirc,qqp,boolq,dbpedia,yahoo,wic,agnews), dong bang | prototype + cosine goc 100.0 | viet lai  72.2 | mau thuan  99.4 | mau thuan + viet lai  80.0 | trong so vao chi dan 0.94
+w hoc tren 7 task (multirc,qqp,boolq,dbpedia,yahoo,wic,agnews), dong bang | Mahalanobis        goc 100.0 | viet lai  66.1 | mau thuan 100.0 | mau thuan + viet lai  82.9 | trong so vao chi dan 0.94
+
+khong doi chung prototype + cosine (20, 5) goc|viet lai|mau thuan|mt+vl|trong so; tb [93.1 83.2 46.  27.2  0.3] min [8.43e+01 6.11e+01 1.06e+01 5.00e+00 8.00e-02] max [100.    95.6   98.9   78.3    0.78] sd [ 5.5  9.8 34.1 21.8  0.2]
+khong doi chung Mahalanobis (20, 5) goc|viet lai|mau thuan|mt+vl|trong so; tb [99.6 90.  53.9 25.5  0.3] min [9.76e+01 6.44e+01 2.50e+01 2.50e+00 8.00e-02] max [100.    98.3   94.2   62.1    0.78] sd [ 0.7  8.6 23.9 18.   0.2]
+co doi chung prototype + cosine (20, 5) goc|viet lai|mau thuan|mt+vl|trong so; tb [100.   78.7  98.7  69.    0.8] min [99.   67.2  91.1  25.8   0.64] max [100.    99.4  100.    96.2    0.95] sd [ 0.2 10.3  2.3 20.6  0.1]
+co doi chung Mahalanobis (20, 5) goc|viet lai|mau thuan|mt+vl|trong so; tb [100.   80.1  96.6  65.7   0.8] min [100.    62.2   82.8   20.4    0.64] max [100.   100.   100.    99.2    0.95] sd [ 0.  11.3  4.8 21.1  0.1]
+
+== vi du 2 chieu o muc 4
+phan vi du goc: lech lon nhat giua attention pooling cua H_A va H_B qua 10000 w ngau nhien: 0.0
+vi du thay the: mean [0. 0.] [0. 0.] attention [0.76159416 0.        ] [0. 0.]
+train moi task mot mien | huong Mahalanobis (task, mien) [0.143 1.   ] {'A (sentiment, food)': 'dung', 'B (topic, food)': 'SAI', 'C (sentiment, laptop)': 'SAI', 'D (topic, laptop)': 'dung'}
+train ghep cheo | huong Mahalanobis (task, mien) [1.    0.001] {'A (sentiment, food)': 'dung', 'B (topic, food)': 'dung', 'C (sentiment, laptop)': 'dung', 'D (topic, laptop)': 'dung'}

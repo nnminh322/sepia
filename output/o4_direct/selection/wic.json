@@ -1,0 +1,14 @@
+{
+ "design": "8c005d01ddeaa0d151b292d5a540b0dcd6c15919395d30de556583e3df312db5",
+ "chosen": "cb",
+ "cal": {
+  "mnli": {
+   "correct": 0,
+   "nll": 6.236801914870739
+  },
+  "cb": {
+   "correct": 0,
+   "nll": 4.358941748738289
+  }
+ }
+}

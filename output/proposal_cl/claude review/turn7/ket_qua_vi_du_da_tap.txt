@@ -1,0 +1,2 @@
+MSA(phang,cuon)=1.000 nhan xen ke, dau ra tuyen tinh: phang 54.7, cuon 98.9
+MSA(phang,keo)=0.167 nhan nua dau/nua sau: phang 99.1, keo 99.1

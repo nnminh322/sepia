@@ -1,0 +1,18 @@
+task,index,prompt,expert,gold,prediction,em
+yelp,813,B_five,imdb,very positive,good,0
+yelp,1640,B_five,imdb,positive,good,0
+yelp,6710,B_five,imdb,negative,bad,0
+yelp,6296,B_five,imdb,positive,good,0
+yelp,1499,B_five,imdb,very negative,bad,0
+yelp,6137,B_five,imdb,negative,bad,0
+yelp,7296,B_five,imdb,negative,good,0
+yelp,4419,B_five,imdb,very positive,good,0
+yelp,1195,B_five,imdb,positive,good,0
+yelp,3725,B_five,imdb,negative,bad,0
+yelp,645,B_five,imdb,positive,good,0
+yelp,5047,B_five,imdb,very positive,good,0
+yelp,3128,B_five,imdb,very negative,bad,0
+yelp,2267,B_five,imdb,positive,good,0
+amazon,4170,B_two,yelp,good,very positive,0
+amazon,1438,B_two,yelp,good,positive,0
+amazon,4233,B_two,yelp,bad,negative,0

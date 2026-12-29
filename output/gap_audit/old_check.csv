@@ -1,0 +1,15 @@
+task,n,match
+mnli,48,48
+cb,48,48
+wic,48,48
+copa,48,48
+qqp,48,48
+boolq,48,48
+rte,48,48
+imdb,48,48
+yelp,48,48
+amazon,48,48
+sst2,48,48
+dbpedia,48,48
+agnews,48,48
+multirc,48,48

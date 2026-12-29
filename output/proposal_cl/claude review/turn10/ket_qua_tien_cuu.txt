@@ -1,0 +1,143 @@
+=== A. Do dung trung binh theo dich (nguon chinh old7), test tach biet
+
+n=16, 12 dich
+T5 p1.0            tat ca 55.6  cam xuc 36.9  con lai 64.9
+LoRA p1.0          tat ca 64.4  cam xuc 63.8  con lai 64.7
+T5 p0.5            tat ca 55.1  cam xuc 38.9  con lai 63.2
+LoRA p0.5          tat ca 62.3  cam xuc 60.0  con lai 63.4
+T5 p0.25           tat ca 53.0  cam xuc 40.2  con lai 59.4
+LoRA p0.25         tat ca 57.4  cam xuc 52.9  con lai 59.6
+T5 p0.0            tat ca 49.4  cam xuc 40.2  con lai 54.1
+LoRA p0.0          tat ca 50.4  cam xuc 42.8  con lai 54.2
+T5 rm1             tat ca 54.0  cam xuc 38.5  con lai 61.8
+LoRA rm1           tat ca 55.6  cam xuc 46.6  con lai 60.1
+T5 rm3             tat ca 50.3  cam xuc 41.8  con lai 54.6
+LoRA rm3           tat ca 49.7  cam xuc 42.9  con lai 53.0
+T5 chon LOO        tat ca 57.2  cam xuc 41.3  con lai 65.2
+LoRA chon LOO      tat ca 64.3  cam xuc 64.1  con lai 64.4
+T5+LoRA p1.0       tat ca 63.1  cam xuc 56.9  con lai 66.1
+T5+LoRA p0.5       tat ca 60.6  cam xuc 52.8  con lai 64.6
+   T5 p0.5 - T5 p1.0 | tat ca: -0.46 [-1.99,+0.96]
+   T5 p0.5 - T5 p1.0 | cam xuc: +2.01 [+0.24,+3.52]
+   T5 p0.5 - T5 p1.0 | con lai: -1.70 [-3.26,-0.47]
+   LoRA p1.0 - T5 p1.0 | tat ca: +8.85 [+1.48,+17.29]
+   LoRA p1.0 - T5 p1.0 | cam xuc: +26.92 [+19.38,+36.93]
+   LoRA p1.0 - T5 p1.0 | con lai: -0.19 [-3.40,+3.39]
+   LoRA p0.5 - T5 p0.5 | tat ca: +7.17 [+1.22,+13.84]
+   LoRA p0.5 - T5 p0.5 | cam xuc: +21.11 [+12.13,+28.70]
+   LoRA p0.5 - T5 p0.5 | con lai: +0.19 [-2.70,+3.41]
+   T5+LoRA p0.5 - T5 p0.5 | tat ca: +5.55 [+1.47,+10.14]
+   T5+LoRA p0.5 - T5 p0.5 | cam xuc: +13.85 [+5.99,+20.21]
+   T5+LoRA p0.5 - T5 p0.5 | con lai: +1.40 [-0.71,+4.01]
+
+n=32, 14 dich
+T5 p1.0            tat ca 55.8  cam xuc 40.9  con lai 61.8
+LoRA p1.0          tat ca 65.2  cam xuc 68.3  con lai 63.9
+T5 p0.5            tat ca 55.5  cam xuc 42.9  con lai 60.6
+LoRA p0.5          tat ca 63.5  cam xuc 66.2  con lai 62.5
+T5 p0.25           tat ca 53.6  cam xuc 44.6  con lai 57.2
+LoRA p0.25         tat ca 60.2  cam xuc 62.1  con lai 59.4
+T5 p0.0            tat ca 49.4  cam xuc 44.6  con lai 51.3
+LoRA p0.0          tat ca 52.3  cam xuc 51.8  con lai 52.5
+T5 rm1             tat ca 54.9  cam xuc 43.1  con lai 59.6
+LoRA rm1           tat ca 57.0  cam xuc 51.2  con lai 59.4
+T5 rm3             tat ca 50.6  cam xuc 45.7  con lai 52.6
+LoRA rm3           tat ca 49.7  cam xuc 44.1  con lai 51.9
+T5 chon LOO        tat ca 58.1  cam xuc 46.6  con lai 62.7
+LoRA chon LOO      tat ca 65.2  cam xuc 68.2  con lai 64.0
+T5+LoRA p1.0       tat ca 64.4  cam xuc 65.4  con lai 64.0
+T5+LoRA p0.5       tat ca 63.9  cam xuc 64.1  con lai 63.8
+   T5 p0.5 - T5 p1.0 | tat ca: -0.27 [-1.71,+1.14]
+   T5 p0.5 - T5 p1.0 | cam xuc: +1.99 [+0.85,+3.50]
+   T5 p0.5 - T5 p1.0 | con lai: -1.17 [-2.68,+0.50]
+   LoRA p1.0 - T5 p1.0 | tat ca: +9.35 [+2.35,+17.31]
+   LoRA p1.0 - T5 p1.0 | cam xuc: +27.39 [+16.37,+36.74]
+   LoRA p1.0 - T5 p1.0 | con lai: +2.14 [-1.65,+7.37]
+   LoRA p0.5 - T5 p0.5 | tat ca: +8.02 [+2.12,+14.70]
+   LoRA p0.5 - T5 p0.5 | cam xuc: +23.27 [+12.06,+31.46]
+   LoRA p0.5 - T5 p0.5 | con lai: +1.92 [-0.97,+5.45]
+   T5+LoRA p0.5 - T5 p0.5 | tat ca: +8.35 [+3.71,+13.77]
+   T5+LoRA p0.5 - T5 p0.5 | cam xuc: +21.18 [+11.24,+28.55]
+   T5+LoRA p0.5 - T5 p0.5 | con lai: +3.22 [+1.14,+5.56]
+
+n=64, 14 dich
+T5 p1.0            tat ca 61.2  cam xuc 47.2  con lai 66.8
+LoRA p1.0          tat ca 68.9  cam xuc 71.1  con lai 68.0
+T5 p0.5            tat ca 61.4  cam xuc 50.9  con lai 65.6
+LoRA p0.5          tat ca 67.8  cam xuc 69.4  con lai 67.2
+T5 p0.25           tat ca 60.2  cam xuc 51.7  con lai 63.6
+LoRA p0.25         tat ca 65.9  cam xuc 67.0  con lai 65.5
+T5 p0.0            tat ca 56.4  cam xuc 50.7  con lai 58.7
+LoRA p0.0          tat ca 61.0  cam xuc 60.9  con lai 61.0
+T5 rm1             tat ca 60.2  cam xuc 49.7  con lai 64.4
+LoRA rm1           tat ca 60.5  cam xuc 52.6  con lai 63.7
+T5 rm3             tat ca 55.5  cam xuc 50.7  con lai 57.4
+LoRA rm3           tat ca 52.1  cam xuc 44.2  con lai 55.2
+T5 chon LOO        tat ca 63.1  cam xuc 52.9  con lai 67.2
+LoRA chon LOO      tat ca 68.9  cam xuc 71.0  con lai 68.0
+T5+LoRA p1.0       tat ca 69.4  cam xuc 70.5  con lai 68.9
+T5+LoRA p0.5       tat ca 69.0  cam xuc 69.5  con lai 68.8
+   T5 p0.5 - T5 p1.0 | tat ca: +0.16 [-1.25,+1.81]
+   T5 p0.5 - T5 p1.0 | cam xuc: +3.68 [+0.86,+6.50]
+   T5 p0.5 - T5 p1.0 | con lai: -1.24 [-2.11,-0.30]
+   LoRA p1.0 - T5 p1.0 | tat ca: +7.65 [+1.45,+14.81]
+   LoRA p1.0 - T5 p1.0 | cam xuc: +23.83 [+10.90,+32.72]
+   LoRA p1.0 - T5 p1.0 | con lai: +1.17 [-1.72,+5.01]
+   LoRA p0.5 - T5 p0.5 | tat ca: +6.45 [+1.67,+12.26]
+   LoRA p0.5 - T5 p0.5 | cam xuc: +18.45 [+7.30,+26.75]
+   LoRA p0.5 - T5 p0.5 | con lai: +1.64 [-0.91,+4.80]
+   T5+LoRA p0.5 - T5 p0.5 | tat ca: +7.62 [+3.14,+12.75]
+   T5+LoRA p0.5 - T5 p0.5 | cam xuc: +18.63 [+7.95,+26.95]
+   T5+LoRA p0.5 - T5 p0.5 | con lai: +3.22 [+1.12,+5.75]
+
+n=128, 14 dich
+T5 p1.0            tat ca 67.3  cam xuc 57.6  con lai 71.2
+LoRA p1.0          tat ca 72.1  cam xuc 74.0  con lai 71.3
+T5 p0.5            tat ca 66.0  cam xuc 59.4  con lai 68.6
+LoRA p0.5          tat ca 71.7  cam xuc 72.0  con lai 71.6
+T5 p0.25           tat ca 65.3  cam xuc 57.8  con lai 68.2
+LoRA p0.25         tat ca 70.3  cam xuc 70.1  con lai 70.4
+T5 p0.0            tat ca 65.2  cam xuc 58.1  con lai 68.0
+LoRA p0.0          tat ca 69.9  cam xuc 70.1  con lai 69.9
+T5 rm1             tat ca 65.5  cam xuc 57.0  con lai 68.9
+LoRA rm1           tat ca 64.1  cam xuc 53.9  con lai 68.1
+T5 rm3             tat ca 60.8  cam xuc 56.2  con lai 62.6
+LoRA rm3           tat ca 56.2  cam xuc 43.4  con lai 61.3
+T5 chon LOO        tat ca 68.1  cam xuc 57.9  con lai 72.1
+LoRA chon LOO      tat ca 72.6  cam xuc 74.0  con lai 72.0
+T5+LoRA p1.0       tat ca 72.6  cam xuc 73.6  con lai 72.2
+T5+LoRA p0.5       tat ca 70.8  cam xuc 71.7  con lai 70.4
+   T5 p0.5 - T5 p1.0 | tat ca: -1.36 [-3.97,+0.72]
+   T5 p0.5 - T5 p1.0 | cam xuc: +1.82 [-0.78,+4.43]
+   T5 p0.5 - T5 p1.0 | con lai: -2.64 [-5.49,-0.12]
+   LoRA p1.0 - T5 p1.0 | tat ca: +4.76 [-0.40,+10.30]
+   LoRA p1.0 - T5 p1.0 | cam xuc: +16.41 [+6.12,+25.13]
+   LoRA p1.0 - T5 p1.0 | con lai: +0.10 [-3.59,+3.87]
+   LoRA p0.5 - T5 p0.5 | tat ca: +5.76 [+2.52,+9.12]
+   LoRA p0.5 - T5 p0.5 | cam xuc: +12.63 [+6.90,+16.15]
+   LoRA p0.5 - T5 p0.5 | con lai: +3.01 [+0.09,+5.78]
+   T5+LoRA p0.5 - T5 p0.5 | tat ca: +4.85 [+1.68,+8.18]
+   T5+LoRA p0.5 - T5 p0.5 | cam xuc: +12.37 [+7.16,+16.15]
+   T5+LoRA p0.5 - T5 p0.5 | con lai: +1.84 [-0.40,+4.33]
+
+=== B. Du bao tien cuu: tuong quan hang giua chi so (chi nhan support) va loi ich tren test; trung binh qua cac lan rut
+tat ca         tu  16 nhan -> loi ich o  16 (N=31): dC5 +0.67 dKTA +0.73 LOO mse +0.72 LOO acc +0.56 C5 nguon +0.20 cung ho +0.51
+tat ca         tu  32 nhan -> loi ich o  32 (N=37): dC5 +0.78 dKTA +0.81 LOO mse +0.81 LOO acc +0.74 C5 nguon +0.30 cung ho +0.45
+tat ca         tu  64 nhan -> loi ich o  64 (N=37): dC5 +0.84 dKTA +0.83 LOO mse +0.84 LOO acc +0.76 C5 nguon +0.28 cung ho +0.51
+tat ca         tu  32 nhan -> loi ich o 128 (N=37): dC5 +0.69 dKTA +0.79 LOO mse +0.73 LOO acc +0.68 C5 nguon +0.24 cung ho +0.43
+tat ca         tu  64 nhan -> loi ich o 128 (N=37): dC5 +0.73 dKTA +0.79 LOO mse +0.77 LOO acc +0.67 C5 nguon +0.24 cung ho +0.43
+ngoai cam xuc  tu  16 nhan -> loi ich o  16 (N=20): dC5 +0.46 dKTA +0.60 LOO mse +0.52 LOO acc +0.40 C5 nguon -0.08 cung ho +0.42
+ngoai cam xuc  tu  32 nhan -> loi ich o  32 (N=26): dC5 +0.60 dKTA +0.77 LOO mse +0.71 LOO acc +0.62 C5 nguon -0.06 cung ho +0.17
+ngoai cam xuc  tu  64 nhan -> loi ich o  64 (N=26): dC5 +0.73 dKTA +0.77 LOO mse +0.75 LOO acc +0.57 C5 nguon -0.07 cung ho +0.23
+ngoai cam xuc  tu  32 nhan -> loi ich o 128 (N=26): dC5 +0.50 dKTA +0.66 LOO mse +0.58 LOO acc +0.52 C5 nguon -0.00 cung ho +0.18
+ngoai cam xuc  tu  64 nhan -> loi ich o 128 (N=26): dC5 +0.54 dKTA +0.68 LOO mse +0.59 LOO acc +0.42 C5 nguon -0.01 cung ho +0.18
+khac ho        tu  16 nhan -> loi ich o  16 (N=20): dC5 +0.55 dKTA +0.51 LOO mse +0.59 LOO acc +0.41 C5 nguon +0.03
+khac ho        tu  32 nhan -> loi ich o  32 (N=26): dC5 +0.69 dKTA +0.73 LOO mse +0.74 LOO acc +0.66 C5 nguon +0.04
+khac ho        tu  64 nhan -> loi ich o  64 (N=26): dC5 +0.79 dKTA +0.75 LOO mse +0.75 LOO acc +0.61 C5 nguon -0.06
+khac ho        tu  32 nhan -> loi ich o 128 (N=26): dC5 +0.54 dKTA +0.71 LOO mse +0.59 LOO acc +0.54 C5 nguon +0.02
+khac ho        tu  64 nhan -> loi ich o 128 (N=26): dC5 +0.60 dKTA +0.71 LOO mse +0.60 LOO acc +0.43 C5 nguon -0.01
+
+=== C. Quyet dinh dung nguon hay T5, moi cap; do dung o ngan sach n
+16 luon T5 55.57 luon nguon 63.18 dC5 64.35 dKTA 64.00 LOO mse 64.37 LOO acc 63.40 cung ho 63.18 ghep T5+nguon 62.60 tien tri tung cap 64.92
+32 luon T5 55.80 luon nguon 64.14 dC5 65.04 dKTA 64.89 LOO mse 65.19 LOO acc 64.89 cung ho 62.31 ghep T5+nguon 63.89 tien tri tung cap 65.47
+64 luon T5 61.24 luon nguon 68.48 dC5 69.30 dKTA 69.13 LOO mse 69.34 LOO acc 69.08 cung ho 67.41 ghep T5+nguon 69.09 tien tri tung cap 69.55

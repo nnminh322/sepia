@@ -1,0 +1,59 @@
+run,seed,stage,task,test_index,gold,before,after,lost,gained,binary_diagnostic
+sigroute_t5l_long_order3_gainlora_s43,43,2,yelp,423,neutral,neutral,positive,1,0,
+sigroute_t5l_long_order3_gainlora_s43,43,2,yelp,2026,positive,neutral,positive,0,1,
+sigroute_t5l_long_order3_gainlora_s43,43,2,yelp,2418,neutral,negative,very negative,0,0,
+sigroute_t5l_long_order3_gainlora_s43,43,2,yelp,3703,positive,neutral,negative,0,0,
+sigroute_t5l_long_order3_gainlora_s43,43,2,yelp,4322,negative,negative,neutral,1,0,
+sigroute_t5l_long_order3_gainlora_s43,43,2,yelp,7463,positive,very positive,positive,0,1,
+sigroute_t5l_long_order3_gainlora_s7,7,2,yelp,423,neutral,neutral,positive,1,0,
+sigroute_t5l_long_order3_gainlora_s7,7,2,yelp,2353,very positive,positive,very positive,0,1,
+sigroute_t5l_long_order3_gainlora_s7,7,2,yelp,3508,very positive,positive,very positive,0,1,
+sigroute_t5l_long_order3_gainlora_s7,7,2,yelp,3703,positive,neutral,negative,0,0,
+sigroute_t5l_long_order3_gainlora_s7,7,2,yelp,4520,neutral,neutral,positive,1,0,
+sigroute_t5l_long_order3_gainlora_s7,7,2,yelp,5830,very negative,negative,neutral,0,0,
+sigroute_t5l_long_order3_gainlora_s7,7,2,yelp,6175,positive,positive,very positive,1,0,
+sigroute_t5l_long_order3_gainlora_s7,7,2,yelp,6193,positive,positive,very positive,1,0,
+sigroute_t5l_long_order3_gainlora_s7,7,2,yelp,7463,positive,positive,very positive,1,0,
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,1093,good,bad,neutral,0,0,
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,1768,good,good,very positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,1890,bad,bad,negative,1,0,bad
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,2614,good,good,neutral,1,0,
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,3615,good,good,very positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,4791,good,good,positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,5350,good,good,positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,6718,bad,good,positive,0,0,good
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,7004,good,good,positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,7106,bad,bad,negative,1,0,bad
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,7110,bad,bad,very negative,1,0,bad
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,7345,good,good,positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s43,43,10,imdb,7472,good,good,very positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s43,43,10,yelp,321,neutral,very positive,neutral,0,1,
+sigroute_t5l_long_order4_gainlora_s43,43,10,yelp,387,very positive,good,positive,0,0,
+sigroute_t5l_long_order4_gainlora_s43,43,10,yelp,2026,positive,good,positive,0,1,
+sigroute_t5l_long_order4_gainlora_s43,43,10,yelp,2418,neutral,very negative,negative,0,0,
+sigroute_t5l_long_order4_gainlora_s43,43,10,yelp,3845,neutral,good,neutral,0,1,
+sigroute_t5l_long_order4_gainlora_s43,43,10,yelp,4520,neutral,neutral,positive,1,0,
+sigroute_t5l_long_order4_gainlora_s43,43,10,yelp,5836,neutral,bad,neutral,0,1,
+sigroute_t5l_long_order4_gainlora_s43,43,10,yelp,7463,positive,very positive,positive,0,1,
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,227,bad,bad,negative,1,0,bad
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,1093,good,bad,negative,0,0,bad
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,1144,good,good,very positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,1688,good,good,positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,1768,good,good,very positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,2614,good,good,positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,2915,good,good,positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,3174,good,bad,very positive,0,0,good
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,4791,good,good,positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,5350,good,good,very positive,1,0,good
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,6718,bad,good,positive,0,0,good
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,7106,bad,bad,negative,1,0,bad
+sigroute_t5l_long_order4_gainlora_s7,7,10,imdb,7302,good,bad,negative,0,0,bad
+sigroute_t5l_long_order4_gainlora_s7,7,10,yelp,387,very positive,good,very positive,0,1,
+sigroute_t5l_long_order4_gainlora_s7,7,10,yelp,2026,positive,good,neutral,0,0,
+sigroute_t5l_long_order4_gainlora_s7,7,10,yelp,3845,neutral,good,neutral,0,1,
+sigroute_t5l_long_order4_gainlora_s7,7,10,yelp,4322,negative,negative,neutral,1,0,
+sigroute_t5l_long_order4_gainlora_s7,7,10,yelp,4520,neutral,neutral,positive,1,0,
+sigroute_t5l_long_order4_gainlora_s7,7,10,yelp,5830,very negative,bad,neutral,0,0,
+sigroute_t5l_long_order4_gainlora_s7,7,10,yelp,5836,neutral,good,neutral,0,1,
+sigroute_t5l_long_order4_gainlora_s7,7,10,yelp,6193,positive,positive,very positive,1,0,
+sigroute_t5l_long_order4_gainlora_s7,7,10,yelp,7463,positive,very positive,positive,0,1,

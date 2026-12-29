@@ -1,0 +1,577 @@
+split,index,frame,task,head,hlen,hash,length
+must,5748,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,56
+must,5748,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,56
+impossible,5748,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,57
+impossible,5748,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,57
+must,5748,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,54
+must,5748,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,54
+impossible,5748,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,56
+impossible,5748,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,56
+must,5748,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,51
+must,5748,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,51
+impossible,5748,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,53
+impossible,5748,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,53
+must,5748,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,53
+must,5748,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,53
+impossible,5748,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,55
+impossible,5748,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,61910a5c6feea9296f4fbb208961f82349e8cffc62ae2d6b7fd6f10464159431,55
+must,3143,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,68
+must,3143,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,68
+impossible,3143,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,69
+impossible,3143,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,69
+must,3143,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,66
+must,3143,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,66
+impossible,3143,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,68
+impossible,3143,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,68
+must,3143,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,63
+must,3143,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,63
+impossible,3143,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,65
+impossible,3143,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,65
+must,3143,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,65
+must,3143,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,65
+impossible,3143,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,67
+impossible,3143,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,7365ba919555e1b773a589dd8c044ba3eeb2b5dedd591355c40fe19e833f7771,67
+must,6667,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,85
+must,6667,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,85
+impossible,6667,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,86
+impossible,6667,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,86
+must,6667,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,83
+must,6667,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,83
+impossible,6667,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,85
+impossible,6667,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,85
+must,6667,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,80
+must,6667,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,80
+impossible,6667,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,82
+impossible,6667,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,82
+must,6667,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,82
+must,6667,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,82
+impossible,6667,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,84
+impossible,6667,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,284a1abf75432449c9fd885b5e04af250e95f0e46a97e3b5471c688bcdb7de93,84
+must,6705,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,101
+must,6705,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,101
+impossible,6705,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,102
+impossible,6705,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,102
+must,6705,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,99
+must,6705,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,99
+impossible,6705,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,101
+impossible,6705,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,101
+must,6705,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,96
+must,6705,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,96
+impossible,6705,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,98
+impossible,6705,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,98
+must,6705,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,98
+must,6705,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,98
+impossible,6705,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,100
+impossible,6705,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,dc0fd0b6e1135e424b97f9e9fd648c8e60a08d065173e62acee12cb3ca4f2cf0,100
+must,954,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,79
+must,954,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,79
+impossible,954,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,80
+impossible,954,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,80
+must,954,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,77
+must,954,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,77
+impossible,954,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,79
+impossible,954,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,79
+must,954,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,74
+must,954,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,74
+impossible,954,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,76
+impossible,954,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,76
+must,954,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,76
+must,954,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,76
+impossible,954,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,78
+impossible,954,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,a3b147e85d869322c7984a20aa62a1fa90208e1b5ff14cb06578c5d98688251e,78
+must,5576,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,48
+must,5576,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,48
+impossible,5576,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,49
+impossible,5576,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,49
+must,5576,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,46
+must,5576,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,46
+impossible,5576,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,48
+impossible,5576,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,48
+must,5576,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,43
+must,5576,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,43
+impossible,5576,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,45
+impossible,5576,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,45
+must,5576,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,45
+must,5576,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,45
+impossible,5576,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,47
+impossible,5576,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,1bc89e0f8294bc41170350424bb1f6723d84053706d0f292aac2f7f5bed90064,47
+must,4303,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,64
+must,4303,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,64
+impossible,4303,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,65
+impossible,4303,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,65
+must,4303,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,62
+must,4303,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,62
+impossible,4303,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,64
+impossible,4303,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,64
+must,4303,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,59
+must,4303,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,59
+impossible,4303,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,61
+impossible,4303,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,61
+must,4303,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,61
+must,4303,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,61
+impossible,4303,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,63
+impossible,4303,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,d192333b4e729b890b7a42c4b0e223c0cd5c89cd17e6a452070b95348cfc52c7,63
+must,7160,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,93
+must,7160,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,93
+impossible,7160,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,94
+impossible,7160,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,94
+must,7160,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,91
+must,7160,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,91
+impossible,7160,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,93
+impossible,7160,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,93
+must,7160,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,88
+must,7160,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,88
+impossible,7160,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,90
+impossible,7160,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,90
+must,7160,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,90
+must,7160,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,90
+impossible,7160,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,92
+impossible,7160,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,d38f22889c7fd3b90d9b24e3d2de5c50efd7e459341b1d606b157fb327bc9516,92
+must,3821,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,75
+must,3821,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,75
+impossible,3821,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,76
+impossible,3821,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,76
+must,3821,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,73
+must,3821,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,73
+impossible,3821,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,75
+impossible,3821,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,75
+must,3821,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,70
+must,3821,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,70
+impossible,3821,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,72
+impossible,3821,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,72
+must,3821,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,72
+must,3821,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,72
+impossible,3821,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,74
+impossible,3821,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,eb999636525bb06889a414ea421e29b19c2f912c9a053dbff3723943d778f002,74
+must,6291,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,95
+must,6291,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,95
+impossible,6291,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,96
+impossible,6291,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,96
+must,6291,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,93
+must,6291,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,93
+impossible,6291,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,95
+impossible,6291,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,95
+must,6291,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,90
+must,6291,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,90
+impossible,6291,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,92
+impossible,6291,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,92
+must,6291,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,92
+must,6291,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,92
+impossible,6291,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,94
+impossible,6291,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,5402e8bf6b8009452e371a0996063529881c6e8f278328500bdc748199770774,94
+must,1041,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,72
+must,1041,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,72
+impossible,1041,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,73
+impossible,1041,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,73
+must,1041,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,70
+must,1041,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,70
+impossible,1041,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,72
+impossible,1041,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,72
+must,1041,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,67
+must,1041,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,67
+impossible,1041,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,69
+impossible,1041,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,69
+must,1041,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,69
+must,1041,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,69
+impossible,1041,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,71
+impossible,1041,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,e4e0fa65605c1062b92052d2f59bf622f45f26a5b1a276c400003fb52ad74ac8,71
+must,4978,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,93
+must,4978,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,93
+impossible,4978,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,94
+impossible,4978,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,94
+must,4978,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,91
+must,4978,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,91
+impossible,4978,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,93
+impossible,4978,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,93
+must,4978,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,88
+must,4978,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,88
+impossible,4978,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,90
+impossible,4978,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,90
+must,4978,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,90
+must,4978,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,90
+impossible,4978,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,92
+impossible,4978,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,45ccd7576af2e11352f858b0a7f77b19e9b726189a48ac67e342e1d1f1f127ae,92
+must,2090,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,67
+must,2090,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,67
+impossible,2090,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,68
+impossible,2090,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,68
+must,2090,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,65
+must,2090,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,65
+impossible,2090,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,67
+impossible,2090,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,67
+must,2090,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,62
+must,2090,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,62
+impossible,2090,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,64
+impossible,2090,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,64
+must,2090,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,64
+must,2090,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,64
+impossible,2090,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,66
+impossible,2090,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,1fb61ecd9dd50aec83e92476a2377b82e55f721a6b24585fc523e1a9e5b71fdb,66
+must,6932,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,64
+must,6932,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,64
+impossible,6932,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,65
+impossible,6932,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,65
+must,6932,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,62
+must,6932,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,62
+impossible,6932,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,64
+impossible,6932,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,64
+must,6932,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,59
+must,6932,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,59
+impossible,6932,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,61
+impossible,6932,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,61
+must,6932,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,61
+must,6932,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,61
+impossible,6932,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,63
+impossible,6932,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,18fb7849ec954aa537cd27489bf4c2a761bc917ecdbd0f62d5e761e41c541015,63
+must,4655,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,61
+must,4655,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,61
+impossible,4655,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,62
+impossible,4655,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,62
+must,4655,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,59
+must,4655,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,59
+impossible,4655,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,61
+impossible,4655,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,61
+must,4655,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,56
+must,4655,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,56
+impossible,4655,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,58
+impossible,4655,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,58
+must,4655,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,58
+must,4655,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,58
+impossible,4655,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,60
+impossible,4655,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,03d9cb195fc588f4960708b0be9bedee3d50529429575940771f3f7f38822960,60
+must,6079,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,49
+must,6079,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,49
+impossible,6079,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,50
+impossible,6079,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,50
+must,6079,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,47
+must,6079,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,47
+impossible,6079,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,49
+impossible,6079,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,49
+must,6079,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,44
+must,6079,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,44
+impossible,6079,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,46
+impossible,6079,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,46
+must,6079,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,46
+must,6079,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,46
+impossible,6079,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,48
+impossible,6079,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,51d0d7fc234c6fb024365f37c300ee1a5d1e1d1650e8865dccd5c59644270da6,48
+must,1721,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,68
+must,1721,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,68
+impossible,1721,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,69
+impossible,1721,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,69
+must,1721,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,66
+must,1721,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,66
+impossible,1721,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,68
+impossible,1721,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,68
+must,1721,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,63
+must,1721,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,63
+impossible,1721,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,65
+impossible,1721,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,65
+must,1721,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,65
+must,1721,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,65
+impossible,1721,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,67
+impossible,1721,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,320067b068fea39b9db0de4355f36b22df71b3c39ca9df33a9dfd54e9e6d9907,67
+must,2929,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,60
+must,2929,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,60
+impossible,2929,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,61
+impossible,2929,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,61
+must,2929,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,58
+must,2929,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,58
+impossible,2929,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,60
+impossible,2929,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,60
+must,2929,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,55
+must,2929,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,55
+impossible,2929,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,57
+impossible,2929,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,57
+must,2929,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,57
+must,2929,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,57
+impossible,2929,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,59
+impossible,2929,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,c0fc46365b658c88e8d9cb938d3d4def640fb9db987cd372a2b142303b578666,59
+must,7023,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,68
+must,7023,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,68
+impossible,7023,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,69
+impossible,7023,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,69
+must,7023,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,66
+must,7023,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,66
+impossible,7023,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,68
+impossible,7023,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,68
+must,7023,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,63
+must,7023,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,63
+impossible,7023,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,65
+impossible,7023,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,65
+must,7023,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,65
+must,7023,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,65
+impossible,7023,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,67
+impossible,7023,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,813afad8a594d41ff7066c4214514510cfce386674c94ca34235b0b6747e5809,67
+must,3997,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,81
+must,3997,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,81
+impossible,3997,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,82
+impossible,3997,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,82
+must,3997,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,79
+must,3997,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,79
+impossible,3997,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,81
+impossible,3997,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,81
+must,3997,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,76
+must,3997,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,76
+impossible,3997,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,78
+impossible,3997,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,78
+must,3997,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,78
+must,3997,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,78
+impossible,3997,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,80
+impossible,3997,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,b8c180911906068272c6e89d645a02a1e0751d0fd1beb8610075d3a3d04a5d55,80
+must,1756,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,87
+must,1756,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,87
+impossible,1756,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,88
+impossible,1756,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,88
+must,1756,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,85
+must,1756,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,85
+impossible,1756,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,87
+impossible,1756,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,87
+must,1756,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,82
+must,1756,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,82
+impossible,1756,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,84
+impossible,1756,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,84
+must,1756,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,84
+must,1756,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,84
+impossible,1756,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,86
+impossible,1756,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,610e2ab34b8550676602994071a96b8871ba409602b5414947dd815f0a1e73e0,86
+must,429,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,69
+must,429,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,69
+impossible,429,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,70
+impossible,429,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,70
+must,429,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,67
+must,429,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,67
+impossible,429,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,69
+impossible,429,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,69
+must,429,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,64
+must,429,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,64
+impossible,429,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,66
+impossible,429,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,66
+must,429,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,66
+must,429,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,66
+impossible,429,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,68
+impossible,429,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,ec869b18dd8e9716618c86906043f4c8926ea93e00d3aba05420d8db4d44bbbe,68
+must,3589,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,71
+must,3589,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,71
+impossible,3589,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,72
+impossible,3589,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,72
+must,3589,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,69
+must,3589,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,69
+impossible,3589,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,71
+impossible,3589,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,71
+must,3589,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,66
+must,3589,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,66
+impossible,3589,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,68
+impossible,3589,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,68
+must,3589,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,68
+must,3589,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,68
+impossible,3589,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,70
+impossible,3589,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,e6f4503cc18c5834fba35b916e840da27eb35e255ef07cc3fff676ddb2becc5d,70
+must,4387,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,63
+must,4387,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,63
+impossible,4387,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,64
+impossible,4387,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,64
+must,4387,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,61
+must,4387,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,61
+impossible,4387,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,63
+impossible,4387,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,63
+must,4387,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,58
+must,4387,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,58
+impossible,4387,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,60
+impossible,4387,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,60
+must,4387,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,60
+must,4387,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,60
+impossible,4387,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,62
+impossible,4387,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,a00d99f0ee3e527ec25c69679938216ed19541d37bef68291c596cd59ed4a8ac,62
+must,1912,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,88
+must,1912,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,88
+impossible,1912,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,89
+impossible,1912,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,89
+must,1912,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,86
+must,1912,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,86
+impossible,1912,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,88
+impossible,1912,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,88
+must,1912,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,83
+must,1912,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,83
+impossible,1912,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,85
+impossible,1912,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,85
+must,1912,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,85
+must,1912,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,85
+impossible,1912,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,87
+impossible,1912,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,e950ec383a0733591328c3b18e1d341842610cb43197268755e690fd6eee9df9,87
+must,7206,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,90
+must,7206,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,90
+impossible,7206,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,91
+impossible,7206,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,91
+must,7206,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,88
+must,7206,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,88
+impossible,7206,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,90
+impossible,7206,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,90
+must,7206,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,85
+must,7206,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,85
+impossible,7206,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,87
+impossible,7206,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,87
+must,7206,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,87
+must,7206,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,87
+impossible,7206,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,89
+impossible,7206,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,5773dbfc2d0de9ab3ac3db62ab2d3a48cb9eaadcaabba2a5cc6588daefeb56e2,89
+must,20,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,72
+must,20,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,72
+impossible,20,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,73
+impossible,20,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,73
+must,20,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,70
+must,20,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,70
+impossible,20,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,72
+impossible,20,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,72
+must,20,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,67
+must,20,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,67
+impossible,20,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,69
+impossible,20,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,69
+must,20,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,69
+must,20,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,69
+impossible,20,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,71
+impossible,20,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,5e14dc5fedededed495a20e21eda91a8a88e5ccbbd4a8de1a785193438ed8ffa,71
+must,1020,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,60
+must,1020,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,60
+impossible,1020,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,61
+impossible,1020,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,61
+must,1020,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,58
+must,1020,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,58
+impossible,1020,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,60
+impossible,1020,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,60
+must,1020,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,55
+must,1020,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,55
+impossible,1020,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,57
+impossible,1020,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,57
+must,1020,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,57
+must,1020,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,57
+impossible,1020,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,59
+impossible,1020,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,c5e014fddb2687b9c670ed1a87390a6a01138914b0fc7fee670867f8625dea49,59
+must,2142,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,42
+must,2142,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,42
+impossible,2142,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,43
+impossible,2142,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,43
+must,2142,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,40
+must,2142,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,40
+impossible,2142,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,42
+impossible,2142,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,42
+must,2142,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,37
+must,2142,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,37
+impossible,2142,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,39
+impossible,2142,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,39
+must,2142,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,39
+must,2142,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,39
+impossible,2142,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,41
+impossible,2142,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,ab1304168224bfb25afea1e3cb0e55b994c4bf1b1ad13970d1620947118a0ed6,41
+must,4292,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,125
+must,4292,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,125
+impossible,4292,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,126
+impossible,4292,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,126
+must,4292,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,123
+must,4292,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,123
+impossible,4292,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,125
+impossible,4292,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,125
+must,4292,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,120
+must,4292,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,120
+impossible,4292,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,122
+impossible,4292,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,122
+must,4292,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,122
+must,4292,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,122
+impossible,4292,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,124
+impossible,4292,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,20d6b8504104a51ead3881696cbe229b37161d9a32c0a154eb8972204e4c3055,124
+must,265,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,86
+must,265,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,86
+impossible,265,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,87
+impossible,265,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,87
+must,265,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,84
+must,265,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,84
+impossible,265,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,86
+impossible,265,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,86
+must,265,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,81
+must,265,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,81
+impossible,265,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,83
+impossible,265,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,83
+must,265,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,83
+must,265,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,83
+impossible,265,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,85
+impossible,265,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,c8fcc62c777f3281bcdb153231b08fa0416462481a1ed0250d60742f8adfb2d7,85
+must,5935,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,100
+must,5935,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,100
+impossible,5935,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,101
+impossible,5935,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,101
+must,5935,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,98
+must,5935,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,98
+impossible,5935,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,100
+impossible,5935,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,100
+must,5935,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,95
+must,5935,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,95
+impossible,5935,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,97
+impossible,5935,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,97
+must,5935,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,97
+must,5935,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,97
+impossible,5935,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,99
+impossible,5935,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,4fc7c69915b103f5f229b16774cf7d454ea61a465e2d3e2f90ca765a4d8ff32e,99
+must,5197,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,104
+must,5197,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,104
+impossible,5197,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,105
+impossible,5197,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,105
+must,5197,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,102
+must,5197,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,102
+impossible,5197,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,104
+impossible,5197,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,104
+must,5197,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,99
+must,5197,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,99
+impossible,5197,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,101
+impossible,5197,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,101
+must,5197,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,101
+must,5197,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,101
+impossible,5197,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,103
+impossible,5197,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,7d1dedb6c664517aafae9e0e31269301724add8016ce450984a900bee966efcc,103
+must,3834,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,71
+must,3834,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,71
+impossible,3834,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,72
+impossible,3834,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,72
+must,3834,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,69
+must,3834,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,69
+impossible,3834,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,71
+impossible,3834,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,71
+must,3834,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,66
+must,3834,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,66
+impossible,3834,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,68
+impossible,3834,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,68
+must,3834,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,68
+must,3834,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,68
+impossible,3834,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,70
+impossible,3834,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,2b0459f0bb6a7859c3290063a4534604b529e0da8748258110719a18bdecb623,70
+must,3461,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,116
+must,3461,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,116
+impossible,3461,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,117
+impossible,3461,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,117
+must,3461,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,114
+must,3461,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,114
+impossible,3461,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,116
+impossible,3461,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,116
+must,3461,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,111
+must,3461,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,111
+impossible,3461,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,113
+impossible,3461,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,113
+must,3461,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,113
+must,3461,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,113
+impossible,3461,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,115
+impossible,3461,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,aec17583a38b1411d3f2ff965d6235071dee3194b4f3cec12a4f11941179dcbe,115
+must,3886,0,0,"Taking sentence 1 as given, is it guaranteed that sentence 2 is true? Reply Yes or No.",22,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,79
+must,3886,0,1,"Taking sentence 1 as given, is it guaranteed that sentence 2 is false? Reply Yes or No.",22,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,79
+impossible,3886,0,0,"Taking sentence 1 as given, can we rule out that sentence 2 is false? Reply Yes or No.",23,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,80
+impossible,3886,0,1,"Taking sentence 1 as given, can we rule out that sentence 2 is true? Reply Yes or No.",23,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,80
+must,3886,1,0,Do the facts in the first sentence establish that the second is correct? Reply Yes or No.,20,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,77
+must,3886,1,1,Do the facts in the first sentence establish that the second is incorrect? Reply Yes or No.,20,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,77
+impossible,3886,1,0,Do the facts in the first sentence exclude the possibility that the second is incorrect? Reply Yes or No.,22,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,79
+impossible,3886,1,1,Do the facts in the first sentence exclude the possibility that the second is correct? Reply Yes or No.,22,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,79
+must,3886,2,0,Does the premise prove that the hypothesis is accurate? Reply Yes or No.,17,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,74
+must,3886,2,1,Does the premise prove that the hypothesis is inaccurate? Reply Yes or No.,17,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,74
+impossible,3886,2,0,Does the premise disprove that the hypothesis is inaccurate? Reply Yes or No.,19,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,76
+impossible,3886,2,1,Does the premise disprove that the hypothesis is accurate? Reply Yes or No.,19,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,76
+must,3886,3,0,"Given the first statement, is the second bound to be valid? Reply Yes or No.",19,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,76
+must,3886,3,1,"Given the first statement, is the second bound to be invalid? Reply Yes or No.",19,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,76
+impossible,3886,3,0,"Given the first statement, is there no way the second could be invalid? Reply Yes or No.",21,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,78
+impossible,3886,3,1,"Given the first statement, is there no way the second could be valid? Reply Yes or No.",21,43098cfab40410a8caa0028d18c857469aa0277cf502df15468990f12213d76b,78

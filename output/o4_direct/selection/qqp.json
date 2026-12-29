@@ -1,0 +1,22 @@
+{
+ "design": "8c005d01ddeaa0d151b292d5a540b0dcd6c15919395d30de556583e3df312db5",
+ "chosen": "copa",
+ "cal": {
+  "mnli": {
+   "correct": 0,
+   "nll": 9.4815763682127
+  },
+  "cb": {
+   "correct": 0,
+   "nll": 6.2293810993433
+  },
+  "wic": {
+   "correct": 0,
+   "nll": 6.893170952796936
+  },
+  "copa": {
+   "correct": 0,
+   "nll": 2.8364950120449066
+  }
+ }
+}

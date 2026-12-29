@@ -1,0 +1,25 @@
+nguon	n	cach	buoc=10	buoc=100	buoc=1000	buoc=10000
+gan	32	tu 0	1.004	1.437	1.450	1.450
+gan	32	khoi tao nguon	0.509	0.967	0.979	0.979
+gan	32	keo ve nguon	0.081	0.081	0.081	0.081
+gan	128	tu 0	0.503	0.860	0.870	0.870
+gan	128	khoi tao nguon	0.449	0.860	0.870	0.870
+gan	128	keo ve nguon	0.071	0.071	0.071	0.071
+gan	512	tu 0	0.134	0.138	0.138	0.138
+gan	512	khoi tao nguon	0.134	0.138	0.138	0.138
+gan	512	keo ve nguon	0.054	0.054	0.054	0.054
+gan	2048	tu 0	0.031	0.031	0.031	0.031
+gan	2048	khoi tao nguon	0.031	0.031	0.031	0.031
+gan	2048	keo ve nguon	0.023	0.023	0.023	0.023
+xa	32	tu 0	0.703	0.852	0.856	0.856
+xa	32	khoi tao nguon	0.536	0.691	0.694	0.694
+xa	32	keo ve nguon	0.480	0.480	0.480	0.480
+xa	128	tu 0	0.233	0.340	0.345	0.345
+xa	128	khoi tao nguon	0.208	0.340	0.345	0.345
+xa	128	keo ve nguon	0.193	0.189	0.189	0.189
+xa	512	tu 0	0.048	0.050	0.050	0.050
+xa	512	khoi tao nguon	0.048	0.050	0.050	0.050
+xa	512	keo ve nguon	0.045	0.045	0.045	0.045
+xa	2048	tu 0	0.011	0.011	0.011	0.011
+xa	2048	khoi tao nguon	0.011	0.011	0.011	0.011
+xa	2048	keo ve nguon	0.011	0.011	0.011	0.011

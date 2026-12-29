@@ -1,0 +1,833 @@
+split,index,frame,task,head,hlen,hash,length
+direct,287,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,6f91e6fae85e9a71b38b8d73cf980377383f48f9f2137625e17de8dd1513fdff,100
+direct,287,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,6f91e6fae85e9a71b38b8d73cf980377383f48f9f2137625e17de8dd1513fdff,100
+direct,1910,3,0,Does the first sentence prove the second? Reply Yes or No.,14,8f566a3341ca78092b2537ea52da1c4b43f74c64b827ecbda250015e9f8c258c,59
+direct,1910,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,8f566a3341ca78092b2537ea52da1c4b43f74c64b827ecbda250015e9f8c258c,61
+direct,1024,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,8127e4ba1c63d95f40cf9e68e60ed2d3053193eec39b11ac635530451b6724dd,76
+direct,1024,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,8127e4ba1c63d95f40cf9e68e60ed2d3053193eec39b11ac635530451b6724dd,73
+direct,2139,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,a0ec116dc7a54cdc24f24868ca52e1a01e393d4d784a0c924c30a8bfe50a6fc1,78
+direct,2139,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,a0ec116dc7a54cdc24f24868ca52e1a01e393d4d784a0c924c30a8bfe50a6fc1,78
+direct,653,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,6743afcd72a9284ee7884e590c49051649f40ef1bedf6ec058634511fcc7270c,90
+direct,653,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,6743afcd72a9284ee7884e590c49051649f40ef1bedf6ec058634511fcc7270c,90
+direct,2975,3,0,Does the first sentence prove the second? Reply Yes or No.,14,b43d34db16b6d3a9180394e41e5b97cc2a150869d7781333647ded0f24d4ec05,80
+direct,2975,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,b43d34db16b6d3a9180394e41e5b97cc2a150869d7781333647ded0f24d4ec05,82
+direct,19,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,0fea997533fc8f9bc8134a35bc1554da1445e17af448f724762e66dd699e4341,63
+direct,19,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,0fea997533fc8f9bc8134a35bc1554da1445e17af448f724762e66dd699e4341,60
+direct,591,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,4c07f624a10c05773b69d9e93c32e9c61a25c15147e67fbbda73ac1882876b5a,66
+direct,591,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,4c07f624a10c05773b69d9e93c32e9c61a25c15147e67fbbda73ac1882876b5a,66
+direct,2713,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,dbd9fa3c7ec3ef4bd8189d1bca4c006543f663d9d9fc524a397421a841ed3849,58
+direct,2713,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,dbd9fa3c7ec3ef4bd8189d1bca4c006543f663d9d9fc524a397421a841ed3849,58
+direct,968,3,0,Does the first sentence prove the second? Reply Yes or No.,14,d47edff05460d10b54f4f8a879189e2a9df392706705679ffd7ffbe198603c58,49
+direct,968,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,d47edff05460d10b54f4f8a879189e2a9df392706705679ffd7ffbe198603c58,51
+direct,2294,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,836e9213bde1e78c37af2769451655a8079a065bfc1f5221c2afcaa799165fed,66
+direct,2294,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,836e9213bde1e78c37af2769451655a8079a065bfc1f5221c2afcaa799165fed,63
+direct,2329,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,80831b67e0c89ab21a4823be6bfc0908c929e659ea66d232ce273816f8fdd85c,74
+direct,2329,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,80831b67e0c89ab21a4823be6bfc0908c929e659ea66d232ce273816f8fdd85c,74
+direct,2837,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,b9f61da60215dda50566802981ee88b41aca2faae905e6960700946e8ca4b7bd,66
+direct,2837,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,b9f61da60215dda50566802981ee88b41aca2faae905e6960700946e8ca4b7bd,66
+direct,317,3,0,Does the first sentence prove the second? Reply Yes or No.,14,426817e85c96a736ea84c27fbc7a0d90a1e198c087e8ce264714b4ccca99be6e,47
+direct,317,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,426817e85c96a736ea84c27fbc7a0d90a1e198c087e8ce264714b4ccca99be6e,49
+direct,2517,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,423e14a9518a7d722ca13cc703f579aa1d4a98fc968b1eda9779c977feefd062,106
+direct,2517,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,423e14a9518a7d722ca13cc703f579aa1d4a98fc968b1eda9779c977feefd062,103
+direct,631,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,fc7b603a10171b392f6a67548e1a32f65c5b7b43499e939356481b10b7266585,96
+direct,631,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,fc7b603a10171b392f6a67548e1a32f65c5b7b43499e939356481b10b7266585,96
+direct,2275,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,b25a1203d4e770463ddd426e744908bd6ae0dc5e77ced7321d9558ccc83c6f7c,66
+direct,2275,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,b25a1203d4e770463ddd426e744908bd6ae0dc5e77ced7321d9558ccc83c6f7c,66
+direct,719,3,0,Does the first sentence prove the second? Reply Yes or No.,14,389f7c7fddbc6204b9f4b05d819c8f767617919466c0b61f84509e5595fb8f7e,45
+direct,719,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,389f7c7fddbc6204b9f4b05d819c8f767617919466c0b61f84509e5595fb8f7e,47
+direct,1513,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,eb3c181488b15f370530ef57c7a270d91061c9c77eca10cc943d97c0f528e93c,67
+direct,1513,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,eb3c181488b15f370530ef57c7a270d91061c9c77eca10cc943d97c0f528e93c,64
+direct,318,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,11f3e03223f79cb83b07f2d20536e7074f1a09d23e6390af355cbe019f82c653,51
+direct,318,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,11f3e03223f79cb83b07f2d20536e7074f1a09d23e6390af355cbe019f82c653,51
+direct,1664,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,256a286715894cb0e4268a6086d28cea1781b26bfb93b59bc954b3886f51b480,38
+direct,1664,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,256a286715894cb0e4268a6086d28cea1781b26bfb93b59bc954b3886f51b480,38
+direct,2080,3,0,Does the first sentence prove the second? Reply Yes or No.,14,ef21995cd29719f02a67d16315a774cc872f8a19bbb28335c61dae82dc53bac9,76
+direct,2080,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,ef21995cd29719f02a67d16315a774cc872f8a19bbb28335c61dae82dc53bac9,78
+direct,577,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,5ff3c0edff1db3b29819821210c355486e32ac01b02bbe171a760bf096c74a58,69
+direct,577,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,5ff3c0edff1db3b29819821210c355486e32ac01b02bbe171a760bf096c74a58,66
+direct,49,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,643331ab31d004d7ab0f3a7707ed9ccf90ca167494d0a49d4097a1cd3a9d1cd8,75
+direct,49,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,643331ab31d004d7ab0f3a7707ed9ccf90ca167494d0a49d4097a1cd3a9d1cd8,75
+direct,2656,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,4aa4dcabeca2a7ecbfd0f5ff2108d15ff4dfba5daa931007e8771f078d5054f6,88
+direct,2656,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,4aa4dcabeca2a7ecbfd0f5ff2108d15ff4dfba5daa931007e8771f078d5054f6,88
+direct,2235,3,0,Does the first sentence prove the second? Reply Yes or No.,14,95875d47d4d9e4d1326b5fa1b7f3c56cdf22e0eb83c1092c526ec93bec7a7ff2,50
+direct,2235,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,95875d47d4d9e4d1326b5fa1b7f3c56cdf22e0eb83c1092c526ec93bec7a7ff2,52
+direct,1719,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,cc443b4bce32a6cda9e734dc9d30cb4eadd3d232a7b73d3d8f8dbe77cad4616b,79
+direct,1719,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,cc443b4bce32a6cda9e734dc9d30cb4eadd3d232a7b73d3d8f8dbe77cad4616b,76
+direct,860,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,eb0866fa7f932c2b0bbfac07e822b5caf26af5c8802802a123cabcb131e91cb2,47
+direct,860,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,eb0866fa7f932c2b0bbfac07e822b5caf26af5c8802802a123cabcb131e91cb2,47
+direct,25,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,4fd4b5b316038529cf9fb0231eb4839685052037530d7ab65de2e0bc05af44ee,46
+direct,25,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,4fd4b5b316038529cf9fb0231eb4839685052037530d7ab65de2e0bc05af44ee,46
+direct,37,3,0,Does the first sentence prove the second? Reply Yes or No.,14,bdb3fbe38e8a905c4e950ed048120567696e745000724278ffd88cfc9e372fde,41
+direct,37,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,bdb3fbe38e8a905c4e950ed048120567696e745000724278ffd88cfc9e372fde,43
+direct,3,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,549881d949326490d9165c13ba5d098a57b4601c1ed61126ff9245fbdb0a9fe1,81
+direct,3,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,549881d949326490d9165c13ba5d098a57b4601c1ed61126ff9245fbdb0a9fe1,78
+direct,27,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,275d64a869cc3e7d59ee18ba9149050d74934eb76ff7cdd435af2877e139c6e0,63
+direct,27,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,275d64a869cc3e7d59ee18ba9149050d74934eb76ff7cdd435af2877e139c6e0,63
+direct,1591,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,54290d5b32d63ff33618527f56976a238a5f29e8342f4d6b2cb75f036422bb49,106
+direct,1591,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,54290d5b32d63ff33618527f56976a238a5f29e8342f4d6b2cb75f036422bb49,106
+direct,2115,3,0,Does the first sentence prove the second? Reply Yes or No.,14,42a226a56efdbca412eb0b0f5130afe34d0478ae9e3380dc5eb53846d066c323,62
+direct,2115,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,42a226a56efdbca412eb0b0f5130afe34d0478ae9e3380dc5eb53846d066c323,64
+direct,2141,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,e98ed814921e43536a37d41ac8dd7deced6712aa4db6a668546b66e9deee9fc0,106
+direct,2141,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,e98ed814921e43536a37d41ac8dd7deced6712aa4db6a668546b66e9deee9fc0,103
+direct,2676,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,a052343fadef77e0ea5b841886c6416194932adbad1f7af28fea5aaafcf6ca6f,62
+direct,2676,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,a052343fadef77e0ea5b841886c6416194932adbad1f7af28fea5aaafcf6ca6f,62
+direct,973,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,a9c874ff33ff7f1b436b0f276094fdce855d923e0525cf7c98eff54899800576,69
+direct,973,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,a9c874ff33ff7f1b436b0f276094fdce855d923e0525cf7c98eff54899800576,69
+direct,1749,3,0,Does the first sentence prove the second? Reply Yes or No.,14,769748a8b9b9c26c7edda653e81e202770bcbda18c1a101ef4296d5072f2befd,45
+direct,1749,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,769748a8b9b9c26c7edda653e81e202770bcbda18c1a101ef4296d5072f2befd,47
+direct,994,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,71814e46a5a30cb94f319ad9abb97d56a049b7e7b6ac9fa10ee7aed4c247d15d,59
+direct,994,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,71814e46a5a30cb94f319ad9abb97d56a049b7e7b6ac9fa10ee7aed4c247d15d,56
+direct,1777,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,099709128866a52c599a4b1877487a23dd1d1630c612e2634a3fff57b265e131,77
+direct,1777,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,099709128866a52c599a4b1877487a23dd1d1630c612e2634a3fff57b265e131,77
+direct,2776,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,79407a2ed9fd02c24e51f630fdcd8a3dffc6e8872be33ef8773d3e942f1183f5,99
+direct,2776,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,79407a2ed9fd02c24e51f630fdcd8a3dffc6e8872be33ef8773d3e942f1183f5,99
+direct,122,3,0,Does the first sentence prove the second? Reply Yes or No.,14,1ef0a5cad92d143a4b694ba733fa7047b490077a5da252f7a18994042c53010e,87
+direct,122,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,1ef0a5cad92d143a4b694ba733fa7047b490077a5da252f7a18994042c53010e,89
+direct,1884,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,d06a11c0b7748bca3190602590d1452c9daa72f6e7625ab701e2a69ec398392d,63
+direct,1884,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,d06a11c0b7748bca3190602590d1452c9daa72f6e7625ab701e2a69ec398392d,60
+direct,2354,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,40964965b568fa5ca687e1bd0b354e2a44ce9b91c47590a9a9afb4d29076d4bc,99
+direct,2354,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,40964965b568fa5ca687e1bd0b354e2a44ce9b91c47590a9a9afb4d29076d4bc,99
+direct,1925,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,c19a21af6d88cf3478f9e9e8713eadcaac76ede755d9b6729fd7f75b531175bb,67
+direct,1925,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,c19a21af6d88cf3478f9e9e8713eadcaac76ede755d9b6729fd7f75b531175bb,67
+direct,2908,3,0,Does the first sentence prove the second? Reply Yes or No.,14,7ca460db3b60085c11ad818719f57ff95687f147c0e21d393514d681f475127e,60
+direct,2908,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,7ca460db3b60085c11ad818719f57ff95687f147c0e21d393514d681f475127e,62
+direct,1976,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,11e7e4113cdd5a288c4d0dc29135707262112d51c226193d87bb452639326ad0,68
+direct,1976,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,11e7e4113cdd5a288c4d0dc29135707262112d51c226193d87bb452639326ad0,65
+direct,958,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,5915a294aa4f3a355b5a09b948fbe74b41dc726dc5fd89a74e22f83eb6b59238,67
+direct,958,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,5915a294aa4f3a355b5a09b948fbe74b41dc726dc5fd89a74e22f83eb6b59238,67
+direct,465,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,b90230026337ab00a434f3d10488d70661fa41c3337982b1db20664b5c5c1bfc,43
+direct,465,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,b90230026337ab00a434f3d10488d70661fa41c3337982b1db20664b5c5c1bfc,43
+direct,957,3,0,Does the first sentence prove the second? Reply Yes or No.,14,62f72a83bd4e2043896b86aa82aaf374cef7a280a3830e1a940fef0e1eb386e9,78
+direct,957,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,62f72a83bd4e2043896b86aa82aaf374cef7a280a3830e1a940fef0e1eb386e9,80
+direct,501,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,2c91847a88df223c70126d285a33571dfe3afefca6dc182626c95434237dd2b7,73
+direct,501,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,2c91847a88df223c70126d285a33571dfe3afefca6dc182626c95434237dd2b7,70
+direct,1137,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,303455f66510fd4ccb42fb5dae3afc21b460abcbef80e6b9382de8f5ce16b5db,77
+direct,1137,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,303455f66510fd4ccb42fb5dae3afc21b460abcbef80e6b9382de8f5ce16b5db,77
+direct,61,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,d1f78d9252abd82c89ade64cb24c3a3274ac29b25d9571e6e2d7ce30bdb9862e,50
+direct,61,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,d1f78d9252abd82c89ade64cb24c3a3274ac29b25d9571e6e2d7ce30bdb9862e,50
+direct,1376,3,0,Does the first sentence prove the second? Reply Yes or No.,14,a6289912ad97ec4fe72352b9ad83a14d30314514da9f91f18b509a8752675d1f,55
+direct,1376,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,a6289912ad97ec4fe72352b9ad83a14d30314514da9f91f18b509a8752675d1f,57
+direct,1403,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,e55d0dcccd162b90b8bb4538d5d0354f4b8688f64ff4d2d056226e4c9e812989,40
+direct,1403,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,e55d0dcccd162b90b8bb4538d5d0354f4b8688f64ff4d2d056226e4c9e812989,37
+direct,2881,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,81f6550225598c18a00246c1ca8b7724b5ad0acffc8b35befd99c7df6be283b5,107
+direct,2881,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,81f6550225598c18a00246c1ca8b7724b5ad0acffc8b35befd99c7df6be283b5,107
+direct,506,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,89e6c936de44b0c39fc46401fe8517a9d0db814a84090a74699de6385743b9b8,63
+direct,506,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,89e6c936de44b0c39fc46401fe8517a9d0db814a84090a74699de6385743b9b8,63
+direct,2531,3,0,Does the first sentence prove the second? Reply Yes or No.,14,8bf9edf921e35717597e94b8cbbf8c44e3bfe2907525c9140a91c6e8fa4537aa,51
+direct,2531,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,8bf9edf921e35717597e94b8cbbf8c44e3bfe2907525c9140a91c6e8fa4537aa,53
+direct,2486,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,b360a6746445b6b9615cefc6e6aeadcfaebb8fdf1522e0faed01c1c55e2b0eeb,40
+direct,2486,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,b360a6746445b6b9615cefc6e6aeadcfaebb8fdf1522e0faed01c1c55e2b0eeb,37
+direct,1200,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,de5bd594accf5f300dbc4d60f418c433103c3cfb584d833d8d60fd0314abdacd,45
+direct,1200,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,de5bd594accf5f300dbc4d60f418c433103c3cfb584d833d8d60fd0314abdacd,45
+direct,248,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,027f041520698f423cd9201c1f3597ed95db52016b2f452e3dfb9ae3e00a40aa,74
+direct,248,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,027f041520698f423cd9201c1f3597ed95db52016b2f452e3dfb9ae3e00a40aa,74
+direct,1803,3,0,Does the first sentence prove the second? Reply Yes or No.,14,d5d864f193342a40f20f3060655e42ebf999eb1af931ce184bde9af9f44b0f27,62
+direct,1803,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,d5d864f193342a40f20f3060655e42ebf999eb1af931ce184bde9af9f44b0f27,64
+direct,1036,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,0736f256d661d59caf6f1f3d29e29600cc4da334db66e52465b903a9f9106b91,111
+direct,1036,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,0736f256d661d59caf6f1f3d29e29600cc4da334db66e52465b903a9f9106b91,108
+direct,2101,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,4dedcd6f87d730d29b8305d6b8920cde0c879135aa633d4acedb3a85878eb287,42
+direct,2101,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,4dedcd6f87d730d29b8305d6b8920cde0c879135aa633d4acedb3a85878eb287,42
+direct,216,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,11df7e103a5442fdbc796144d6a8514dabec3baa02a3c62249f95c56f02d8df7,73
+direct,216,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,11df7e103a5442fdbc796144d6a8514dabec3baa02a3c62249f95c56f02d8df7,73
+direct,2199,3,0,Does the first sentence prove the second? Reply Yes or No.,14,3253c603fcc780bbeed455484b59a82979ceebf1a53081aa65faeb6c6eb98b3e,61
+direct,2199,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,3253c603fcc780bbeed455484b59a82979ceebf1a53081aa65faeb6c6eb98b3e,63
+direct,1002,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,a719a164c7572954d34fadc12671843f7ca2c1b8bf2871388f8c052c658518e4,54
+direct,1002,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,a719a164c7572954d34fadc12671843f7ca2c1b8bf2871388f8c052c658518e4,51
+direct,975,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,e5fc0fc293cfac56ac19a528ff239ffef78e6c644d33c5575bc204a0cc238526,61
+direct,975,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,e5fc0fc293cfac56ac19a528ff239ffef78e6c644d33c5575bc204a0cc238526,61
+direct,2391,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,a26370a67c7dd0da3189cb1a4a1c0c418f7897ef94cb11433840949a79a20538,46
+direct,2391,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,a26370a67c7dd0da3189cb1a4a1c0c418f7897ef94cb11433840949a79a20538,46
+direct,1303,3,0,Does the first sentence prove the second? Reply Yes or No.,14,3d3a6babcb0a1911e6c63cbc319e8cd613f42687f3c0fb6bc24e33a51b50c418,63
+direct,1303,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,3d3a6babcb0a1911e6c63cbc319e8cd613f42687f3c0fb6bc24e33a51b50c418,65
+direct,1388,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,21f3fca2c9154710835bdb2f815d4673daa120db74d4f08fcf5dace8edcc7c02,85
+direct,1388,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,21f3fca2c9154710835bdb2f815d4673daa120db74d4f08fcf5dace8edcc7c02,82
+direct,2709,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,fcd66bb3e218c36279c163deafb6f194db0739ac0d5fad26bbe87315e3d433a8,78
+direct,2709,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,fcd66bb3e218c36279c163deafb6f194db0739ac0d5fad26bbe87315e3d433a8,78
+direct,1660,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,605ec2235a0a4b25150f1fe583ca367b2d1822a5e8270c52c1b926fa5969ddc2,110
+direct,1660,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,605ec2235a0a4b25150f1fe583ca367b2d1822a5e8270c52c1b926fa5969ddc2,110
+direct,911,3,0,Does the first sentence prove the second? Reply Yes or No.,14,ea48633176cfd96e86cb07b4f7635bafaeb8b9d59c88a49134db7868338e7d66,56
+direct,911,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,ea48633176cfd96e86cb07b4f7635bafaeb8b9d59c88a49134db7868338e7d66,58
+direct,2027,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,2ba986d29967b12b7d5df15d76f7cc4acb40a618cea5b538e08fc05ea93a130a,46
+direct,2027,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,2ba986d29967b12b7d5df15d76f7cc4acb40a618cea5b538e08fc05ea93a130a,43
+direct,305,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,67f7a66b5cec8c750913aaf425a982f939fd2903e7035b6329e40a2e181a64d2,93
+direct,305,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,67f7a66b5cec8c750913aaf425a982f939fd2903e7035b6329e40a2e181a64d2,93
+direct,161,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,a084866c921c80a5777ed9179296c8046bb993343e689c5dfd5ef279e941d13c,68
+direct,161,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,a084866c921c80a5777ed9179296c8046bb993343e689c5dfd5ef279e941d13c,68
+direct,2669,3,0,Does the first sentence prove the second? Reply Yes or No.,14,680eb5da2f430705bc5ad0534fda16ce842d2e57a31c0c16402a67c64f660feb,65
+direct,2669,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,680eb5da2f430705bc5ad0534fda16ce842d2e57a31c0c16402a67c64f660feb,67
+direct,88,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,06a70971f5b2dda4c76216a297dcc94396b797b2e896b2be19c18b6e273b025d,65
+direct,88,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,06a70971f5b2dda4c76216a297dcc94396b797b2e896b2be19c18b6e273b025d,62
+direct,788,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,0c90c41a0283060c3ef6d8729b65beb5eec9a55de98fea0f046bdbb2533ec720,66
+direct,788,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,0c90c41a0283060c3ef6d8729b65beb5eec9a55de98fea0f046bdbb2533ec720,66
+direct,1293,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,81eae70068338270ddeef98f85aa0e091645de29ee7228433b11d973f1ba4561,73
+direct,1293,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,81eae70068338270ddeef98f85aa0e091645de29ee7228433b11d973f1ba4561,73
+direct,482,3,0,Does the first sentence prove the second? Reply Yes or No.,14,ad0acafedb84943bb2a6eab981412107c1786081a528bf166cd9f603b717c2ac,57
+direct,482,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,ad0acafedb84943bb2a6eab981412107c1786081a528bf166cd9f603b717c2ac,59
+direct,270,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,4ea879bcaf859927e21ef741a1d1acf56c237c26585675f031b1d2b8e2fd0ebe,105
+direct,270,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,4ea879bcaf859927e21ef741a1d1acf56c237c26585675f031b1d2b8e2fd0ebe,102
+direct,1653,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,c94a116d409961d4d35937af3a11e5918f0355bf54ed38f96468531b8ed8c8c8,97
+direct,1653,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,c94a116d409961d4d35937af3a11e5918f0355bf54ed38f96468531b8ed8c8c8,97
+direct,1730,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,85844518d2ad6590221d4441acdc6273ad0c5eccd2773b9c37aef655d694409d,109
+direct,1730,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,85844518d2ad6590221d4441acdc6273ad0c5eccd2773b9c37aef655d694409d,109
+direct,2470,3,0,Does the first sentence prove the second? Reply Yes or No.,14,bae87d4ec5ef907600e9f519c65064ecc40c1fd26d7363efe62a505b65fa2503,45
+direct,2470,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,bae87d4ec5ef907600e9f519c65064ecc40c1fd26d7363efe62a505b65fa2503,47
+direct,867,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,2cdd9757cd81ef6676714eba76d3f6ee15d9c8b3eaea38c14f1036bc852107ae,54
+direct,867,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,2cdd9757cd81ef6676714eba76d3f6ee15d9c8b3eaea38c14f1036bc852107ae,51
+direct,511,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,6272f5a504e5151e2aaef71667665dbeaa7e524e2265ab789164d40bbf4b7ab9,42
+direct,511,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,6272f5a504e5151e2aaef71667665dbeaa7e524e2265ab789164d40bbf4b7ab9,42
+direct,343,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,3a60417a4dc390aaf2fa20e24049db42789e8be3fba64feab85c32f247e19a56,77
+direct,343,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,3a60417a4dc390aaf2fa20e24049db42789e8be3fba64feab85c32f247e19a56,77
+direct,2178,3,0,Does the first sentence prove the second? Reply Yes or No.,14,04452809151d8f9e0e6a2d827e716327233968c463c42a344e2572db6974faf2,37
+direct,2178,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,04452809151d8f9e0e6a2d827e716327233968c463c42a344e2572db6974faf2,39
+direct,1743,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,c0e353fd39e27d4c7e5ea393e2b81fdce4835e310d8e4a02099140694e4a6e96,56
+direct,1743,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,c0e353fd39e27d4c7e5ea393e2b81fdce4835e310d8e4a02099140694e4a6e96,53
+direct,657,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,c6a75bf19ac7c1ed7b9de85fe6f5187d669cd90962d0db8133f6ee6591f79a98,81
+direct,657,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,c6a75bf19ac7c1ed7b9de85fe6f5187d669cd90962d0db8133f6ee6591f79a98,81
+direct,1168,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,a10d452aab0808143c6dcc0906499420391d8c2f7d15cc11756182724a9fda5b,71
+direct,1168,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,a10d452aab0808143c6dcc0906499420391d8c2f7d15cc11756182724a9fda5b,71
+direct,2633,3,0,Does the first sentence prove the second? Reply Yes or No.,14,e97f5357ec2ab149ba7015cfdfb672afcf95838fb92cbf2d927998e58acf556a,48
+direct,2633,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,e97f5357ec2ab149ba7015cfdfb672afcf95838fb92cbf2d927998e58acf556a,50
+direct,2173,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,27d021d064d2962aa878c057faf576c5fb04e1e9418170c60210056c17dda0ad,96
+direct,2173,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,27d021d064d2962aa878c057faf576c5fb04e1e9418170c60210056c17dda0ad,93
+direct,2079,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,6aa5d679f2b2ae2378ee0d6a1b0d00c60b31c1d0dbf88e541af6a0dcd22b9685,52
+direct,2079,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,6aa5d679f2b2ae2378ee0d6a1b0d00c60b31c1d0dbf88e541af6a0dcd22b9685,52
+direct,2304,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,e35f3fd5a8e42daa57e6fcce3ba126ed697787816d64081074d3b0fe09bd41dd,82
+direct,2304,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,e35f3fd5a8e42daa57e6fcce3ba126ed697787816d64081074d3b0fe09bd41dd,82
+direct,1774,3,0,Does the first sentence prove the second? Reply Yes or No.,14,7d108572c92ccbd1b1c37e993170a76257b505be540ac9f07b5bb2e4a5a3446e,58
+direct,1774,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,7d108572c92ccbd1b1c37e993170a76257b505be540ac9f07b5bb2e4a5a3446e,60
+direct,1683,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,88e526d20ee97afdf25cf1ef8ddb12bd1f6f2f3dce83728815741faadcaea339,67
+direct,1683,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,88e526d20ee97afdf25cf1ef8ddb12bd1f6f2f3dce83728815741faadcaea339,64
+direct,1345,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,b2ede3be1cbe5a3b6d7dab7ee5b813682098fa4abd07a88ea6ae4090efd29c8e,61
+direct,1345,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,b2ede3be1cbe5a3b6d7dab7ee5b813682098fa4abd07a88ea6ae4090efd29c8e,61
+direct,132,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,c786353839446e97c14bca731a340d3f10b05041db27047e73115992d4f90646,60
+direct,132,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,c786353839446e97c14bca731a340d3f10b05041db27047e73115992d4f90646,60
+direct,269,3,0,Does the first sentence prove the second? Reply Yes or No.,14,686ab18ea40d2dd1e056bf2ad75dc2a9946722ff37f9b0ccd04a248a07d9ad95,51
+direct,269,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,686ab18ea40d2dd1e056bf2ad75dc2a9946722ff37f9b0ccd04a248a07d9ad95,53
+direct,1306,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,6aaaee0d621e906ec71bde554b91593b8228682229b29ce626d07ff66b1bba02,54
+direct,1306,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,6aaaee0d621e906ec71bde554b91593b8228682229b29ce626d07ff66b1bba02,51
+direct,2402,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,9ddbf2a1a24f02c2ef3f124079d75b1ee7ad98cd281953c2ccb8e80a243afda1,48
+direct,2402,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,9ddbf2a1a24f02c2ef3f124079d75b1ee7ad98cd281953c2ccb8e80a243afda1,48
+direct,600,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,02c92d4c8f2a1211a039fdb1745588ce5f9d5154f3e9b9ef86f861c00ed08ec5,89
+direct,600,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,02c92d4c8f2a1211a039fdb1745588ce5f9d5154f3e9b9ef86f861c00ed08ec5,89
+direct,551,3,0,Does the first sentence prove the second? Reply Yes or No.,14,ae102281ccf4a725cf744d055fe5bab17d81f3e9f813017c06c29e00eb9fb5ab,60
+direct,551,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,ae102281ccf4a725cf744d055fe5bab17d81f3e9f813017c06c29e00eb9fb5ab,62
+direct,2804,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,4be61c7fb364431a015fd167f15be14d0e9c206ca65cbbe91562327c2c1489af,69
+direct,2804,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,4be61c7fb364431a015fd167f15be14d0e9c206ca65cbbe91562327c2c1489af,66
+direct,2851,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,c8c4a73ee19a2016c604f9862c5376fd309f8918bee6f1a2601dcda18ad36b6e,93
+direct,2851,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,c8c4a73ee19a2016c604f9862c5376fd309f8918bee6f1a2601dcda18ad36b6e,93
+direct,2610,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,b294388de6179b3664d6a9d331eff17f0678223ecfc24ec74fb445a2b672316b,78
+direct,2610,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,b294388de6179b3664d6a9d331eff17f0678223ecfc24ec74fb445a2b672316b,78
+direct,1943,3,0,Does the first sentence prove the second? Reply Yes or No.,14,d63ff1ae19d505d8a09c31f9a41582c419ced8283e77b89303ed1d07fd847f4d,59
+direct,1943,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,d63ff1ae19d505d8a09c31f9a41582c419ced8283e77b89303ed1d07fd847f4d,61
+direct,1760,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,499c8fc51072863cbb66ef954cb5f433c9be4f2ae131f19b033bb1785ff97604,91
+direct,1760,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,499c8fc51072863cbb66ef954cb5f433c9be4f2ae131f19b033bb1785ff97604,88
+direct,1437,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,463377150339b757eeaf77094e5996545a183c39ffa37e71054ccb3bce37db69,57
+direct,1437,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,463377150339b757eeaf77094e5996545a183c39ffa37e71054ccb3bce37db69,57
+direct,2212,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,b73213a9eda2a64781bc4486c60887c9728031407ccb690c72577499fa1925f1,71
+direct,2212,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,b73213a9eda2a64781bc4486c60887c9728031407ccb690c72577499fa1925f1,71
+direct,2168,3,0,Does the first sentence prove the second? Reply Yes or No.,14,80205d4dae4aefc1cfd0ff9354542002924890fd35368a0aa6dfcf8e402f1a5b,55
+direct,2168,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,80205d4dae4aefc1cfd0ff9354542002924890fd35368a0aa6dfcf8e402f1a5b,57
+direct,1237,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,048a94fed50767e3067536c5138234a3d11792dbec145eb1cc8aa422093f30ff,86
+direct,1237,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,048a94fed50767e3067536c5138234a3d11792dbec145eb1cc8aa422093f30ff,83
+direct,1138,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,117b529f1b7503b9ecdc1ac0d98de714860466df82577e2a4765bee322a744c2,80
+direct,1138,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,117b529f1b7503b9ecdc1ac0d98de714860466df82577e2a4765bee322a744c2,80
+direct,1731,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,b0d4a440aafe6406a86f341f0bd5f9a877de6fe090e543541c1e2945c4d865d1,53
+direct,1731,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,b0d4a440aafe6406a86f341f0bd5f9a877de6fe090e543541c1e2945c4d865d1,53
+direct,1151,3,0,Does the first sentence prove the second? Reply Yes or No.,14,5dc7f63473f13819c17868a3146b508b63543f17d7b105fd24f9f3272f6bcd17,38
+direct,1151,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,5dc7f63473f13819c17868a3146b508b63543f17d7b105fd24f9f3272f6bcd17,40
+direct,2668,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,60a659c5f9dea488f64e3310bf4b69f07c1d9f8a8349d935738ed241446195b2,54
+direct,2668,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,60a659c5f9dea488f64e3310bf4b69f07c1d9f8a8349d935738ed241446195b2,51
+direct,1029,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,9746b9afb6bd0fa838a199f9f241af60eedfbb1ed3e42af360b9b2154a6e427d,72
+direct,1029,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,9746b9afb6bd0fa838a199f9f241af60eedfbb1ed3e42af360b9b2154a6e427d,72
+direct,1952,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,de4266f0302eb4eb6a15dc8301bf76f49f328ab46a1fb1b3aebefb32f0aeb296,48
+direct,1952,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,de4266f0302eb4eb6a15dc8301bf76f49f328ab46a1fb1b3aebefb32f0aeb296,48
+direct,1050,3,0,Does the first sentence prove the second? Reply Yes or No.,14,b509d14466d3b78c6b80727e22fb17ff6bfa84e11fcbc449fd0455b81cabab92,39
+direct,1050,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,b509d14466d3b78c6b80727e22fb17ff6bfa84e11fcbc449fd0455b81cabab92,41
+direct,128,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,18e956ab795a5ab674f1d5405aecf9cafd4e05e34de065c15fb0038ee52a4865,54
+direct,128,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,18e956ab795a5ab674f1d5405aecf9cafd4e05e34de065c15fb0038ee52a4865,51
+direct,1845,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,09cb9117811f42533a98569fd0e2bb7d67c1a6dbf3efdf6c2ccd609bd92cec22,72
+direct,1845,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,09cb9117811f42533a98569fd0e2bb7d67c1a6dbf3efdf6c2ccd609bd92cec22,72
+direct,1668,2,0,"Given the opening statement, would the next assertion have to be true? Reply Yes or No.",20,9adabeb4915a9345e76dba1dcc3e584adacce0c65adfaf1160bf5207e9a25e5e,85
+direct,1668,2,1,"Given the opening statement, would the next assertion have to be false? Reply Yes or No.",20,9adabeb4915a9345e76dba1dcc3e584adacce0c65adfaf1160bf5207e9a25e5e,85
+direct,371,3,0,Does the first sentence prove the second? Reply Yes or No.,14,087948158d97200414821956c43dc98e69949d4cee2e8553d2b48a1efda5d260,72
+direct,371,3,1,Does the first sentence disprove the second? Reply Yes or No.,16,087948158d97200414821956c43dc98e69949d4cee2e8553d2b48a1efda5d260,74
+direct,1482,0,0,Is the second claim a logical consequence of the first? Reply Yes or No.,20,652a6775675df2fd1b8a3d49d2da9e584224952d16cd032be2119fb6cc09c13d,86
+direct,1482,0,1,Is the second claim incompatible with the first? Reply Yes or No.,17,652a6775675df2fd1b8a3d49d2da9e584224952d16cd032be2119fb6cc09c13d,83
+direct,926,1,0,Assume sentence 1. Are we forced to accept sentence 2? Reply Yes or No.,19,b0c11cb99e1af780dd3448eef11247056c047a6850df8331cf309681e13b60fa,75
+direct,926,1,1,Assume sentence 1. Are we forced to reject sentence 2? Reply Yes or No.,19,b0c11cb99e1af780dd3448eef11247056c047a6850df8331cf309681e13b60fa,75
+must,5578,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,54
+must,5578,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,54
+impossible,5578,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,57
+impossible,5578,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,57
+must,5578,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,59
+must,5578,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,59
+impossible,5578,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,59
+impossible,5578,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,59
+must,5578,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,58
+must,5578,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,58
+impossible,5578,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,58
+impossible,5578,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,58
+must,5578,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,58
+must,5578,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,58
+impossible,5578,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,58
+impossible,5578,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,56e7fe7bbf8d47d277118e7afa77e75cd70d858bbed20c8a96d8e08119b02f70,58
+must,6776,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,70
+must,6776,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,70
+impossible,6776,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,73
+impossible,6776,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,73
+must,6776,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,75
+must,6776,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,75
+impossible,6776,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,75
+impossible,6776,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,75
+must,6776,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,74
+must,6776,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,74
+impossible,6776,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,74
+impossible,6776,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,74
+must,6776,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,74
+must,6776,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,74
+impossible,6776,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,74
+impossible,6776,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,4809a25b4f25babe82027401310185c5cd97f672d6bca49748b7d03a0edd6240,74
+must,798,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,82
+must,798,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,82
+impossible,798,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,85
+impossible,798,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,85
+must,798,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,87
+must,798,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,87
+impossible,798,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,87
+impossible,798,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,87
+must,798,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,86
+must,798,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,86
+impossible,798,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,86
+impossible,798,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,86
+must,798,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,86
+must,798,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,86
+impossible,798,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,86
+impossible,798,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,cea52b3f520ecf7172e11c7874eb26ead6028c7009572628a58f5bd931ba2b10,86
+must,1053,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,64
+must,1053,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,64
+impossible,1053,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,67
+impossible,1053,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,67
+must,1053,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,69
+must,1053,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,69
+impossible,1053,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,69
+impossible,1053,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,69
+must,1053,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,68
+must,1053,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,68
+impossible,1053,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,68
+impossible,1053,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,68
+must,1053,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,68
+must,1053,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,68
+impossible,1053,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,68
+impossible,1053,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,a60b7f3f8c181cb3d80126bb2db8d78e451b35ffb6178153a0f26efcdc95043d,68
+must,4259,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,82
+must,4259,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,82
+impossible,4259,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,85
+impossible,4259,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,85
+must,4259,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,87
+must,4259,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,87
+impossible,4259,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,87
+impossible,4259,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,87
+must,4259,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,86
+must,4259,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,86
+impossible,4259,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,86
+impossible,4259,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,86
+must,4259,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,86
+must,4259,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,86
+impossible,4259,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,86
+impossible,4259,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,2780295cb47598f6db37e7c297cdc1e4b4124cfe5e8961fedca7d2dd9bf0a92b,86
+must,6339,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,82
+must,6339,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,82
+impossible,6339,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,85
+impossible,6339,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,85
+must,6339,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,87
+must,6339,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,87
+impossible,6339,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,87
+impossible,6339,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,87
+must,6339,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,86
+must,6339,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,86
+impossible,6339,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,86
+impossible,6339,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,86
+must,6339,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,86
+must,6339,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,86
+impossible,6339,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,86
+impossible,6339,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,cdc388dadc02406b911ac8e9ce06018c44ef3d23f2f9c4eecef0012bde1669c1,86
+must,1275,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,94
+must,1275,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,94
+impossible,1275,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,97
+impossible,1275,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,97
+must,1275,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,99
+must,1275,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,99
+impossible,1275,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,99
+impossible,1275,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,99
+must,1275,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,98
+must,1275,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,98
+impossible,1275,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,98
+impossible,1275,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,98
+must,1275,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,98
+must,1275,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,98
+impossible,1275,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,98
+impossible,1275,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,11f1138b38ebe3d61658d1fdaf558ddaf0ffab3011a4c2103cd1bd52e3bdd6b9,98
+must,7473,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,68
+must,7473,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,68
+impossible,7473,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,71
+impossible,7473,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,71
+must,7473,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,73
+must,7473,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,73
+impossible,7473,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,73
+impossible,7473,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,73
+must,7473,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,72
+must,7473,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,72
+impossible,7473,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,72
+impossible,7473,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,72
+must,7473,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,72
+must,7473,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,72
+impossible,7473,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,72
+impossible,7473,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,70aeb3350076f8642a84aaad95056a517145872f3f23b625cd7e98ec00fd31dc,72
+must,5233,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,86
+must,5233,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,86
+impossible,5233,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,89
+impossible,5233,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,89
+must,5233,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,91
+must,5233,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,91
+impossible,5233,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,91
+impossible,5233,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,91
+must,5233,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,90
+must,5233,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,90
+impossible,5233,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,90
+impossible,5233,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,90
+must,5233,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,90
+must,5233,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,90
+impossible,5233,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,90
+impossible,5233,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,dfbda7877d5cd4c25009b3d4beff88800d4c2589c04dfd6ef6a528599db7f945,90
+must,4661,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,67
+must,4661,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,67
+impossible,4661,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,70
+impossible,4661,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,70
+must,4661,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,72
+must,4661,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,72
+impossible,4661,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,72
+impossible,4661,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,72
+must,4661,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,71
+must,4661,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,71
+impossible,4661,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,71
+impossible,4661,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,71
+must,4661,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,71
+must,4661,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,71
+impossible,4661,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,71
+impossible,4661,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,34eb72c491c1b096c0174948f90babac8b6cf6777d84db08bc18ade3939a89b5,71
+must,3304,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,77
+must,3304,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,77
+impossible,3304,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,80
+impossible,3304,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,80
+must,3304,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,82
+must,3304,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,82
+impossible,3304,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,82
+impossible,3304,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,82
+must,3304,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,81
+must,3304,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,81
+impossible,3304,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,81
+impossible,3304,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,81
+must,3304,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,81
+must,3304,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,81
+impossible,3304,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,81
+impossible,3304,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,e683ae38cda87863980945084dd60353513a101f7c08cebd07cce3fd8899f432,81
+must,4774,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,78
+must,4774,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,78
+impossible,4774,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,81
+impossible,4774,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,81
+must,4774,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,83
+must,4774,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,83
+impossible,4774,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,83
+impossible,4774,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,83
+must,4774,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,82
+must,4774,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,82
+impossible,4774,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,82
+impossible,4774,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,82
+must,4774,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,82
+must,4774,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,82
+impossible,4774,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,82
+impossible,4774,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,a0038682d81a497d0b83fa9f476272ff9ff4083dfa0f992af2be567b31b3537f,82
+must,4344,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,58
+must,4344,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,58
+impossible,4344,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,61
+impossible,4344,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,61
+must,4344,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,63
+must,4344,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,63
+impossible,4344,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,63
+impossible,4344,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,63
+must,4344,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,62
+must,4344,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,62
+impossible,4344,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,62
+impossible,4344,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,62
+must,4344,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,62
+must,4344,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,62
+impossible,4344,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,62
+impossible,4344,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,2f5f672eefab5e729a2ad2a05f318d9f3b14a31c32a2b0d395c5a500b3a15cf0,62
+must,579,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,105
+must,579,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,105
+impossible,579,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,108
+impossible,579,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,108
+must,579,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,110
+must,579,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,110
+impossible,579,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,110
+impossible,579,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,110
+must,579,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,109
+must,579,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,109
+impossible,579,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,109
+impossible,579,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,109
+must,579,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,109
+must,579,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,109
+impossible,579,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,109
+impossible,579,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,d3b94dd664a2fdb1009450640b005f50db7eda4d386252944d5cb83f83f5470a,109
+must,1992,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,81
+must,1992,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,81
+impossible,1992,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,84
+impossible,1992,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,84
+must,1992,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,86
+must,1992,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,86
+impossible,1992,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,86
+impossible,1992,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,86
+must,1992,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,85
+must,1992,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,85
+impossible,1992,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,85
+impossible,1992,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,85
+must,1992,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,85
+must,1992,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,85
+impossible,1992,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,85
+impossible,1992,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,caee188c6dfefb49a9cde3c9b452a8cdd8f303473d12643f2c508fc47bb5e14e,85
+must,7050,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,88
+must,7050,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,88
+impossible,7050,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,91
+impossible,7050,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,91
+must,7050,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,93
+must,7050,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,93
+impossible,7050,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,93
+impossible,7050,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,93
+must,7050,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,92
+must,7050,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,92
+impossible,7050,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,92
+impossible,7050,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,92
+must,7050,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,92
+must,7050,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,92
+impossible,7050,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,92
+impossible,7050,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,a90b21eaa996893aaa664af3181a0195b90a9532b09b3eb260426ec03d842869,92
+must,7394,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,51
+must,7394,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,51
+impossible,7394,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,54
+impossible,7394,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,54
+must,7394,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,56
+must,7394,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,56
+impossible,7394,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,56
+impossible,7394,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,56
+must,7394,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,55
+must,7394,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,55
+impossible,7394,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,55
+impossible,7394,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,55
+must,7394,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,55
+must,7394,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,55
+impossible,7394,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,55
+impossible,7394,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,a9f1e345113965aeffa699fa95c9fcd9f65bce5dd97c1cafd77d56d0fed9fa24,55
+must,1500,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,61
+must,1500,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,61
+impossible,1500,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,64
+impossible,1500,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,64
+must,1500,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,66
+must,1500,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,66
+impossible,1500,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,66
+impossible,1500,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,66
+must,1500,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,65
+must,1500,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,65
+impossible,1500,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,65
+impossible,1500,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,65
+must,1500,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,65
+must,1500,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,65
+impossible,1500,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,65
+impossible,1500,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,2bd3a8abfbadc89888f4653b5918047365d8822f6cf5d7f70c626f624c20fa29,65
+must,5595,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,40
+must,5595,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,40
+impossible,5595,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,43
+impossible,5595,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,43
+must,5595,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,45
+must,5595,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,45
+impossible,5595,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,45
+impossible,5595,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,45
+must,5595,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,44
+must,5595,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,44
+impossible,5595,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,44
+impossible,5595,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,44
+must,5595,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,44
+must,5595,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,44
+impossible,5595,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,44
+impossible,5595,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,0104101a3f94ae9ebedd2dcf87080a134430eaa4208502de9e767988e8774e72,44
+must,1685,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,77
+must,1685,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,77
+impossible,1685,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,80
+impossible,1685,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,80
+must,1685,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,82
+must,1685,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,82
+impossible,1685,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,82
+impossible,1685,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,82
+must,1685,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,81
+must,1685,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,81
+impossible,1685,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,81
+impossible,1685,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,81
+must,1685,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,81
+must,1685,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,81
+impossible,1685,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,81
+impossible,1685,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,ddb3296074636fc1041add67e16e374434c3dbc0dc00689d517a0831b81c619c,81
+must,6560,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,64
+must,6560,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,64
+impossible,6560,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,67
+impossible,6560,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,67
+must,6560,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,69
+must,6560,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,69
+impossible,6560,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,69
+impossible,6560,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,69
+must,6560,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,68
+must,6560,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,68
+impossible,6560,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,68
+impossible,6560,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,68
+must,6560,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,68
+must,6560,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,68
+impossible,6560,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,68
+impossible,6560,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,6fcc760cc19ba975b6445516e2bbd14300571630dea9700bc430148e46808b72,68
+must,5997,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,61
+must,5997,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,61
+impossible,5997,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,64
+impossible,5997,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,64
+must,5997,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,66
+must,5997,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,66
+impossible,5997,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,66
+impossible,5997,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,66
+must,5997,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,65
+must,5997,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,65
+impossible,5997,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,65
+impossible,5997,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,65
+must,5997,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,65
+must,5997,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,65
+impossible,5997,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,65
+impossible,5997,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,60de9c8715325c57f0f8fe6eea8458a69f00e8a1997c202479651e73fcbbe6cd,65
+must,863,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,64
+must,863,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,64
+impossible,863,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,67
+impossible,863,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,67
+must,863,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,69
+must,863,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,69
+impossible,863,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,69
+impossible,863,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,69
+must,863,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,68
+must,863,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,68
+impossible,863,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,68
+impossible,863,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,68
+must,863,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,68
+must,863,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,68
+impossible,863,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,68
+impossible,863,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,a1bafaccc0e3efd393991e9504911971a4823908e8deaf79a913327b664a3476,68
+must,1081,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,64
+must,1081,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,64
+impossible,1081,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,67
+impossible,1081,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,67
+must,1081,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,69
+must,1081,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,69
+impossible,1081,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,69
+impossible,1081,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,69
+must,1081,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,68
+must,1081,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,68
+impossible,1081,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,68
+impossible,1081,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,68
+must,1081,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,68
+must,1081,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,68
+impossible,1081,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,68
+impossible,1081,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,e382e1a495a084917f3095585bae799947b1508ac4d34390ec4638a94dc94dff,68
+must,2885,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,62
+must,2885,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,62
+impossible,2885,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,65
+impossible,2885,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,65
+must,2885,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,67
+must,2885,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,67
+impossible,2885,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,67
+impossible,2885,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,67
+must,2885,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,66
+must,2885,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,66
+impossible,2885,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,66
+impossible,2885,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,66
+must,2885,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,66
+must,2885,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,66
+impossible,2885,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,66
+impossible,2885,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,ffd49670a4dadfb13b1f0862253f279ed30fbc2ca552dc3e0d7cda5ebf1b98c6,66
+must,3178,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,38
+must,3178,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,38
+impossible,3178,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,41
+impossible,3178,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,41
+must,3178,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,43
+must,3178,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,43
+impossible,3178,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,43
+impossible,3178,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,43
+must,3178,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,42
+must,3178,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,42
+impossible,3178,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,42
+impossible,3178,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,42
+must,3178,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,42
+must,3178,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,42
+impossible,3178,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,42
+impossible,3178,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,73b53199733f9cc1890ca048c35b552811b3c9757ad1f3e565f52fe9418f7e9b,42
+must,6827,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,88
+must,6827,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,88
+impossible,6827,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,91
+impossible,6827,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,91
+must,6827,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,93
+must,6827,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,93
+impossible,6827,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,93
+impossible,6827,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,93
+must,6827,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,92
+must,6827,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,92
+impossible,6827,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,92
+impossible,6827,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,92
+must,6827,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,92
+must,6827,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,92
+impossible,6827,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,92
+impossible,6827,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,31e6bc4de7c5353798074da88486ea7f3e8cb227330ff61270d64df65c1d16d8,92
+must,1005,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,70
+must,1005,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,70
+impossible,1005,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,73
+impossible,1005,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,73
+must,1005,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,75
+must,1005,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,75
+impossible,1005,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,75
+impossible,1005,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,75
+must,1005,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,74
+must,1005,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,74
+impossible,1005,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,74
+impossible,1005,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,74
+must,1005,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,74
+must,1005,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,74
+impossible,1005,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,74
+impossible,1005,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,c142c234d73471f5edb472781bf1c6df38b5feec9f40e1f395b6ef3ee14aec44,74
+must,3584,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,86
+must,3584,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,86
+impossible,3584,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,89
+impossible,3584,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,89
+must,3584,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,91
+must,3584,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,91
+impossible,3584,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,91
+impossible,3584,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,91
+must,3584,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,90
+must,3584,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,90
+impossible,3584,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,90
+impossible,3584,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,90
+must,3584,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,90
+must,3584,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,90
+impossible,3584,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,90
+impossible,3584,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,814340dd6460ed4f24dbb8e1d1b50653ad81a3602f72f578c05a08f3e1a9dd3b,90
+must,796,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,73
+must,796,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,73
+impossible,796,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,76
+impossible,796,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,76
+must,796,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,78
+must,796,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,78
+impossible,796,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,78
+impossible,796,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,78
+must,796,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,77
+must,796,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,77
+impossible,796,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,77
+impossible,796,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,77
+must,796,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,77
+must,796,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,77
+impossible,796,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,77
+impossible,796,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,e8533d97b92c8ac7d0499b5c33323eae1f84dea9f75d5ccdc6be16006bee9f31,77
+must,2200,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,50
+must,2200,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,50
+impossible,2200,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,53
+impossible,2200,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,53
+must,2200,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,55
+must,2200,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,55
+impossible,2200,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,55
+impossible,2200,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,55
+must,2200,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,54
+must,2200,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,54
+impossible,2200,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,54
+impossible,2200,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,54
+must,2200,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,54
+must,2200,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,54
+impossible,2200,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,54
+impossible,2200,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,20745108a4f7dbe76280bfe3528089fdca68aa9a782ae52a0dcbc9546c1ef42f,54
+must,3656,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,57
+must,3656,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,57
+impossible,3656,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,60
+impossible,3656,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,60
+must,3656,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,62
+must,3656,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,62
+impossible,3656,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,62
+impossible,3656,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,62
+must,3656,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,61
+must,3656,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,61
+impossible,3656,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,61
+impossible,3656,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,61
+must,3656,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,61
+must,3656,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,61
+impossible,3656,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,61
+impossible,3656,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,c6b7c3652d548acac8043acb6bb22d47bfddc873d7cfa1fa61516817455aad0e,61
+must,4306,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,106
+must,4306,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,106
+impossible,4306,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,109
+impossible,4306,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,109
+must,4306,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,111
+must,4306,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,111
+impossible,4306,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,111
+impossible,4306,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,111
+must,4306,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,110
+must,4306,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,110
+impossible,4306,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,110
+impossible,4306,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,110
+must,4306,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,110
+must,4306,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,110
+impossible,4306,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,110
+impossible,4306,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,1c83971c01d6651f8a70daf7e832f3b88d6046677e610dafe34367b02c8e2eeb,110
+must,6485,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,53
+must,6485,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,53
+impossible,6485,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,56
+impossible,6485,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,56
+must,6485,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,58
+must,6485,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,58
+impossible,6485,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,58
+impossible,6485,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,58
+must,6485,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,57
+must,6485,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,57
+impossible,6485,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,57
+impossible,6485,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,57
+must,6485,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,57
+must,6485,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,57
+impossible,6485,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,57
+impossible,6485,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,2db1cc44f291acce9bc82f31c6037013ceeb558a587155edec53d206523fafc1,57
+must,5012,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,50
+must,5012,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,50
+impossible,5012,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,53
+impossible,5012,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,53
+must,5012,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,55
+must,5012,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,55
+impossible,5012,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,55
+impossible,5012,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,55
+must,5012,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,54
+must,5012,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,54
+impossible,5012,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,54
+impossible,5012,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,54
+must,5012,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,54
+must,5012,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,54
+impossible,5012,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,54
+impossible,5012,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,e8faed1299cf017f86a2f408bbab079a40c96f00829883150ed8fa8b31b181b1,54
+must,3438,0,0,"Assuming sentence 1, must sentence 2 be true? Reply Yes or No.",17,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,59
+must,3438,0,1,"Assuming sentence 1, must sentence 2 be false? Reply Yes or No.",17,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,59
+impossible,3438,0,0,"Assuming sentence 1, is it impossible that sentence 2 is false? Reply Yes or No.",20,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,62
+impossible,3438,0,1,"Assuming sentence 1, is it impossible that sentence 2 is true? Reply Yes or No.",20,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,62
+must,3438,1,0,"Given the first statement, is it necessary for the second statement to be correct? Reply Yes or No.",22,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,64
+must,3438,1,1,"Given the first statement, is it necessary for the second statement to be incorrect? Reply Yes or No.",22,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,64
+impossible,3438,1,0,"Given the first statement, is it impossible for the second statement to be incorrect? Reply Yes or No.",22,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,64
+impossible,3438,1,1,"Given the first statement, is it impossible for the second statement to be correct? Reply Yes or No.",22,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,64
+must,3438,2,0,"If the premise holds, is it inevitable that the hypothesis is right? Reply Yes or No.",21,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,63
+must,3438,2,1,"If the premise holds, is it inevitable that the hypothesis is wrong? Reply Yes or No.",21,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,63
+impossible,3438,2,0,"If the premise holds, is it impossible that the hypothesis is wrong? Reply Yes or No.",21,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,63
+impossible,3438,2,1,"If the premise holds, is it impossible that the hypothesis is right? Reply Yes or No.",21,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,63
+must,3438,3,0,"If sentence 1 is true, is it certain that sentence 2 is true? Reply Yes or No.",21,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,63
+must,3438,3,1,"If sentence 1 is true, is it certain that sentence 2 is false? Reply Yes or No.",21,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,63
+impossible,3438,3,0,"If sentence 1 is true, is it impossible that sentence 2 is false? Reply Yes or No.",21,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,63
+impossible,3438,3,1,"If sentence 1 is true, is it impossible that sentence 2 is true? Reply Yes or No.",21,45678ab496c207bd2f6d5afdb110c03d7544fd0969f1cbdf4cdcf660de681b14,63

@@ -1,0 +1,3 @@
+# Phép thử xuyên bài toán, thăm dò sau khi xem kết quả O4
+
+Giữ nguyên hướng được hỏi trừ bị loại, học trên 128 cặp MNLI ban đầu hoặc 16 cặp thuộc tính hàng hóa. Không fit trọng số trên BoolQ hay MultiRC. Cấp ánh xạ chuẩn thủ công giữa BoolQ và cụm “question”, giữa MultiRC và “candidate answer”. Đọc trung bình mọi lần khớp trong instruction, mỗi lần trung bình toàn bộ token của cụm, không chọn lần khớp theo nhãn. So với quy tắc cụm xuất hiện đầu tiên hoặc cuối cùng. Chỉ chạy trên hai khung có cả hai tên tiêu chí. Khung một có một hoặc nhiều lần xuất hiện và khung hai lặp lại nhiều lần. So thêm cách xử lý thủ công bằng đọc đúng cụm đi sau mệnh lệnh rõ ràng làm mốc biết cấu trúc. Việc này không phải một bộ định tuyến cho lời nói tự do.

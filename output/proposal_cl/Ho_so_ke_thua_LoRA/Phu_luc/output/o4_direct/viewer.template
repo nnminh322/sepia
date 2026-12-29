@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O4 · Chuyển giao trực tiếp</title>
+<style>
+:root{font:15px/1.48 system-ui,sans-serif;color:#152f3b;background:#f4f6f6;--line:#d6e0e2;--teal:#006c66;--orange:#9d411e}
+*{box-sizing:border-box}body{margin:0}main{max-width:1330px;padding:36px 24px;margin:auto}
+h1{font-size:clamp(1.8rem,4vw,2.9rem);letter-spacing:-.04em;margin:5px 0;line-height:1.2}h2{font-size:1.2rem;margin:0 0 5px}
+a{color:#095f6b;text-underline-offset:3px}p{color:#465e68;margin:6px 0}
+.tag{font-size:.78rem;font-weight:750;letter-spacing:.13em;color:var(--teal)}
+select{font:inherit;padding:8px 12px;border:1px solid #b8cace;border-radius:6px;color:#143541;background:white}
+label{display:flex;gap:10px;align-items:center}
+.toolbar,footer{display:flex;gap:15px;align-items:center;flex-wrap:wrap;margin:19px 0 12px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.box,.cards>div{background:white;border:1px solid var(--line);padding:17px 18px;border-radius:10px;margin-bottom:12px}
+.cards>div{color:#465e68;font-size:.92rem;margin:0}
+.cards strong{display:block;font-size:1.65rem;font-variant-numeric:tabular-nums;color:#132f3b}
+.scroller{overflow:auto;-webkit-overflow-scrolling:touch;margin:12px 0;max-height:72vh}
+table{width:100%;border-collapse:separate;border-spacing:3px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;font-size:.84rem}
+th,td{padding:4px 6px}th{font-weight:600;color:#395361;background:white}th:first-child,td:first-child{text-align:left;background:white;position:sticky;left:0;z-index:2}
+thead th{position:sticky;top:0;z-index:3}thead th:first-child{z-index:4}
+#matrix td{padding:0;text-align:center}#matrix th{text-align:center;font-size:.75rem}#matrix th:first-child{text-align:left;font-size:.85rem}
+#matrix td.blank{background:#f3f6f7}
+button{cursor:pointer;color:inherit;font:inherit;border:0;padding:0;background:transparent}
+.cell{display:block;width:100%;min-width:49px;border-radius:3px;padding:6px 3px;font-weight:550}
+.cell.selected{box-shadow:inset 0 0 0 2px #17374b;font-weight:750}
+.cell.focus,.cell:hover{outline:2px solid #e2a221;outline-offset:-1px}
+#matrix td:last-child{background:#e8edf6;font-weight:700;padding:0 6px}
+#matrix .active th{color:#006a60;background:#e6f6f2}
+.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.85rem;color:#4a6270;margin:12px 0 0}
+i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:middle}
+.small{font-size:.87rem}.win{color:#00665f}.loss{color:#a33f12}
+#detail{border-left:4px solid var(--teal)}
+#detail p{font-size:.94rem}
+#summary tbody td{border-bottom:1px solid #e3e9eb;padding:7px 8px}
+#summary tr:hover td{background:#eff5f5}footer{font-size:.85rem}
+@media(max-width:760px){main{padding:20px 10px}.cards{grid-template-columns:1fr 1fr;gap:6px}.cards>div,.box{padding:12px}.cards strong{font-size:1.3rem}label{font-size:.87rem}table{font-size:.81rem}}
+</style>
+<main>
+<div class="tag">T5-LARGE &nbsp; / &nbsp; O4 &nbsp; / &nbsp; 105 CẶP NGUỒN → ĐÍCH</div>
+<h1>Expert cũ làm được gì trên task mới?</h1>
+<p>Mỗi ô là một expert đóng băng của O4 seed 7. Mốc so sánh là trung bình ba LoRA mới học cùng 128 câu với seed 7, 27 và 47.</p>
+<div class="toolbar">
+<label>Phép đo<select id="metric"><option value="greedy">EM sinh tự do</option><option value="forced">EM buộc chọn nhãn</option></select></label>
+<label>Giá trị ô<select id="view"><option value="delta">Hiệu so với student</option><option value="abs">Điểm expert cũ</option><option value="invalid">Tỷ lệ sinh sai tập nhãn</option></select></label>
+</div>
+<div id="stats" class="cards"></div>
+<section class="box">
+<h2>Hàng là task mới, cột là expert đã có</h2>
+<p class="small" id="caption"></p>
+<div class="legend"><span><i style="background:#21847a"></i> Hơn student</span><span><i style="background:#d8754b"></i> Kém student</span><span><i style="border:2px solid #17374b"></i> Chọn bằng 32 câu học</span><span><i style="background:#edf1f3"></i> Chưa có expert</span></div>
+<div class="scroller"><table id="matrix"></table></div>
+<p class="small">Chọn một ô để xem hai tập nhãn, điểm chọn nguồn, điểm trên test và ba seed student. Cột cuối luôn hiển thị điểm student (%).</p>
+</section>
+<section class="box" id="detail" aria-live="polite"></section>
+<section class="box">
+<h2>So sánh theo task</h2>
+<p class="small">Chọn nguồn trên 32 câu trong bộ 128. Oracle lấy nguồn có điểm cao nhất sau khi chấm test. Khoảng 95% lấy mẫu lại các câu chấm, giữ nguyên checkpoint và lựa chọn nguồn.</p>
+<div class="scroller"><table id="summary"></table></div>
+<p id="note" class="small"></p>
+</section>
+<footer><a href="README.md">Báo cáo</a><a href="matrix.csv">105 cặp</a><a href="summary.csv">Theo task</a><a href="groups.csv">Theo nhóm</a><a href="protocol.md">Thiết kế</a><a href="source_seeds.csv">Seed nguồn</a><a href="amazon_draws.csv">5 bộ Amazon</a><a href="reproduce.md">Tái lập</a></footer>
+</main>
+<script>
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+const names={mnli:'MNLI',cb:'CB',wic:'WiC',copa:'COPA',qqp:'QQP',boolq:'BoolQ',rte:'RTE',imdb:'IMDb',yelp:'Yelp',amazon:'Amazon',sst2:'SST-2',dbpedia:'DBpedia',agnews:'AG News',multirc:'MultiRC',yahoo:'Yahoo'};
+const f=(v,n=2)=>Number(v).toLocaleString('vi-VN',{minimumFractionDigits:n,maximumFractionDigits:n});
+const delta=(v,n=2)=>(Number(v)>1e-8?'+':'')+f(Math.abs(+v)<1e-8?0:+v,n);
+const cls=v=>+v>1e-8?'win':(+v< -1e-8?'loss':'');
+const card=(title,num)=>'<div>'+title+'<strong>'+num+'</strong></div>';
+let focus=['amazon','yelp'];
+function render(){
+ const metric=el('metric').value,mode=el('view').value,forced=metric==='forced';
+ const rows=data.summary.filter(r=>r.metric===metric).sort((a,b)=>+a.stage-b.stage);
+ const agg=data.groups.find(r=>r.group==='all'&&r.metric===metric);
+ const old=forced?'forced':'em',d=forced?'forced_delta':'delta',picked=forced?'chosen_forced':'chosen';
+ el('stats').innerHTML=card('Nguồn đã chọn thắng student',agg.wins+' / 14')+card('Thắng cả student và nhãn đa số',agg.beats_student_and_majority+' / 14')+card('Oracle thắng student',agg.oracle_wins+' / 14')+card('Hiệu trung bình 14 task',delta(agg.delta)+' đ.');
+ el('caption').textContent=(mode==='delta'?'Hiệu tính bằng điểm phần trăm. ':mode==='abs'?'Điểm EM của expert cũ (%). ':'Tỷ lệ câu sinh tự do ngoài tập nhãn của đích (%). ' )+'Màu nền luôn so sánh EM với student theo phép đo đã chọn.';
+ let table='<thead><tr><th>Đích ↓</th>'+data.order.slice(0,-1).map(t=>'<th>'+names[t]+'</th>').join('')+'<th>128</th></tr></thead><tbody>';
+ for(const r of rows){
+   const t=r.target;table+='<tr class="'+(t===focus[0]?'active':'')+'"><th>'+names[t]+'</th>';
+   for(const s of data.order.slice(0,-1)){
+      const m=data.matrix.find(q=>q.target===t&&q.source===s);
+      if(!m){table+='<td class="blank"></td>';continue}
+      const val=mode==='delta'?delta(m[d],1):f(mode==='abs'?m[old]:m.invalid,1);
+      const x=+m[d],sat=Math.min(1,Math.abs(x)/44);
+      const css='background:'+(x>0?'rgba(0,121,109,':'rgba(194,76,29,')+(0.06+sat*.80)+');color:'+(sat>.74?'white':'#193440');
+      const label=names[s]+' → '+names[t]+' · '+f(m[old])+'% · '+delta(x)+' điểm';
+      table+='<td><button data-t="'+t+'" data-s="'+s+'" title="'+label+'" aria-label="'+label+'" class="cell '+(+m[picked]?'selected ':'')+(t===focus[0]&&s===focus[1]?'focus':'')+'" style="'+css+'">'+val+'</button></td>';
+   }
+   table+='<td>'+f(r.student,1)+'</td></tr>';
+ }
+ el('matrix').innerHTML=table+'</tbody>';
+ const [t,s]=focus,m=data.matrix.find(q=>q.target===t&&q.source===s),r=rows.find(q=>q.target===t);
+ el('detail').innerHTML='<h2>'+names[s]+' → '+names[t]+' · <span class="'+cls(m[d])+'">'+delta(m[d])+' điểm</span></h2>'+
+  '<p>Expert cũ <b>'+f(m[old])+'%</b> trên '+r.n_test+' câu test. Student <b>'+f(r.student)+'%</b> (seed 7, 27, 47 lần lượt '+[r.new7,r.new27,r.new47].map(v=>f(v)+'%').join(', ')+').</p>'+
+  '<p>Trên 32 câu chọn nguồn, expert này đạt '+f(forced?m.cal_forced:m.cal_em)+'%. '+(+m[picked]?'Đây là nguồn đã chọn.':'Nguồn đã chọn là '+names[r.chosen]+'.')+' Tỷ lệ sinh ngoài tập nhãn đích trên test là '+f(m.invalid)+'%.</p>'+
+  '<p><b>'+names[s]+'</b> · '+data.labels[s].join(', ')+'<br><b>'+names[t]+'</b> · '+data.labels[t].join(', ')+'</p>';
+ if(data.rep){
+   const rep=data.rep.find(z=>z.target===t);
+   const val=(s===rep.chosen?(forced?rep.forced43:rep.source43):s===rep.forced_choice?(forced?rep.forced_choice43:rep.free_choice43):null);
+   if(val!==null)el('detail').innerHTML+='<p><b>Kiểm tra bổ sung</b> · Cùng nguồn với checkpoint O4 seed 43 đạt '+f(val)+'% trên các câu này.</p>';
+   if(t==='amazon'&&s==='yelp'&&!forced){
+     const v=data.amazon.map(z=>+z.student);
+     el('detail').innerHTML+='<p>15 student trên 5 bộ Amazon khác đạt trung bình '+f(v.reduce((a,b)=>a+b,0)/v.length)+'%, khoảng '+f(Math.min(...v))+'–'+f(Math.max(...v))+'%.</p>';
+   }
+ }
+ let q='<thead><tr>'+['Đích','n','Đa số','Backbone','128','Nguồn chọn','Điểm','Hiệu','Khoảng 95%','Oracle','Điểm'].map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>';
+ for(const r of rows.slice(1)){
+   const or=+r.oracle_ties>1?r.oracle_ties+' nguồn':names[r.oracle_sources];
+   q+='<tr>'+[names[r.target],r.n_test,f(r.majority),f(r.base),f(r.student),names[r.chosen],f(r.chosen_em),'<b class="'+cls(r.delta)+'">'+delta(r.delta)+'</b>','['+delta(r.lo95)+', '+delta(r.hi95)+']',or,f(r.oracle_em)].map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+ }
+ el('summary').innerHTML=q+'</tbody>';
+ el('note').textContent=forced?'Phân tích phụ. Chọn lại nguồn theo điểm buộc chọn trên 32 câu. Chấm bằng log xác suất toàn chuỗi nhãn kèm EOS.':'Phép thử chính. Model sinh tự do tối đa 12 token với prompt gốc. Các nguồn bằng điểm chọn được phân biệt bằng NLL rồi thứ tự O4.';
+}
+el('matrix').addEventListener('click',event=>{const b=event.target.closest('button');if(b){focus=[b.dataset.t,b.dataset.s];render()}});
+for(const id of ['metric','view'])el(id).addEventListener('change',render);
+render();
+</script>
+</html>

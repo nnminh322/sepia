@@ -1,0 +1,10 @@
+group,metric,score,lo,hi
+all,assigned_vs_boolq,2.5390625,0.1953125,4.8828125
+all,either,76.953125,72.4609375,81.25
+all,both_possible,58.984375,52.734375,65.234375
+Yes,assigned_vs_boolq,-1.5625,-5.46875,2.34375
+Yes,either,89.453125,81.640625,96.09375
+Yes,both_possible,89.0625,81.25,95.3125
+No,assigned_vs_boolq,6.640625,0.390625,12.890625
+No,either,64.453125,58.984375,69.921875
+No,both_possible,28.90625,17.96875,39.84375

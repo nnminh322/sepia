@@ -1,0 +1,55 @@
+{
+ "order": [
+  "mnli",
+  "cb",
+  "wic",
+  "copa",
+  "qqp",
+  "boolq",
+  "rte",
+  "imdb",
+  "yelp",
+  "amazon",
+  "sst2",
+  "dbpedia",
+  "agnews",
+  "multirc",
+  "yahoo"
+ ],
+ "seeds": [
+  7,
+  27,
+  47
+ ],
+ "data": "5c89182ca244c0ea0f8cc0c571c27dfe20a91213d7867146b8bbb5a7c5581bf0",
+ "split": "8c005d01ddeaa0d151b292d5a540b0dcd6c15919395d30de556583e3df312db5",
+ "backbone": "bb566a699a6939ffa2ac2fa7eb26fd02b13d4d14956186d7af1e46ce19c67d32",
+ "mnli": {
+  "7": "5a9fb42b041e90d3d5a0b105b501cc27bb54935def490d039ec321d3cc3b5df3",
+  "27": "7cfda0478f38510759f1ed9bc8c2619b86bc36f0fa4089be3e2299c76f2b53d3",
+  "47": "7ee2709f738ce5a6acf1253cc1f4e379d929527570da7a45461cfed6c2e2b7bb"
+ },
+ "shots": 128,
+ "grid": [
+  null,
+  1.0,
+  0.1,
+  0.01,
+  0.001,
+  0.0001,
+  1e-05
+ ],
+ "variants": [
+  "residual",
+  "scores",
+  "linear"
+ ],
+ "code": {
+  "o4_sequential/protocol.md": "bc625d4adc9bbb446a788398f7e92ce279dc6fd53421e90568192b723b3caa67",
+  "o4_sequential/stream.py": "41827949319f9c00481ea89bdfb29bc792e87ff63bbc70d3f78435bd868acb32",
+  "o4_readout/train_heads.py": "3aaf5864f5999dd6c407cad092924d81a471492da65903a388c5444616214bc0",
+  "o4_readout/extract.py": "8078b00b8e7cf45776c87c3a59e03424cb49c641b6369e689dd076dda41b0f8f",
+  "ag128/t5mlx.py": "a7095e60e874b61ba597c191011ced0aa11aa9c95ef756fdbfb4be8600f243f1",
+  "o4_direct/weights/modules.json": "4e29428bb330583555e24c10beee5293f43ca565e8e93e88f3c46274325a7a29"
+ }
+}

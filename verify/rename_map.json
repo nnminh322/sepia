@@ -1,0 +1,1118 @@
+{
+  "anchors": {
+    "analyze_misroute_bank_swap.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))",
+        "why": "moved from the repository root into analysis/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "analyze_oracle_gap.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))",
+        "why": "moved from the repository root into analysis/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "analyze_routing.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))",
+        "why": "moved from the repository root into analysis/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "analyze_routing_error_curve.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))",
+        "why": "moved from the repository root into analysis/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "materialize_t5_prediction_pairs.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into analysis/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "measure_routing_latency.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into analysis/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_asa_routing_pilot.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_continual_routing.py": {
+      "Path(__file__).resolve().parent": {
+        "resolves_to": "entrypoints",
+        "to": "Path(__file__).resolve().parent",
+        "why": "THIS_DIR is the file's OWN directory, so it follows the file by definition and the text is unchanged. The anchor that has to keep resolving to the repository root is TIL_DIR = THIS_DIR.parent, which the audit cannot see because it is not rooted at __file__ -- and it now does, for the first time: before the move it resolved one level ABOVE the repo (a latent no-op; TIL_DIR/src did not exist) and `import src.` worked only through sys.path[0]. entrypoints/ restores sys.path[0] for the sibling scripts and TIL_DIR now supplies the repo root, so the file needed no edit at all."
+      }
+    },
+    "run_copula_rank_sweep.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_copula_routing_pilot.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_epi_router_pilot.py": {
+      "Path(__file__).resolve().parent": {
+        "resolves_to": ".",
+        "to": "Path(__file__).resolve().parents[1]"
+      }
+    },
+    "run_independent_trace_training.py": {
+      "Path(__file__).resolve().parent": {
+        "resolves_to": "entrypoints",
+        "to": "Path(__file__).resolve().parent",
+        "why": "THIS_DIR is the file's OWN directory and follows the file, so the text is unchanged. The anchor that must keep resolving to the repository root is TIL_DIR -- used for configs/ds_configs, for the subprocess cwd and for the sibling runner path -- and the audit cannot see it because it is not rooted at __file__. It was `TIL_DIR = THIS_DIR` and is now `THIS_DIR.parent`, which restores the same directory; the runner path it builds gained the matching 'entrypoints' segment in the same edit."
+      }
+    },
+    "run_random_routing_rung.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_sepia_llama_cl.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_sepia_trace_llama_cl.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_t5_ablation_routing_test.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_t5_ablation_study.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_t5_sepia.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_t5_sepia_cl.py": {
+      "Path(__file__).resolve().parent": {
+        "to": "Path(__file__).resolve().parents[1]",
+        "why": "moved from the repository root into entrypoints/, one level down, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "run_trace_routing_error_pilot.py": {
+      "Path(__file__).resolve().parent": {
+        "resolves_to": ".",
+        "to": "Path(__file__).resolve().parents[1]"
+      }
+    },
+    "src/embeddings/extract_embeddings_t5.py": {
+      "_P(__file__).resolve().parents[2]": {
+        "to": "_P(__file__).resolve().parents[3]",
+        "why": "sys.path anchor for `import src...`; src/embeddings/ was 2 deep, src/sigroute/embeddings/ is 3, so the index gains one and must still resolve to '.'."
+      }
+    },
+    "src/embeddings/extract_trace_embeddings.py": {
+      "Path(__file__).resolve().parent": {
+        "resolves_to": "src/sigroute/embeddings",
+        "to": "Path(__file__).resolve().parent",
+        "why": "THIS_DIR is the file's OWN directory, so it follows the file by definition. The anchor that must not move is TIL_DIR = THIS_DIR.parent.parent, which the audit cannot see because the expression does not name __file__; it was deepened to .parent.parent.parent in the same change and checked directly -- it resolves to the repo root, which is what puts run_sepia_llama_cl / run_sepia_trace_llama_cl (imported at :30-31) on sys.path."
+      }
+    },
+    "src/evaluation/analyze_cpu_now.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))",
+        "why": "The ONLY move of this wave that goes UP a level, so the only anchor that shrinks. _TIL is the repo root, put on sys.path so the script can `import src...`; the file went from 2 directories deep (src/evaluation/) to 1 (analysis/), so the dirname chain loses exactly one level (x3 -> x2) and must still resolve to '.'. This is the case the uniform '+1 everywhere' rule does not cover, which is why it is written down rather than inferred."
+      }
+    },
+    "src/evaluation/analyze_directional_risk.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))",
+        "why": "The ONLY move of this wave that goes UP a level, so the only anchor that shrinks. _TIL is the repo root, put on sys.path so the script can `import src...`; the file went from 2 directories deep (src/evaluation/) to 1 (analysis/), so the dirname chain loses exactly one level (x3 -> x2) and must still resolve to '.'. This is the case the uniform '+1 everywhere' rule does not cover, which is why it is written down rather than inferred."
+      }
+    },
+    "src/evaluation/analyze_t5_routing_gate.py": {
+      "Path(__file__).resolve().parents[2]": {
+        "to": "Path(__file__).resolve().parents[3]",
+        "why": "sys.path anchor for `import src...`; src/evaluation/ -> src/sigroute/ablation/ is still 2 -> 3 deep, must still resolve to '.'."
+      }
+    },
+    "src/evaluation/baseline_metrics.py": {
+      "Path(__file__).resolve().parents[2]": {
+        "to": "Path(__file__).resolve().parents[3]",
+        "why": "\ud83d\udd34 R-6. This is the anchor that finds the vendored rouge/ at the repo root. If it is wrong the import raises ImportError, the next fallback also fails, rouge_scorer becomes None and rougeL_score drops to an UNSTEMMED hand-rolled implementation that only PRINTS a warning -- every ROUGE-L number in the paper changes with no exception. src/evaluation/ was 2 deep, src/sigroute/evaluation/ is 3, so parents[2] -> parents[3]; the audit requires it to still resolve to '.'"
+      },
+      "Path(__file__).resolve().parents[3]": {
+        "to": "Path(__file__).resolve().parents[4]",
+        "why": "Third-choice fallback to ../new_gainlora/src, one level above the repo. Same +1 as the anchor above; the audit requires it to still resolve to <ABOVE_ROOT+1>. That directory does not exist on this machine, so this branch is unreachable here and the gate is the only thing that would catch a wrong index."
+      }
+    },
+    "src/evaluation/prepare_smart_continual_predictions.py": {
+      "Path(__file__).resolve().parent": {
+        "resolves_to": "sepia_old/scripts",
+        "to": "Path(__file__).resolve().parent",
+        "why": "DECLARED DRIFT, and harmless by construction. THIS_DIR is the file's OWN directory, so it follows the file. The anchor that has to keep working is TIL_DIR = THIS_DIR.parent.parent, invisible to this audit because it does not name __file__ -- and sepia_old/scripts/ is 2 directories deep exactly like src/evaluation/ was, so TIL_DIR still resolves to the repo root and the file needed NO edit at all."
+      }
+    },
+    "src/evaluation/rescore.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "resolves_to": "src/sigroute/evaluation",
+        "to": "os.path.dirname(os.path.abspath(__file__))",
+        "why": "DECLARED DRIFT on another pre-existing dead path. rescore.py:26 inserts join(dirname(abspath(__file__)), '..', 'src') on sys.path, which resolved to 'src/src' before the move and 'src/sigroute/src' after -- neither exists, so the insert is a no-op in both cases and the imports on the next lines succeed via the normal repo-root path. Left byte-identical: fixing it is out of scope for a move wave. Reported to the user."
+      }
+    },
+    "src/evaluation/score.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "resolves_to": "src/sigroute/evaluation",
+        "to": "os.path.dirname(os.path.abspath(__file__))",
+        "why": "DECLARED DRIFT, and it is a pre-existing dead branch, not a fix. find_base_dir uses script_dir + '/../logs_and_outputs' as its LAST resort, after three candidates that actually hit ('logs_and_outputs', '../logs_and_outputs', '/kaggle/working/logs_and_outputs'). One level up from src/evaluation/ was 'src/', which never contained logs_and_outputs either, so the branch was already unreachable before the move and stays unreachable after (now src/sigroute/). The expression is left byte-identical on purpose: deepening it would be repairing a latent bug, which this wave is not allowed to do. Reported to the user instead."
+      }
+    },
+    "src/evaluation/summarize_t5_ablations.py": {
+      "Path(__file__).resolve().parents[2]": {
+        "to": "Path(__file__).resolve().parents[3]",
+        "why": "sys.path anchor for `import src...`; 2 deep -> 3 deep, must still resolve to '.'."
+      }
+    },
+    "src/experiments/analyze_ood_abstention.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))",
+        "why": "sys.path anchor for `import src...`; src/experiments/ was 2 deep, src/sigroute/ablation/ is 3, so the anchor gains one level and must still resolve to '.'."
+      }
+    },
+    "src/experiments/build_t5_ablation_router.py": {
+      "Path(__file__).resolve().parents[2]": {
+        "to": "Path(__file__).resolve().parents[3]",
+        "why": "sys.path anchor for `import src...`; src/experiments/ was 2 deep, src/sigroute/ablation/ is 3, so the anchor gains one level and must still resolve to '.'."
+      }
+    },
+    "src/experiments/cache_t5_regret_losses.py": {
+      "Path(__file__).resolve().parents[2]": {
+        "to": "Path(__file__).resolve().parents[3]",
+        "why": "sys.path anchor for `import src...`; src/experiments/ was 2 deep, src/sigroute/ablation/ is 3, so the anchor gains one level and must still resolve to '.'."
+      }
+    },
+    "src/experiments/predict_ablation_ap.py": {
+      "os.path.dirname(os.path.abspath(__file__))": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(os.path.abspath(__file__)))": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))",
+        "why": "sys.path anchor for `import src...`; src/experiments/ was 2 deep, src/sigroute/ablation/ is 3, so the anchor gains one level and must still resolve to '.'."
+      }
+    },
+    "src/experiments/validate_t5_ablation_artifact.py": {
+      "Path(__file__).resolve().parents[2]": {
+        "to": "Path(__file__).resolve().parents[3]",
+        "why": "sys.path anchor for `import src...`; src/experiments/ was 2 deep, src/sigroute/ablation/ is 3, so the anchor gains one level and must still resolve to '.'."
+      }
+    },
+    "src/experiments/validate_t5_expert_bank.py": {
+      "Path(__file__).resolve().parents[2]": {
+        "to": "Path(__file__).resolve().parents[3]",
+        "why": "sys.path anchor for `import src...`; src/experiments/ was 2 deep, src/sigroute/ablation/ is 3, so the anchor gains one level and must still resolve to '.'."
+      }
+    },
+    "src/training/sgwi_srt_trainer.py": {
+      "os.path.dirname(__file__)": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(__file__))": {
+        "to": null,
+        "why": "nested sub-expression of the anchor above; never used on its own."
+      },
+      "os.path.dirname(os.path.dirname(os.path.dirname(__file__)))": {
+        "to": "os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(__file__))))",
+        "why": "_srt_emb_cache_path climbs to the repo root to reach ../new_gainlora/embeddings. src/training/ was 2 deep, src/sigroute/trainer/ is 3, so the dirname chain gains one level and must still resolve to '.'."
+      }
+    }
+  },
+  "census": {
+    "analyze_routing.py": {
+      "Dict": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; the destination file re-imports typing itself. Stays because main() keeps the module surface unchanged."
+      },
+      "List": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; the destination file re-imports typing itself. Stays because main() keeps the module surface unchanged."
+      },
+      "_load_embeddings": {
+        "dest": "src/sigroute/embeddings/loader.py",
+        "why": "free function, no module-global dependency beyond os/np/typing; 7 external importers, 3 of them inside src/ -> the inverted dependency \u0110\u1ee3t 4 exists to remove. Re-exported from analyze_routing.py so all 7 keep resolving the SAME object."
+      },
+      "annotations": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding (__future__); the destination file declares its own."
+      },
+      "argparse": {
+        "dest": "STAY",
+        "why": "used only by main():154, which stays at the repo root (\u26d4 FROZEN CLI path, run_priority_experiments.sh:100-102)."
+      },
+      "json": {
+        "dest": "STAY",
+        "why": "used only by main():216,222, which stays at the repo root."
+      },
+      "main": {
+        "dest": "STAY",
+        "why": "the CLI entry point. \u00a72.7 plans analysis/routing/report.py for it, but run_priority_experiments.sh:100,101,102 invoke ${ROOT}/analyze_routing.py directly and L3 freezes root scripts -> deferred, NOT moved in \u0110\u1ee3t 4."
+      },
+      "np": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; used by both moved functions AND by main():212, so it must exist in both files. The destination file re-imports numpy itself (one binding per file, still one definition of each function)."
+      },
+      "os": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; used by _load_embeddings:109,110 AND by main():167,183,184,209,210. The destination file re-imports os itself."
+      },
+      "routing_report": {
+        "dest": "src/sigroute/embeddings/loader.py",
+        "why": "free function; only module-global it reads is np. 1 external importer (run_t5_ablation_routing_test.py:23) plus main():205. Moves with _load_embeddings because both are the embedding-side routing probe."
+      },
+      "sys": {
+        "dest": "STAY",
+        "why": "used only by main():167,180, which stays at the repo root."
+      }
+    },
+    "src/adapters/t5_sepia_model.py": {
+      "Dict": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "Iterator": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "List": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "MultiExpertLoRALinear": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "independent nn.Module (\u00a72.2).  Consumers inject_lora:174,179 stay here and import it back from bank.py -- one-way, no cycle."
+      },
+      "Optional": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "RoutingState": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "independent class (\u00a72.2 / E-\u011012).  Consumers inject_lora:162 and build_sepia_t5:303 stay here and import it back from bank.py -- one-way."
+      },
+      "T5Attention": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "T5EncoderModel": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "T5ForConditionalGeneration": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "Tuple": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "_is_t5_attention": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "\u0110\u1ee3t 8 (REFACTOR_PLAN \u00a71.2): the \u00a73.1 backbone half moved to src/sigroute/backbone/t5.py, exactly as the \u0110\u1ee3t 7 header announced. src/adapters/t5_sepia_model.py is now a pure re-export shim for the 12 importers; both halves are re-exported from it."
+      },
+      "add_task_expert": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "free function, expert-bank management (\u00a73.4)."
+      },
+      "annotations": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "attach_frozen_encoder": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "\u0110\u1ee3t 8 (REFACTOR_PLAN \u00a71.2): the \u00a73.1 backbone half moved to src/sigroute/backbone/t5.py, exactly as the \u0110\u1ee3t 7 header announced. src/adapters/t5_sepia_model.py is now a pure re-export shim for the 12 importers; both halves are re-exported from it."
+      },
+      "build_sepia_t5": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "\u0110\u1ee3t 8 (REFACTOR_PLAN \u00a71.2): the \u00a73.1 backbone half moved to src/sigroute/backbone/t5.py, exactly as the \u0110\u1ee3t 7 header announced. src/adapters/t5_sepia_model.py is now a pure re-export shim for the 12 importers; both halves are re-exported from it."
+      },
+      "frozen_embed": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "\u0110\u1ee3t 8 (REFACTOR_PLAN \u00a71.2): the \u00a73.1 backbone half moved to src/sigroute/backbone/t5.py, exactly as the \u0110\u1ee3t 7 header announced. src/adapters/t5_sepia_model.py is now a pure re-export shim for the 12 importers; both halves are re-exported from it."
+      },
+      "inject_lora": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "\u0110\u1ee3t 8 (REFACTOR_PLAN \u00a71.2): the \u00a73.1 backbone half moved to src/sigroute/backbone/t5.py, exactly as the \u0110\u1ee3t 7 header announced. src/adapters/t5_sepia_model.py is now a pure re-export shim for the 12 importers; both halves are re-exported from it."
+      },
+      "iter_lora_layers": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "free function (E-\u011012: D1 omitted it); its 4 consumers add_task_expert/set_current_trainable/save_current_expert/load_previous_expert move with it."
+      },
+      "load_previous_expert": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "free function, expert-bank checkpoint I/O (\u00a73.4)."
+      },
+      "math": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself. sole consumer MultiExpertLoRALinear.add_expert:91 moved to bank.py."
+      },
+      "nn": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      },
+      "one_hot_routing": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "free function, builds the (B, n_experts) one-hot."
+      },
+      "save_current_expert": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "free function, expert-bank checkpoint I/O (\u00a73.4)."
+      },
+      "set_current_trainable": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "free function, expert-bank management (\u00a73.4)."
+      },
+      "set_routing_weights": {
+        "dest": "src/sigroute/expert/bank.py",
+        "why": "free function.  \ud83d\udd34 tests/test_directed_reclaimability.py:49-53 stubs src.adapters.t5_sepia_model with EXACTLY this one symbol; the shim re-export keeps t5_sepia_trainer.py:38 `import ... as M` on the old path so the stub still matches, and the test now also stubs src.sigroute.expert.bank so a later rewire cannot silently pull transformers."
+      },
+      "torch": {
+        "dest": "src/sigroute/backbone/t5.py",
+        "why": "library/stdlib import binding; it travelled with the backbone half to src/sigroute/backbone/t5.py.  The shim re-imports nothing but the symbols, and a repo-wide scan finds 0 readers of these as attributes of src.adapters.t5_sepia_model."
+      }
+    },
+    "src/core/copula_factor.py": {
+      "CopulaFactor": {
+        "dest": "src/sigroute/copula/factor.py",
+        "why": "independent dataclass; method .correction stays ON it (E5: no correction.py)"
+      },
+      "annotations": {
+        "dest": "STAY",
+        "why": "kept in the shim"
+      },
+      "component_raw_logpdf": {
+        "dest": "src/sigroute/signature/scoring.py",
+        "why": "Eq(3) belongs to \u00a73.2 signature scoring, not \u00a73.3 copula (E2)"
+      },
+      "dataclass": {
+        "dest": "src/sigroute/copula/factor.py",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself; moved with CopulaFactor/fit_factor"
+      },
+      "fit_factor": {
+        "dest": "src/sigroute/copula/factor.py",
+        "why": "free function, Eq(6)-(8); sits next to the dataclass it builds"
+      },
+      "logsumexp_rows": {
+        "dest": "src/sigroute/signature/scoring.py",
+        "why": "Eq(4) belongs to \u00a73.2 signature scoring (E2)"
+      },
+      "math": {
+        "dest": "src/sigroute/copula/factor.py",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself; moved with CopulaFactor/fit_factor"
+      },
+      "np": {
+        "dest": "src/sigroute/copula/factor.py",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself; moved with CopulaFactor/fit_factor"
+      },
+      "student_latent": {
+        "dest": "src/sigroute/copula/gaussianize.py",
+        "why": "free function, Eq(5) PIT"
+      }
+    },
+    "src/core/directed_reclaimability.py": {
+      "Callable": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself. typing; read only by the two teacher forwards, which re-import typing in teacher_forward.py."
+      },
+      "DRConfig": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "independent dataclass.  \u00a72.1c wanted tau_g:55/kappa_floor:56/temp:69 split into _admissibility.py, but they are FIELDS: detaching them changes the dataclass signature and all 5 construction sites (R1).  \u00a72.0 rule 2 keeps the class whole; _admissibility.py documents the gap."
+      },
+      "Dict": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself. typing; read only by DirectedReclaimController:145,146."
+      },
+      "DirectedReclaimController": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "independent class, moved whole.  \u00a72.1c wanted _g_ut:157/_prepare:175/any_active:189 -> _admissibility.py and assign_teacher_random:225/assign_teacher_ungated:257 -> ablation/controls/kd.py; all five are METHODS, movable only via a mixin, which L9 forbids (MRO change = runtime change, unmeasured by every probe in verify/).  \u00a72.0 rule 2 fallback applies."
+      },
+      "F": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "same guard as `torch` (:42/:45).  Consumers dr_kl_token:109,110 and directed_reclaim_term_restricted:412,413 both land in directed_teacher.py, so the guard and every F consumer stay in one file (\u00a72.0 rule 3 satisfied exactly)."
+      },
+      "List": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself. typing; read by DirectedReclaimController (directed_teacher.py) and teacher_logits_via_srt_teacher_weights:490 (teacher_forward.py)."
+      },
+      "Optional": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself. typing; read by directed_reclaim_term_restricted:384 (directed_teacher.py) and by the three teacher forwards (teacher_forward.py)."
+      },
+      "Tuple": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself. typing; read by DirectedReclaimController (directed_teacher.py) and by the teacher forwards (teacher_forward.py)."
+      },
+      "annotations": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself. __future__; each destination declares its own."
+      },
+      "dataclass": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself. Only DRConfig:51 reads it, and DRConfig moved to directed_teacher.py."
+      },
+      "directed_reclaim_effective_strength": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "free function; strength-match helper for the uniform-KD control, reads kappa_from_token_logprobs in the same file."
+      },
+      "directed_reclaim_term": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "free function, Eq.(9)-(11) assembly incl. the \u03ba-floor veto at :321-322 that \u00a72.1c listed for _admissibility.py -- two statements inside a function body are not a symbol and cannot be moved (R1)."
+      },
+      "directed_reclaim_term_restricted": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "free function (DR-v2).  Same deferral as uniform_old_teacher_kd_term: ablation/controls/kd.py is out of the \u0110\u1ee3t 7 work order.  Reads F + DRConfig here."
+      },
+      "dr_kl_token": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "free function (token KL); consumers directed_reclaim_term:323 and uniform_old_teacher_kd_term:369 both stay in directed_teacher.py."
+      },
+      "find_routing_state_and_experts": {
+        "dest": "src/sigroute/expert/teacher_forward.py",
+        "why": "free function; reads no module global (getattr/hasattr on the model only).  R-5: the strings \"routing_state\":428 and \"n_experts\":429 are load-bearing and default to None/False silently."
+      },
+      "find_srt_routing_module": {
+        "dest": "src/sigroute/expert/teacher_forward.py",
+        "why": "free function; R-5 strings \"srt_task_id_to_idx\" and \"key_attention_weights\" at :480."
+      },
+      "kappa_from_token_logprobs": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "free function (\u03ba, Eq.11); its only consumers directed_reclaim_term:320 and directed_reclaim_effective_strength:345 move with it."
+      },
+      "np": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself. Read by DirectedReclaimController (-> directed_teacher.py) AND by teacher_logits_via_srt_teacher_weights:489,506 (-> teacher_forward.py); both files import numpy themselves, so there is still exactly one definition of every function."
+      },
+      "should_initialize_training_topology": {
+        "dest": "src/sigroute/expert/_admissibility.py",
+        "why": "free function, no module-global dependency (\u00a72.0 rule 2 satisfied).  The one admissibility symbol of the seven \u00a72.1c listed that is actually movable; re-exported from the src/core shim for t5_sepia_trainer.py:234."
+      },
+      "teacher_logits_via_routing_state": {
+        "dest": "src/sigroute/expert/teacher_forward.py",
+        "why": "free function (T5 one-hot teacher forward); reads `torch`, imported from directed_teacher.py."
+      },
+      "teacher_logits_via_srt_teacher_weights": {
+        "dest": "src/sigroute/expert/teacher_forward.py",
+        "why": "free function (LLaMA teacher forward); reads `torch` (and tests `torch is None`:500) + `np`."
+      },
+      "torch": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "\u00a72.0 rule 3 + L4/R-23: `torch` is bound by a module-level try/except (:40-45), i.e. an ast.Try in the module body.  A brand-new module may not run one (verify/ast_equiv.py --check-new-module-body), so the guard can only survive inside the moved body of a module that already existed -> directed_teacher.py.  Its consumers in teacher_forward.py import THIS binding (`from ...directed_teacher import torch`) instead of importing torch themselves, because teacher_logits_via_srt_teacher_weights:500 tests `torch is None`; a plain import would make that branch dead code and would break import on a torch-less box.  ONE guard, one binding."
+      },
+      "uniform_old_teacher_kd_term": {
+        "dest": "src/sigroute/expert/directed_teacher.py",
+        "why": "free function.  \u00a72.1c destination ablation/controls/kd.py is NOT created in \u0110\u1ee3t 7: the \u0110\u1ee3t 7 work order enumerates only the six expert/*.py files, and src/sigroute/ablation/ is a package that \u00a71.2 builds later (config.py, ladder.py, ...).  Deferred to that wave; it reads dr_kl_token here."
+      }
+    },
+    "src/core/tbdpen_expert_optimization.py": {
+      "Any": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "stdlib/third-party import binding. It travelled inside the whole-file move; a repo-wide scan finds 0 readers of it as an attribute of src.core.tbdpen_expert_optimization, and the shim re-exports only the three classes, which is the module's entire non-import surface."
+      },
+      "F": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "stdlib/third-party import binding. It travelled inside the whole-file move; a repo-wide scan finds 0 readers of it as an attribute of src.core.tbdpen_expert_optimization, and the shim re-exports only the three classes, which is the module's entire non-import surface."
+      },
+      "IndexedTraceCollator": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "\u0110\u1ee3t 10b: moved WHOLE and byte-identical (sha256 96ab0750\u2026) to src/sigroute/trainer/causal.py \u2014 the destination the \u0110\u1ee3t 7 header of src/sigroute/expert/base_loss.py already declared (REFACTOR_PLAN \u00a72.1/\u00a71.2). The \u00a72.1 3-way split is unreachable: _per_sample_causal_ce is a @staticmethod (\u00a72.0 rule 2 + L9 forbid the mixin it would need) and the SAM block is methods plus alpha/rho built inside _build_tbdpen_controller. Re-exported from src/core/tbdpen_expert_optimization.py so run_sepia_trace_llama_cl.py:64 \u2014 a FROZEN root entry \u2014 keeps resolving the SAME objects (verified: `is` identity, __module__, MRO unchanged at (Mixin, object))."
+      },
+      "Path": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "stdlib/third-party import binding. It travelled inside the whole-file move; a repo-wide scan finds 0 readers of it as an attribute of src.core.tbdpen_expert_optimization, and the shim re-exports only the three classes, which is the module's entire non-import surface."
+      },
+      "TBDPENExpertConfig": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "\u0110\u1ee3t 10b: moved WHOLE and byte-identical (sha256 96ab0750\u2026) to src/sigroute/trainer/causal.py \u2014 the destination the \u0110\u1ee3t 7 header of src/sigroute/expert/base_loss.py already declared (REFACTOR_PLAN \u00a72.1/\u00a71.2). The \u00a72.1 3-way split is unreachable: _per_sample_causal_ce is a @staticmethod (\u00a72.0 rule 2 + L9 forbid the mixin it would need) and the SAM block is methods plus alpha/rho built inside _build_tbdpen_controller. Re-exported from src/core/tbdpen_expert_optimization.py so run_sepia_trace_llama_cl.py:64 \u2014 a FROZEN root entry \u2014 keeps resolving the SAME objects (verified: `is` identity, __module__, MRO unchanged at (Mixin, object))."
+      },
+      "TBDPENGuidedExpertMixin": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "\u0110\u1ee3t 10b: moved WHOLE and byte-identical (sha256 96ab0750\u2026) to src/sigroute/trainer/causal.py \u2014 the destination the \u0110\u1ee3t 7 header of src/sigroute/expert/base_loss.py already declared (REFACTOR_PLAN \u00a72.1/\u00a71.2). The \u00a72.1 3-way split is unreachable: _per_sample_causal_ce is a @staticmethod (\u00a72.0 rule 2 + L9 forbid the mixin it would need) and the SAM block is methods plus alpha/rho built inside _build_tbdpen_controller. Re-exported from src/core/tbdpen_expert_optimization.py so run_sepia_trace_llama_cl.py:64 \u2014 a FROZEN root entry \u2014 keeps resolving the SAME objects (verified: `is` identity, __module__, MRO unchanged at (Mixin, object))."
+      },
+      "annotations": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "stdlib/third-party import binding. It travelled inside the whole-file move; a repo-wide scan finds 0 readers of it as an attribute of src.core.tbdpen_expert_optimization, and the shim re-exports only the three classes, which is the module's entire non-import surface."
+      },
+      "dataclass": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "stdlib/third-party import binding. It travelled inside the whole-file move; a repo-wide scan finds 0 readers of it as an attribute of src.core.tbdpen_expert_optimization, and the shim re-exports only the three classes, which is the module's entire non-import surface."
+      },
+      "json": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "stdlib/third-party import binding. It travelled inside the whole-file move; a repo-wide scan finds 0 readers of it as an attribute of src.core.tbdpen_expert_optimization, and the shim re-exports only the three classes, which is the module's entire non-import surface."
+      },
+      "np": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "stdlib/third-party import binding. It travelled inside the whole-file move; a repo-wide scan finds 0 readers of it as an attribute of src.core.tbdpen_expert_optimization, and the shim re-exports only the three classes, which is the module's entire non-import surface."
+      },
+      "os": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "stdlib/third-party import binding. It travelled inside the whole-file move; a repo-wide scan finds 0 readers of it as an attribute of src.core.tbdpen_expert_optimization, and the shim re-exports only the three classes, which is the module's entire non-import surface."
+      },
+      "torch": {
+        "dest": "src/sigroute/trainer/causal.py",
+        "why": "stdlib/third-party import binding. It travelled inside the whole-file move; a repo-wide scan finds 0 readers of it as an attribute of src.core.tbdpen_expert_optimization, and the shim re-exports only the three classes, which is the module's entire non-import surface."
+      }
+    },
+    "src/experiments/t5_ablation_config.py": {
+      "ABLATION_ALIASES": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "ABLATION_ROWS": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "AblationRow": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "EXPERT_LADDER_ROWS": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "EXPERT_OVERRIDES": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "EXPERT_RUN_KEY": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "FULL_EXPERT_ENV": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "LEGACY_ROUTER_CONTROL_ROWS": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "LONG_ORDERS": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "Mapping": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "stdlib/typing import binding; it travelled inside the whole-file move. Not re-exported by the shim because no importer reads it as an attribute of src.experiments.t5_ablation_config."
+      },
+      "ORDERS": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "ORDER_ALIASES": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "REGRET_CACHE_PROTOCOL": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "ROUTER_CONTROL_ROWS": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "ROUTER_PRESETS": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "ROUTER_RUN_KEY": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "RouterPreset": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "SUPERNI_ORDERS": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "_ORDER_TAGS": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "ablation_row": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "annotations": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "stdlib/typing import binding; it travelled inside the whole-file move. Not re-exported by the shim because no importer reads it as an attribute of src.experiments.t5_ablation_config."
+      },
+      "dataclass": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "stdlib/typing import binding; it travelled inside the whole-file move. Not re-exported by the shim because no importer reads it as an attribute of src.experiments.t5_ablation_config."
+      },
+      "expert_environment": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "normalize_ablation": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "normalize_order": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "order_benchmark": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "order_tag": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      },
+      "planned_run_names": {
+        "dest": "src/sigroute/ablation/config.py",
+        "why": "\u0110\u1ee3t 10b: whole-file byte-identical move (sha256 3dfaa098\u2026) to the \u00a74.3 landing site REFACTOR_PLAN \u00a71.2 names, src/sigroute/ablation/config.py. NOT split into PAPER_PRESETS/LEGACY_PRESETS (\u00a72.6/E11): the 17 RouterPreset keys are --variant CLI values frozen by L3, and re-homing them changes the module surface. All 27 importers use `from ... import`; an AST scan of every .py plus every notebook cell source finds 0 attribute-style readers and 0 mock.patch targets, so the re-export is sufficient."
+      }
+    },
+    "src/sigroute/embeddings/loader.py": {
+      "Dict": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; this file re-imports typing itself (the root shim keeps its own)."
+      },
+      "List": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; this file re-imports typing itself (the root shim keeps its own)."
+      },
+      "_load_embeddings": {
+        "dest": "STAY",
+        "why": "\u0110\u1ee3t 4 destination reached: the single definition now lives here; analyze_routing.py:37 re-exports it, so all 7 importers resolve the SAME object (pinned by tests/test_embeddings_loader_split.py)."
+      },
+      "annotations": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding (__future__), declared by this file itself."
+      },
+      "np": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; this file re-imports numpy itself. One binding per file, still ONE definition of each function (\u00a72.0 rule 1 respected: nothing is duplicated except library imports)."
+      },
+      "os": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; this file re-imports os itself."
+      },
+      "routing_report": {
+        "dest": "STAY",
+        "why": "\u0110\u1ee3t 4 destination reached: single definition here; analyze_routing.py:37 re-exports it for main():205 and for run_t5_ablation_routing_test.py:23."
+      }
+    },
+    "src/sigroute/router/router.py": {
+      "BayesianPrototypeComponent": {
+        "dest": "src/sigroute/signature/component.py",
+        "why": "independent class; deps VARIANCE_FLOOR/_shrink_diag_np/_student_logpdf_diag_np/_normalize_score_dist/CopulaFactor are all leaves -> one-way imports, no cycle"
+      },
+      "BayesianPrototypeStatistics": {
+        "dest": "STAY",
+        "why": "moved to src/sigroute/router/router.py with the KMeans guard its fit() is the only consumer of (\u0110\u1ee3t 6). Planned signature/task_signature.py is NOT reachable while the guard is a module-level Try: a brand-new module may not run one at import time."
+      },
+      "CopulaFactor": {
+        "dest": "STAY",
+        "why": "import binding kept so the module surface is unchanged; the definition now lives in src/sigroute/copula/factor.py [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "DEVICE_DEFAULT": {
+        "dest": "STAY",
+        "why": "reached its declared destination: moved with the module to src/sigroute/router/router.py (\u0110\u1ee3t 6); sole consumer TBDPENRouter.__init__ moved with it."
+      },
+      "Dict": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "F": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "HAS_CUDA": {
+        "dest": "STAY",
+        "why": "reached its declared destination: moved with the module to src/sigroute/router/router.py (\u0110\u1ee3t 6). Not literal, so it could never live in a brand-new module (--check-new-module-body)."
+      },
+      "KMeans": {
+        "dest": "STAY",
+        "why": "\u00a72.0 rule 3 honoured by moving guard AND consumer together to src/sigroute/router/router.py (\u0110\u1ee3t 6). patch target updated in the same commit: tests/test_tbdpen_router_regressions.py now patches \"src.sigroute.router.router.KMeans\", and test_signature_split_pins.py pins that patching the shim reaches nothing."
+      },
+      "List": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "Optional": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "TBDPENRouter": {
+        "dest": "STAY",
+        "why": "\u00a72.1b: moved NGUY\u00caN KH\u1ed0I (one block, no mixin -- L9) to src/sigroute/router/router.py (\u0110\u1ee3t 6)."
+      },
+      "TILT_OBJECTIVES": {
+        "dest": "STAY",
+        "why": "reached its declared destination: moved with the module to src/sigroute/router/router.py (\u0110\u1ee3t 6); sole consumer _normalize_tilt_objective moved with it."
+      },
+      "TaskLocalTiltHead": {
+        "dest": "STAY",
+        "why": "moved to src/sigroute/router/router.py with the module (\u0110\u1ee3t 6). Planned legacy/router_energy/heads.py deferred: legacy/ is not on sys.path."
+      },
+      "TopologicalEnergyScorer": {
+        "dest": "STAY",
+        "why": "moved to src/sigroute/router/router.py with the module (\u0110\u1ee3t 6). Planned legacy/router_energy/heads.py deferred: legacy/ is not on sys.path."
+      },
+      "Tuple": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "Union": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "VARIANCE_FLOOR": {
+        "dest": "STAY",
+        "why": "\u00a72.0 rule 1 unchanged: canonical copy stays src/sigroute/signature/shrinkage.py. The literal travelled with the module body to src/sigroute/router/router.py (module-body byte-equality); tests/test_signature_split_pins.py still pins the two equal."
+      },
+      "_copula_fit_factor": {
+        "dest": "STAY",
+        "why": "import binding kept so the module surface is unchanged; the definition now lives in src/sigroute/copula/factor.py::fit_factor [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "_copula_logsumexp": {
+        "dest": "STAY",
+        "why": "import binding kept so the module surface is unchanged; the definition now lives in src/sigroute/signature/scoring.py::logsumexp_rows [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "_copula_raw_logpdf": {
+        "dest": "STAY",
+        "why": "import binding kept so the module surface is unchanged; the definition now lives in src/sigroute/signature/scoring.py::component_raw_logpdf [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "_copula_student_latent": {
+        "dest": "STAY",
+        "why": "import binding kept so the module surface is unchanged; the definition now lives in src/sigroute/copula/gaussianize.py::student_latent [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "_fallback_kmeans_labels": {
+        "dest": "src/sigroute/signature/partition.py",
+        "why": "free function, no module-global dependency"
+      },
+      "_normalize_partition_mode": {
+        "dest": "src/sigroute/signature/partition.py",
+        "why": "free function, no module-global dependency"
+      },
+      "_normalize_router_mode": {
+        "dest": "STAY",
+        "why": "moved to src/sigroute/router/router.py with its sole consumer TBDPENRouter (\u0110\u1ee3t 6)."
+      },
+      "_normalize_score_dist": {
+        "dest": "src/sigroute/signature/scoring.py",
+        "why": "\u00a72.0 rule 1: 4 call sites over 3 destination files (:130,:229,:254 scoring; :356 component; :646/:1690 router) -> exactly ONE home, everyone imports it"
+      },
+      "_normalize_tilt_objective": {
+        "dest": "STAY",
+        "why": "moved to src/sigroute/router/router.py with the global TILT_OBJECTIVES it reads (\u0110\u1ee3t 6)."
+      },
+      "_random_balanced_labels": {
+        "dest": "src/sigroute/signature/partition.py",
+        "why": "free function, no module-global dependency"
+      },
+      "_shrink_diag_np": {
+        "dest": "src/sigroute/signature/shrinkage.py",
+        "why": "free function; reads VARIANCE_FLOOR:213 which is canonical in the same file"
+      },
+      "_ss_diag_intensity_np": {
+        "dest": "src/sigroute/signature/shrinkage.py",
+        "why": "free function; only consumer _shrink_diag_np:197 moves with it"
+      },
+      "_student_logpdf_diag_np": {
+        "dest": "src/sigroute/signature/scoring.py",
+        "why": "free function (Eq3 non-copula path, App \u00a7A.2)"
+      },
+      "_student_logpdf_diag_torch": {
+        "dest": "src/sigroute/signature/scoring.py",
+        "why": "free function (Eq3 non-copula path, App \u00a7A.2)"
+      },
+      "annotations": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "math": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "nn": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "np": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "os": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      },
+      "set_score_dist": {
+        "dest": "STAY",
+        "why": "0 importers, self-declared deprecated validator; travelled with the module to src/sigroute/router/router.py (\u0110\u1ee3t 6) rather than being deleted (R3: nothing is removed)."
+      },
+      "torch": {
+        "dest": "STAY",
+        "why": "library/stdlib import binding; every destination file re-imports what it needs itself [\u0110\u1ee3t 6: the censused module itself moved to src/sigroute/router/router.py; this binding travelled with it.]"
+      }
+    }
+  },
+  "dirs": {
+    "codex": "sepia_old/writing/codex",
+    "idea_consensus_panel": "sepia_old/writing/idea_consensus_panel",
+    "legacy/codex": "sepia_old/writing/codex",
+    "legacy/docs": "sepia_old/writing",
+    "legacy/idea_consensus_panel": "sepia_old/writing/idea_consensus_panel",
+    "legacy/subagent": "sepia_old/writing/subagent",
+    "legacy/template": "sepia_old/writing/template",
+    "subagent": "sepia_old/writing/subagent",
+    "template": "sepia_old/writing/template"
+  },
+  "files": {
+    "analyze_copula_decoded_regret.py": "analysis/copula_decoded_regret.py",
+    "analyze_copula_rank_margins.py": "analysis/copula_rank_margins.py",
+    "analyze_copula_rank_mcnemar.py": "analysis/copula_rank_mcnemar.py",
+    "analyze_copula_routing.py": "analysis/copula_routing.py",
+    "analyze_misroute_bank_swap.py": "analysis/misroute_bank_swap.py",
+    "analyze_oracle_gap.py": "analysis/oracle_gap.py",
+    "analyze_routing.py": "analysis/routing_report.py",
+    "analyze_routing_error_curve.py": "analysis/routing_error_curve.py",
+    "dr_gate_dist.py": "analysis/dr_gate_dist.py",
+    "dr_verdict.py": "analysis/dr_verdict.py",
+    "materialize_t5_prediction_pairs.py": "analysis/materialize_pairs.py",
+    "measure_cost.py": "analysis/cost_footprint.py",
+    "measure_routing_latency.py": "analysis/routing_latency.py",
+    "pinned_rescore.py": "entrypoints/pinned_rescore.py",
+    "rescue_marginal.py": "sepia_old/scripts/o4_rescue/rescue_marginal.py",
+    "run_asa_routing_pilot.py": "entrypoints/run_asa_routing_pilot.py",
+    "run_continual_routing.py": "entrypoints/run_continual_routing.py",
+    "run_copula_rank_sweep.py": "entrypoints/run_copula_rank_sweep.py",
+    "run_copula_routing_pilot.py": "entrypoints/run_copula_routing_pilot.py",
+    "run_epi_router_pilot.py": "entrypoints/run_epi_router_pilot.py",
+    "run_independent_trace_training.py": "entrypoints/run_independent_trace_training.py",
+    "run_random_routing_rung.py": "entrypoints/run_random_routing_rung.py",
+    "run_sepia_llama_cl.py": "entrypoints/run_sepia_llama_cl.py",
+    "run_sepia_trace_llama_cl.py": "entrypoints/run_sepia_trace_llama_cl.py",
+    "run_t5_ablation_routing_test.py": "entrypoints/run_t5_ablation_routing_test.py",
+    "run_t5_ablation_study.py": "entrypoints/run_t5_ablation_study.py",
+    "run_t5_sepia.py": "entrypoints/run_t5_sepia.py",
+    "run_t5_sepia_cl.py": "entrypoints/run_t5_sepia_cl.py",
+    "run_trace_routing_error_pilot.py": "entrypoints/run_trace_routing_error_pilot.py",
+    "select_copula_rank_by_dev.py": "analysis/copula_select_rank.py",
+    "src/adapters/frozen_extractor.py": "src/sigroute/backbone/frozen.py",
+    "src/adapters/llama3_gainlora.py": "src/sigroute/backbone/llama3.py",
+    "src/adapters/llama_gainlora.py": "src/sigroute/backbone/llama.py",
+    "src/adapters/llama_route_extractor.py": "src/sigroute/backbone/route_extractor.py",
+    "src/adapters/t5_sepia_model.py": "src/sigroute/backbone/t5.py",
+    "src/core/directed_reclaimability.py": "src/sigroute/expert/directed_teacher.py",
+    "src/core/sepia_router.py": "src/sigroute/router/legacy_sepia.py",
+    "src/core/tbdpen_expert_optimization.py": "src/sigroute/trainer/causal.py",
+    "src/core/tbdpen_router.py": "src/sigroute/router/router.py",
+    "src/data/t5_sepia_data.py": "src/sigroute/data/cl_datasets.py",
+    "src/embeddings/extract_embeddings_t5.py": "src/sigroute/embeddings/extract_t5.py",
+    "src/embeddings/extract_trace_embeddings.py": "src/sigroute/embeddings/extract_trace.py",
+    "src/embeddings/sanitize_trace_embedding_cache.py": "src/sigroute/embeddings/sanitize_cache.py",
+    "src/evaluation/analyze_cpu_now.py": "analysis/cpu_now.py",
+    "src/evaluation/analyze_directional_risk.py": "analysis/directional_risk.py",
+    "src/evaluation/analyze_t5_routing_gate.py": "src/sigroute/ablation/routing_gate.py",
+    "src/evaluation/baseline_metrics.py": "src/sigroute/evaluation/metrics_text.py",
+    "src/evaluation/directional_risk_events.py": "src/sigroute/evaluation/directional_risk_events.py",
+    "src/evaluation/estimate_routed_trace_score.py": "sepia_old/scripts/estimate_routed_trace_score.py",
+    "src/evaluation/prepare_smart_continual_predictions.py": "sepia_old/scripts/prepare_smart_continual_predictions.py",
+    "src/evaluation/rescore.py": "src/sigroute/evaluation/rescore.py",
+    "src/evaluation/score.py": "src/sigroute/evaluation/metrics_cl.py",
+    "src/evaluation/summarize_seed_results.py": "src/sigroute/evaluation/summarize_seed_results.py",
+    "src/evaluation/summarize_t5_ablations.py": "src/sigroute/evaluation/summarize_ablations.py",
+    "src/evaluation/t5_prediction_cache.py": "src/sigroute/evaluation/prediction_cache.py",
+    "src/evaluation/trace_checkpointing.py": "src/sigroute/evaluation/checkpointing.py",
+    "src/evaluation/trace_metrics.py": "src/sigroute/evaluation/metrics_trace.py",
+    "src/experiments/analyze_ood_abstention.py": "src/sigroute/ablation/ood_abstention.py",
+    "src/experiments/build_t5_ablation_router.py": "src/sigroute/ablation/router_build.py",
+    "src/experiments/cache_t5_regret_losses.py": "src/sigroute/ablation/regret_cache.py",
+    "src/experiments/predict_ablation_ap.py": "src/sigroute/ablation/predict_ap.py",
+    "src/experiments/t5_ablation_config.py": "src/sigroute/ablation/config.py",
+    "src/experiments/validate_t5_ablation_artifact.py": "src/sigroute/ablation/provenance.py",
+    "src/experiments/validate_t5_expert_bank.py": "src/sigroute/ablation/expert_bank_check.py",
+    "src/training/sgwi_srt_trainer.py": "src/sigroute/trainer/causal_sgwi.py",
+    "src/training/t5_sepia_trainer.py": "src/sigroute/trainer/seq2seq.py"
+  },
+  "modules": {
+    "analyze_copula_decoded_regret": "analysis.copula_decoded_regret",
+    "analyze_copula_rank_margins": "analysis.copula_rank_margins",
+    "analyze_copula_rank_mcnemar": "analysis.copula_rank_mcnemar",
+    "analyze_copula_routing": "analysis.copula_routing",
+    "analyze_misroute_bank_swap": "analysis.misroute_bank_swap",
+    "analyze_oracle_gap": "analysis.oracle_gap",
+    "analyze_routing": "analysis.routing_report",
+    "analyze_routing_error_curve": "analysis.routing_error_curve",
+    "dr_gate_dist": "analysis.dr_gate_dist",
+    "dr_verdict": "analysis.dr_verdict",
+    "materialize_t5_prediction_pairs": "analysis.materialize_pairs",
+    "measure_cost": "analysis.cost_footprint",
+    "measure_routing_latency": "analysis.routing_latency",
+    "pinned_rescore": "entrypoints.pinned_rescore",
+    "rescue_marginal": "sepia_old.scripts.o4_rescue.rescue_marginal",
+    "run_asa_routing_pilot": "entrypoints.run_asa_routing_pilot",
+    "run_continual_routing": "entrypoints.run_continual_routing",
+    "run_copula_rank_sweep": "entrypoints.run_copula_rank_sweep",
+    "run_copula_routing_pilot": "entrypoints.run_copula_routing_pilot",
+    "run_epi_router_pilot": "entrypoints.run_epi_router_pilot",
+    "run_independent_trace_training": "entrypoints.run_independent_trace_training",
+    "run_random_routing_rung": "entrypoints.run_random_routing_rung",
+    "run_sepia_llama_cl": "entrypoints.run_sepia_llama_cl",
+    "run_sepia_trace_llama_cl": "entrypoints.run_sepia_trace_llama_cl",
+    "run_t5_ablation_routing_test": "entrypoints.run_t5_ablation_routing_test",
+    "run_t5_ablation_study": "entrypoints.run_t5_ablation_study",
+    "run_t5_sepia": "entrypoints.run_t5_sepia",
+    "run_t5_sepia_cl": "entrypoints.run_t5_sepia_cl",
+    "run_trace_routing_error_pilot": "entrypoints.run_trace_routing_error_pilot",
+    "select_copula_rank_by_dev": "analysis.copula_select_rank",
+    "src.adapters.frozen_extractor": "src.sigroute.backbone.frozen",
+    "src.adapters.llama3_gainlora": "src.sigroute.backbone.llama3",
+    "src.adapters.llama_gainlora": "src.sigroute.backbone.llama",
+    "src.adapters.llama_route_extractor": "src.sigroute.backbone.route_extractor",
+    "src.adapters.t5_sepia_model": "src.sigroute.backbone.t5",
+    "src.core.directed_reclaimability": "src.sigroute.expert.directed_teacher",
+    "src.core.sepia_router": "src.sigroute.router.legacy_sepia",
+    "src.core.tbdpen_expert_optimization": "src.sigroute.trainer.causal",
+    "src.core.tbdpen_router": "src.sigroute.router.router",
+    "src.data.t5_sepia_data": "src.sigroute.data.cl_datasets",
+    "src.embeddings.extract_embeddings_t5": "src.sigroute.embeddings.extract_t5",
+    "src.embeddings.extract_trace_embeddings": "src.sigroute.embeddings.extract_trace",
+    "src.embeddings.sanitize_trace_embedding_cache": "src.sigroute.embeddings.sanitize_cache",
+    "src.evaluation.analyze_cpu_now": "analysis.cpu_now",
+    "src.evaluation.analyze_directional_risk": "analysis.directional_risk",
+    "src.evaluation.analyze_t5_routing_gate": "src.sigroute.ablation.routing_gate",
+    "src.evaluation.baseline_metrics": "src.sigroute.evaluation.metrics_text",
+    "src.evaluation.directional_risk_events": "src.sigroute.evaluation.directional_risk_events",
+    "src.evaluation.estimate_routed_trace_score": "src.sigroute.evaluation.estimate_routed_trace_score",
+    "src.evaluation.prepare_smart_continual_predictions": "sepia_old.scripts.prepare_smart_continual_predictions",
+    "src.evaluation.rescore": "src.sigroute.evaluation.rescore",
+    "src.evaluation.score": "src.sigroute.evaluation.metrics_cl",
+    "src.evaluation.summarize_seed_results": "src.sigroute.evaluation.summarize_seed_results",
+    "src.evaluation.summarize_t5_ablations": "src.sigroute.evaluation.summarize_ablations",
+    "src.evaluation.t5_prediction_cache": "src.sigroute.evaluation.prediction_cache",
+    "src.evaluation.trace_checkpointing": "src.sigroute.evaluation.checkpointing",
+    "src.evaluation.trace_metrics": "src.sigroute.evaluation.metrics_trace",
+    "src.experiments.analyze_ood_abstention": "src.sigroute.ablation.ood_abstention",
+    "src.experiments.build_t5_ablation_router": "src.sigroute.ablation.router_build",
+    "src.experiments.cache_t5_regret_losses": "src.sigroute.ablation.regret_cache",
+    "src.experiments.predict_ablation_ap": "src.sigroute.ablation.predict_ap",
+    "src.experiments.t5_ablation_config": "src.sigroute.ablation.config",
+    "src.experiments.validate_t5_ablation_artifact": "src.sigroute.ablation.provenance",
+    "src.experiments.validate_t5_expert_bank": "src.sigroute.ablation.expert_bank_check",
+    "src.training.sgwi_srt_trainer": "src.sigroute.trainer.causal_sgwi",
+    "src.training.t5_sepia_trainer": "src.sigroute.trainer.seq2seq"
+  },
+  "symbols": {
+    "analyze_copula_rank_margins:_parse_ranks": "analysis.copula_select_rank:_parse_ranks",
+    "analyze_routing:_load_embeddings": "src.sigroute.embeddings.loader:_load_embeddings",
+    "analyze_routing:routing_report": "src.sigroute.embeddings.loader:routing_report",
+    "materialize_t5_prediction_pairs:_decode": "src.sigroute.ablation.regret_cache:_decode",
+    "run_trace_routing_error_pilot:_csv": "entrypoints.run_asa_routing_pilot:_csv",
+    "src.adapters.t5_sepia_model:MultiExpertLoRALinear": "src.sigroute.expert.bank:MultiExpertLoRALinear",
+    "src.adapters.t5_sepia_model:MultiExpertLoRALinear.__init__": "src.sigroute.expert.bank:MultiExpertLoRALinear.__init__",
+    "src.adapters.t5_sepia_model:MultiExpertLoRALinear._bcast": "src.sigroute.expert.bank:MultiExpertLoRALinear._bcast",
+    "src.adapters.t5_sepia_model:MultiExpertLoRALinear._expert_out": "src.sigroute.expert.bank:MultiExpertLoRALinear._expert_out",
+    "src.adapters.t5_sepia_model:MultiExpertLoRALinear.add_expert": "src.sigroute.expert.bank:MultiExpertLoRALinear.add_expert",
+    "src.adapters.t5_sepia_model:MultiExpertLoRALinear.forward": "src.sigroute.expert.bank:MultiExpertLoRALinear.forward",
+    "src.adapters.t5_sepia_model:MultiExpertLoRALinear.n_experts": "src.sigroute.expert.bank:MultiExpertLoRALinear.n_experts",
+    "src.adapters.t5_sepia_model:MultiExpertLoRALinear.set_trainable": "src.sigroute.expert.bank:MultiExpertLoRALinear.set_trainable",
+    "src.adapters.t5_sepia_model:RoutingState": "src.sigroute.expert.bank:RoutingState",
+    "src.adapters.t5_sepia_model:RoutingState.__init__": "src.sigroute.expert.bank:RoutingState.__init__",
+    "src.adapters.t5_sepia_model:add_task_expert": "src.sigroute.expert.bank:add_task_expert",
+    "src.adapters.t5_sepia_model:iter_lora_layers": "src.sigroute.expert.bank:iter_lora_layers",
+    "src.adapters.t5_sepia_model:load_previous_expert": "src.sigroute.expert.bank:load_previous_expert",
+    "src.adapters.t5_sepia_model:one_hot_routing": "src.sigroute.expert.bank:one_hot_routing",
+    "src.adapters.t5_sepia_model:save_current_expert": "src.sigroute.expert.bank:save_current_expert",
+    "src.adapters.t5_sepia_model:set_current_trainable": "src.sigroute.expert.bank:set_current_trainable",
+    "src.adapters.t5_sepia_model:set_routing_weights": "src.sigroute.expert.bank:set_routing_weights",
+    "src.core.copula_factor:CopulaFactor": "src.sigroute.copula.factor:CopulaFactor",
+    "src.core.copula_factor:CopulaFactor.correction": "src.sigroute.copula.factor:CopulaFactor.correction",
+    "src.core.copula_factor:component_raw_logpdf": "src.sigroute.signature.scoring:component_raw_logpdf",
+    "src.core.copula_factor:fit_factor": "src.sigroute.copula.factor:fit_factor",
+    "src.core.copula_factor:logsumexp_rows": "src.sigroute.signature.scoring:logsumexp_rows",
+    "src.core.copula_factor:student_latent": "src.sigroute.copula.gaussianize:student_latent",
+    "src.core.directed_reclaimability:find_routing_state_and_experts": "src.sigroute.expert.teacher_forward:find_routing_state_and_experts",
+    "src.core.directed_reclaimability:find_srt_routing_module": "src.sigroute.expert.teacher_forward:find_srt_routing_module",
+    "src.core.directed_reclaimability:should_initialize_training_topology": "src.sigroute.expert._admissibility:should_initialize_training_topology",
+    "src.core.directed_reclaimability:teacher_logits_via_routing_state": "src.sigroute.expert.teacher_forward:teacher_logits_via_routing_state",
+    "src.core.directed_reclaimability:teacher_logits_via_srt_teacher_weights": "src.sigroute.expert.teacher_forward:teacher_logits_via_srt_teacher_weights",
+    "src.core.tbdpen_router:BayesianPrototypeComponent": "src.sigroute.signature.component:BayesianPrototypeComponent",
+    "src.core.tbdpen_router:BayesianPrototypeComponent.__init__": "src.sigroute.signature.component:BayesianPrototypeComponent.__init__",
+    "src.core.tbdpen_router:BayesianPrototypeComponent.from_dict": "src.sigroute.signature.component:BayesianPrototypeComponent.from_dict",
+    "src.core.tbdpen_router:BayesianPrototypeComponent.log_predictive": "src.sigroute.signature.component:BayesianPrototypeComponent.log_predictive",
+    "src.core.tbdpen_router:BayesianPrototypeComponent.mahalanobis": "src.sigroute.signature.component:BayesianPrototypeComponent.mahalanobis",
+    "src.core.tbdpen_router:BayesianPrototypeComponent.sample": "src.sigroute.signature.component:BayesianPrototypeComponent.sample",
+    "src.core.tbdpen_router:BayesianPrototypeComponent.to_dict": "src.sigroute.signature.component:BayesianPrototypeComponent.to_dict",
+    "src.core.tbdpen_router:_fallback_kmeans_labels": "src.sigroute.signature.partition:_fallback_kmeans_labels",
+    "src.core.tbdpen_router:_normalize_partition_mode": "src.sigroute.signature.partition:_normalize_partition_mode",
+    "src.core.tbdpen_router:_normalize_score_dist": "src.sigroute.signature.scoring:_normalize_score_dist",
+    "src.core.tbdpen_router:_random_balanced_labels": "src.sigroute.signature.partition:_random_balanced_labels",
+    "src.core.tbdpen_router:_shrink_diag_np": "src.sigroute.signature.shrinkage:_shrink_diag_np",
+    "src.core.tbdpen_router:_ss_diag_intensity_np": "src.sigroute.signature.shrinkage:_ss_diag_intensity_np",
+    "src.core.tbdpen_router:_student_logpdf_diag_np": "src.sigroute.signature.scoring:_student_logpdf_diag_np",
+    "src.core.tbdpen_router:_student_logpdf_diag_torch": "src.sigroute.signature.scoring:_student_logpdf_diag_torch",
+    "src.evaluation.analyze_directional_risk:_confusion_from_routed": "src.sigroute.evaluation.directional_risk_events:_confusion_from_routed",
+    "src.evaluation.analyze_directional_risk:_distance_summary": "src.sigroute.evaluation.directional_risk_events:_distance_summary",
+    "src.evaluation.analyze_directional_risk:_json_hash": "src.sigroute.evaluation.directional_risk_events:_json_hash",
+    "src.evaluation.analyze_directional_risk:_nearest_cosine_distances": "src.sigroute.evaluation.directional_risk_events:_nearest_cosine_distances",
+    "src.evaluation.analyze_directional_risk:event_set_hash": "src.sigroute.evaluation.directional_risk_events:event_set_hash",
+    "src.evaluation.analyze_directional_risk:load_pinned_events": "src.sigroute.evaluation.directional_risk_events:load_pinned_events",
+    "src.evaluation.analyze_directional_risk:mean_ci95": "src.sigroute.evaluation.directional_risk_events:mean_ci95",
+    "src.evaluation.analyze_directional_risk:routed_from_events": "src.sigroute.evaluation.directional_risk_events:routed_from_events",
+    "src.evaluation.analyze_directional_risk:routing_assignments_hash": "src.sigroute.evaluation.directional_risk_events:routing_assignments_hash",
+    "src.evaluation.analyze_directional_risk:summarize_proxy_distance_rows": "src.sigroute.evaluation.directional_risk_events:summarize_proxy_distance_rows",
+    "src.evaluation.analyze_directional_risk:summarize_proxy_distance_rows.weighted_mean": "src.sigroute.evaluation.directional_risk_events:summarize_proxy_distance_rows.weighted_mean"
+  }
+}

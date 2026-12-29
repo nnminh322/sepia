@@ -1,0 +1,129 @@
+{
+  "status": "proposal_only_not_preregistered_or_trained",
+  "dataset": "Long Sequence",
+  "orders": {
+    "O3": [
+      "yelp",
+      "amazon",
+      "mnli",
+      "cb",
+      "copa",
+      "qqp",
+      "rte",
+      "imdb",
+      "sst2",
+      "dbpedia",
+      "agnews",
+      "yahoo",
+      "multirc",
+      "boolq",
+      "wic"
+    ],
+    "O4": [
+      "mnli",
+      "cb",
+      "wic",
+      "copa",
+      "qqp",
+      "boolq",
+      "rte",
+      "imdb",
+      "yelp",
+      "amazon",
+      "sst2",
+      "dbpedia",
+      "agnews",
+      "multirc",
+      "yahoo"
+    ],
+    "permutation_39017": [
+      "cb",
+      "qqp",
+      "wic",
+      "dbpedia",
+      "imdb",
+      "boolq",
+      "yelp",
+      "sst2",
+      "multirc",
+      "agnews",
+      "yahoo",
+      "rte",
+      "amazon",
+      "copa",
+      "mnli"
+    ]
+  },
+  "development_order": "O4",
+  "backbone": "T5-Large",
+  "module_targets": [
+    "q",
+    "v"
+  ],
+  "source_rank": 8,
+  "rank_options": [
+    2,
+    8,
+    10
+  ],
+  "residual_rank": 2,
+  "scale": 4,
+  "alpha_init": 1,
+  "alpha_clip": [
+    0,
+    1
+  ],
+  "old_pool": "independent_only",
+  "train_budget": [
+    32,
+    64,
+    128
+  ],
+  "primary_n": 128,
+  "optional_n": [
+    512,
+    "all_available"
+  ],
+  "model_seeds": [
+    7,
+    27,
+    47
+  ],
+  "draw_seeds": [
+    8101,
+    8102,
+    8103
+  ],
+  "validation_fraction": 0.25,
+  "folds_train": 3,
+  "max_sources": 2,
+  "head_l2": [
+    1,
+    0.1,
+    0.01,
+    0.001,
+    0.0001,
+    1e-05
+  ],
+  "batch_size": 8,
+  "full_epochs": 4,
+  "optimizer": "AdamW",
+  "lr_AB_head": 0.0001,
+  "lr_alpha": 0.01,
+  "weight_decay": 0,
+  "clip_grad_norm": 1,
+  "dropout": 0,
+  "pilot_fraction": 0.125,
+  "paired_se": 1.0,
+  "paired_se_sensitivity": [
+    0,
+    2
+  ],
+  "primary_loss": "mean_nll_nats",
+  "scoring": "macro accuracy by task",
+  "min_storage_reduction": 0.25,
+  "noninferiority_margin_pp": 1,
+  "bootstrap_resamples": 4000,
+  "source_data_replay": false,
+  "inference_task_id": false
+}

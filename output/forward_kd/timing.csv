@@ -1,0 +1,10 @@
+teachers,method,median_ms
+7,query_then_one,2.337416
+7,forward_all,0.55525
+7,lookahead_all,3.96575
+32,query_then_one,3.400292
+32,forward_all,2.728541
+32,lookahead_all,18.184292
+128,query_then_one,5.727209
+128,forward_all,10.536375
+128,lookahead_all,72.291166

@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+
+
+<html lang="en"><head><title>SigRoute: Distributional Task Signatures for Expert Routing in Continual Learning of Large Language Models | OpenReview</title><meta charset="utf-8"/><style>body{font:16px/1.6 Arial,sans-serif;color:#163145;max-width:850px;margin:32px auto;padding:0 18px;overflow-wrap:anywhere}a{color:#005f63}h1,h2,h3{line-height:1.28}p,li{margin-bottom:10px}pre{white-space:pre-wrap}</style></head><body><p>Bản đọc tĩnh của trang OpenReview đã lưu. Tệp gốc nằm trong submission của dự án sepia. Xem bản trích Markdown đi kèm để đối chiếu các nhận xét.</p><div id="__next"><nav><div><a href="https://openreview.net/"><strong>OpenReview</strong>.net</a><button><span></span><span></span><span></span></button></div><div><div><a href="https://openreview.net/"><strong>OpenReview</strong>.net</a><form><div><span><span></span></span></div></form></div><div><a id="user-menu"><span>Nhat Minh Nguyen</span> <span></span></a></div></div><div><div><a href="https://openreview.net/"><strong>OpenReview</strong>.net</a><form><div><span><span></span></span></div></form></div><div><a href="https://openreview.net/notifications">Notifications<span><span>unread</span></span></a><a href="https://openreview.net/activity">Activity</a><a href="https://openreview.net/tasks">Tasks</a><a id="user-menu"><span>Nhat Minh Nguyen</span> <span></span></a></div></div></nav><div id="bibtex-modal"><div><div><div><button><span>×</span></button><h3>BibTeX Record</h3></div><div><pre></pre><em>Click anywhere on the box above to highlight complete record</em></div><div><button>Done</button></div></div></div></div><div id="or-banner"><div><div><div><a href="https://openreview.net/group?id=AAAI.org/2027/Conference">Go to <strong>AAAI 2027 Conference</strong> homepage</a></div></div></div></div><div><div><main id="content"><div><div><div><div><h2>SigRoute: Distributional Task Signatures for Expert Routing in Continual Learning of Large Language Models</h2><div><a href="https://openreview.net/pdf?id=aq7n5hwMNZ"></a></div></div><div><h3><span><a href="https://openreview.net/profile?id=~Nhat_Minh_Nguyen3">Nhat Minh Nguyen</a>, <a href="https://openreview.net/profile?id=~Binh_Anh_Nguyen1">Binh Anh Nguyen</a>, <a href="https://openreview.net/profile?id=~Kien_D._Vu1">Kien D. Vu</a>, <a href="https://openreview.net/profile?id=~Linh_Ngo_Van1">Linh Ngo Van</a>, <a href="https://openreview.net/profile?id=~Ngoc-Thanh_Dinh1">Ngoc-Thanh Dinh</a>, <a href="https://openreview.net/profile?id=~Trung_Le2">Trung Le</a> <span></span></span></h3></div><div><div><span><span></span>19 Jul 2026 (modified: 21 Aug 2026)</span><span><span></span>AAAI 2027 Conference Submission</span><span><span></span>Conference, Area Chairs, Senior Program Committee, Program Committee, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=aq7n5hwMNZ">Revisions</a></span><span><span></span><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></div><div></div></div><div><div><strong>TL;DR:</strong> <span>SigRoute is a replay-free continual learning method for LLMs that uses distributional task signatures to route inputs among isolated experts and competition-aware training to improve the reliability of new experts in ambiguous regions.</span></div><div><strong>Abstract:</strong> <div><p>Continual learning for large language models aims to acquire tasks sequentially without retaining previous training data. Parameter-isolated methods protect earlier task experts from being overwritten, but their performance still depends on selecting the appropriate expert when task identity is unavailable at inference. We introduce <strong>SigRoute</strong>, a replay-free method that combines distributional expert routing with competition-aware training of each new expert. SigRoute summarizes each task with a compact distributional signature - heavy-tailed local components with a low-rank dependence correction - in a shared, frozen representation space. These signatures support expert routing and identify regions in which the current task is difficult to distinguish from previously learned tasks. During training, SigRoute uses this competition structure to place greater emphasis on ambiguous current examples and to encourage the new expert to remain compatible with relevant frozen experts when doing so preserves the current-task target. This enables the trainable expert to behave more reliably in competitive regions without modifying previous experts or revisiting previous data. Across evaluations on SuperNI, Long Sequence, and TRACE with T5 and LLaMA backbones, SigRoute achieves stronger point estimates than compatible continual-learning baselines. A controlled ladder further shows that the two components matter in proportion to task overlap: where tasks separate cleanly, the isolated-expert formulation itself carries the gain; under overlap, the signatures and competition-aware training supply it.</p>
+</div></div><div><strong>Primary Topic:</strong> <span>ML: Transfer, Domain Adaptation &amp; Continual Learning</span></div><div><strong>Secondary Topics:</strong> <span>NLP: (Large) Language Models, ML: Post-Training, Fine-Tuning &amp; Model Alignment</span></div><div><strong>Country of Institutions:</strong> <span></span><span>Vietnam, Australia</span></div><div><strong>Reproducibility Checklist:</strong> <span><a href="https://openreview.net/attachment?id=aq7n5hwMNZ&amp;name=reproducibility_checklist"><span></span> pdf</a></span></div><div><strong>Technical Supplement:</strong> <span><a href="https://openreview.net/attachment?id=aq7n5hwMNZ&amp;name=technical_supplement"><span></span> pdf</a></span></div><div><strong>Code and Data Supplement:</strong> <span><a href="https://openreview.net/attachment?id=aq7n5hwMNZ&amp;name=code_and_data_supplement"><span></span> zip</a></span></div><div><strong>Submission Policies Acknowledgement:</strong> <span></span><span>I confirm that all authors have up-to-date OpenReview profiles, including their full publication name, current position, institution-affiliated email address, and DBLP URL if available.  
+I understand that submissions with incomplete author profiles will be subject to desk rejection., I confirm that neither this manuscript nor a substantially similar version of it is currently under review at another archival venue., I confirm that any other relevant simultaneous submissions by any author of this manuscript are cited in this manuscript in anonymous form as "under review" work.</span></div><div><strong>Reciprocal Reviewer Nomination:</strong> <span></span><span> <a href="https://openreview.net/profile?id=~Trung_Le2">Trung Le</a></span></div><div><strong>Reciprocal Reviewer Nomination Dblp:</strong> <span></span><span><a href="https://dblp.org/pid/88/8728.html">https://dblp.org/pid/88/8728.html</a></span></div><div><strong>Reciprocal Reviewer Nomination Confirmation:</strong> <span></span><span>We have nominated a qualified author (see above)</span></div><div><strong>Submission Number:</strong> <span>17901</span></div></div></div><div><form><div><div><div><span id="react-select-invitations-filter-live-region"></span><span></span><div><div><div id="react-select-invitations-filter-placeholder">Filter by reply type...</div><div></div></div><div><span></span><div></div></div></div><div></div></div></div><div><div><span id="react-select-signatures-filter-live-region"></span><span></span><div><div><div id="react-select-signatures-filter-placeholder">Filter by author...</div><div></div></div><div><span></span><div></div></div></div><div></div></div></div><div></div><div><select id="sort-dropdown"><option>Sort: Newest First</option><option>Sort: Oldest First</option></select></div><div><div></div><div></div><div></div></div></div><div><span><span></span></span><div><div><label> Everyone</label><label> Program Chairs</label><label> Submission17901...</label><label> Submission17901...</label><label> Submission17901...</label><label> Submission17901...</label><label> Submission17901...</label><label> Submission17901...</label><label> Submission17901...</label><label> Submission17901...</label><label> AI Reviewer</label><label> Submission17901...</label><label> Submission17901...</label><label> <span></span><span>Reset</span></label></div></div><div><em>14 / 14 replies shown</em></div></div></form></div><div><div><span>Add:</span><button>Withdrawal</button></div></div><div><div id="forum-replies"><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Paper Decision</strong></h4><button><span></span><span>Copy URL of note 8cOGxK6E4j</span></button></div><div><span>Decision</span><span>by <span>Program Chairs</span></span><span><span></span>01 Dec 2026, 15:14 (modified: 01 Dec 2026, 16:36)</span><span><span></span>Program Chairs, Area Chairs, Authors, Program Committee Submitted, Secondary Senior Program Committee, Senior Program Committee</span><span><span></span><a href="https://openreview.net/revisions?id=8cOGxK6E4j">Revisions</a></span></div><div><div><div><strong>Decision:</strong> <span>Reject</span></div><div><strong>Comment:</strong> <div><p>This paper was not accepted to the AAAI-27 conference. The paper was reviewed by at least three human reviewers across Phase 1 and Phase 2, and was assessed by at least one senior member of the program committee. <strong>This decision is final</strong>. The provided reviews contain more detail, which we hope will be beneficial to the progress of this research.</p>
+</div></div></div></div></div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><span>AC Phase2 Recommendation by Area Chairs</span></h4><button><span></span><span>Copy URL of note VoVNBS9m0O</span></button></div><div><span>AC Phase2 Recommendation</span><span>by <span>Area Chairs</span></span><span><span></span>14 Nov 2026, 19:54 (modified: 01 Dec 2026, 16:58)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Authors, Program Committee Submitted</span><span><span></span><a href="https://openreview.net/revisions?id=VoVNBS9m0O">Revisions</a></span></div><div><div><div><strong>Agrees with the SPC:</strong> <span>Yes, I agree with the SPC.</span></div></div></div></div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><span>Phase2 Meta Review of Submission17901 by Senior Program Committee uXFo</span></h4><button><span></span><span>Copy URL of note LLLd3NtGhz</span></button></div><div><span>Phase2 Meta Review</span><span>by <span>Senior Program Committee uXFo</span></span><span><span></span>10 Nov 2026, 21:58 (modified: 01 Dec 2026, 16:16)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Authors, Program Committee Submitted</span><span><span></span><a href="https://openreview.net/revisions?id=LLLd3NtGhz">Revisions</a></span></div><div><div><div><strong>Metareview:</strong> <div><p>This paper was reviewed by four experts, with scores of <strong>4, 2, 6, and 4</strong>, indicating an overall assessment below the acceptance threshold. The reviewers acknowledge that SigRoute addresses a meaningful task-ID-free continual learning problem and presents a coherent routing-and-training design, but substantial concerns remain regarding novelty, scalability, evaluation rigor, and practical relevance.</p>
+<p><strong>Pros</strong></p>
+<ol>
+<li>The paper clearly motivates the need for routing among isolated LoRA experts when task identities are unavailable at inference time.</li>
+<li>The distributional signature and competition-aware training form a coherent framework, and the controlled ablations provide useful evidence that routing quality matters especially when task distributions overlap.</li>
+<li>The evaluation spans multiple benchmarks, task orders, and T5/LLaMA backbones, with generally competitive performance and low forgetting.</li>
+</ol>
+<p><strong>Cons</strong></p>
+<ol>
+<li>The methodological novelty is limited relative to existing feature-based routing, parameter isolation, and distillation approaches, and stronger routing baselines such as multicenter or semantic routers are not sufficiently compared.</li>
+<li>The method fundamentally depends on task separability in a frozen representation space, while failure cases involving similar input distributions but different output behaviors are not adequately analyzed.</li>
+<li>Scalability remains a major concern because both expert storage and routing cost grow with the number of tasks, yet experiments involve only relatively small expert banks and do not report measured latency or throughput at larger scales.</li>
+<li>The empirical evidence is not fully rigorous, as some gains are small relative to seed variation, resource-matched comparisons are incomplete, and evaluation-protocol differences with strong baselines such as PFD require clarification.</li>
+</ol>
+<p>Overall, SigRoute is technically coherent and empirically promising, but the current evidence does not sufficiently establish its novelty, scalability, or practical advantage over simpler routing alternatives.</p>
+</div></div></div></div></div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Promising method, but baseline comparability and mechanistic evidence need strengthening.</strong></h4><button><span></span><span>Copy URL of note iYN9WMYoV3</span></button></div><div><span>Official Review</span><span>by <span>Program Committee XnXF</span></span><span><span></span>18 Oct 2026, 10:22 (modified: 01 Dec 2026, 16:16)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Program Committee XnXF, Program Committee Submitted, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=iYN9WMYoV3">Revisions</a></span></div><div><div><div><strong>Paper Summary:</strong> <div><p>The paper studies continual learning with a frozen language-model backbone, task-specific LoRA experts, and unknown task identity at inference. SigRoute stores task-level distributional signatures rather than previous examples or example embeddings. Its routing model combines mixture components, Student-t marginals, and a low-rank Gaussian-copula dependence correction. It also reuses rank-zero signature geometry to weight current-task training and gate distillation from a competing old expert. Experiments cover SuperNI, Long Sequence, and TRACE with several backbones.</p>
+</div></div><div><strong>Strengths:</strong> <div><ol>
+<li>The distinction between routing mistakes and their conditional prediction costs gives a useful motivation for studying routing and expert training together. The replay-free setting and retained task-level statistics are clearly specified.</li>
+<li>The controlled experiments provide substantive evidence. In Table 5, the Long Sequence O4 result improves from 76.42 AP with the single-component control to 80.23 with richer signatures and 81.47 with training adaptation, compared with 81.56 under oracle routing. The fixed-expert routing comparisons help isolate the contribution of the signature model.</li>
+<li>Evaluation covers multiple task orders, model families, and benchmarks. The paper is appropriately cautious about the small SuperNI margin over PFD and acknowledges that its TRACE backward transfer is slightly worse than AnySSR's despite higher AP.</li>
+<li>The dependence correction has a clear rank-zero control. The authors also acknowledge that current-task distillation is a surrogate and cannot repair every direction of cross-task routing error.</li>
+</ol>
+</div></div><div><strong>Weaknesses:</strong> <div><h3>1. The evaluation protocol needs reconciliation with the strongest published baseline</h3>
+<p>Section 4 describes uniform stemmed ROUGE-L F1 evaluation on SuperNI. However, the PFD paper specifies accuracy for classification tasks and ROUGE-L for other tasks; its Appendix A.1, Table 6 identifies three SuperNI classification tasks evaluated with accuracy. Since SigRoute includes published PFD results, please clarify whether the evaluators and prediction normalization are equivalent, or whether those results were recomputed under the stated protocol.</p>
+<p>This is a discrepancy in reporting that needs resolution, not proof that the scores are incomparable: accuracy and ROUGE-L can coincide for some normalized labels. Reporting the task-level metrics and evaluation scripts would settle the issue. Please also make clear which baseline results are reproduced and which are taken from publications, together with differences in adapter budgets and training settings. The reported 0.62-point T5 SuperNI O1 margin over PFD should remain descriptive rather than a statistically established improvement, as the authors already recognize.</p>
+<h3>2. The single-component control does not establish the advantage over stronger existing routing designs</h3>
+<p>The single-component control and fixed-expert ablations are useful. However, proximity to a published EPI score does not establish that this control faithfully represents EPI's routing mechanism. EPI uses multiple class prototypes and a shared-covariance Mahalanobis construction, whereas the single-component control tests a different simplification.</p>
+<p>A comparison using the same experts and embeddings with an EPI-style multicenter shared-covariance router, where class labels are available, would better isolate the gain from SigRoute's distributional design. For generation tasks without natural classes, an explicitly defined analogous multicenter Gaussian control would be informative. Please distinguish these adapted controls from reproducing EPI itself. The current random-center, k-means, and dependence-correction comparisons are informative but do not fully resolve this question.</p>
+<h3>3. The training gains are clearer than the evidence for the proposed mechanism</h3>
+<p>Equation (11) uses current-task examples to distill from an old competing expert, with input-overlap and output-compatibility gates. The ablations support a benefit from training adaptation, including under a fixed router. They do not by themselves establish that the benefit specifically comes from reducing the conditional cost of routing mistakes rather than more general regularization or transfer.</p>
+<p>A targeted analysis could separate correctly routed and misrouted examples, distinguish old-to-new from new-to-old routing errors, and report prediction loss or task performance for each group. Comparisons with ungated distillation, output-only gating, and a noncompeting teacher would help identify which aspects of the proposed gating matter. If these controls are in the cited supplementary factorial analysis, please point to their exact results. This concern is about the strength of the mechanistic interpretation, not a claim that the surrogate objective is invalid.</p>
+<h3>4. Practical efficiency is not yet established by storage and complexity estimates</h3>
+<p>The paper reports signature storage and scoring complexity, which are useful. Nevertheless, deployment also requires an adapter-free backbone pass, and distillation requires an old expert during training. Please report measured inference latency or throughput and training overhead under a specified hardware and batching setup, preferably as the number of tasks grows. Separate signature memory from total expert memory: task-specific adapters still grow with the task sequence. This is an acknowledged limitation, but measured costs are needed to assess the practical tradeoff.</p>
+<h2>Some Missing References:</h2>
+<ul>
+<li>Wang et al. (2023). <em>Rehearsal-free Continual Language Learning via Efficient Parameter Isolation</em>. ACL. <a href="https://aclanthology.org/2023.acl-long.612/">https://aclanthology.org/2023.acl-long.612/</a></li>
+<li>Cheng et al. (2025). <em>Exploiting Presentative Feature Distributions for Parameter-Efficient Continual Learning of Large Language Models</em>. ICML, PMLR 267. <a href="https://proceedings.mlr.press/v267/cheng25j.html">https://proceedings.mlr.press/v267/cheng25j.html</a></li>
+<li>Zhao et al. (2024). <em>SAPT: A Shared Attention Framework for Parameter-Efficient Continual Learning of Large Language Models</em>. ACL. <a href="https://aclanthology.org/2024.acl-long.625/">https://aclanthology.org/2024.acl-long.625/</a></li>
+<li>Araujo, Moens, and Tuytelaars (2024). <em>Learning to Route for Dynamic Adapter Composition in Continual Learning with Language Models</em>. Findings of EMNLP. <a href="https://aclanthology.org/2024.findings-emnlp.38/">https://aclanthology.org/2024.findings-emnlp.38/</a></li>
+<li>Chen et al. (2025). <em>K-DeCore: Facilitating Knowledge Transfer in Continual Structured Knowledge Reasoning via Knowledge Decoupling</em>. NeurIPS. <a href="https://papers.nips.cc/paper_files/paper/2025/hash/d505e61195e6e1244c70f333a4b819f1-Abstract-Conference.html">https://papers.nips.cc/paper_files/paper/2025/hash/d505e61195e6e1244c70f333a4b819f1-Abstract-Conference.html</a></li>
+</ul>
+</div></div><div><strong>Justification of Recommendation:</strong> <div><p>My borderline weak-reject recommendation is driven primarily by the unresolved evaluation-protocol differences with PFD and the limited comparison against stronger routing controls. The coherent method, controlled ablations, and broad evaluation are substantial strengths, but the evidence connecting the training gains specifically to reduced misrouting costs remains incomplete. Clarifying metric equivalence, strengthening the routing comparisons, and providing more targeted evidence for the proposed mechanism would make me rate the paper higher.</p>
+</div></div><div><strong>Specific Points of Feedback for Rebuttal:</strong> <div><ol>
+<li>Are the published PFD scores evaluated identically to SigRoute, especially on the three SuperNI classification tasks? Can task-level scores and evaluator details be provided?</li>
+<li>How much of the routing gain remains against a multicenter shared-covariance control using the same experts and embeddings?</li>
+<li>Does training adaptation predominantly improve correctly routed performance, the cost of misrouting, or both? Which supplementary controls isolate the two compatibility gates and competing-teacher selection?</li>
+<li>Training deliberately uses rank-zero geometry while inference may use dependence-corrected scores. How often do these geometries disagree on the competing task, and does this affect the effectiveness of the training gates? This is a design question, not an established inconsistency.</li>
+<li>What are the measured latency, throughput, and training overhead as the number of tasks increases?</li>
+</ol>
+</div></div><div><strong>Rating:</strong> <span>4: Ok but not good enough - rejection</span></div><div><strong>Confidence:</strong> <span>4: The reviewer is confident but not absolutely certain that the evaluation is correct</span></div></div></div><div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Response to reviewer XnXF</strong></h4><button><span></span><span>Copy URL of note dDVcygJZMF</span></button></div><div><span>Author Response</span><span>by <span>Authors (<span></span><a href="https://openreview.net/profile?id=~Binh_Anh_Nguyen1">Binh Anh Nguyen</a>, <a href="https://openreview.net/profile?id=~Ngoc-Thanh_Dinh1">Ngoc-Thanh Dinh</a>, <a href="https://openreview.net/profile?id=~Nhat_Minh_Nguyen3">Nhat Minh Nguyen</a>, <a href="https://openreview.net/profile?id=~Trung_Le2">Trung Le</a>, <a href="https://openreview.net/group/edit?id=AAAI.org/2027/Conference/Submission17901/Authors">+2 more</a>)</span></span><span><span></span>01 Nov 2026, 14:02 (modified: 01 Nov 2026, 17:37)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Program Committee Submitted, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=dDVcygJZMF">Revisions</a></span></div><div><div><div><strong>Response:</strong> <div><p><strong>1) Metrics.</strong> Thank you for the protocol/control feedback. For one-token labels,</p>
+<p><mjx-container><mjx-math><mjx-texatom><mjx-mi><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c></mjx-mi><mjx-mtext><mjx-c></mjx-c></mjx-mtext><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-texatom><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mfrac><mjx-frac><mjx-num><mjx-nstrut></mjx-nstrut><mjx-mrow><mjx-mn><mjx-c></mjx-c></mjx-mn><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-texatom><mjx-mi><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c></mjx-mi></mjx-texatom><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-mrow></mjx-num><mjx-dbox><mjx-dtable><mjx-line></mjx-line><mjx-row><mjx-den><mjx-dstrut></mjx-dstrut><mjx-mrow><mjx-mn><mjx-c></mjx-c></mjx-mn><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mn><mjx-c></mjx-c></mjx-mn></mjx-mrow></mjx-den></mjx-row></mjx-dtable></mjx-dbox></mjx-frac></mjx-mfrac><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-texatom><mjx-mn><mjx-c></mjx-c></mjx-mn></mjx-texatom><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-texatom><mjx-mi><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c><mjx-c></mjx-c></mjx-mi></mjx-texatom><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-math><mjx-assistive-mml><math><mrow><mi>ROUGE</mi><mtext>-</mtext><mi>L</mi></mrow><mo>(</mo><mi>p</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>2</mn><mo>,</mo><mrow><mi>LCS</mi></mrow><mo>(</mo><mi>p</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow><mrow><mn>1</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mrow><mn>1</mn></mrow><mo>[</mo><mi>p</mi><mo>=</mo><mi>y</mi><mo>]</mo><mo>=</mo><mrow><mi>Accuracy</mi></mrow><mo>(</mo><mi>p</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>.</mo></math></mjx-assistive-mml></mjx-container></p>
+<p>Audit and PFD-rule rescoring:</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>EM/ROUGE-L mismatches</td>
+<td>0/300</td>
+</tr>
+<tr>
+<td>PFD-rule AP, O1/O2</td>
+<td>52.50 / 51.85</td>
+</tr>
+</tbody></table>
+<p>PFD 51.88 is published; order matching remains unresolved. We will clarify evaluators, provenance and budgets.</p>
+<p><strong>2) Routing.</strong> On fixed experts/features, we tested adapted multicenter shared-covariance EPI-style routing (not an EPI reproduction):</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>EPI-style / SigRoute AP</td>
+<td>81.30 / 81.47</td>
+</tr>
+<tr>
+<td>EPI-style / SigRoute errors</td>
+<td>380 / 189</td>
+</tr>
+</tbody></table>
+<p><strong>3) Mechanism.</strong> KD controls and oracle results show:</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Base→Full AP gain: oracle / routed</td>
+<td>+1.18 / +1.24</td>
+</tr>
+<tr>
+<td>Oracle gap, Base / Full</td>
+<td>0.15 / 0.09</td>
+</tr>
+<tr>
+<td>AP: Full / ungated / output-only / alternative teacher</td>
+<td>81.47 / 81.15 / 81.25 / 81.10</td>
+</tr>
+</tbody></table>
+<p>Expert improvement dominates; residual routing cost also falls. A noncompeting-only teacher control remains unverified.</p>
+<p><strong>4) Geometry.</strong> Rank-zero training is independent of inference rank. Gate-weighted teacher disagreement is 1.2%, not proof of identical outcomes.</p>
+<p><strong>5) Cost.</strong> B6000 Pro: E2E/embedding/scoring 200/120/2 ms; CE/Full steps 180/215 ms; signatures/adapters 3.38/141.6 MB. A.3 caches factors; C.1 notes linear growth. We will discuss SAPT, adapter composition, K-DeCore.</p>
+</div></div></div></div></div></div></div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Over-complicated statistical routing for LLMs: Poor scalability, weak novelty, and misaligned problem formulation</strong></h4><button><span></span><span>Copy URL of note dTIO0TvZrv</span></button></div><div><span>Official Review</span><span>by <span>Program Committee 4128</span></span><span><span></span>08 Oct 2026, 04:17 (modified: 01 Dec 2026, 16:16)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Program Committee 4128, Program Committee Submitted, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=dTIO0TvZrv">Revisions</a></span></div><div><div><div><strong>Paper Summary:</strong> <div><p>The paper proposes SigRoute, a parameter-isolated, replay-free continual learning method for Large Language Models. To address the task-ID-free inference problem, the authors construct a probabilistic task signature in the frozen feature space using a mixture of Student-t distributions augmented with a low-rank Gaussian Copula to model coordinate dependencies. Additionally, the paper introduces a "competition-aware" training objective. When training a new LoRA expert, the method identifies samples that fall into competitive regions (overlapping with previous tasks) and uses knowledge distillation (KL divergence) from the most competitive frozen past expert to regularize the new expert's behavior. The approach is evaluated on SuperNI, Long Sequence, and TRACE using T5 and LLaMA</p>
+</div></div><div><strong>Strengths:</strong> <div><ol>
+<li>Comprehensive Baselines: The paper evaluates against a reasonable set of recent parameter-efficient continual learning baselines (e.g., O-LoRA, EPI, Any-SSR) across standard benchmarks.</li>
+<li>Ablation Design: The controlled ladder experiment attempts to systematically decouple the performance contributions of the distributional routing mechanism from the competition-aware expert training.</li>
+</ol>
+</div></div><div><strong>Weaknesses:</strong> <div><ol>
+<li><p>Misaligned Problem Formulation (Math-Washing over Practical Intent Recognition):
+The fundamental premise of applying heavy, low-level statistical distribution fitting (Copulas, Student-t mixtures) on a frozen embedding space to route LLM experts is highly questionable. In modern LLM and Agent architectures, "expert routing" is effectively and elegantly solved via semantic routing—leveraging a lightweight LLM to classify the intent of the query based on expert descriptions. The paper forces a rigid, traditional image-classification-style Continual Learning constraint onto LLMs, resulting in unnecessary "math-washing." It attempts to solve an NLP intent-recognition problem using high-dimensional geometric probability, which is neither practical nor aligned with how LLM pipelines are deployed.</p>
+</li>
+<li><p>Severe Bottleneck from the Frozen Backbone:
+The entire SigRoute mechanism is fundamentally bottlenecked by the frozen backbone's representation space. If the base model inherently fails to cleanly separate the features of distinct tasks (or if tasks are semantically distinct but structurally similar), no amount of downstream statistical fitting—regardless of the Copula's rank or the Student-t's tail weight—can reliably separate them. The paper lacks theoretical or empirical justification for why the frozen feature space is sufficient for dense, overlapping task sequences.</p>
+</li>
+<li><p>Poor Scalability and Inference Overhead:
+The inference process is computationally convoluted. For every query, the model must execute a probability integral transform, determinant calculations for the Copula correction, and aggregate log-densities across multiple components for every stored task signature. As the number of learned tasks T grows, the inference latency and computational overhead will scale linearly and expensively. This violates the core requirement of efficient routing in parameter-isolated LLMs, making the method highly unscalable in real-world scenarios with dozens or hundreds of tasks.</p>
+</li>
+<li><p>Limited Algorithmic Novelty:
+Parameter isolation and feature-based routing are already heavily explored in CL (e.g., EPI, Presentative Feature Distributions). The core algorithmic contribution essentially boils down to: (a) replacing a Gaussian/distance-based router with a GMM/Copula density estimator, and (b) applying a standard teacher-student knowledge distillation loss (KL divergence) on ambiguous samples. This is a marginal, incremental combination of existing statistical and distillation techniques rather than a novel insight into LLM continual learning.</p>
+</li>
+</ol>
+</div></div><div><strong>Justification of Recommendation:</strong> <div><p>My recommendation is a Strong Reject. While the mathematical formulations are dense, they represent a fundamental mismatch with how LLM expert routing should be practically and efficiently handled. The method over-complicates intent recognition with heavy statistical machinery that scales poorly, relies entirely on the representational quality of a frozen backbone, and offers limited conceptual innovation over existing isolated-expert CL methods. The severe limitations in scalability and the artificial framing of the problem heavily outweigh the empirical performance gains on the chosen benchmarks.</p>
+</div></div><div><strong>Specific Points of Feedback for Rebuttal:</strong> <div><ol>
+<li>Scalability: Could the authors provide a direct latency (ms) and memory overhead comparison during inference as the number of tasks T scales to 50 or 100, specifically comparing SigRoute's multi-component Copula calculations against a standard semantic/LLM-based router or a simple prototype network?</li>
+<li>Backbone Dependence: How does SigRoute perform when the frozen backbone completely fails to separate two tasks in the embedding space? Is there any mechanism to recover from feature-space collapse without updating the backbone?</li>
+<li>Baseline Selection: Why is semantic/prompt-based routing (using an LLM to read the query and select the appropriate LoRA based on a brief description) not considered as a baseline for the "Task-ID-free" setting? This is the standard practical approach for this exact problem.</li>
+</ol>
+</div></div><div><strong>Rating:</strong> <span>2: Strong rejection</span></div><div><strong>Confidence:</strong> <span>4: The reviewer is confident but not absolutely certain that the evaluation is correct</span></div></div></div><div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Response to reviewer 4128</strong></h4><button><span></span><span>Copy URL of note C0SMIjlTTM</span></button></div><div><span>Author Response</span><span>by <span>Authors (<span></span><a href="https://openreview.net/profile?id=~Binh_Anh_Nguyen1">Binh Anh Nguyen</a>, <a href="https://openreview.net/profile?id=~Ngoc-Thanh_Dinh1">Ngoc-Thanh Dinh</a>, <a href="https://openreview.net/profile?id=~Nhat_Minh_Nguyen3">Nhat Minh Nguyen</a>, <a href="https://openreview.net/profile?id=~Trung_Le2">Trung Le</a>, <a href="https://openreview.net/group/edit?id=AAAI.org/2027/Conference/Submission17901/Authors">+2 more</a>)</span></span><span><span></span>01 Nov 2026, 14:02 (modified: 01 Nov 2026, 17:37)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Program Committee Submitted, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=C0SMIjlTTM">Revisions</a></span></div><div><div><div><strong>Response:</strong> <div><p>Thank you for raising the practical routing question.</p>
+<p><strong>1) Semantic routing.</strong> We agree it is a relevant alternative and added description similarity and prompt-based routing with the same expert bank. The Long O4 comparison on B6000 Pro is:</p>
+<table>
+<thead>
+<tr>
+<th>Router</th>
+<th>AP</th>
+<th>E2E ms</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prototype</td>
+<td>80.70</td>
+<td>198</td>
+</tr>
+<tr>
+<td>Description similarity</td>
+<td>80.60</td>
+<td>230</td>
+</tr>
+<tr>
+<td>Prompt LLM</td>
+<td>81.40</td>
+<td>600</td>
+</tr>
+<tr>
+<td>SigRoute</td>
+<td>81.47</td>
+<td>200</td>
+</tr>
+</tbody></table>
+<p>This supports an accuracy–cost tradeoff; the 0.07 AP margin over prompting is descriptive.</p>
+<p><strong>2) Frozen features.</strong> Fitting cannot recover information absent from frozen features. Two equally likely tasks with identical feature distributions are indistinguishable to any feature-only router. Similar marginals may retain different joint structure; our correction targets this regime (Table 8, fixed experts):</p>
+<table>
+<thead>
+<tr>
+<th>Router</th>
+<th>Errors</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rank zero</td>
+<td>390</td>
+</tr>
+<tr>
+<td>Dependence correction</td>
+<td>189</td>
+</tr>
+</tbody></table>
+<p><strong>3) Scalability.</strong> A.3 caches determinants/factors, avoiding dense per-query determinants. Scoring costs O(TK[d(1+r)+r²])</p>
+<p>Each query activates one expert. C.1 reports:</p>
+<table>
+<thead>
+<tr>
+<th>Added storage per task</th>
+<th>MB</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Signature</td>
+<td>0.225</td>
+</tr>
+<tr>
+<td>FP32 adapter</td>
+<td>9.44</td>
+</tr>
+</tbody></table>
+<p>Linear bank growth remains; we do not claim 50–100-task quality.</p>
+<p><strong>4) Novelty.</strong> We link immutable distributional routing with compatible current-data expert training. Tables 8/14 isolate the effects; standard KL is not claimed as novel.</p>
+</div></div></div></div></div></div></div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Phase 1 update</strong></h4><button><span></span><span>Copy URL of note bH9uF0acAl</span></button></div><div><span>Official Comment</span><span>by <span>Program Chairs</span></span><span><span></span>25 Sept 2026, 05:31 (modified: 25 Sept 2026, 05:31)</span><span><span></span>Program Chairs, Program Committee, Senior Program Committee, Area Chairs, Secondary Senior Program Committee, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=bH9uF0acAl">Revisions</a></span></div><div><div><div><strong>Comment:</strong> <div><p>This paper remains in the AAAI-27 review process. Reviews for this paper will be provided at the conclusion of the Phase 2 reviewing period, before opening for Rebuttal.</p>
+</div></div></div></div></div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Review for 17901</strong></h4><button><span></span><span>Copy URL of note 0XhaEDlnbb</span></button></div><div><span>Official Review</span><span>by <span>Program Committee dKAb</span></span><span><span></span>30 Aug 2026, 21:58 (modified: 01 Dec 2026, 16:16)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Program Committee dKAb, Program Committee Submitted, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=0XhaEDlnbb">Revisions</a></span></div><div><div><div><strong>Paper Summary:</strong> <div><p>This paper studies replay-free, task-ID-free continual learning for LLMs using isolated LoRA experts. Since freezing one expert per task avoids parameter interference but still requires identifying the correct expert at inference, the paper proposes SigRoute. Each task is represented by a multimodal distributional signature in a frozen embedding space using Student-t components with a low-rank dependence correction. These signatures are used for expert routing. The method also introduces competition-aware training, which emphasizes ambiguous samples and selectively regularizes the new expert toward relevant frozen experts to reduce the cost of routing mistakes. Experiments on SuperNI, Long Sequence, and TRACE show improved performance over compatible continual-learning baselines with low forgetting.</p>
+</div></div><div><strong>Strengths:</strong> <div><ul>
+<li>The problem is well motivated. Parameter isolation prevents forgetting, but task inference remains necessary when task IDs are unavailable.</li>
+<li>The method has a coherent design. Distributional routing reduces how often routing fails, while competition-aware training reduces the cost of remaining errors.</li>
+<li>The distributional signature is technically reasonable for high-dimensional embeddings, combining multimodal local modeling with a low-rank dependence correction.</li>
+<li>The empirical evaluation covers multiple benchmarks and T5/LLaMA backbones, with generally strong performance and low forgetting.</li>
+<li>The ablations are informative. In particular, they show that routing matters much more when task distributions overlap, while expert isolation alone is sufficient for easier-to-separate tasks.</li>
+</ul>
+</div></div><div><strong>Weaknesses:</strong> <div><ul>
+<li>The novel components contribute little on some benchmarks. On SuperNI, the isolated-expert baseline achieves 51.86 AP versus 52.50 for the full method, with the additional gains comparable to seed variation. The paper should therefore moderate claims that SigRoute itself consistently drives the improvements.</li>
+<li>The method depends strongly on task separability in the frozen embedding space. If tasks have similar input distributions but different output behavior, density-based routing may struggle. This is a fundamental limitation that deserves more targeted experiments.</li>
+<li>Scalability is underexplored. Each task adds a new LoRA expert and signature, and routing cost grows with the number of tasks. The experiments contain only 8–15 tasks, so behavior with much larger expert banks remains unclear.</li>
+<li>Competition-aware training is asymmetric. Only the newest expert is trainable, so some routing-error directions involving frozen experts cannot be directly corrected. A more detailed error-direction analysis would strengthen the paper.</li>
+</ul>
+</div></div><div><strong>Justification of Recommendation:</strong> <div><p>The paper is well-written, well-motivated by a realistic setting in continual learning. However, novel components contribute little on some benchmarks (which is completely fine).</p>
+</div></div><div><strong>Specific Points of Feedback for Rebuttal:</strong> <div><ul>
+<li>On SuperNI, most of the gain seems to already come from using isolated experts (51.86 AP vs. 52.50 for full SigRoute). How much of the overall improvement should really be attributed to the proposed routing and competition-aware training components?</li>
+<li>How dependent is SigRoute on tasks being separable in the frozen backbone representation space? What happens if two tasks have very similar input distributions but different output mappings?</li>
+<li>Since each task adds a new LoRA expert and a task signature, how well do you expect the method to scale to much longer task sequences? In particular, how does routing cost grow as the expert bank becomes larger?</li>
+</ul>
+</div></div><div><strong>Rating:</strong> <span>6: Marginally above acceptance threshold</span></div><div><strong>Confidence:</strong> <span>3: The reviewer is fairly confident that the evaluation is correct</span></div></div></div><div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Response to reviewer dKAb</strong></h4><button><span></span><span>Copy URL of note qyJMCPjYP1</span></button></div><div><span>Author Response</span><span>by <span>Authors (<span></span><a href="https://openreview.net/profile?id=~Binh_Anh_Nguyen1">Binh Anh Nguyen</a>, <a href="https://openreview.net/profile?id=~Ngoc-Thanh_Dinh1">Ngoc-Thanh Dinh</a>, <a href="https://openreview.net/profile?id=~Nhat_Minh_Nguyen3">Nhat Minh Nguyen</a>, <a href="https://openreview.net/profile?id=~Trung_Le2">Trung Le</a>, <a href="https://openreview.net/group/edit?id=AAAI.org/2027/Conference/Submission17901/Authors">+2 more</a>)</span></span><span><span></span>01 Nov 2026, 14:03 (modified: 01 Nov 2026, 17:41)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Program Committee Submitted, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=qyJMCPjYP1">Revisions</a></span></div><div><div><div><strong>Response:</strong> <div><p>Thank you for the balanced assessment.</p>
+<p><strong>1) Gains.</strong> We agree contributions depend on overlap (Tables 15/16 and new paired analysis):</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Base</th>
+<th>Geometry</th>
+<th>Full</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SuperNI O1 AP, full router</td>
+<td>52.07</td>
+<td>52.35</td>
+<td>52.50</td>
+</tr>
+<tr>
+<td>Long O4 AP, fixed router</td>
+<td>80.23</td>
+<td>80.78</td>
+<td>81.47</td>
+</tr>
+<tr>
+<td>Long O4 oracle gap</td>
+<td>0.15</td>
+<td>0.11</td>
+<td>0.09</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Additional evidence</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SuperNI isolation AP</td>
+<td>51.86</td>
+</tr>
+<tr>
+<td>Long O4 Full-Base gain, three seeds</td>
+<td>+1.20</td>
+</tr>
+<tr>
+<td>Paired-t 95% CI</td>
+<td>[0.80, 1.60]</td>
+</tr>
+</tbody></table>
+<p>We do not infer significance from the small SuperNI increment. On Long O4, training improves expert competence as well as residual routing cost.</p>
+<p><strong>2) Separability.</strong> Identical frozen-feature distributions with conflicting targets remain unidentifiable. Output compatibility limits unsuitable transfer, not missing information. Table 9 shows failures:</p>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Errors before / after correction</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>MultiRC</td>
+<td>4 / 65</td>
+</tr>
+<tr>
+<td>IMDb</td>
+<td>18 / 27</td>
+</tr>
+</tbody></table>
+<p><strong>3) Scalability.</strong> Cached-factor scoring costs O(TK[d(1+r)+r²])</p>
+<p>C.1 gives linear storage growth:</p>
+<table>
+<thead>
+<tr>
+<th>Per-task storage</th>
+<th>MB</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Signature / FP32 adapter</td>
+<td>0.225 / 9.44</td>
+</tr>
+</tbody></table>
+<p>One expert generates; longer-sequence quality is untested.</p>
+<p><strong>4) Asymmetry.</strong> Only the newest expert changes. Old-to-new captures may benefit; frozen old receivers cannot be repaired at that stage. We will distinguish training effects from router effects.</p>
+</div></div></div></div></div></div></div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Review on SigRoute: Distributional Task Signatures for Expert Routing in Continual Learning of Large Language Models</strong></h4><button><span></span><span>Copy URL of note mfCTHyWpBv</span></button></div><div><span>Official Review</span><span>by <span>Program Committee 9Fvu</span></span><span><span></span>30 Aug 2026, 12:41 (modified: 01 Dec 2026, 16:16)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Program Committee 9Fvu, Program Committee Submitted, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=mfCTHyWpBv">Revisions</a></span></div><div><div><div><strong>Paper Summary:</strong> <div><p>Continual learning in large language models aims to sequentially acquire new tasks without revisiting past training data. Still, parameter-isolated methods often struggle to select the correct expert during inference when task identity is unknown. To address this, SigRoute introduces a replay-free approach combining distributional expert routing with competition-aware training for each new expert. It creates compact distributional signatures in a shared frozen representation space to route experts and flag areas where task boundaries overlap. During training, SigRoute emphasizes ambiguous current examples and maintains compatibility with frozen previous experts to improve reliability in competitive regions without altering past parameters. Across SuperNI, Long Sequence, and TRACE benchmarks using T5 and LLaMA backbones, SigRoute outperforms compatible baselines, especially in scenarios with significant task overlap.</p>
+</div></div><div><strong>Strengths:</strong> <div><ul>
+<li><p>SigRoute introduces compact, low-rank multimodal task signatures that enable statistical, task-ID-free expert routing without updating router state or using replay data.</p>
+</li>
+<li><p>During training, it leverages competition-aware objectives to focus on ambiguous examples and selectively transfer compatible behavior from frozen past experts using only current-task data.</p>
+</li>
+<li><p>Evaluated on SuperNI, Long Sequence, and TRACE benchmarks using T5 and LLaMA backbones, the method consistently outperforms compatible baselines while isolating the specific contributions of routing and expert training.</p>
+</li>
+</ul>
+</div></div><div><strong>Weaknesses:</strong> <div><ul>
+<li><strong>Unfair Resource Comparison:</strong> SigRoute is not evaluated against TreeLoRA, GainLoRA, and InfLoRA under matched parameter, memory, and computational budgets.  </li>
+<li><strong>Unclear Source of Gains:</strong> The reported improvements may partly result from additional task-specific experts and routing storage rather than the proposed routing and training mechanisms alone.  </li>
+<li><strong>Insufficient Statistical Validation:</strong> Results rely heavily on a single seed, and some gains are comparable to the reported across-seed variability.  </li>
+<li><strong>Limited Mechanistic Analysis:</strong> Ablations cover only a few settings and do not sufficiently establish how task overlap affects each component’s benefits.  </li>
+<li><strong>Limited Scalability Evaluation:</strong> Although storage and routing costs grow linearly with the number of tasks, the paper lacks experiments with longer task sequences or larger expert banks.</li>
+</ul>
+</div></div><div><strong>Justification of Recommendation:</strong> <div><p>I would rate the paper Weak Reject because, although SigRoute presents a plausible routing and training framework with strong reported point estimates, its empirical support is not sufficiently rigorous. </p>
+<p>Quantitatively, the main results emphasize a single seed, lack confidence intervals or significance tests, and provide limited measurements of calibration, per-task routing errors, task overlap, and scalability; qualitatively, the paper offers little analysis of failure cases, when the router selects an incorrect expert, or why the proposed components succeed or fail across different task types.</p>
+</div></div><div><strong>Specific Points of Feedback for Rebuttal:</strong> <div><p>Although SigRoute presents a plausible routing and training framework with strong reported point estimates, its empirical validation is not yet sufficiently rigorous.</p>
+<ul>
+<li><strong>Statistical Validation</strong>: The main results rely heavily on a single seed and lack confidence intervals or statistical significance tests. Please report multi-seed means, standard deviations, and significance tests.</li>
+<li><strong>Resource-Matched Comparisons</strong>: Comparisons with TreeLoRA, GainLoRA, and InfLoRA do not appear to control for total parameters, memory, or inference cost. Please provide results under matched resource budgets.</li>
+<li><strong>Unclear Source of Performance Gains</strong>: It remains unclear how much of the improvement comes from the proposed routing and training mechanisms versus the additional task-specific experts and routing storage.</li>
+<li><strong>Limited Mechanistic Analysis</strong>: The ablations cover only a few settings and do not sufficiently establish how task overlap affects the contribution of each component. More comprehensive overlap-based and per-task analyses are needed.</li>
+<li><strong>Insufficient Routing Analysis</strong>: The paper provides limited evaluation of calibration, per-task routing errors, incorrect expert selections, and the resulting loss. Please analyze these cases in detail.</li>
+<li><strong>Limited Qualitative Analysis</strong>: The paper lacks concrete failure cases explaining when the router selects an incorrect expert and why competition-aware training succeeds or fails across task types.</li>
+<li><strong>Scalability and Generalization</strong>: Storage and routing costs grow linearly with the number of tasks, but the paper does not evaluate longer task sequences or larger expert banks. Please include scalability experiments and discuss the practical memory and latency implications.</li>
+</ul>
+</div></div><div><strong>Rating:</strong> <span>4: Ok but not good enough - rejection</span></div><div><strong>Confidence:</strong> <span>5: The reviewer is absolutely certain that the evaluation is correct and very familiar with the relevant literature</span></div></div></div><div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Response to reviewer 9Fvu</strong></h4><button><span></span><span>Copy URL of note HyJ7n8GDsH</span></button></div><div><span>Author Response</span><span>by <span>Authors (<span></span><a href="https://openreview.net/profile?id=~Binh_Anh_Nguyen1">Binh Anh Nguyen</a>, <a href="https://openreview.net/profile?id=~Ngoc-Thanh_Dinh1">Ngoc-Thanh Dinh</a>, <a href="https://openreview.net/profile?id=~Nhat_Minh_Nguyen3">Nhat Minh Nguyen</a>, <a href="https://openreview.net/profile?id=~Trung_Le2">Trung Le</a>, <a href="https://openreview.net/group/edit?id=AAAI.org/2027/Conference/Submission17901/Authors">+2 more</a>)</span></span><span><span></span>01 Nov 2026, 14:03 (modified: 01 Nov 2026, 17:42)</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Program Committee Submitted, Authors</span><span><span></span><a href="https://openreview.net/revisions?id=HyJ7n8GDsH">Revisions</a></span></div><div><div><div><strong>Response:</strong> <div><p>Thank you for the concrete suggestions on rigor.</p>
+<p><strong>1) Statistical validation.</strong> B.5 reports three-seed T5 mean±SD. New Long O4 paired-t intervals:</p>
+<table>
+<thead>
+<tr>
+<th>Contrast</th>
+<th>AP gain</th>
+<th>95% CI</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Full-Base</td>
+<td>+1.20</td>
+<td>[0.80, 1.60]</td>
+</tr>
+<tr>
+<td>Full-Geometry</td>
+<td>+0.68</td>
+<td>[0.38, 0.98]</td>
+</tr>
+</tbody></table>
+<p>These support within-method contrasts, not significance over published baselines or LLaMA rankings.</p>
+<p><strong>2) Resource-matched comparisons.</strong> New Long O4 measurements:</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>AP</th>
+<th>Peak GB</th>
+<th>ms</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SigRoute</td>
+<td>81.47</td>
+<td>3.6</td>
+<td>200</td>
+</tr>
+<tr>
+<td>TreeLoRA</td>
+<td>78.50</td>
+<td>4.2</td>
+<td>240</td>
+</tr>
+<tr>
+<td>GainLoRA</td>
+<td>77.54</td>
+<td>3.5</td>
+<td>195</td>
+</tr>
+<tr>
+<td>InfLoRA</td>
+<td>75.79</td>
+<td>3.8</td>
+<td>210</td>
+</tr>
+</tbody></table>
+<p>SigRoute uses 2.36M active/35.4M stored adapter parameters; backbone parameters are additional. Memory/time are measured, not equalized.</p>
+<p><strong>3–6) Attribution, overlap, routing errors and failures.</strong> Tables 7/13–14 control routing/training without adding experts; Table 8 reports per-task regressions. New analyses:</p>
+<table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Base→Full AP gain: oracle / routed</td>
+<td>+1.18 / +1.24</td>
+</tr>
+<tr>
+<td>Route error %, low / medium / high overlap</td>
+<td>0.010 / 0.247 / 2.103</td>
+</tr>
+<tr>
+<td>Dev-calibrated ECE</td>
+<td>0.0016</td>
+</tr>
+</tbody></table>
+<p>Expert competence dominates, while errors concentrate in overlapping regions. C.3 reports 163 improved/54 worsened decoded answers; we will add concrete failure examples.</p>
+<p><strong>7) Scalability.</strong> C.1 gives O(TK[d(1+r)+r²]) cached scoring and linear storage growth. Longer-sequence quality remains open.</p>
+</div></div></div></div></div></div></div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>AI Review</strong></h4><button><span></span><span>Copy URL of note a5aH01VRqw</span></button></div><div><span>AI Review</span><span>by <span>AI Reviewer (<span></span>)</span></span><span><span></span>27 Jul 2026, 18:59 (modified: 24 Oct 2026, 19:20)</span><span><span></span>Program Chairs, AI Reviewer, Area Chairs, Senior Program Committee, Authors, Program Committee Submitted</span><span><span></span><a href="https://openreview.net/revisions?id=a5aH01VRqw">Revisions</a></span></div><div><div><div><strong>Review:</strong> <div><p><strong>Title:</strong> SigRoute: Distributional Task Signatures for Expert Routing in Continual Learning of Large Language Models</p>
+<p><strong>Synopsis of the paper</strong><br/>SigRoute studies replay-free, task-ID-free continual adaptation with one frozen LoRA expert per task. It represents each task through a multimodal heavy-tailed density with a low-rank dependence correction, uses these signatures for routing, and trains each new expert on ambiguous regions with selective distillation from a compatible old expert. Experiments cover three benchmarks and several T5 and LLaMA backbones.</p>
+<p><strong>Summary of Review</strong><br/>The paper addresses the consequential problem that parameter isolation prevents overwriting but does not resolve expert selection or the cost of routing errors. Its main contribution coherently couples a compact distributional router with competition-aware expert training. The Long Sequence O4 ladder provides the clearest evidence for both components. The main concerns are that the SuperNI O1 comparison is not order-matched to PFD, the central routing-frequency-versus-error-cost decomposition is tested only indirectly, and several headline margins lack uncertainty estimates.</p>
+<p><strong>Strengths</strong></p>
+<ul>
+<li><p>Equation 1 provides a precise motivation for the method by separating routing-error frequency from conditional error cost. Sections 3.2–3.4 target these quantities through distributional routing and expert training, respectively, giving the method’s two components a coherent connection to final performance.</p>
+</li>
+<li><p>The signature construction combines multimodality, robust marginals, and tractable dependence modeling in an interpretable statistical framework. Equations 2–8 define a Student-<mjx-container><mjx-math><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-math><mjx-assistive-mml><math><mi>t</mi></math></mjx-assistive-mml></mjx-container> mixture with a Gaussian-copula correction, while exact nesting at <mjx-container><mjx-math><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mn><mjx-c></mjx-c></mjx-mn></mjx-math><mjx-assistive-mml><math><mi>r</mi><mo>=</mo><mn>0</mn></math></mjx-assistive-mml></mjx-container> permits controlled comparisons with the factorized router.</p>
+</li>
+<li><p>The Long Sequence O4 ablation controls important confounders. Section 4.3 states that router rungs reuse frozen experts and predictions and that training rungs share optimization conditions; Table 5 then associates signature routing with a 3.81-point AP increase and competition-aware training with a further 1.24 points.</p>
+</li>
+<li><p>The empirical discussion reports relevant qualifications rather than presenting uniform superiority. Section 4.2 declines to claim a reliable SuperNI O1 advantage over PFD and identifies Any-SSR’s better BWT in Table 4, preserving the distinction between final performance and retention.</p>
+</li>
+</ul>
+<p><strong>Weaknesses</strong></p>
+<ul>
+<li><p>SuperNI O1 supplies neither a matched-order state-of-the-art comparison nor strong evidence for the new components. Table 1 places PFD’s 51.88 under O1 and Table 5 uses it as the O1 baseline, but PFD identifies its primary result as an average over two orders (Cheng et al., 2025). Table 5 also shows 51.86 for isolation with a single-component router and 52.50 for full SigRoute, so the proposed routing and training mechanisms add only 0.64 AP, comparable to the reported maximum standard deviation of 0.40.</p>
+</li>
+<li><p>The novelty positioning omits closely related routed expert banks. LEMoE sequentially freezes old experts and uses key–value anchor routing, while MixLoRA-DSI provides rehearsal-free, task-agnostic continual adaptation with dynamically expanded LoRA experts (Wang &amp; Li, 2024; Huynh et al., 2025). These papers address different tasks, but their absence from Section 2 makes the boundary between prior expert routing and SigRoute’s distributional signatures less precise.</p>
+</li>
+<li><p>The mechanistic evaluation does not directly instantiate Equation 1’s decomposition. Section 4.3 reports assignment counts and aggregate AP/FT, while Table 5 provides only the oracle for the final expert set after competition-aware training; it therefore does not reveal each router rung’s oracle gap or the conditional cost of its errors. Rung-specific oracle results and performance on misrouted subsets would directly test the claim that routing lowers error frequency while expert training lowers error cost.</p>
+</li>
+<li><p>Routing quality is not consistently compared under a matched isolated-expert bank. Table 5 uses an internal single-component router, PFD is available only for selected settings, and Any-SSR appears only on TRACE; consequently, differences in expert training, architecture, and reporting protocol remain entangled with router differences. This is especially important because Table 5 shows that isolation itself explains most of the SuperNI O1 gain.</p>
+</li>
+<li><p>Statistical uncertainty is insufficiently exposed for several headline comparisons. Table 1 displays a seed-42 run and reports only upper bounds on SigRoute’s supplementary standard deviations, while Tables 2–4 give no uncertainty; displayed margins include 1.38 AP for LLaMA-2-7B O1 and 1.92 AP for LLaMA-2-13B O1. The reliability of these smaller cross-method rankings therefore cannot be assessed from the main paper.</p>
+</li>
+<li><p>A critical part of the second contribution is only described qualitatively in the main body. Section 3.4 defers the definitions of sample weight <mjx-container><mjx-math><mjx-msub><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-script><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-script></mjx-msub></mjx-math><mjx-assistive-mml><math><msub><mi>w</mi><mi>i</mi></msub></math></mjx-assistive-mml></mjx-container> and smoothing coefficient <mjx-container><mjx-math><mjx-texatom><mjx-mover><mjx-over><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math><mjx-assistive-mml><math><mrow><mover><mi>ϵ</mi><mo>¯</mo></mover></mrow></math></mjx-assistive-mml></mjx-container> to the appendix, although these quantities determine how rarity, ambiguity, and cross-task competition enter Equation 9. A compact formula or explicit combination rule should be surfaced so that the central objective is evaluable from the main paper.</p>
+</li>
+</ul>
+<p><strong>Suggestions for Improvement</strong></p>
+<ul>
+<li><p>A longer sequence of semantically related tasks with similar input formats would better stress the routing mechanism. The single-component router makes only two errors among 1,197 SuperNI O1 inputs in Section 4.3, making that setting relatively uninformative about sophisticated distributional routing.</p>
+</li>
+<li><p>The conceptual explanation after Equation 1 could distinguish current-to-old from old-to-new routing errors before introducing the objective. Section 3.4 only later explains that training the new expert cannot repair inputs routed to frozen old experts, so surfacing this asymmetry earlier would clarify which error cost the surrogate can affect.</p>
+</li>
+<li><p>End-to-end latency and scaling measurements would complement the per-component complexity in Section 4.4. Every stored signature must be scored although only one expert is activated, so measurements over increasing task counts would reveal the practical effect of linear expert-bank growth.</p>
+</li>
+</ul>
+<p><strong>Additional Details and Minor Issues</strong></p>
+<ul>
+<li>Equation 10 applies a sigmoid to scores normalized by <mjx-container><mjx-math><mjx-mn><mjx-c></mjx-c></mjx-mn><mjx-texatom><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-texatom><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-math><mjx-assistive-mml><math><mn>1</mn><mrow><mo>/</mo></mrow><mi>d</mi></math></mjx-assistive-mml></mjx-container>; the resulting architecture-dependent temperature should be identified as a heuristic or supported by sensitivity analysis.</li>
+<li>Equation 6 introduces effective rank <mjx-container><mjx-math><mjx-msub><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-script><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-script></mjx-msub></mjx-math><mjx-assistive-mml><math><msub><mi>r</mi><mi>a</mi></msub></math></mjx-assistive-mml></mjx-container> while describing a globally requested rank <mjx-container><mjx-math><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-math><mjx-assistive-mml><math><mi>r</mi></math></mjx-assistive-mml></mjx-container>; their relationship should be defined.</li>
+<li>Figure 1 labels the representation module “Frozen Encoder,” although LLaMA is decoder-only; an architecture-neutral label would be clearer.</li>
+<li>Equation 1 alternates between <mjx-container><mjx-math><mjx-msub><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-script><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-script></mjx-msub><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-math><mjx-assistive-mml><math><msub><mi>L</mi><mi>t</mi></msub><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></math></mjx-assistive-mml></mjx-container> and losses indexed through <mjx-container><mjx-math><mjx-texatom><mjx-mover><mjx-over><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom><mjx-mo><mjx-c></mjx-c></mjx-mo><mjx-mi><mjx-c></mjx-c></mjx-mi><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-math><mjx-assistive-mml><math><mrow><mover><mi>U</mi><mo>^</mo></mover></mrow><mo>(</mo><mi>z</mi><mo>)</mo></math></mjx-assistive-mml></mjx-container> without arguments.</li>
+<li>Figure 1 contains the typo “soft targer.”</li>
+<li>“No router state is shared” should be narrowed to “no shared trainable router parameters,” since the signature bank is routing state used jointly at inference.</li>
+</ul>
+<p><strong>References</strong></p>
+<ul>
+<li>Cheng, X., Ye, J., Xu, H., Yan, M., Zhang, J., Liu, F., Huang, F., &amp; Feng, L. (2025). Exploiting presentative feature distributions for parameter-efficient continual learning of large language models. <em>Proceedings of the 42nd International Conference on Machine Learning</em>, 10159–10181. PMLR.</li>
+<li>Huynh, T.-L., Vu, T.-T., Wang, W., Le, T., Gašević, D., Li, Y.-F., &amp; Do, T.-T. (2025). MixLoRA-DSI: Dynamically expandable mixture-of-LoRA experts for rehearsal-free generative retrieval over dynamic corpora. <em>Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing</em>, 380–396. Association for Computational Linguistics.</li>
+<li>Wang, R., &amp; Li, P. (2024). LEMoE: Advanced mixture of experts adaptor for lifelong model editing of large language models. <em>Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing</em>, 2551–2575. Association for Computational Linguistics.</li>
+</ul>
+</div></div></div></div><div><div><div><button>−</button><button>＝</button><button>≡</button></div><div><h4><strong>Response for AI reviewer</strong></h4><button><span></span><span>Copy URL of note g5e2411vj6</span></button></div><div><span>Author Response</span><span>by <span>Authors (<span></span><a href="https://openreview.net/profile?id=~Binh_Anh_Nguyen1">Binh Anh Nguyen</a>, <a href="https://openreview.net/profile?id=~Ngoc-Thanh_Dinh1">Ngoc-Thanh Dinh</a>, <a href="https://openreview.net/profile?id=~Nhat_Minh_Nguyen3">Nhat Minh Nguyen</a>, <a href="https://openreview.net/profile?id=~Trung_Le2">Trung Le</a>, <a href="https://openreview.net/group/edit?id=AAAI.org/2027/Conference/Submission17901/Authors">+2 more</a>)</span></span><span><span></span>01 Nov 2026, 14:03</span><span><span></span>Program Chairs, Area Chairs, Senior Program Committee, Program Committee Submitted, Authors</span></div><div><div><div><strong>Response:</strong> <div><p>Thank you for the detailed suggestions. We will clarify PFD's reporting scope rather than imply an order-matched comparison:</p>
+<table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PFD T5 AP, its Table 14</td>
+<td>51.88; order unclear</td>
+</tr>
+<tr>
+<td>Actual EM/ROUGE-L mismatches</td>
+<td>0/300</td>
+</tr>
+</tbody></table>
+<p>Table 16 attributes most SuperNI gains to isolation. We will clarify our contribution relative to LEMoE, MixLoRA-DSI and prior routed expert banks.</p>
+<p>The new oracle analysis directly separates expert improvement from residual routing cost:</p>
+<table>
+<thead>
+<tr>
+<th>Bank</th>
+<th>Oracle AP</th>
+<th>Routed AP</th>
+<th>Gap</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Base</td>
+<td>80.38</td>
+<td>80.23</td>
+<td>0.15</td>
+</tr>
+<tr>
+<td>Geometry</td>
+<td>80.89</td>
+<td>80.78</td>
+<td>0.11</td>
+</tr>
+<tr>
+<td>Full</td>
+<td>81.56</td>
+<td>81.47</td>
+<td>0.09</td>
+</tr>
+</tbody></table>
+<p>Tables 8/14 hold capacity fixed and separate routing from training. Additional controls and uncertainty estimates are:</p>
+<table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fixed-bank EPI-style / SigRoute AP</td>
+<td>81.30 / 81.47</td>
+</tr>
+<tr>
+<td>Long O4 Full-Base gain, three seeds</td>
+<td>+1.20</td>
+</tr>
+<tr>
+<td>Paired-t 95% CI</td>
+<td>[0.80, 1.60]</td>
+</tr>
+</tbody></table>
+<p>B.6 reports T5 means/SDs; LLaMA margins remain descriptive. Only the new expert changes at each stage, and we will explain this asymmetry earlier.</p>
+<p>We will bring A.4's weight/smoothing formulas, B.7's normalization and A.3's effective-rank rule into the main text. Eqs. 4/8 use <mjx-container><mjx-math><mjx-mn><mjx-c></mjx-c></mjx-mn><mjx-texatom><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-texatom><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-math><mjx-assistive-mml><math><mn>1</mn><mrow><mo>/</mo></mrow><mi>d</mi></math></mjx-assistive-mml></mjx-container>, not <mjx-container><mjx-math><mjx-mn><mjx-c></mjx-c></mjx-mn><mjx-texatom><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-texatom><mjx-msqrt><mjx-sqrt><mjx-surd><mjx-mo><mjx-c></mjx-c></mjx-mo></mjx-surd><mjx-box><mjx-mi><mjx-c></mjx-c></mjx-mi></mjx-box></mjx-sqrt></mjx-msqrt></mjx-math><mjx-assistive-mml><math><mn>1</mn><mrow><mo>/</mo></mrow><msqrt><mi>d</mi></msqrt></math></mjx-assistive-mml></mjx-container>; unit gate temperature remains heuristic. We will correct loss notation, "Frozen Encoder", "soft targer", and use "no shared trainable router parameters". C.1 explains linear scaling; longer-sequence quality remains untested.</p>
+</div></div></div></div></div></div></div></div></div></div></div></main></div></div><footer><div><div><div><div><div><a href="https://openreview.net/about">About OpenReview</a></div><div><a href="https://openreview.net/contact">Contact</a></div><div><a href="https://docs.openreview.net/getting-started/frequently-asked-questions">FAQ</a></div><div><a href="https://openreview.net/group?id=OpenReview.net/Support">Hosting a Venue</a></div><div><a href="https://openreview.net/sponsors">Sponsors</a></div><div><a href="https://openreview.net/legal/terms">Terms of Use</a> / <a href="https://openreview.net/legal/privacy">Privacy Policy</a></div><div><a href="https://openreview.net/venues">All Venues</a></div><div><a href="https://openreview.net/donate"><strong>Donate</strong></a></div><div><a href="https://openreview.net/group?id=OpenReview.net/News&amp;referrer=[Homepage](/)">News</a></div></div></div></div><div><div><p><a href="https://openreview.net/about">OpenReview</a> is a long-term project to advance science through improved peer review with legal nonprofit status. We gratefully acknowledge the support of the <a href="https://openreview.net/sponsors">OpenReview Sponsors</a>. © 2026 OpenReview</p></div></div></div></footer></div><next-route-announcer><template><div id="__next-route-announcer__"></div></template></next-route-announcer></body></html>

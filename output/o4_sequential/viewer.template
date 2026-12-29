@@ -1,0 +1,106 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Một LoRA cho 15 task O4</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#152d36;background:#f6f8f8;--muted:#516674;--line:#d7e1e5;--pos:#006b5b;--neg:#ad4023}
+*{box-sizing:border-box}
+body{margin:0} main{max-width:1140px;margin:auto;padding:32px 28px 48px} h1{font-size:clamp(26px,4vw,42px);letter-spacing:-.045em;margin:8px 0 10px}
+h2{font-size:21px;letter-spacing:-.02em;margin:26px 0 8px}
+p{font-size:15px;margin:5px 0;line-height:1.5;color:var(--muted);max-width:830px}
+.eyebrow{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--pos)}
+header{border-bottom:1px solid var(--line);padding-bottom:20px}
+.filters{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:20px 0}
+label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--muted)}
+select{background:white;font:inherit;color:#122a36;padding:9px 12px;border-radius:6px;border:1px solid #adc2ca;max-width:100%}
+#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card{background:white;padding:16px 18px;display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:13px}
+.card strong{font-size:30px;letter-spacing:-.04em;font-weight:650;color:#122a36}
+.card:first-child{background:#133a42;color:#cce7e4}.card:first-child strong{color:white}
+#note{margin:12px 0;min-height:23px}
+.scroll{overflow:auto;margin-top:12px;border:1px solid var(--line);border-radius:8px;background:white}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{text-align:right;border-bottom:1px solid #e5ecee;padding:10px 13px}
+th{font-size:12px;color:#496370;background:#eaf0f2;font-weight:650}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:inherit;font-weight:650}
+thead tr{background:#eaf0f2}
+tbody tr{background:white}tbody tr:last-child td{border:0}
+tbody tr:hover{background:#eef7f8}
+td:nth-child(2){color:var(--muted)}td:nth-child(3){font-weight:650;background:#eaf6f4}
+.plus,.card strong.plus{color:var(--pos)}.minus,.card strong.minus{color:var(--neg)}
+.bar{position:relative;display:inline-block;width:178px;height:12px;vertical-align:middle;background:linear-gradient(90deg,transparent 49.5%,#a7b7be 49.5% 50.5%,transparent 50.5%)}
+.bar b{display:block;position:absolute;height:10px;top:1px;background:var(--pos);border-radius:2px}
+.bar b.minus{background:var(--neg)}
+.diff{display:inline-block;min-width:58px;text-align:right;font-weight:600}
+.range{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:14px 0}
+input{accent-color:var(--pos);width:min(440px,85vw)}output{font-weight:650;font-variant-numeric:tabular-nums}
+.track{margin-top:12px;padding:14px 20px;border:1px solid var(--line);background:white;border-radius:8px}
+#progress{font-size:18px;color:#104d4b;font-variant-numeric:tabular-nums}
+footer{margin-top:30px;color:var(--muted);font-size:13px;line-height:1.55}
+@media(max-width:680px){main{padding:20px 12px}#cards{grid-template-columns:repeat(2,1fr)}.card{padding:13px}.card strong{font-size:26px}th,td{padding:9px}.bar{width:110px}.filters{gap:9px}}
+</style>
+<main>
+<header><div class="eyebrow">O4 · T5-Large · 128 mẫu mỗi task</div>
+<h1>Một LoRA cho cả chuỗi O4</h1>
+<p>Dùng LoRA học từ MNLI cho 14 task sau. Mỗi task mới chỉ học một đầu ra riêng. Đã biết task ID khi dự đoán. Điểm là exact match (EM), tính đều các task.</p></header>
+<div class="filters">
+<label>Đầu ra của mỗi task
+<select id="variant"><option value="residual">Hiệu chỉnh điểm nhãn từ decoder</option><option value="linear">Tuyến tính độc lập</option><option value="scores">Hiệu chỉnh từ điểm nhãn</option><option value="fixed">Đóng băng hoàn toàn</option></select></label>
+<label>Mốc so sánh
+<select id="reference"><option value="pool">Kho cũ + cùng đầu ra</option><option value="lora">LoRA riêng 128 mẫu</option><option value="base">Backbone + cùng đầu ra</option><option value="history">MNLI cũ + cùng đầu ra</option></select></label>
+<label>Seed
+<select id="seed"><option value="mean">Trung bình 3 seed</option><option>7</option><option>27</option><option>47</option></select></label>
+</div>
+<div id="cards" aria-live="polite"></div><p id="note"></p>
+<h2>Hiệu năng trên 14 task sau MNLI</h2>
+<p>Cột cuối lấy điểm một LoRA trừ mốc đã chọn, tính theo điểm phần trăm. Thanh xanh biểu thị mức tăng, thanh cam biểu thị mức giảm. Thang đo từ −40 đến +40.</p>
+<div class="scroll"><table><thead><tr><th>Task</th><th>Số câu</th><th>Một LoRA</th><th>Kho cũ</th><th>MNLI cũ</th><th>Backbone</th><th>LoRA riêng</th><th id="column">Chênh lệch</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>Điểm trên các task đã học</h2>
+<p>Kéo để xem từng bước. Trung bình thay đổi khi có task mới. Đối với các task cũ, toàn bộ dự đoán khi vừa học xong được giữ nguyên sau khi nạp lại mô hình ở bước 15.</p>
+<div class="track"><div class="range"><input id="stage" type="range" min="1" max="15" value="15" step="1" aria-label="Bước O4"><output id="current"></output></div>
+<div id="progress"></div><p id="atstep"></p></div>
+<footer>Kho cũ chọn nguồn bằng 32 trong 128 câu học. MNLI cũ dùng riêng checkpoint MNLI của kho đó. Hai mốc này dùng checkpoint lịch sử seed 7, với ba cách chia fold để học đầu ra. LoRA riêng là mô hình mới học từ 128 mẫu mỗi task. Cả ba seed dùng chung tập học và tập chấm. Dòng thời gian ở dưới tính cả MNLI. Các cột mốc và thẻ so sánh ở trên chỉ tính 14 task sau.</footer>
+</main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const tasks=data.tasks.map(r=>r.task);
+const display={mnli:'MNLI',cb:'CB',wic:'WiC',copa:'COPA',qqp:'QQP',boolq:'BoolQ',rte:'RTE',imdb:'IMDb',yelp:'Yelp',amazon:'Amazon',sst2:'SST-2',dbpedia:'DBpedia',agnews:'AG News',multirc:'MultiRC',yahoo:'Yahoo'};
+const names={pool:'Kho cũ',lora:'LoRA riêng',base:'Backbone',history:'MNLI cũ'};
+const avg=xs=>xs.reduce((a,b)=>a+b,0)/xs.length;
+const fmt=x=>Math.abs(x).toFixed(2).replace('.',',');
+const sign=x=>Math.abs(x)<1e-6?'':x>0?'+':'−';
+const diff=x=>sign(x)+fmt(x);
+const cls=x=>sign(x)==='+'?'plus':sign(x)==='−'?'minus':'';
+const card=(a,b,c='')=>'<div class="card"><span>'+a+'</span><strong class="'+c+'">'+b+'</strong></div>';
+function render(){
+ const s=el('seed').value,v=el('variant').value,ref=el('reference').value;
+ const selected=data.runs.filter(r=>s==='mean'||r.seed===s);
+ const runs=tasks.map(t=>selected.filter(r=>r.task===t));
+ const val=(i,k)=>avg(runs[i].map(r=>+r[k]));
+ const metric=k=>(k==='lora'||v==='residual')?k:k+'_'+v;
+ const key=metric(ref);
+ const score=k=>avg(tasks.slice(1).map((_,i)=>val(i+1,k)));
+ const a=score(v),b=score(key);
+ const delta=tasks.map((_,i)=>val(i,v)-val(i,key)).slice(1);
+ el('cards').innerHTML=card('Một LoRA · 14 task',fmt(a)+'%')+card(names[ref]+' · 14 task',fmt(b)+'%')+card('Chênh lệch · điểm',diff(a-b),cls(a-b))+card('Thắng / hòa / thua',[1,0,-1].map(n=>delta.filter(x=>(Math.abs(x)<1e-6?0:Math.sign(x))===n).length).join(' / '));
+ const bound=data.tests.find(r=>(r.method===v&&r.reference===key)||(r.method===key&&r.reference===v));
+ let note='Kết quả trên cùng bộ 128 câu học mỗi task.';
+ if(s==='mean'&&bound){
+ const [l,h]=bound.method===v?[+bound.lo,+bound.hi]:[-bound.hi,-bound.lo];
+ note='Khoảng bootstrap ghép cặp 95% cho chênh lệch trung bình từ '+diff(l)+' đến '+diff(h)+' điểm. Giữ cố định 14 task và bộ học.'}
+ el('note').textContent=note;
+ el('column').textContent='So với '+names[ref];
+ el('rows').innerHTML=tasks.slice(1).map((t,j)=>{
+ const i=j+1,d=delta[j],w=Math.min(Math.abs(d)*1.25,50);
+ return '<tr data-name="'+t+'"><td>'+display[t]+'</td><td>'+runs[i][0].n+'</td>'+[v,metric('pool'),metric('history'),metric('base'),'lora'].map(k=>'<td>'+fmt(val(i,k))+'</td>').join('')+'<td><span class="bar"><b class="'+cls(d)+'" style="left:'+(d<0?50-w:50)+'%;width:'+w+'%"></b></span><span class="diff '+cls(d)+'">'+diff(d)+'</span></td></tr>';
+ }).join('');
+ const n=+el('stage').value;
+ const at=data.stages.filter(r=>+r.stage===n&&(s==='mean'||r.seed===s));
+ const stageScore=avg(at.map(r=>+r[v]));
+ el('current').textContent='Bước '+n+' / 15 · '+display[tasks[n-1]];
+ el('progress').textContent='EM trung bình '+fmt(stageScore)+'% trên '+n+' task đã học';
+ el('atstep').textContent=tasks.slice(0,n).map((t,i)=>display[t]+' '+fmt(val(i,v))).join('   ·   ');
+}
+['variant','reference','seed'].forEach(id=>el(id).addEventListener('change',render));
+el('stage').addEventListener('input',render);render();
+</script></html>

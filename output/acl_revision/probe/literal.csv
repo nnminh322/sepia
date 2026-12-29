@@ -1,0 +1,16 @@
+task,n,labels,full_literal,definition
+mnli,7600,contradiction | entailment | neutral,1,"What is the logical relationship (contradiction, entailment or neutral) between the ""sentence 1"" and the ""sentence 2""? Choose one from the option."
+cb,56,contradiction | entailment | neutral,0,"Given a pair of sentences 1 and 2, identify the relationship between them."
+wic,638,False | True,0,"Given a word and two sentences, whether the word is used with the same sense in both sentence?"
+copa,100,A | B,0,
+qqp,7600,no | yes,1,"Whether the ""first sentence"" and the ""second sentence"" have the same meaning? Choose one from the option: yes or no."
+boolq,3270,False | True,1,"According to the following passage, is the question true or false? Choose one from the option."
+rte,277,contradiction | entailment,0,Does the following sentence 1 contradict or entailment the sentence 2?
+imdb,7600,Bad | Good,0,Classify the sentiment polarity expressed in the following movie reviews.
+yelp,7600,negative | neutral | positive | very negative | very positive,1,"Your task is to perform sentiment classification on the given reviews about a restaurant, choosing from the following 5 options: very negative, negative, neutral, positive and very positive"
+amazon,7600,negative | neutral | positive | very negative | very positive,1,"Given a review text from an e-commerce platform, please analyze the sentiment polarity expressed in the text. Choose one from the following sentiment categories: very negative, negative, neutral, positive and very positive."
+sst2,872,Bad | Good,0,Make a judgement on the sentiment of the given text.
+dbpedia,7600,Album | Animal | Artist | Athlete | Building | Company | Educational Institution | Film | Mean of Transportation | Natural Place | Office Holder | Plant | Village | Written Work,0,"I will give you some category entries from Wikipedia, please classify them by topic."
+agnews,7600,Business | Science or Technology | Sports | World,0,Please categorize the topics of the news article given below.
+multirc,4848,False | True,1,"According to the following passage and question, is the candidate answer true or false? Choose one from the option."
+yahoo,7600,Business & Finance | Computers & Internet | Education & Reference | Entertainment & Music | Family & Relationships | Health | Politics & Government | Science & Mathematics | Society & Culture | Sports,0,"I will give you a pair of question and answer, please categorize the topic discussed within."

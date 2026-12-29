@@ -1,0 +1,30 @@
+{
+  "train": [
+    "Look for a {x} and skip the {y} category.",
+    "Skip the {y} category and look for a {x}.",
+    "Check for a {x} instead of a {y}.",
+    "Ignore the {y} label and check for a {x}."
+  ],
+  "test": [
+    "Is there a {x} in this message? Disregard the category {y}.",
+    "Disregard the category {y}. Is there a {x} in this message?",
+    "Detect mentions of a {x} but exclude the class {y}.",
+    "Exclude the class {y} but detect mentions of a {x}."
+  ],
+  "names": {
+    "corporation": "company",
+    "group": "group",
+    "location": "location",
+    "creative-work": "creative work",
+    "person": "person",
+    "product": "product"
+  },
+  "alias": {
+    "corporation": "business",
+    "group": "team",
+    "location": "place",
+    "creative-work": "artistic creation",
+    "person": "individual",
+    "product": "item"
+  }
+}

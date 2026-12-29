@@ -1,0 +1,249 @@
+\documentclass[10pt,twocolumn]{article}
+\newcommand{\papertitle}{Khi nào nên cập nhật LoRA thay vì giữ nguyên? Bằng chứng từ học liên tục trong phân loại văn bản}
+\newcommand{\shorttitle}{Giá trị của việc cập nhật LoRA}
+\newcommand{\running}{Học liên tục}
+\newcommand{\propname}{Mệnh đề}
+\input{layout}
+\renewcommand{\abstractname}{Tóm tắt}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\refname}{Tài liệu tham khảo}
+\renewcommand{\proofname}{Chứng minh}
+\hyphenpenalty=10000
+\begin{document}
+\front{Khi nào nên cập nhật LoRA thay vì giữ nguyên?\\Bằng chứng từ học liên tục trong phân loại văn bản}{%
+Một LoRA đã huấn luyện có thể cung cấp đặc trưng hữu ích cho tác vụ mới ngay cả khi việc cập nhật trọng số của nó mang lại rất ít lợi ích. Chúng tôi tách hai hiệu ứng này trên bốn cặp tác vụ với T5-Large. Trước hết, chúng tôi đo phần cải thiện khi bổ sung biểu diễn của LoRA vào mô hình nền đã có bộ phân loại tuyến tính học từ đúng 128 mẫu nguồn dùng để huấn luyện LoRA. Với 128 nhãn đích, độ chính xác giảm 4,46 điểm phần trăm trên CommitmentBank nhưng tăng 7,42 điểm trên RTE, dù cả hai dùng cùng LoRA nguồn MNLI. Tiếp theo, chúng tôi so sánh việc cập nhật một bản sao của LoRA nguồn với học độc lập và giữ nguyên LoRA để học bộ phân loại mới. Trên bốn cặp tác vụ và bốn mức ngân sách nhãn, bản sao thắng học độc lập ở 12 trong 16 trường hợp, nhưng chỉ thắng đồng thời cả hai đối chứng ở hai trường hợp. Cả hai ước lượng đều có độ bất định lớn. Một phản ví dụ tuyến tính cho thấy cùng mức lợi ích khi giữ nguyên nguồn có thể dẫn đến hai lựa chọn trái ngược giữa học phần dư và học độc lập.}
+
+\section{Đặt vấn đề}
+
+Giả sử một mô hình đã học phân loại cảm xúc trên Yelp và nay nhận 128 bài đánh giá sản phẩm Amazon có nhãn. Huấn luyện một LoRA mới trên Amazon cho độ chính xác 44,92\%. Khởi tạo từ LoRA của Yelp đưa kết quả lên 56,12\%. Mức tăng 11,20 điểm phần trăm dường như cho thấy việc kế thừa trọng số giúp quá trình học. Tuy nhiên, ngay trước khi cập nhật, LoRA của Yelp đã đạt 56,25\% khi chấm điểm các nhãn Amazon. Giữ nguyên LoRA và học thêm một bộ phân loại đưa độ chính xác lên 59,64\%. Vậy bao nhiêu trong mức tăng ban đầu thực sự đòi hỏi phải cập nhật trọng số LoRA?
+
+Câu hỏi này liên quan trực tiếp đến cách phân bổ tham số trong học liên tục. Khi mô hình ngôn ngữ nền được giữ cố định và mỗi tác vụ có một nhánh thích nghi hạng thấp (LoRA) riêng \cite{hu,epi}, hệ thống có thể bảo toàn hàm dự đoán cũ mà không cần lưu lại mẫu huấn luyện. Với tác vụ mới, hệ thống có thể chỉ học bộ phân loại đầu ra, cập nhật một bản sao của nhánh trước hoặc học một nhánh độc lập. Lựa chọn hiện tại ảnh hưởng đến cả chi phí học lẫn những biểu diễn mà các tác vụ sau có thể sử dụng.
+
+Ngay cả khi giữ nguyên LoRA, việc quy nguồn gốc của lợi ích cũng cần một đối chứng thích hợp. Một bộ phân loại tuyến tính học từ nhãn cũ có thể chỉ ra hướng phân biệt hữu ích trong biểu diễn sẵn có của mô hình nền. Nếu tác vụ mới chỉ cần hướng này, việc lưu một bộ phân loại nhỏ có thể đã đủ. So sánh riêng LoRA với mô hình nền chưa phân biệt được hai khả năng trên.
+
+Chúng tôi nghiên cứu hai câu hỏi. \textit{Biểu diễn LoRA còn giúp bao nhiêu khi đã có bộ phân loại học từ cùng dữ liệu nguồn?} Chúng tôi cho phép bộ phân loại đích tự chọn các nhóm đặc trưng trên tập huấn luyện. \textit{Cập nhật LoRA mang lại thêm bao nhiêu lợi ích so với giữ nguyên nó?} Chúng tôi so sánh với cả học độc lập và học lại đầu ra, sau đó kiểm tra riêng khả năng đọc cùng một biểu diễn trước và sau cập nhật.
+
+Thí nghiệm xét thời điểm tiếp nhận tác vụ. Việc cấp đúng nhánh đích giúp tách lỗi chuyển giao khỏi lỗi định tuyến. Bốn cặp được khảo sát chưa cho phép kết luận về hiệu quả cuối chuỗi. Chúng tôi dùng một mô hình tuyến tính để chỉ ra giới hạn của quyết định chỉ dựa trên chất lượng nguồn, từ đó đề xuất một phép kiểm tra riêng cho việc học phần dư.
+
+\section{Nghiên cứu liên quan}
+
+\paragraph{Tái sử dụng tham số.}
+Cô lập tham số bảo vệ trọng số của từng tác vụ nhưng vẫn cần xác định nhánh khi suy luận \cite{epi}. Progressive Prompts cho tác vụ mới sử dụng các prompt đã học \cite{pp}. MoCL tổ hợp các mô-đun, còn SAPT học cơ chế chú ý dùng chung \cite{mocl,sapt}. Sparse Adapter Fusion và LiteLoRA nghiên cứu khi nào cần cấp thêm tham số \cite{safm,lite}. TORA khai thác hình học của các LoRA để quyết định chuyển giao \cite{tora}. Chúng tôi tập trung vào những đối chứng cần thiết để đánh giá quyết định này sau khi đã chọn nguồn.
+
+\paragraph{Khởi tạo và khả năng khai thác thông tin.}
+Tabrizian và cộng sự \cite{reuse} ghi nhận lợi thế ban đầu của khởi tạo từ adapter cũ trong tinh chỉnh trực giao nhưng không thấy cải thiện ở cuối quá trình học. Thí nghiệm ở đây dùng LoRA với lịch cố định hai vòng huấn luyện, chưa đo trạng thái hội tụ. Dựa trên lý thuyết thông tin khả dụng \cite{xu} và phép thăm dò có điều kiện \cite{hewitt}, chúng tôi xác định rõ biểu diễn nền, họ bộ phân loại và số nhãn được sử dụng. Lợi ích quan sát được phụ thuộc vào cả ba yếu tố này.
+
+Không gian hạng thấp tạo thêm một khó khăn khi diễn giải. Với mọi ma trận khả nghịch $Q$, hai cặp thừa số $(B,A)$ và $(BQ,Q^{-1}A)$ tạo cùng cập nhật $BA$. Vì thế, chỉ đối chiếu tọa độ của từng thừa số có thể dẫn đến nhận định khác nhau về hai nhánh thực hiện cùng phép biến đổi. Chúng tôi can thiệp vào quyền truy cập biểu diễn trên cùng đầu vào đích và đo sự thay đổi của rủi ro dự báo.
+
+\clearpage
+\section{Hai đại lượng đo chuyển giao}
+
+Gọi $D_t^n$ là tập gồm $n$ mẫu có nhãn của tác vụ $t$. Hệ thống có một mô hình nền cố định và các LoRA của những tác vụ $s<t$. Ranh giới tác vụ và tập nhãn đích đã biết khi huấn luyện. Mẫu nguồn không còn được truy cập. Với thủ tục học $a$ và hàm mất mát $\ell$, đặt
+\begin{equation}
+ R_t^\ell(a;n)=\E_{D_t^n,\xi,(x,y)}
+ \big[\ell(a(D_t^n;\xi)(x),y)\big],
+\end{equation}
+trong đó $\xi$ biểu thị tính ngẫu nhiên của mô hình, còn $(x,y)$ là mẫu đánh giá độc lập với tập học. Ta cố định dữ liệu nguồn và cặp tác vụ, rồi ước lượng rủi ro bằng trung bình qua các lần rút mẫu và khởi tạo.
+
+\subsection{Giá trị có điều kiện của LoRA nguồn}
+
+$B(x)$ ghép trung bình các trạng thái bộ mã hóa và trạng thái đầu tiên của bộ giải mã T5 khi tắt LoRA. $L_s(x)$ là điểm lớp từ bộ phân loại tuyến tính học trên dữ liệu nguồn, dùng đặc trưng bộ mã hóa hoặc cả hai khối. $S_s(x)$ là trạng thái đầu tiên của bộ giải mã khi bật LoRA nguồn. Ký hiệu $BLS$ chỉ một thủ tục học được phép chọn hoặc bỏ các khối bổ sung bằng dữ liệu huấn luyện đích. Lược bỏ chỉ số $t,s,n$, ta có
+\begin{align}
+ U_\ell &= R^\ell(BL)-R^\ell(BLS), \label{eq:u}\\
+ V_\ell &= R^\ell(BLP)-R^\ell(BLS). \label{eq:v}
+\end{align}
+$P_s$ là trạng thái của một LoRA khác, học sau khi hoán vị các câu trả lời giữa các mẫu nguồn. Đối chứng này giữ nguyên số chiều đặc trưng và số cấu hình cần thử. $V_\ell>0$ cho thấy ghép đúng câu với nhãn hữu ích hơn phép hoán vị cụ thể. Chênh lệch ấy chưa cho phép quy toàn bộ $U_\ell$ cho nhãn nguồn.
+
+Với lỗi phân loại, chúng tôi báo $U_{\acc}$ và $V_{\acc}$ theo mức tăng độ chính xác, đơn vị điểm phần trăm. $U_{\sq}$ đo mức giảm tổng bình phương sai số so với vectơ nhãn one-hot. Hai hiệu có thể trái dấu vì cải thiện điểm dự báo trung bình vẫn có thể làm thay đổi lớp đứng đầu ở một số ít câu.
+
+\subsection{Lợi ích của việc cập nhật}
+
+Gọi $I$ là học LoRA độc lập, $H$ là giữ cố định LoRA nguồn và học bộ phân loại đích, $W$ là cập nhật một bản sao của nguồn. Với thủ tục thích nghi $a$, đặt
+\begin{equation}
+ G_\ell(a)=\min\{R^\ell(I),R^\ell(H)\}-R^\ell(a).
+ \label{eq:g}
+\end{equation}
+$G$ dương khi $a$ tốt hơn cả hai đối chứng. Chúng tôi lấy giá trị nhỏ nhất sau khi tính trung bình rủi ro của từng phương án. Vì lấy cực tiểu trên các ước lượng có nhiễu có thể gây thiên lệch xuống, chúng tôi báo riêng hai hiệu ghép cặp.
+
+Với độ chính xác $A$, đẳng thức
+\begin{align}
+ A(W)-A(I)={}&[A(H)-A(I)] \notag\\
+              &+[A(W)-A(H)] \label{eq:decomp}
+\end{align}
+cho thấy mức tăng so với $I$ có thể đến từ lợi thế đã có ở $H$. Số hạng cuối so sánh hai thủ tục có thể triển khai. Do $H$ học bộ phân loại còn $W$ tối ưu xác suất chuỗi, hiệu này chưa cô lập tác động nhân quả của việc thay đổi trọng số. Chúng tôi kiểm tra thêm bằng cách giữ nguyên họ bộ phân loại trước và sau cập nhật.
+
+\froztable{\textbf{Giá trị dự báo của LoRA cố định.} Độ chính xác (\%) của năm thủ tục hồi quy ridge. $B$ là T5, $L$ là điểm lớp nguồn, $S$ là trạng thái LoRA thật và $P$ là trạng thái LoRA học từ nhãn xáo. $U_{\acc}$ và $V_{\acc}$ so sánh $BLS$ với $BL$ và $BLP$ theo điểm phần trăm. Khoảng 95\% áp dụng cho $U_{\acc}$. $U_{\sq}$ là mức giảm tổng bình phương sai số mỗi câu so với $BL$. Các hiệu được tính trước khi làm tròn.}{Đích}{Khoảng 95\%}
+
+\section{Thiết kế thực nghiệm}
+
+\paragraph{Tác vụ và mô hình.}
+Bốn cặp gồm IMDb sang Yelp, Yelp sang Amazon và MNLI sang từng tác vụ RTE, CommitmentBank (CB). Mọi nguồn đều đi trước đích trong thứ tự Long Sequence đã chọn \cite{pp,sapt}. IMDb dùng hai nhãn cảm xúc, Yelp và Amazon dùng năm mức đánh giá. MNLI và CB có ba nhãn suy luận, RTE có hai. Theo quy ước của bộ dữ liệu, nhãn âm của RTE được biểu diễn bằng từ \emph{contradiction}, gộp các trường hợp không suy ra được kết luận. Người thực nghiệm chỉ định nguồn cho từng cặp. LoRA Yelp làm nguồn cho Amazon được học độc lập.
+
+Mô hình nền là T5-Large \cite{t5}. LoRA nguồn có hạng tám ở 144 phép chiếu truy vấn và giá trị. LoRA và đối chứng tuyến tính học từ cùng 128 mẫu nguồn. Chúng tôi đối chiếu chỉ số mẫu và mã băm của trọng số đã lưu. Bộ phân loại nguồn được dựng lại ngoại tuyến. Khi học đích, hệ thống chỉ cần các hệ số và thống kê chuẩn hóa. Không dùng nhãn kiểm tra nguồn để học.
+
+\paragraph{Lấy mẫu và độ bất định.}
+Hai lần rút 128 mẫu đích được kết hợp với hai hạt giống ngẫu nhiên 7 và 27. Mỗi lần rút có đủ lớp trong 16 câu đầu. Các tập nhỏ là tiền tố của cùng lần rút. Hai lần rút tách biệt, ngoại trừ sáu câu trùng ở CB. Tập đánh giá đầy đủ gồm 192 câu mỗi đích, riêng CB có 56 câu. Khi so sánh cập nhật qua nhiều mức nhãn, chúng tôi cố định 96 câu ở mỗi đích hoặc toàn bộ 56 câu CB. Tại $n=128$ chúng tôi báo thêm kết quả trên tập đầy đủ.
+
+Với mỗi câu, chúng tôi tính trung bình hiệu ghép cặp qua bốn tổ hợp trước khi lấy mẫu lại theo câu. Khoảng phân vị 95\% dùng 4.000 lần bootstrap cho hồi quy ridge và 10.000 lần cho đối chiếu cập nhật. Các khoảng này chỉ mô tả biến thiên theo mẫu đánh giá khi cố định mô hình, chưa bao phủ bất định giữa tác vụ, tập nguồn, phép hoán vị hoặc lần huấn luyện. Các tập đánh giá đã được xem trong quá trình phát triển. Kết quả mang tính thăm dò.
+
+\subsection{Thí nghiệm giữ nguyên biểu diễn}
+
+Với $n\in\{32,64,128\}$, chúng tôi khớp hồi quy ridge đa lớp trên các khối đặc trưng đã trừ trung bình. Hệ số từng khối và mức phạt được chọn bằng sai số kiểm tra chéo bỏ từng mẫu. $BL$ có thể chọn một trong hai bộ phân loại nguồn hoặc bỏ cả hai. $BLS$ và $BLP$ cùng có 45 cấu hình. Thí nghiệm không dùng thêm mẫu đích không nhãn. Phụ lục~\ref{app:fit} mô tả chi tiết phép ước lượng.
+
+\figblock{fig1_vi.pdf}{\textbf{Mức tăng độ chính xác có điều kiện, theo điểm phần trăm.} Hình tròn so sánh $BLS$ với $BL$. Hình thoi dùng đối chứng $BLP$ có cùng số cấu hình với $BLS$. Các thanh biểu thị khoảng bootstrap ghép cặp 95\% theo câu. Hai cặp suy luận cùng sử dụng một LoRA MNLI trong mỗi lần khởi tạo.}{fig:frozen}
+
+\warmtable{\textbf{Cập nhật và tái sử dụng LoRA.} Độ chính xác (\%) trên tập đánh giá đầy đủ với 128 nhãn đích. $I$ học độc lập, $D$ chấm trực tiếp nhãn đích, $H$ bổ sung bộ phân loại vào $D$, còn $W$ cập nhật bản sao nguồn. Hai hiệu tính theo điểm phần trăm, kèm khoảng bootstrap ghép cặp theo câu.}{Đích}{Khoảng 95\%}
+
+\figblock{fig2_vi.pdf}{\textbf{Lợi thế của khởi tạo từ nguồn phụ thuộc vào đối chứng.} Trục tung là độ chính xác của $W$ trừ độ chính xác của $I$ (nét liền) hoặc $H$ (nét đứt), theo điểm phần trăm. Các mức nhãn dùng cùng tập con đánh giá, nên điểm cuối có thể khác Bảng~\ref{tab:warm}. $W$ vượt cả hai phương án khi cả hai đường cùng nằm trên mức 0.}{fig:warm}
+
+\subsection{Thí nghiệm cập nhật}
+
+$I$ khởi tạo một thừa số ngẫu nhiên, thừa số còn lại bằng 0. $W$ sao chép cả hai thừa số nguồn sang nhánh riêng và đặt lại trạng thái bộ tối ưu. Hai nhánh cùng học hai vòng theo đúng một thứ tự lô.
+
+Với $D$, LoRA nguồn chọn chuỗi nhãn đích có xác suất lớn nhất. $H$ hiệu chỉnh điểm đó bằng trạng thái bộ giải mã. Với $z_c$ là log xác suất chuỗi nhãn $c$ kể cả ký hiệu kết thúc, ta có
+\begin{equation}
+ \hat y_H(x)=\arg\max_c\{z_c(x)+w_c^\top S_s(x)+b_c\}.
+\end{equation}
+Cả bốn phương án dùng cùng tập nhãn. Kiểm tra chéo có thể giữ nguyên điểm gốc. Khác với hồi quy ridge, $H$ dùng xác suất cả chuỗi nhãn.
+
+\section{Kết quả}
+
+\subsection{LoRA bổ sung gì ngoài nhãn nguồn?}
+
+Trong Bảng~\ref{tab:frozen}, cho phép dùng $S_s$ tăng độ chính xác trung bình so với $BL$ ở 11 trong 12 tổ hợp tác vụ và ngân sách. Với 32 nhãn đích, IMDb sang Yelp tăng 9,90 điểm. Khi so với nhánh có LoRA xáo nhãn, mức tăng còn 4,69 điểm. Ngay cả khi xáo nhãn, thêm một nhánh học trên cùng phân bố đầu vào và mở rộng tập cấu hình vẫn có thể cải thiện dự đoán.
+
+Với 128 nhãn, RTE tăng 7,42 điểm so với $BL$ và 7,81 điểm so với $BLP$. Trong cùng điều kiện, Amazon tăng 3,65 điểm so với $BL$, với khoảng ước lượng chứa 0. Kết quả RTE cho thấy lợi ích có thể xuất hiện ngoài phân loại cảm xúc. Chưa thể khái quát cho cả họ tác vụ.
+
+\paragraph{Cùng một nguồn, hai kết quả trái chiều.}
+Với cùng LoRA MNLI, CB tăng 6,70 điểm ở 32 nhãn nhưng giảm 4,46 điểm ở 128 nhãn (Hình~\ref{fig:frozen}). Ở mức 128, cả bốn lần khớp $BL$ đều chỉ chọn mô hình nền và đạt trung bình 96,43\%. Cả bốn lần khớp $BLS$ lại chọn thêm LoRA. Sai số bình phương trên tập đánh giá giảm trung bình 0,033, đồng thời số dự đoán đúng giảm trung bình 2,5 trên 56 câu. Tiêu chí dùng để chọn cấu hình có thể tiếp tục cải thiện trên dữ liệu mới trong lúc độ chính xác đi xuống.
+
+\paragraph{Đóng góp của điểm lớp nguồn.}
+Với 128 nhãn, thêm $L$ vào $BS$ nâng độ chính xác từ 58,59\% lên 59,38\% trên Yelp và từ 84,51\% lên 85,29\% trên RTE. Hai biểu diễn có thể chia sẻ một phần tín hiệu.
+
+\subsection{Khi nào khởi tạo từ nguồn có lợi?}
+
+Hình~\ref{fig:warm} trình bày 16 so sánh trên tập con cố định của từng đích. $W$ vượt $I$ về độ chính xác ở 12 trường hợp. Trong 10 trường hợp ấy, giữ nguyên LoRA và học bộ phân loại đạt điểm cao hơn $W$. Hai trường hợp còn lại đều thuộc CB ở 16 và 64 nhãn. Mức tăng so với $H$ lần lượt là 1,34 điểm $[-3.57,6.25]$ và 3,57 điểm $[-0.45,8.04]$. Cả hai khoảng đều chứa 0. Các so sánh này không độc lập.
+
+Kết quả trên tập đầy đủ ở 128 nhãn (Bảng~\ref{tab:warm}) cho thấy hai nguyên nhân khác nhau. Với Amazon, $H$ đã vượt $I$ 14,71 điểm. Chọn $W$ làm mất 3,52 điểm so với $H$. Với CB, cập nhật tăng 11,16 điểm so với chấm nhãn trực tiếp, nhưng chỉ hơn $H$ 0,45 điểm và thấp hơn $I$ 0,45 điểm. Chấm trực tiếp có thể đánh giá thấp khả năng chuyển giao khi chỉ cần điều chỉnh cách diễn giải nhãn.
+
+\subsection{Cập nhật có làm hỏng biểu diễn?}
+
+Chúng tôi cập nhật bản sao LoRA 16 bước trên 64 mẫu đích đầu tiên. Chỉ dùng 64 mẫu còn lại, chúng tôi học bộ phân loại tuyến tính trên trạng thái nguồn, áp nguyên bộ phân loại này lên trạng thái sau cập nhật rồi khớp lại trên trạng thái mới với cùng cách chia tập. Các bộ phân loại không dùng xác suất chuỗi nhãn.
+
+\shift{\textbf{Độ nhạy của bộ phân loại với cập nhật.} Độ chính xác (\%). Cột đầu dùng biểu diễn gốc. Hai cột tiếp theo dùng biểu diễn mới và lần lượt giữ nguyên hoặc học lại bộ phân loại. $\Delta$ so sánh sau khi học lại với ban đầu.}{Đích}{Gốc}{Giữ nguyên}{Học lại}
+
+Trên Yelp, giữ nguyên bộ phân loại làm giảm 24,61 điểm. Khớp lại khôi phục 19,01 điểm. Chênh lệch còn lại là $-5.60$ điểm $[-9.77,-1.30]$ (Bảng~\ref{tab:shift}). Trên Amazon, mức giảm 5,21 điểm chuyển thành mức tăng 1,04 điểm $[-1.69,3.78]$. Chỉ dùng bộ phân loại cũ có thể khiến ta đánh giá quá cao lượng thông tin mất đi. Ngay cả kết quả sau khi khớp lại cũng chỉ phản ánh khả năng khai thác một trạng thái với ngân sách hữu hạn. Thí nghiệm không đo mức quên trên tác vụ nguồn.
+
+\subsection{Độ nhạy với thước đo}
+
+\nlltable{\textbf{Log loss có điều kiện.} Đơn vị nat mỗi câu, trên toàn bộ tập đánh giá ở 128 nhãn. Giá trị thấp hơn tốt hơn. Cột cuối áp dụng công thức~\eqref{eq:g} cho $W$, giá trị dương có lợi cho cập nhật.}{Đích}
+
+Chúng tôi chuẩn hóa xác suất của $I,D,W$ trên các chuỗi nhãn hợp lệ và dùng điểm đã hiệu chỉnh với $H$. Trên các tập con cố định, $W$ có log loss (NLL) thấp hơn $I$ ở 10 trường hợp và thấp hơn cả $I,H$ ở bốn trường hợp, đều thuộc CB. Với 128 nhãn, mức giảm trên CB so với $I$ là 0,038 nat $[-0.031,0.125]$ (Bảng~\ref{tab:nll}). Đổi thước đo có thể làm thay đổi lựa chọn.
+
+
+\section{Khi nào nên học phần dư?}
+
+Khởi tạo từ nguồn cho phép cả hai thừa số LoRA thay đổi. Một lựa chọn khác là giữ cố định phép biến đổi nguồn và học một hiệu chỉnh nhỏ. Với phép chiếu thứ $j$, đặt
+\begin{equation}
+ W_{t,j}=W_{0,j}+\alpha M_{s,j}+B_{t,j}A_{t,j},
+ \qquad 0\leq\alpha\leq1,
+ \label{eq:res}
+\end{equation}
+trong đó $M_{s,j}$ đã bao gồm hệ số tỉ lệ của LoRA nguồn. Hệ số $\alpha$ dùng chung cho cả nhánh, còn mỗi tích mới có hạng tối đa bằng hai. Đặt $\alpha=0$ chỉ khôi phục phương án độc lập hạng hai. So sánh với LoRA độc lập hạng tám đặt ra yêu cầu cao hơn về khả năng biểu diễn. Các thí nghiệm trên cập nhật bản sao của nguồn, chưa đánh giá kiến trúc~\eqref{eq:res}.
+
+\subsection{Giới hạn của lợi ích khi giữ nguyên nguồn}
+
+Xét bài toán dự báo tuyến tính với ánh xạ đích $T$, phần cập nhật nền bằng 0 và mômen bậc hai đầu vào $\Sigma\succ0$. Khi phép đọc đầu ra là ánh xạ đồng nhất cố định, sai số bình phương của ánh xạ $M$ là $\frob{(T-M)\Sigma^{1/2}}$. Với nguồn $S$ và hạng phần dư $r$, rủi ro nhỏ nhất có thể đạt được là
+\begin{equation}
+ \min_{\alpha\in[0,1]}\sum_{k>r}
+ \sigma_k^2\big((T-\alpha S)\Sigma^{1/2}\big).
+ \label{eq:spectrum}
+\end{equation}
+Thật vậy, phép nhân phải với $\Sigma^{1/2}$ khả nghịch và bảo toàn hạng. Với mỗi $\alpha$ cố định, định lý xấp xỉ hạng thấp tối ưu \cite{ey} cho ta tổng bình phương các giá trị kỳ dị còn lại sau $r$ hướng đầu. Sai số khi giữ nguyên nguồn ở $\alpha=1$ chỉ cho biết tổng trên mọi hướng, chưa cho biết phần sai số phân bố thế nào giữa các hướng.
+
+\begin{prop}\label{prop:equal}
+Hai ánh xạ đích có thể có cùng mức cải thiện khi dùng nguồn cố định, cùng khoảng cách và cùng độ tương đồng cosine theo tích vô hướng Frobenius với nguồn, nhưng có $G$ trái dấu khi so phần dư hạng hai với giữ nguyên nguồn và học độc lập hạng tám.
+\end{prop}
+\begin{proof}
+Chọn $\Sigma=I_{10}$ và $S=\diag(1,\ldots,1,0,0)$ với tám phần tử đầu bằng 1. Gọi $E_i=e_ie_i^\top$, $0<\epsilon<1/2$. Đặt
+\begin{align*}
+ T_a &= S+\epsilon(E_9+E_{10}),\\
+ T_b &= S+\tfrac{\epsilon}{\sqrt{3}}(E_1+E_2-2E_3).
+\end{align*}
+Cả hai phần bổ sung đều trực giao với $S$ theo tích vô hướng Frobenius và có bình phương chuẩn $2\epsilon^2$. Do đó, hai đích cùng có bình phương chuẩn $8+2\epsilon^2$, sai số khi giữ nguyên nguồn $2\epsilon^2$ và cùng cải thiện 8 đơn vị so với ánh xạ 0. Độ tương đồng cosine với nguồn cũng bằng nhau.
+
+Với $T_a$, phần dư hạng hai biểu diễn chính xác đích tại $\alpha=1$. Ánh xạ độc lập hạng tám có sai số tối thiểu $2\epsilon^2$, nên $G>0$. Ngược lại, $T_b$ có hạng tám, nên phương án độc lập đạt sai số 0. Với $\alpha=1$, hiệu $T_b-\alpha S$ có hạng ba. Với mọi $\alpha$ khác, riêng các phần tử đường chéo từ vị trí thứ tư đến thứ tám đã cho hạng ít nhất bằng năm. Tổng trong~\eqref{eq:spectrum} liên tục và dương trên đoạn đóng $[0,1]$, nên giá trị nhỏ nhất của nó dương. Suy ra $G<0$ cho $T_b$.
+\end{proof}
+
+Mệnh đề trên xét sai số xấp xỉ ở mức tổng thể khi đã cố định phép đọc đầu ra. Trong Transformer, ta chưa biết ánh xạ đích, bộ phân loại có thể bù cho thay đổi biểu diễn, còn phân bố dữ liệu quyết định những hướng quan sát được. Đo khoảng cách giữa hai bộ trọng số đã huấn luyện cũng đòi hỏi học đích trước. Kết quả này gợi ý nên đo trực tiếp phản ứng của mô hình sau một số ít bước cập nhật.
+
+\subsection{Quy tắc đề xuất khi tiếp nhận tác vụ}
+
+Chúng tôi đề xuất thử nghiệm quy tắc sau trong một nghiên cứu riêng. Dành một phần tư mẫu đích để đánh giá lựa chọn, giữ các mẫu cùng nội dung trong một nhóm. Trên phần còn lại, xếp hạng nguồn theo NLL của $BL$ qua kiểm tra chéo ba phần. Chỉ chạy tối đa hai LoRA đứng đầu rồi chọn nguồn theo NLL kiểm tra chéo của $BLS$. Trước khi mở tập đánh giá lựa chọn, cố định phương án tốt nhất $F$ trong ba phương án $B$, $BL$ và $BLS$. Phép lọc có thể loại một nguồn kém khi giữ nguyên nhưng hữu ích sau cập nhật. Có thể đo tổn thất này bằng cách thử mọi nguồn trong một kho cố định.
+
+Cho phương án phần dư $C$ ở~\eqref{eq:res} và LoRA độc lập $I_8$ học thử cùng số bước trên cùng các lô. Với nhóm đánh giá $g$ và đối chứng $a$, đặt
+\begin{equation}
+ d_g(a,C)=\ell_g(a)-\ell_g(C).
+\end{equation}
+Chọn $C$ nếu lợi ích trung bình lớn hơn một sai số chuẩn ghép cặp với từng đối chứng $F$ và $I_8$. Nếu điều kiện này không thỏa, chọn $I_8$ khi nó vượt $F$ quá một sai số chuẩn. Các trường hợp còn lại giữ $F$. Ngưỡng trên thể hiện ưu tiên dành cho phương án đơn giản khi độ bất định lớn, không phải một kiểm định ý nghĩa thống kê. Khởi động lại phương án được chọn trên toàn bộ mẫu đích.
+
+Giả thuyết cần kiểm tra là hai lần học ngắn sẽ giảm tổn thất do chọn sai phương án so với chỉ dựa vào biểu diễn cố định. Tổn thất này bằng rủi ro cuối của phương án đã chọn trừ rủi ro thấp nhất sau khi học đủ mọi ứng viên trong cùng kho. Chi phí so sánh gồm cả sàng lọc nguồn, các bước học thử bị bỏ và lần học lại. Phụ lục~\ref{app:future} trình bày thiết kế kiểm chứng.
+
+\clearpage
+\section{Thảo luận và giới hạn}
+
+LoRA nguồn có thể giúp nhận ra một hướng dự báo khó ước lượng từ ít nhãn. Nó cũng có thể biến phần còn lại của bài toán thành một sai số dễ loại bỏ bằng hiệu chỉnh hạng thấp. Thí nghiệm cung cấp bằng chứng cho khả năng thứ nhất trên một số cặp. Mệnh đề~\ref{prop:equal} chỉ ra vì sao khả năng ấy chưa bảo đảm điều thứ hai. Chất lượng bộ phân loại trên biểu diễn cố định vì thế chưa đủ để quyết định cấp thêm bao nhiêu tham số.
+
+Các cặp tác vụ đã được chọn theo quan hệ dự kiến. Thí nghiệm chưa tính chi phí và sai số tìm nguồn. Chúng tôi chỉ dùng một mô hình nền, một tập học cho mỗi nguồn và hai hạt giống mô hình. Bộ nhãn hợp lệ được cung cấp khi chấm. Tập CB nhỏ nên vài dự đoán có thể làm đổi dấu hiệu ứng. Mỗi hạt giống chỉ dùng một phép hoán vị, có thể còn tương quan ngẫu nhiên giữa mẫu và nhãn. Một bộ phân loại nguồn phi tuyến mạnh hơn có thể làm giảm lợi ích đo được.
+
+Việc bảo đảm đủ lớp ở 16 mẫu đòi hỏi thông tin nhãn khi lấy mẫu mà hệ thống trực tuyến có thể không có. Hơn nữa, LoRA nguồn dùng trọng số mẫu dựa trên hình học. Dùng cùng ví dụ nguồn vẫn để ngỏ khác biệt về hàm mục tiêu và tài nguyên tính toán.
+
+Giữ nguyên trọng số chỉ bảo toàn dự đoán nếu toàn bộ đường tính toán, gồm bộ phân loại và phép chuẩn hóa, bất biến và được chọn đúng. Khi kho tăng, quyết định định tuyến có thể thay đổi. Kết quả ở đây chỉ xét học tác vụ dưới điều kiện cấp đúng nhánh. Chúng chưa chứng minh được hệ thống không quên hoặc có chi phí triển khai thấp hơn.
+
+\section{Kết luận}
+
+Trên cùng tập đánh giá Amazon, khởi tạo từ nguồn cao hơn học LoRA độc lập 11,20 điểm nhưng thấp hơn giữ nguyên LoRA và học bộ phân loại 3,52 điểm. Trong 12 trường hợp khởi tạo từ nguồn vượt học độc lập, phương án giữ cố định LoRA còn tốt hơn ở 10 trường hợp. Vì vậy, để xác định giá trị của việc cập nhật, cần đưa bộ phân loại học trên nguồn cố định vào đối chứng. Câu hỏi liệu lợi ích của một nhánh phần dư nhỏ có bù được chi phí của nó vẫn cần được kiểm chứng riêng.
+
+\input{references}
+\clearpage
+\appendix
+\section{Chi tiết ước lượng}\label{app:fit}
+\subsection{Huấn luyện nguồn và đích}
+
+Bộ dữ liệu học liên tục tập hợp các bài đánh giá cảm xúc \cite{maas,zhang} và mẫu suy luận \cite{mnli,super}. Chúng tôi dùng chỉ dẫn của bộ dữ liệu cùng các tập đánh giá đã lọc trong dự án. LoRA nguồn học hai vòng, mỗi lô tám mẫu, tổng cộng 32 bước. Mỗi cập nhật truy vấn hoặc giá trị có hệ số nhân bằng bốn.
+
+Quy trình huấn luyện nguồn gán trọng số theo tần suất thành phần và điểm gần biên tính từ đặc trưng cố định. Gọi $\pi_i$ là khối lượng xác suất của thành phần và $b_i$ là giá trị lớn hơn giữa độ gần biên và entropy thành phần. Khi đó
+\begin{align*}
+ u_i &= \operatorname{clip}((\pi_i+10^{-8})^{-0.6},0.5,3)(1+b_i),\\
+ w_i &= \operatorname{clip}(0.5+0.5u_i/\bar u,0.5,3).
+\end{align*}
+Dấu gạch trên chỉ trung bình trong lô. Entropy chéo dùng mức làm trơn nhãn $0.05\bar b$ và trọng số chuẩn hóa theo tổng trong lô. Đối chứng xáo nhãn hoán vị câu trả lời một lần cho mỗi hạt giống, giữ nguyên tần suất nhãn, khởi tạo, thứ tự mẫu và cách tính trọng số. Độ dài chuỗi đích có thể thay đổi.
+
+Thí nghiệm cập nhật đích dùng entropy chéo không trọng số, trung bình theo token trong mỗi câu rồi theo câu. Chúng tôi đặt lại trạng thái Adam, dùng tốc độ học $3\cdot10^{-4}$ và $2.4\cdot10^{-3}$ cho $A$ và $B$, dropout 0,1 và giới hạn chuẩn gradient bằng một. Tại mỗi mức nhãn, từ trạng thái kết thúc vòng đầu trên tiền tố tương ứng, mô hình học thêm một vòng trên đúng tiền tố ấy. Bốn mức dùng 4, 8, 16 và 32 bước. Không chọn trọng số theo điểm kiểm tra.
+
+\subsection{Chuẩn hóa và bộ phân loại}
+
+Từng khối đặc trưng được trừ trung bình rồi chia cho căn trung bình bình phương chuẩn Euclid trên tập học. Hai khối T5 có trọng số bằng nhau. Chúng tôi học hai phép hồi quy ridge trên 128 mẫu nguồn với nhãn one-hot. Bộ phân loại đích có thể bỏ điểm lớp nguồn hoặc chọn một phép hồi quy với hệ số $0.5,1,2,4$. Khối LoRA nhận độc lập một trong bốn hệ số ấy hoặc 0. Do đó $BL$ có chín cấu hình, $BS$ có năm, còn $BLS$ và $BLP$ mỗi phương án có 45. Bộ mã hóa được chạy với float32, trạng thái bộ giải mã lấy từ quy trình bfloat16 ban đầu.
+
+Ma trận Gram đã tâm hóa được chuẩn hóa về trung bình đường chéo bằng một. Chúng tôi xét 13 mức phạt $10^{-4+j/2}$ với $j=0,\ldots,12$. Tiêu chí chọn là trung bình bình phương phần dư bỏ từng mẫu $(y_i-\hat y_i)/(1-h_{ii})$, trong đó $h_{ii}$ là phần tử đường chéo ma trận chiếu có tính hệ số chặn. Tỉ lệ các khối đặc trưng cố định theo tập hỗ trợ khi bỏ từng mẫu. Với hồi quy logistic, chúng tôi dùng ba phần phân tầng để chọn giữa điểm gốc và phạt $L_2$ từ $10^0$ đến $10^{-5}$ theo lũy thừa mười.
+
+\subsection{Vì sao điểm tuyến tính vẫn có ích?}
+
+Với đặc trưng đã tâm hóa $x$, bổ sung $aM^\top x$ không đổi lớp hàm tuyến tính. Hệ số hiệu dụng là $w=u+aMv$. Đặt $D=[I,\ aM]$. Nghiệm chuẩn nhỏ nhất của $D\theta=w$ là $D^\top(DD^\top)^{-1}w$, có bình phương chuẩn
+\begin{equation}
+ \min_{u+aMv=w}(\|u\|^2+\|v\|^2)
+ = w^\top(I+a^2MM^\top)^{-1}w.
+\end{equation}
+Như vậy, điểm phân loại nguồn có thể ưu tiên một số hướng dự báo chỉ bằng cách thay đổi mức phạt theo hướng. Kết quả này xét ánh xạ tuyến tính cố định. Trạng thái bộ giải mã khi chạy LoRA không nhất thiết tuyến tính theo $B$.
+
+\section{Thiết kế kiểm chứng tiếp theo}\label{app:future}
+
+Phần này mô tả thí nghiệm chưa thực hiện. Với 128 nhãn, lịch dự kiến gồm bốn vòng học, lô tám mẫu, tổng cộng 64 bước. Mỗi nhánh học thử tám bước. Nếu giữ nguyên nguồn, tổng chi phí học thử là 16 bước. Nếu chọn nhánh cần cập nhật, chi phí cả học lại là 80 bước. Học đủ cả hai nhánh cần 128 bước. Phép đếm chưa tính trích đặc trưng và học bộ phân loại nên chưa thể suy ra thời gian chạy.
+
+Mọi phương án sẽ dùng cùng họ bộ phân loại softmax trên các khối nền cố định, điểm nguồn tùy chọn và trạng thái của nhánh đang xét. So sánh LoRA độc lập hạng hai, tám và mười, khởi tạo từ nguồn và hiệu chỉnh hạng hai với hệ số học được hoặc cố định ở 0 hay 1. Hạng mười đối chứng tổng hạng, hạng hai đối chứng số tham số mới. LoRA nguồn hạng tám có 2.359.296 tham số. Phần dư bổ sung 589.824 tham số và một hệ số. Bộ nhớ thực tế còn gồm các bộ phân loại, thống kê và bản sao lưu đệm. Chỉ cho phép kế thừa từ LoRA độc lập để tránh phụ thuộc đệ quy.
+
+Đo cả hai hiệu sau khi học đủ với ba hạt giống và ba lượt rút. So sánh quyết định theo lợi ích khi giữ nguyên nguồn, theo mất mát thấp nhất sau học thử và theo quy tắc ghép cặp. Muốn kiểm chứng độc lập phải dành riêng mẫu đánh giá trước khi huấn luyện nguồn hay điều chỉnh quy tắc.
+
+Trong thí nghiệm toàn chuỗi, xây lại kho theo đúng thứ tự tác vụ. Chỉ chuyển tiếp tham số, bộ nhãn, phép chuẩn hóa và thống kê định tuyến tổng hợp. So sánh cấp đúng nhánh với định tuyến Mahalanobis trên đặc trưng bộ mã hóa cố định, dùng một tâm mỗi tác vụ và hiệp phương sai chung có co rút. Chấm câu trả lời theo bộ nhãn của nhánh thực sự được chọn. Đo độ chính xác trung bình, chuyển giao ngược, số tham số tăng thêm, thời gian huấn luyện và độ trễ suy luận. Tiết kiệm tham số hôm nay có thể khiến tác vụ sau mất một nguồn độc lập hữu ích. Đánh giá toàn chuỗi mới đo được chi phí cơ hội này.
+\end{document}

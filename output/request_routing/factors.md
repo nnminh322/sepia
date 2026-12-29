@@ -1,0 +1,5 @@
+# Phân tích nhân tố sau khi thấy lỗi đảo cực
+
+Phép thử này sử dụng 576 truy vấn đối ngẫu trước làm nguồn học mới. Cấp thêm nhãn nhân tố từ cách dựng câu. So ba lần tách. (i) Tách nội dung, giữ khung. (ii) Để riêng cặp từ chỉ cực tính và nội dung. (iii) Áp dụng một lần lên 4 cặp khung mới với cách gọi toán tử khác và 36 thân câu mới 12 mỗi lớp, 2 cặp từ chỉ cực tính cũ, 2 cặp từ mới. Gộp đều các nhóm 4 câu. Không lấy trung bình theo nhóm ở đầu vào của bất kỳ bộ dự đoán nào.
+
+Đối chứng dự đoán ID trực tiếp bằng logistic, kernel đa thức bậc hai và MLP. Hai probe logistic tách biệt đọc toán tử và cực tính trong mệnh đề, rồi áp bảng chân trị đã biết. Có đối chứng từ vựng cùng giám sát. Không suy ra rằng router tự phát hiện ra logic hay có thể áp bảng này cho mọi task. Đo cosine giữa hai vector chuyển từ mệnh đề dương sang âm ứng với hai toán tử. Nếu chữ cuối chi phối, hai hướng có xu hướng song song. Nếu đầu ra đúng chi phối, có thể ngược hướng. So sánh này chỉ áp dụng với feature và metric đang xét, không phải kiểm định tồn tại đa tạp.

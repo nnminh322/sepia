@@ -1,0 +1,5 @@
+## Phép thử bổ sung chốt sau khi xem điểm tĩnh các tập intent
+
+Để tách ảnh hưởng của số ID khỏi độ gần của đối thủ, chia 77 hoặc 150 ý định thành các nhóm xấp xỉ 10 ID theo hoán vị seed 7, 27, 47. Với mỗi ID trong một nhóm, dùng cùng nhóm cũ và thêm đúng một ID khác nhóm. Chọn ứng viên gần nhất theo cosine trung bình embedding train tầng 24, so với một ứng viên ngẫu nhiên trong phần còn lại trừ ứng viên gần nhất. Giữ covariance cũ trong cả hai phép. Đây là các can thiệp một bước theo từng ID cũ, không phải một stream dùng chung. Đối thủ được chọn theo ID thật để thiết lập phép thử, không dùng mẫu test hoặc ID thật trong tính điểm phân lớp. Chấm cả hai phía cũ và mới. Kiểm tra cả lookup và tầng 18 trên cùng lựa chọn đối thủ. Phép này chỉ là chẩn đoán mức độ khó, không phải thuật toán online.
+
+Với chuỗi thực, dùng hai thứ tự SuperNI có sẵn, ba thứ tự intent ngẫu nhiên. So theo từng khối, giữ nguyên tập truy vấn neo ở khối đầu. Dùng đối chứng cập nhật covariance nhưng chỉ xét ID cũ, và giữ covariance cũ khi có thêm ứng viên. Các tập con 16 mẫu train dùng cho kiểm tra riêng.

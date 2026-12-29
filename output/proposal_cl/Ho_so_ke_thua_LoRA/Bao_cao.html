@@ -1,0 +1,1770 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kế thừa tri thức giữa các LoRA cô lập</title><style>
+*{box-sizing:border-box} :root{--ink:#152e43;--muted:#4a6271;--line:#d9e4e5;--teal:#006e60;--paper:#fff}
+body{margin:0;background:#f5f8f8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.67;font-size:16px}
+main{max-width:1260px;margin:0 auto;display:grid;grid-template-columns:248px minmax(0,1fr);gap:34px;padding:24px 28px 52px}
+nav{position:sticky;top:24px;align-self:start;padding:16px 0 12px;display:flex;flex-direction:column;gap:4px;font-size:14px}
+nav strong{font-size:21px;letter-spacing:-.04em;padding:0 10px}nav small{padding:0 10px 20px;color:var(--muted);font-size:13px}a{color:#00655e;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+nav a{font-weight:500;padding:7px 10px;text-decoration:none;color:var(--ink);border-left:3px solid transparent}nav b{margin-right:10px;color:var(--teal);font-variant-numeric:tabular-nums}nav a:hover,nav a[aria-current]{color:#064d46;background:#e3f0ea;border-color:#007963}
+section{background:var(--paper);padding:42px clamp(22px,4.5vw,62px);margin-bottom:28px;border:1px solid #e6ecec;border-radius:8px;scroll-margin-top:18px;overflow-wrap:anywhere}
+header{font-size:12px;font-weight:700;color:var(--teal);letter-spacing:.12em}header span{color:#8fabaf;margin:0 6px}
+h1,h2,h3{line-height:1.3;letter-spacing:-.02em;text-wrap:balance}h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(30px,3.7vw,43px);margin:12px 0 24px}h2{margin:38px 0 14px;font-size:23px}h3{margin:28px 0 10px;font-size:18px}p{margin:0 0 16px}
+blockquote{background:#edf6f3;border-left:3px solid #007967;margin:20px 0;padding:15px 20px}blockquote p{margin:0}
+.tablewrap{overflow-x:auto;margin:15px 0 23px}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45;font-variant-numeric:tabular-nums;overflow-wrap:normal}
+th,td{padding:10px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:#e3eeec;color:#163d42;font-weight:600}tr:nth-child(even){background:#f6f9f9}tr:hover td{background:#edf5f4}
+table.dense{font-size:13px}table.dense td,table.dense th{padding:10px 6px}
+li{margin:.5em 0}ul,ol{padding-left:1.5em}pre{white-space:pre-wrap;background:#142c41;color:#fff;padding:15px;overflow-wrap:anywhere;font-size:.9em}code.inline{background:#edf1f4;border-radius:3px;padding:2px 4px;font-size:.88em}
+img{max-width:100%;display:block}footer{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);margin-top:32px;padding-top:12px;font-size:13px}
+@media(max-width:950px){main{display:block;padding:10px}nav{position:static;display:flex;flex-direction:row;flex-wrap:wrap;margin:0 8px 18px}nav small,nav strong{width:100%}nav a{font-size:13px;padding:6px}section{padding:28px 18px}}
+@media print{body{font-size:10pt;background:white}nav,footer{display:none}main{display:block;margin:0;padding:0}section{padding:0;margin:0;break-before:page;border:0}section:first-child{break-before:auto}h1{font-size:24pt}h2{font-size:15pt}h3{font-size:12pt}h1,h2,h3,header{break-after:avoid}tr,img,blockquote{break-inside:avoid}.tablewrap{overflow:visible}table,table.dense{font-size:8pt}td,th,table.dense td,table.dense th{padding:5px 4px}a{color:inherit}img{max-height:155mm}@page{size:A4;margin:16mm}}
+</style></head><body><main><nav aria-label="Mục lục"><strong>SigRoute / LoRA</strong><small>Hồ sơ nghiên cứu · O4</small><a href="#c0"><b>00</b>Tổng quan</a><a href="#c1"><b>01</b>SigRoute và routing</a><a href="#c2"><b>02</b>Thí nghiệm tiền đề</a><a href="#c3"><b>03</b>Giao thức</a><a href="#c4"><b>04</b>Kết quả bốn cặp</a><a href="#c5"><b>05</b>Khả năng đọc</a><a href="#c6"><b>06</b>Lý thuyết và tính mới</a><a href="#c7"><b>07</b>Hướng phát triển</a><a href="#c8"><b>08</b>Kiểm tra và tái lập</a><a href="Phu_luc/README.md">Phụ lục và dữ liệu ↗</a></nav><article><section id="c0"><header>NGHIÊN CỨU <span> / </span>  T5-LARGE &amp; LoRA</header><h1>Kế thừa tri thức giữa các LoRA cô lập</h1>
+<p><strong>Hồ sơ nghiên cứu từ SigRoute đến kiểm định chuyển giao trên bốn cặp nhiệm vụ.</strong>  Mở <a href="Phu_luc/README.md">mục lục phụ lục</a> khi cần lần lại review, code, bảng theo seed hoặc dự đoán gốc.</p>
+<h2>Kết luận để quyết định hướng bài</h2>
+<p><strong>Giữ cô lập tham số và bài toán kế thừa. Dừng việc lấy warm start cả A và B làm đóng góp chính.</strong> Ở 16 mẫu đích, khởi tạo từ nguồn thật thắng nguồn xáo nhãn trong cả 16 tổ hợp của bốn cặp, hai lượt rút và hai seed. Ở 128 mẫu, chỉ Amazon có điểm trung bình cao hơn LoRA độc lập. Không cặp nào vượt đồng thời học độc lập, nguồn hoán vị và expert cũ đóng băng kèm head.</p>
+<p>Phát hiện đáng theo tiếp là chênh lệch giữa <strong>dùng được ngay</strong>, <strong>đọc được khi học đầu ra</strong> và <strong>cần thay đổi biểu diễn</strong>. Khi dùng cùng một head, nguồn thật thắng cả backbone và nguồn xáo trên Amazon, RTE và Yelp ở cả bốn tổ hợp mỗi đích. CB là phản ví dụ. Những kết quả đó mới đo nguồn chỉ định trước và tập nhãn hữu hạn.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Bốn cặp ở 128 mẫu</th>
+<th style="text-align:right">Học độc lập</th>
+<th style="text-align:right">Warm start</th>
+<th style="text-align:right">Nguồn thật + head</th>
+<th style="text-align:right">Warm start trừ head</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yelp → Amazon</td>
+<td style="text-align:right">44,92</td>
+<td style="text-align:right">56,12</td>
+<td style="text-align:right">59,64</td>
+<td style="text-align:right">−3,52</td>
+</tr>
+<tr>
+<td>MNLI → RTE</td>
+<td style="text-align:right">81,12</td>
+<td style="text-align:right">80,34</td>
+<td style="text-align:right">83,33</td>
+<td style="text-align:right">−2,99</td>
+</tr>
+<tr>
+<td>MNLI → CB</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">93,30</td>
+<td style="text-align:right">92,86</td>
+<td style="text-align:right">+0,45</td>
+</tr>
+<tr>
+<td>IMDb → Yelp</td>
+<td style="text-align:right">43,88</td>
+<td style="text-align:right">40,62</td>
+<td style="text-align:right">60,29</td>
+<td style="text-align:right">−19,66</td>
+</tr>
+</tbody>
+</table></div>
+<p>Accuracy khi buộc chọn nhãn, đơn vị %. Hiệu tính theo điểm phần trăm trước làm tròn. Tập test O4 đã lọc gồm 192 câu mỗi đích và 56 câu ở CB. Không gộp các điểm này với AP của bản nộp hay EM ở các thí nghiệm cũ.</p>
+<h2>Đọc theo câu hỏi</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Chương</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#c1">01 · Từ SigRoute đến câu hỏi nghiên cứu</a></td>
+<td>Quyết định hội đồng, AP oracle, sáu lỗi Mahalanobis, prompt, H0, benchmark A–H và lý do dừng router động</td>
+</tr>
+<tr>
+<td><a href="#c2">02 · Các thí nghiệm tiền đề</a></td>
+<td>KD A–G, liều KD, teacher, 105 cặp O4, bốn mức thích nghi, một LoRA duy nhất, hình học và pilot SST-2</td>
+</tr>
+<tr>
+<td><a href="#c3">03 · Thiết kế kiểm định</a></td>
+<td>Dữ liệu, thứ tự O4, đối chứng, số mẫu và số bước, cách chấm, những quyết định đã khóa</td>
+</tr>
+<tr>
+<td><a href="#c4">04 · Kết quả chính</a></td>
+<td>Cả sáu nhánh, mọi ngân sách, đầu ra hợp lệ, sau định tuyến, bất định và điều kiện đi tiếp</td>
+</tr>
+<tr>
+<td><a href="#c5">05 · Tri thức còn đọc được không?</a></td>
+<td>Backbone, nguồn hoán vị, đổi chéo hai đầu vào head, phép thử 64 + 64 và đối chiếu ít mẫu</td>
+</tr>
+<tr>
+<td><a href="#c6">06 · Lý thuyết và tính mới</a></td>
+<td>Biểu diễn, khả năng đọc, tối ưu LoRA, prior work, giả thuyết cạnh tranh và giới hạn suy luận</td>
+</tr>
+<tr>
+<td><a href="#c7">07 · Hướng phát triển</a></td>
+<td>Kiến trúc, thí nghiệm kế tiếp, quyết định cấp tham số và những phát biểu có thể giữ khi viết lại bài</td>
+</tr>
+<tr>
+<td><a href="#c8">08 · Kiểm tra và tái lập</a></td>
+<td>Đường dẫn, mã nguồn, từ điển dữ liệu, phạm vi lưu trữ, hướng dẫn tính lại và kiểm tra checksum</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nếu đang quyết định viết bài, đọc 04, 05 và 07 trước. Nếu đang rà soát phản biện, bắt đầu từ 01 và 02. Các nhận định cũ được giữ trong phụ lục theo thời điểm viết. Khi nhận định thay đổi sau một đối chứng mới, ưu tiên kết quả đúng giao thức và quyết định trong các chương trên.</p>
+<h2>Phạm vi</h2>
+<p>Hồ sơ là bản tổng hợp kết quả đã chạy. Chương 07 mô tả công việc chưa thực hiện. Các kết quả 64 + 64 và đổi chéo đầu vào head là thăm dò sau khi xem bảng chính. Bộ hồ sơ mang theo dự đoán để tính lại bảng bốn cặp. Trọng số lớn, dữ liệu huấn luyện thô và môi trường MLX vẫn nằm trong dự án gốc.</p>
+<footer><a href="README.md">Bản Markdown</a><a href="#c0">Về mục lục ↑</a></footer></section><section id="c1"><header>CHƯƠNG 01 <span> / </span>  T5-LARGE &amp; LoRA</header><h1>Từ SigRoute đến câu hỏi nghiên cứu</h1>
+<h2>Hai điều kiện của continual learning với các nhánh cô lập</h2>
+<p>Khi backbone, LoRA, head và cách tiền xử lý của một nhiệm vụ cũ đều cố định, cùng đầu vào sẽ cho cùng kết quả nếu chọn lại đúng đường tính toán và giải mã tất định. Khi số task tăng, router có thêm ứng viên. Một câu từng đúng có thể bị chuyển sang expert khác. Ngược lại, một expert khác đôi khi cũng cho đáp án đúng. Vì thế phải đo đồng thời độ chính xác task ID, chất lượng câu trả lời và mức thay đổi trên task cũ.</p>
+<p>Điều kiện thứ hai là lịch sử giúp học task mới. Với cùng dữ liệu đích, tài nguyên và cách chấm, hệ thống có thể học tốt hơn, dùng ít nhãn hơn hoặc tránh cấp thêm tham số nhờ kinh nghiệm đã lưu. Nếu một hệ thống chỉ thêm một LoRA độc lập cho mỗi task, nó vẫn giải quyết một phần vấn đề giữ năng lực cũ. Lợi ích chuyển giao và khả năng mở rộng còn phải kiểm chứng riêng.</p>
+<h2>Review đã buộc thay đổi lập luận như thế nào?</h2>
+<p><a href="Phu_luc/submission/sigroute_openreview_reviews.md">Hồ sơ OpenReview</a> ghi nhận quyết định từ chối bài 17901 tại AAAI-27. Các reviewer nêu bốn vấn đề. Bản <a href="Phu_luc/output/sigroute/doc-va-doi-chieu.md">đối chiếu theo từng reviewer</a> giữ chi tiết rebuttal và bằng chứng.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Vấn đề</th>
+<th>Bằng chứng cần có</th>
+<th>Cách xử lý sau nghiên cứu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vì sao cần một mô hình phân phối phức tạp?</td>
+<td>So cùng expert với một tâm, covariance chung và prompt lookup</td>
+<td>Đặt Mahalanobis làm nền, chỉ giữ cơ chế phức tạp khi có lợi ích đo được</td>
+</tr>
+<tr>
+<td>Nếu task chồng lấn, router dựa vào gì?</td>
+<td>Cùng nội dung với yêu cầu khác, cùng yêu cầu với cách viết khác</td>
+<td>Tách ID dataset, họ expert hợp lệ và đáp án cuối</td>
+</tr>
+<tr>
+<td>Huấn luyện mới giúp ở đâu?</td>
+<td>Oracle task ID, tự route, đối chứng xáo, backbone và head</td>
+<td>Xem xét giá trị của lịch sử ở đầu ra và trong quá trình học</td>
+</tr>
+<tr>
+<td>Khi tăng task, ngân sách có công bằng?</td>
+<td>Số tham số, số lần forward, chi phí chọn nguồn, đường học và seed</td>
+<td>Không nhận khả năng mở rộng từ kết quả O4 ngắn</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="Phu_luc/output/proposal_cl/ACL_review.md">ACL_review.md</a> là phản biện mô phỏng cho đề xuất kế thừa về sau. Nó không phải quyết định chính thức của ACL. Các đánh giá bổ sung trong thư mục Claude được giữ như phản biện độc lập, không nhập vào trung bình các lượt chạy của dự án.</p>
+<h2>Đọc lại AP của O4</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Router</th>
+<th style="text-align:right">Expert Base</th>
+<th style="text-align:right">Expert Full</th>
+<th style="text-align:right">Full trừ Base</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prototype L2</td>
+<td style="text-align:right">76,42</td>
+<td style="text-align:right">80,70</td>
+<td style="text-align:right">+4,28</td>
+</tr>
+<tr>
+<td>SigRoute</td>
+<td style="text-align:right">80,23</td>
+<td style="text-align:right">81,47</td>
+<td style="text-align:right">+1,24</td>
+</tr>
+<tr>
+<td>Cấp đúng task</td>
+<td style="text-align:right">80,38</td>
+<td style="text-align:right">81,56</td>
+<td style="text-align:right">+1,18</td>
+</tr>
+</tbody>
+</table></div>
+<p>Đổi L2 sang SigRoute giúp +3,81 điểm với expert Base, còn +0,77 với expert Full. Không được cộng hai hiệu ứng đo ở các điều kiện khác nhau. Khi giữ SigRoute và thay Base bằng Full, khoảng cách tới oracle thu hẹp từ 0,15 xuống 0,09. Từ các số đã làm tròn, 1,24 điểm tăng gồm 1,18 điểm còn hiện diện khi biết task và 0,06 điểm thu hẹp khoảng cách với oracle. Đây là phép phân tích số học. Để quy 1,18 cho KD hay chuyển giao, cần cô lập từng thành phần huấn luyện. Các thí nghiệm 128 mẫu sau đó không trực tiếp tái lập chênh AP toàn chuỗi này.</p>
+<h2>Sáu lỗi Mahalanobis thực sự giới hạn điều gì?</h2>
+<p><a href="Phu_luc/output/gap_audit/README.md">Kiểm toán Long Sequence</a> phân biệt ba mẫu số.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Phép đo</th>
+<th>Kết quả</th>
+<th>Phạm vi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dự đoán ngoài fold trên train</td>
+<td>Một tâm với covariance chung sai 6/55.650. OAS với 128 mẫu sai 12/55.650</td>
+<td>Không được ghi như lỗi trên test chính thức</td>
+</tr>
+<tr>
+<td>Giải mã thật, prompt gốc</td>
+<td>Mahalanobis một tâm sai 0/720 ID và đạt 605/720 EM, bằng cấp đúng ID</td>
+<td>48 câu mỗi task, cùng checkpoint</td>
+</tr>
+<tr>
+<td>Tra mẫu câu của dữ liệu gốc</td>
+<td>Đúng 70.861/70.861 ở Long Sequence, 1.197/1.197 ở SuperNI</td>
+<td><a href="Phu_luc/output/prompt_audit/README.md">Tra chuỗi trước tokenization</a>, COPA nhận phần còn lại, không đo AP mới</td>
+</tr>
+</tbody>
+</table></div>
+<p>Đây là bằng chứng benchmark có tín hiệu rất dễ khai thác. Nó chưa xác nhận mạng chỉ đọc instruction. Trong <a href="Phu_luc/output/acl_revision/README.md">can thiệp prompt</a>, cắt instruction chỉ khi chấm làm số lỗi Mahalanobis tăng từ 0 lên 119/720. Khi bỏ ở cả lúc fit và chấm, lỗi còn 17/720. Khác biệt giữa hai điều kiện còn bao gồm dịch chuyển phân phối đầu vào. Phần thân câu có thể chứa cấu trúc, chủ đề, tên trường, độ dài và cả yêu cầu.</p>
+<p>Trong 384 lượt cho cùng 192 nội dung với hai yêu cầu trả lời khác nhau, router T5 một tâm chỉ chọn đúng họ đáp án 205/384, đúng EM 151/384 và chỉ 10/192 nội dung được trả lời đúng ở cả hai yêu cầu. Đây là can thiệp chẩn đoán có chủ đích. Không dùng tỷ lệ này thay cho kết quả trên benchmark tự nhiên.</p>
+<h2>Vì sao chưa thể chọn attention hay hình học làm đóng góp?</h2>
+<p>Nếu trong train mỗi yêu cầu chỉ đi cùng một miền, quy tắc theo yêu cầu và quy tắc theo miền có thể khớp hoàn toàn dữ liệu quan sát. Khi chúng bất đồng, chỉ có task ID không xác định duy nhất quy tắc cần học. Đây là vấn đề nhận dạng được giả thuyết, còn gọi là H0 trong các ghi chú. Nó cũng có thể xuất hiện khi học chung. Yếu tố riêng của CL là liệu tín hiệu học được ở các task trước còn chuyển được khi đã mất dữ liệu cũ.</p>
+<p>Tách ba câu hỏi. Thông tin có còn trong biểu diễn không? Scorer có dùng đúng thông tin không? Khi chấm sai, expert được chọn có thực sự trả lời kém hơn không? Cùng một vector gộp vẫn có thể chứa cả dấu hiệu miền lẫn yêu cầu. Attention có cùng quy tắc chấm cho từng hàng cũng bất biến khi chỉ hoán vị các hàng và mask tương ứng. Vì thế một ví dụ chỉ thay thứ tự hàng không chứng minh attention mạnh hơn mean. Mahalanobis có thể khuếch đại dấu hiệu miền nếu nó ổn định trong từng task.</p>
+<p>Phản biện <a href="Phu_luc/output/proposal_cl/claude%20review/turn2/Danh_gia_phan_bien_identifiability.md">turn 2</a> cho thấy gộp attention có dữ liệu đối chứng đạt 95,8% so với mean 38,0% trên câu ghép của task mới. Nhưng 32 token đầu có thể giải hết khi chỉ dẫn luôn đứng đầu. Kết quả này còn nhạy với cách viết lại. Cần giữ nó như bằng chứng về sự phụ thuộc giao thức. Xem <a href="Phu_luc/output/representation_review/README.md">kiểm tra biểu diễn</a> và <a href="Phu_luc/output/request_routing/results.md">năm phép thử</a>.</p>
+<h2>Thử lại trên benchmark tự nhiên</h2>
+<p>Điểm cuối chuỗi sau khi chọn nhóm và áp dụng head thống kê, trung bình năm chuỗi. Mỗi E/F/G trung bình thêm ba seed trong mỗi chuỗi. Nguồn là <a href="Phu_luc/output/routing_ah/README.md">A–H và đối chứng J</a>. Bộ mã hóa T5-Large đóng băng, không có LoRA sinh văn bản trong phép thử này.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Phương pháp</th>
+<th style="text-align:right">BANKING77</th>
+<th style="text-align:right">CLINC150</th>
+<th style="text-align:right">FewRel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B · Mean và Mahalanobis</td>
+<td style="text-align:right">90,67</td>
+<td style="text-align:right">95,23</td>
+<td style="text-align:right">67,09</td>
+</tr>
+<tr>
+<td>E · Attention học ở task 1 rồi khóa</td>
+<td style="text-align:right">88,27</td>
+<td style="text-align:right">90,89</td>
+<td style="text-align:right">74,57</td>
+</tr>
+<tr>
+<td>F · Cập nhật attention tuần tự</td>
+<td style="text-align:right">79,53</td>
+<td style="text-align:right">85,38</td>
+<td style="text-align:right">71,09</td>
+</tr>
+<tr>
+<td>G · Học lại attention trên train đã mở</td>
+<td style="text-align:right">88,13</td>
+<td style="text-align:right">90,87</td>
+<td style="text-align:right">74,22</td>
+</tr>
+<tr>
+<td>J · Logistic học chung trên mean</td>
+<td style="text-align:right">92,46</td>
+<td style="text-align:right">96,39</td>
+<td style="text-align:right">71,18</td>
+</tr>
+<tr>
+<td>H · Biết task ID</td>
+<td style="text-align:right">98,18</td>
+<td style="text-align:right">99,52</td>
+<td style="text-align:right">93,70</td>
+</tr>
+</tbody>
+</table></div>
+<p>Oracle được thu hẹp tập ứng viên. Chênh lệch với oracle không phải phần có thể lấy lại bằng một router tốt hơn. J cũng chỉ là đối chứng tuyến tính trên mean. Hai bộ intent ủng hộ cách đọc cố định. Với FewRel, nối hai span theo vai trò cải thiện 14,53 điểm so với B. Trong phép chọn view có điều kiện, lợi ích của việc biết thêm đối thủ so với luôn dùng hai span chỉ 0,013 điểm. Các phép đo này dùng mẫu số khác nhau.</p>
+<p><strong>Quyết định.</strong> Giữ Mahalanobis như đối chứng ở O4. Muốn mở lại nhánh routing, cần dữ liệu chuẩn mà quy tắc đơn giản thất bại, lỗi route thực sự làm giảm chất lượng đầu ra và phương pháp mới cải thiện trên câu tự nhiên chưa nhìn thấy. Đưa các nghiên cứu về biểu diễn đối thủ, attention động và bản chất ngôn ngữ học sang phụ lục.</p>
+<footer><a href="01_SigRoute_va_routing.md">Bản Markdown</a><a href="#c0">Về mục lục ↑</a></footer></section><section id="c2"><header>CHƯƠNG 02 <span> / </span>  T5-LARGE &amp; LoRA</header><h1>Từ distillation đến tái sử dụng LoRA</h1>
+<h2>1. Có cần đúng teacher cho từng câu?</h2>
+<p>Knowledge distillation (KD) cho student học thêm từ phân bố đầu ra của teacher. Ba đợt thí nghiệm lần lượt kiểm tra cách chọn teacher, cách chọn mẫu và phần đóng góp của teacher đã học nhãn nguồn.</p>
+<p><strong>A–G.</strong> Trên Amazon, RTE và MultiRC, mỗi task có 128 mẫu học và 192 câu chấm. Metric là EM khi cấp đúng task. Một lượt thăm dò chưa đủ để xếp hạng thuật toán.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Nhánh</th>
+<th style="text-align:right">Amazon</th>
+<th style="text-align:right">RTE</th>
+<th style="text-align:right">MultiRC</th>
+<th style="text-align:right">Trung bình</th>
+<th style="text-align:right">Số đúng trên 576</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · CE</td>
+<td style="text-align:right">41,15</td>
+<td style="text-align:right">79,69</td>
+<td style="text-align:right">72,40</td>
+<td style="text-align:right">64,41</td>
+<td style="text-align:right">371</td>
+</tr>
+<tr>
+<td>B · Geometry</td>
+<td style="text-align:right">40,10</td>
+<td style="text-align:right">80,21</td>
+<td style="text-align:right">70,83</td>
+<td style="text-align:right">63,72</td>
+<td style="text-align:right">367</td>
+</tr>
+<tr>
+<td>C · B + KD backbone đã cân hệ số</td>
+<td style="text-align:right">42,19</td>
+<td style="text-align:right">81,77</td>
+<td style="text-align:right">71,35</td>
+<td style="text-align:right">65,10</td>
+<td style="text-align:right">375</td>
+</tr>
+<tr>
+<td>D · B + nguồn cũ ngẫu nhiên</td>
+<td style="text-align:right">45,31</td>
+<td style="text-align:right">80,73</td>
+<td style="text-align:right">71,35</td>
+<td style="text-align:right">65,80</td>
+<td style="text-align:right">379</td>
+</tr>
+<tr>
+<td>E · B + nguồn cũ cố định</td>
+<td style="text-align:right">41,15</td>
+<td style="text-align:right">80,73</td>
+<td style="text-align:right">70,31</td>
+<td style="text-align:right">64,06</td>
+<td style="text-align:right">369</td>
+</tr>
+<tr>
+<td>F · B + KD SigRoute</td>
+<td style="text-align:right">48,96</td>
+<td style="text-align:right">80,73</td>
+<td style="text-align:right">72,92</td>
+<td style="text-align:right">67,53</td>
+<td style="text-align:right">389</td>
+</tr>
+<tr>
+<td>G · B + xáo teacher của F</td>
+<td style="text-align:right">49,48</td>
+<td style="text-align:right">81,77</td>
+<td style="text-align:right">71,88</td>
+<td style="text-align:right">67,71</td>
+<td style="text-align:right">390</td>
+</tr>
+</tbody>
+</table></div>
+<p>F thêm ròng 22 câu so với B. G thêm 23. Kết quả chưa cho thấy chọn đúng teacher cho từng câu bằng SigRoute là điều kiện tạo ra lợi ích. <a href="Phu_luc/output/ag128/README.md">Thiết kế và kết quả A–G</a></p>
+<p><strong>Tỷ lệ câu nhận KD.</strong> Giữ Yelp làm teacher, thay tỷ lệ mẫu Amazon nhận KD, kiểm soát tổng trọng số ở các nhánh có KD. Có 40 student, năm seed trên cùng bộ học và hai tập chấm rời nhau. 0% và 100% là hai mốc dùng chung.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Tỷ lệ</th>
+<th style="text-align:right">Random trên tập cũ</th>
+<th style="text-align:right">SigRoute trên tập cũ</th>
+<th style="text-align:right">Random trên tập mới</th>
+<th style="text-align:right">SigRoute trên tập mới</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0%</td>
+<td style="text-align:right">44,79</td>
+<td style="text-align:right">44,79</td>
+<td style="text-align:right">46,25</td>
+<td style="text-align:right">46,25</td>
+</tr>
+<tr>
+<td>25%</td>
+<td style="text-align:right">47,08</td>
+<td style="text-align:right">47,60</td>
+<td style="text-align:right">48,13</td>
+<td style="text-align:right">47,08</td>
+</tr>
+<tr>
+<td>50%</td>
+<td style="text-align:right">46,56</td>
+<td style="text-align:right">46,04</td>
+<td style="text-align:right">49,90</td>
+<td style="text-align:right">47,08</td>
+</tr>
+<tr>
+<td>75%</td>
+<td style="text-align:right">46,15</td>
+<td style="text-align:right">46,35</td>
+<td style="text-align:right">45,94</td>
+<td style="text-align:right">48,96</td>
+</tr>
+<tr>
+<td>100%</td>
+<td style="text-align:right">45,83</td>
+<td style="text-align:right">45,83</td>
+<td style="text-align:right">48,13</td>
+<td style="text-align:right">48,13</td>
+</tr>
+</tbody>
+</table></div>
+<p>Không thấy ưu thế ổn định của SigRoute. Chọn ngẫu nhiên 50% là đối chứng đơn giản cho vòng kế tiếp. Mức này chưa được chứng minh tối ưu. <a href="Phu_luc/output/yelp_amazon/README.md">Kết quả và độ lệch giữa seed</a></p>
+<p><strong>Teacher thật so với backbone.</strong> Dùng năm bộ Amazon rời nhau × ba seed, cùng 64/128 câu nhận KD, 384 câu chấm mới. Không KD đạt 41,94%, backbone 39,95%, Yelp 43,28%. Lợi thế 3,33 điểm của Yelp so với backbone bao gồm cả việc backbone thấp hơn không KD 1,99 điểm. So không KD, Yelp thêm 1,34 điểm, khoảng bootstrap theo bộ, seed và câu từ −4,03 đến +6,22. Xáo logits giữa những câu <strong>cùng nhãn</strong> vẫn đạt 43,63%. Kết quả tương thích với tín hiệu cấp lớp, regularization hoặc cả hai. <a href="Phu_luc/output/amazon_teacher/README.md">Đối chứng teacher</a></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Phép xáo</th>
+<th>Yếu tố bị phá</th>
+<th>Yếu tố giữ lại</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A–G</td>
+<td>Liên kết ví dụ với danh tính teacher trong F</td>
+<td>Các teacher đã huấn luyện</td>
+</tr>
+<tr>
+<td>KD trên Amazon</td>
+<td>Liên kết câu với logits trong cùng lớp</td>
+<td>Tín hiệu cấp nhãn và teacher thật</td>
+</tr>
+<tr>
+<td>Kiểm định bốn cặp</td>
+<td>Liên kết input với nhãn khi huấn luyện nguồn</td>
+<td>Input, tần suất nhãn, khởi tạo và thứ tự batch</td>
+</tr>
+</tbody>
+</table></div>
+<p>Không dùng kết quả của một phép xáo để trả lời câu hỏi của phép khác. Không có bằng chứng để quy toàn bộ 1,18 AP trong bài cũ cho riêng regularization hoặc chuyển giao.</p>
+<h2>2. Tận dụng trực tiếp nguồn cũ mạnh đến đâu?</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Thí nghiệm</th>
+<th>Kết quả</th>
+<th>Bài học</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="Phu_luc/output/o4_direct/README.md">105 cặp hợp lệ theo thứ tự O4</a></td>
+<td>Chỉ Yelp → Amazon vượt LoRA học 128 mẫu khi sinh tự do, 64,06 so với 45,14</td>
+<td>Gọi expert trực tiếp không tổng quát trên chuỗi</td>
+</tr>
+<tr>
+<td><a href="Phu_luc/output/o4_readout/README.md">Bốn mức thích nghi</a></td>
+<td>14 đích sau MNLI. Sinh tự do 20,53, buộc chọn 60,13, residual head 71,90, LoRA mới 70,82</td>
+<td>Biết tập nhãn và học bộ đọc có giá trị lớn. Nguồn cũ chưa cân bằng ngân sách</td>
+</tr>
+<tr>
+<td><a href="Phu_luc/output/o4_sequential/README.md">Một LoRA MNLI</a></td>
+<td>Residual head 64,54, linear 66,47, LoRA riêng 70,82</td>
+<td>Một biểu diễn duy nhất chưa đủ. DBpedia và Yahoo đóng góp lớn vào thiếu hụt của linear</td>
+</tr>
+<tr>
+<td><a href="Phu_luc/output/cl_axis/README.md">Đổi vị trí đọc backbone</a></td>
+<td>Chọn encoder hoặc decoder gốc đạt 71,00. Thêm decoder MNLI đạt 71,44</td>
+<td>Phải so với backbone có cách đọc phù hợp</td>
+</tr>
+<tr>
+<td><a href="Phu_luc/output/acquisition/README.md">Pool LoRA nguồn 128 mẫu</a></td>
+<td>Chọn giữa backbone và nguồn đạt 73,23 so với 71,00. Bỏ bốn task sentiment, hiệu còn +0,91, khoảng từ −0,88 tới +2,58</td>
+<td>Nguồn được chọn với trợ giúp của checkpoint ngân sách lớn, chưa phải truy hồi online sạch</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ở phép bốn mức, nguồn được chọn trong prefix O4 bằng 32 câu train đích. Ba mức đầu giữ cùng nguồn. Trên 11 đích mà expert buộc chọn còn kém LoRA mới, head thu hẹp 93,06% chênh lệch trung bình. Nếu giới hạn mỗi task chỉ được ghi nhận tới khi bắt kịp LoRA, tỷ lệ còn 78,00%. Không suy ra mọi task đều chỉ cần head.</p>
+<h3>Vì sao cùng tên Yelp → Amazon lại có nhiều con số?</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Con số</th>
+<th>Nguồn và tập chấm</th>
+<th>Cách hiểu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>57,55</td>
+<td>Expert Yelp trong nghiên cứu teacher, tập chấm mới 384 câu</td>
+<td>EM của teacher. Student KD là 43,28</td>
+</tr>
+<tr>
+<td>64,06</td>
+<td>Expert lịch sử trong khảo sát O4, 192 câu</td>
+<td>EM sinh tự do. Expert cũ có thể học nhiều hơn 128 câu</td>
+</tr>
+<tr>
+<td>56,25</td>
+<td>Nguồn 128 câu, hai seed trong kiểm định bốn cặp</td>
+<td>Forced ở bước 0. Greedy chuẩn là 55,99</td>
+</tr>
+<tr>
+<td>59,64</td>
+<td>Chính nguồn 128 câu, thêm head học 128 nhãn đích</td>
+<td>Forced sau thích nghi đầu ra</td>
+</tr>
+</tbody>
+</table></div>
+<p>Đơn vị đều là %, nhưng thay đổi ngân sách, checkpoint, tập chấm hoặc quy tắc dự đoán. Chỉ tính chênh lệch trong cùng giao thức.</p>
+<h2>3. Pilot Yelp → SST-2 và vấn đề khởi tạo</h2>
+<p><a href="Phu_luc/output/proposal_cl/lora_mechanism/README.md">Pilot ba seed</a> kiểm tra sao chép LoRA và các nhóm module.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Khởi tạo</th>
+<th style="text-align:right">EM bước 8</th>
+<th style="text-align:right">Forced bước 8</th>
+<th style="text-align:right">Ngoài bộ nhãn bước 8</th>
+<th style="text-align:right">EM bước 32</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Độc lập</td>
+<td style="text-align:right">24,31</td>
+<td style="text-align:right">71,53</td>
+<td style="text-align:right">71,18</td>
+<td style="text-align:right">91,15</td>
+</tr>
+<tr>
+<td>MNLI toàn bộ</td>
+<td style="text-align:right">21,88</td>
+<td style="text-align:right">85,24</td>
+<td style="text-align:right">76,56</td>
+<td style="text-align:right">88,89</td>
+</tr>
+<tr>
+<td>Yelp toàn bộ</td>
+<td style="text-align:right">94,10</td>
+<td style="text-align:right">93,92</td>
+<td style="text-align:right">0,00</td>
+<td style="text-align:right">91,32</td>
+</tr>
+<tr>
+<td>Chỉ encoder Yelp</td>
+<td style="text-align:right">90,28</td>
+<td style="text-align:right">90,45</td>
+<td style="text-align:right">0,00</td>
+<td style="text-align:right">89,93</td>
+</tr>
+<tr>
+<td>Chỉ cross-attention Yelp</td>
+<td style="text-align:right">84,72</td>
+<td style="text-align:right">85,07</td>
+<td style="text-align:right">0,35</td>
+<td style="text-align:right">92,01</td>
+</tr>
+<tr>
+<td>Chỉ decoder self-attention Yelp</td>
+<td style="text-align:right">82,99</td>
+<td style="text-align:right">82,81</td>
+<td style="text-align:right">0,00</td>
+<td style="text-align:right">92,01</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ở bước 8, Yelp hơn học độc lập 69,79 điểm EM. Khi buộc chọn chỉ còn +22,40 theo số chưa làm tròn, so với MNLI là +8,68. Bước 32 còn +0,17, khoảng theo câu từ −2,26 đến +2,60. AUC của điểm Good trừ Bad ở token đầu đã đạt 96,60 trước khi học SST-2, trong khi greedy chưa sinh Good/Bad ở token đầu. Xếp hạng, chọn đúng nhãn và sinh một chuỗi hợp lệ là ba tiêu chí khác nhau.</p>
+<p><strong>Vì sao tạm bỏ cách mượn riêng A?</strong> Trên 45 checkpoint O4, độ chồng không gian hàng A của hai task khác nhau cùng seed đạt 97,14%, còn cùng task khác seed chỉ 1,01%. Chuyển riêng A của Yelp đạt EM cuối 89,41 so với 90,80 của ngẫu nhiên cùng phổ và 90,80 của MNLI. Không đủ bằng chứng đồng nhất không gian A với năng lực ngữ nghĩa.</p>
+<p><strong>Vì sao chưa định vị được “tầng lưu cảm xúc”?</strong> Đạo hàm cục bộ của thay đổi logit gợi ý phép chiếu Q ở encoder. Khi bỏ Q tầng 1–8 của Yelp, AUC vẫn đạt 96,26 so với 96,60 khi bật toàn bộ. Chỉ bật nhóm đó đạt 77,06. Vị trí nhạy với nhiễu nhỏ chưa chắc là thành phần bắt buộc của hành vi toàn mạng.</p>
+<p><strong>Quyết định sau pilot.</strong> Chuyển từ câu hỏi về tốc độ đạt EM trên một đích sang kiểm định ngân sách mẫu trên bốn cặp. Đưa nguồn xáo nhãn, nguồn khác họ, nguồn dùng trực tiếp và expert cũ kèm head vào cùng phép thử. Phân rã loss chỉ phục vụ chẩn đoán.</p>
+<footer><a href="02_Tu_KD_den_LoRA.md">Bản Markdown</a><a href="#c0">Về mục lục ↑</a></footer></section><section id="c3"><header>CHƯƠNG 03 <span> / </span>  T5-LARGE &amp; LoRA</header><h1>Kiểm định trên bốn cặp LoRA</h1>
+<p><a href="Phu_luc/output/proposal_cl/transfer4/plan.md">Thiết kế khóa trước khi chấm</a> · <a href="Phu_luc/output/proposal_cl/transfer4/design.json">ID mẫu, hạt giống và hash</a> · <a href="Phu_luc/output/proposal_cl/transfer4/addenda.md">Phép kiểm tra phụ</a></p>
+<h2>Biến can thiệp</h2>
+<p>T5-Large trên MLX bfloat16. Giữ nguyên backbone. LoRA cho q và v ở 144 phép chiếu, rank 8, hệ số nhân 4, tức α = 32. Mỗi bộ A và B có tổng cộng 2.359.296 tham số. Mỗi cặp là một phép thử tại thời điểm task đích xuất hiện trong O4. Nguồn do người làm thí nghiệm chỉ định trước. Bốn phép thử không ghép thành một lần huấn luyện liên tục. Ví dụ, Yelp làm nguồn cho Amazon là LoRA độc lập trên 128 mẫu Yelp trong kho O4, không phải kết quả của nhánh IMDb → Yelp.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Đích</th>
+<th>Nguồn giả thuyết</th>
+<th>Nguồn khác họ</th>
+<th>Ánh xạ nhãn trong phiên bản O4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amazon</td>
+<td>Yelp</td>
+<td>MNLI</td>
+<td>Cùng năm mức cảm xúc</td>
+</tr>
+<tr>
+<td>RTE</td>
+<td>MNLI</td>
+<td>WiC</td>
+<td>Ba nhãn xuống hai, O4 dùng contradiction cho nhãn âm của RTE</td>
+</tr>
+<tr>
+<td>CB</td>
+<td>MNLI</td>
+<td>WiC</td>
+<td>Cùng ba chuỗi nhãn NLI</td>
+</tr>
+<tr>
+<td>Yelp</td>
+<td>IMDb</td>
+<td>MNLI</td>
+<td>Good/Bad sang năm mức cảm xúc</td>
+</tr>
+</tbody>
+</table></div>
+<p>WiC đến sau CB nên chỉ là đối chứng ngoại tuyến cho CB. Không dùng WiC trong tập ứng viên định tuyến CB. Cùng số mẫu và bước không bảo đảm cùng lượng thông tin, độ khó, độ dài hay chi phí token. Các nguồn khác họ còn khác cả từ vựng đầu ra và phân bố đầu vào.</p>
+<p>Nguồn thật dùng lại checkpoint và log từ <a href="Phu_luc/output/o4_direct">o4_direct</a>. Nguồn xáo nhãn trong <a href="Phu_luc/output/proposal_cl/transfer4/shuffle.py">shuffle.py</a> hoán vị <em>câu trả lời giữa các ví dụ</em> một lần trong từng seed. Giữ nguyên các input, khởi tạo, histogram nhãn, thứ tự batch, chế độ dropout, quy tắc trọng số B, 128 mẫu và 32 bước. Kiểm tra SHA, khởi tạo và danh sách chỉ số theo bước. Nhãn trùng do ngẫu nhiên được giữ lại, thứ tự hoán vị có trong các tệp shuffle_*.json. Đây là phép phá liên kết có hệ thống giữa x và y, khác với đổi tên lớp bằng một song ánh. Độ dài chuỗi nhãn thay đổi theo batch và có thể làm thay đổi mặt nạ dropout thực tế. Một nguồn thật và một hoán vị cho mỗi seed. Không có nhiều lượt rút tập nguồn. Đích không dùng lại dữ liệu nguồn.</p>
+<ul>
+<li><strong>ind</strong> khởi tạo A ngẫu nhiên, B bằng 0.</li>
+<li><strong>related, other, shuffle</strong> chép nguyên hai thừa số A và B sang một bản riêng, đặt lại Adam, cập nhật cả hai bằng dữ liệu đích. Không sửa checkpoint cũ.</li>
+<li><strong>direct_related, direct_other, direct_shuffle, direct_base</strong> áp trực tiếp lên đầu vào đích ở bước 0. Với forced, danh sách đáp án là của đích. Các giá trị này được lặp ở từng ngân sách để tiện ghép cặp, không phải lần train mới.</li>
+<li><strong>head</strong> cố định nguồn thật. Với mỗi lớp, cộng một hàm tuyến tính có bias của trạng thái decoder tại token mở đầu vào log xác suất cả chuỗi nhãn. Tối ưu multinomial NLL với L2. Theo o4_readout, chọn L2 bằng CV ba fold trên chính N mẫu đích, chọn cả khả năng không sửa gì. Các mức L2 hữu hạn từ 1 đến 10⁻⁵, chia 10 sau mỗi mức. Dùng 3 fold phân tầng với seed tương ứng. Khi lớp hiếm có dưới 3 mẫu, một số fold thiếu lớp và đầu ra vẫn có đầy đủ lớp. Không đọc nhãn test khi chọn. Head có K × 1.025 tham số. Đây là baseline phân loại, có chi phí tính điểm từng nhãn và nhiều lần khớp head, không có khả năng sinh tự do.</li>
+<li><strong>linear</strong> chỉ dùng trạng thái decoder, <strong>scores</strong> chỉ dùng vector log xác suất các lớp để hiệu chỉnh chính vector đó. Các tiền tố base_ và shuffle_ áp cùng thuật toán lên backbone và nguồn xáo. Không lấy kết quả cao nhất giữa các biến thể làm đối chứng chính.</li>
+</ul>
+<h2>Dữ liệu và ngân sách</h2>
+<p>Dùng các bản chia và prompt O4 trong <a href="Phu_luc/output/o4_direct/lock.py">lock.py</a>. Hai lượt rút mới từ train đích, mỗi lượt 128 input duy nhất. Loại trùng nội dung chuẩn hóa với test và support nguồn, kiểm tra token trùng trong task. Hai lượt rút không trùng nhau trừ CB có 250 câu train và trùng 6. Trong mỗi lượt rút, hoán vị sao cho 16 mẫu đầu chứa mọi lớp. Vì vậy kết quả ở N nhỏ có điều kiện phủ nhãn. Không đánh đồng với trường hợp lấy tùy ý 16 câu chưa biết nhãn. Kết hợp đủ hai lượt rút với hai seed 7 và 27. Seed gắn với checkpoint nguồn, hoán vị, khởi tạo, bộ sinh số ngẫu nhiên lúc học và fold cho head. Bốn tổ hợp tái sử dụng cả câu test và một phần nguồn.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th style="text-align:right">Số câu đích</th>
+<th style="text-align:right">Số epoch</th>
+<th style="text-align:right">Số bước</th>
+<th style="text-align:right">Lượt trình bày ví dụ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">16</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">32</td>
+</tr>
+<tr>
+<td style="text-align:right">32</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">64</td>
+</tr>
+<tr>
+<td style="text-align:right">64</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">64</td>
+</tr>
+<tr>
+<td style="text-align:right">64</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">128</td>
+</tr>
+<tr>
+<td style="text-align:right">128</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">256</td>
+</tr>
+</tbody>
+</table></div>
+<p>Dữ liệu lồng nhau, mỗi mốc hai epoch chỉ học đúng N câu. Epoch đầu học các khối 16, 16, 32, 64 theo thứ tự. Trong mỗi khối sắp theo độ dài rồi xáo các batch. Tách bản sao cả trọng số lẫn trạng thái optimizer ở mỗi N để học epoch thứ hai trên đúng tiền tố đó. Nhánh tiếp tục lên N cao hơn xuất phát từ epoch đầu. Do đó các mốc hai epoch là các lần khớp ở những ngân sách khác nhau, không phải checkpoint liên tiếp của một quỹ đạo. Hai mốc trên 64 câu thuộc một quỹ đạo. 32 × 2 và 64 × 1 cùng số bước nhưng khác cả độ đa dạng lẫn thứ tự batch.</p>
+<p>Đích dùng CE trung bình theo token trong mỗi câu rồi theo batch, batch 8, dropout 0,1, Adam với tốc độ học A/B là 0,0003/0,0024, clip norm 1. Không KD, không trọng số B để tránh dùng thông tin từ mẫu chưa cấp. Vì vậy đây là mở rộng có đối chứng, không so trực tiếp mức tuyệt đối với pilot SST-2. Cấu hình tối ưu giống nhau giữa các nhánh, chưa có sweep riêng cho warm start.</p>
+<h2>Cách đo</h2>
+<p>Mỗi lớp ứng với một chuỗi token chuẩn gồm EOS. Điểm là tổng log xác suất chuỗi, không chia độ dài. Mọi ứng viên một task có cùng kích thước tensor decoder, bỏ phần đệm khi chấm. Greedy kiểm tra mọi token có thắng argmax theo tiền tố chuẩn hay không. Bởi tính nhân quả, chỉ khi thắng ở toàn bộ vị trí thì greedy mới sinh đúng chuỗi đó. Không sinh câu tự do rồi chuẩn hóa chữ hoa hay dấu câu. Một chuỗi khác cách viết nhưng cùng nghĩa bị tính ngoài bộ chuẩn. Forced chọn điểm cao nhất trong tập chuỗi chuẩn. So head với LoRA bằng forced. Thống kê AUC lấy trung bình không trọng số trên từng cặp lớp, dùng chênh lệch hai log xác suất trên câu thuộc một trong hai lớp. AUC ít nhạy với bias cố định theo lớp nhưng không đảm bảo chọn đúng đáp án.</p>
+<p>Gọi Z là tổng xác suất của các chuỗi chuẩn. NLL trên nhãn thật bằng −log Z cộng NLL có điều kiện khi đáp án thuộc bộ chuẩn. Trong CSV, hai phần lần lượt là format_nll và cond_nll, đơn vị nat/câu. Phần đầu đo khối lượng xác suất của bộ nhãn. Phần sau vẫn chịu tác động của prior, độ dài và hiệu chỉnh. Không diễn giải hai phần như hai cơ chế thần kinh độc lập.</p>
+<p>Router dùng masked mean encoder T5 tắt adapter, một tâm mỗi task, hiệp phương sai chung OAS của các residual đã trừ tâm lớp, prior đều. Ước lượng từ 128 câu cho mỗi task trước và N câu đích. Mọi nhánh dùng chung quyết định router. Khi đi sai, lấy đầu ra thật của LoRA cũ ở seed đó. routed_emit dùng greedy chuẩn cho LoRA và quyết định phân loại cho head khi đi đúng. routed_forced vẫn cung cấp danh sách lớp thật kể cả khi route sai, chỉ dùng để chẩn đoán. Không có kết luận về BWT hay forgetting cuối chuỗi từ phép thử lúc task đến.</p>
+<h2>Tiêu chí quyết định và giới hạn thống kê</h2>
+<p>Câu hỏi chính là liệu warm start từ nguồn thật có thắng cả LoRA độc lập, warm start từ chính nguồn bị xáo nhãn và nguồn thật đóng băng kèm head, trên <strong>cả Amazon lẫn RTE</strong>, ở 128 mẫu sau 32 bước. Đây là điều kiện xét hướng nghiên cứu, không phải kiểm định ý nghĩa thống kê. CB và Yelp kiểm tra phạm vi. Nguồn khác họ và dùng trực tiếp giúp giải thích cơ chế.</p>
+<p>Mỗi task có hai bộ train × hai seed. Do dùng lại câu test và cùng tập nguồn, bốn tổ hợp không độc lập. Phân tích lấy chênh lệch trên từng câu trong cùng tổ hợp, trung bình bốn tổ hợp theo câu, rồi bootstrap lại câu 10.000 lần. Khoảng 95% phản ánh thành phần biến thiên của câu test trong điều kiện này. Nó không bao gồm thay đổi tập nguồn, support đích, seed huấn luyện hay chọn task khác. Không hiệu chỉnh nhiều so sánh.</p>
+<p>Ba loại kết quả cần đọc riêng.</p>
+<ol>
+<li><strong>Đã khóa.</strong> So các nhánh, mốc mẫu, greedy chuẩn, forced, NLL và định tuyến ở thời điểm task đến.</li>
+<li><strong>Bổ sung.</strong> Head trên backbone, nguồn xáo, biến thể linear và scores. Không chọn biến thể có điểm test cao nhất làm mốc chính.</li>
+<li><strong>Thăm dò sau khi xem kết quả.</strong> Đổi chéo h và z, kiểm tra 64 + 64 và đối chiếu 16 với 128 nhãn. Các phép này dùng lại test nên chỉ sinh giả thuyết.</li>
+</ol>
+<p>Việc chấm đã được sửa để mọi nhãn của một task dùng chung chiều dài tensor trước khi bỏ đệm. Lần chạy thử có kiểm tra greedy không nhất quán đã bị loại và toàn bộ nhánh đích được chạy lại. Xem <a href="Phu_luc/output/proposal_cl/transfer4/addenda.md">ghi chú thay đổi</a>.</p>
+<footer><a href="03_Giao_thuc.md">Bản Markdown</a><a href="#c0">Về mục lục ↑</a></footer></section><section id="c4"><header>CHƯƠNG 04 <span> / </span>  T5-LARGE &amp; LoRA</header><h1>Kết quả kiểm định trên bốn cặp</h1>
+<h2>1. Kiểm định chính theo review</h2>
+<p>Điểm % khi biết task và buộc chọn trong tập chuỗi nhãn chuẩn. Tập test O4 đã lọc, 192 câu mỗi task và 56 ở CB. Mỗi cột trung bình trên hai lượt rút đích × hai seed 7 và 27. Hai checkpoint nguồn thật dùng cùng một tập 128 câu cho mỗi task nguồn. Trực tiếp không huấn luyện trên đích, đã biết tập nhãn. Head dùng cùng nguồn thật đóng băng và học lớp đầu ra residual bằng đúng số mẫu đích. WiC xuất hiện sau CB, nên cột khác họ riêng CB là phép đối chiếu ngoại tuyến.</p>
+<div class="tablewrap"><table class="dense">
+<thead>
+<tr>
+<th>Nguồn → đích</th>
+<th style="text-align:right">Độc lập</th>
+<th style="text-align:right">Cùng họ</th>
+<th style="text-align:right">Xáo nhãn nguồn</th>
+<th style="text-align:right">Khác họ</th>
+<th style="text-align:right">Trực tiếp</th>
+<th style="text-align:right">Head</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yelp → Amazon</td>
+<td style="text-align:right">44,92</td>
+<td style="text-align:right">56,12</td>
+<td style="text-align:right">48,96</td>
+<td style="text-align:right">50,91</td>
+<td style="text-align:right">56,25</td>
+<td style="text-align:right"><strong>59,64</strong></td>
+</tr>
+<tr>
+<td>MNLI → RTE</td>
+<td style="text-align:right">81,12</td>
+<td style="text-align:right">80,34</td>
+<td style="text-align:right">76,95</td>
+<td style="text-align:right">78,26</td>
+<td style="text-align:right">82,55</td>
+<td style="text-align:right"><strong>83,33</strong></td>
+</tr>
+<tr>
+<td>MNLI → CB</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">93,30</td>
+<td style="text-align:right">91,52</td>
+<td style="text-align:right">94,64</td>
+<td style="text-align:right">82,14</td>
+<td style="text-align:right">92,86</td>
+</tr>
+<tr>
+<td>IMDb → Yelp</td>
+<td style="text-align:right">43,88</td>
+<td style="text-align:right">40,62</td>
+<td style="text-align:right">42,32</td>
+<td style="text-align:right">49,09</td>
+<td style="text-align:right">40,36</td>
+<td style="text-align:right"><strong>60,29</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Điều kiện đã đặt là hơn độc lập, xáo nhãn và head trên <strong>cả Amazon lẫn RTE</strong>. Không cặp nào trong bốn cặp thắng cả ba đối chứng cùng lúc. Dấu của chênh lệch được tính trước khi làm tròn. Đơn vị sau đây là điểm phần trăm.</p>
+<ul>
+<li><strong>Yelp → Amazon</strong> thắng học độc lập +11,20 và thắng xáo nhãn +7,16 ở cả bốn tổ hợp. Nhưng so với gọi thẳng Yelp là −0,13, so với head là −3,52. Lợi ích lớn trước học độc lập chủ yếu đã có từ nguồn. Yelp ở đây học 128 mẫu nên không dùng con số 64,06 từ kho expert cũ làm mốc.</li>
+<li><strong>MNLI → RTE</strong> thấp hơn độc lập 0,78 và thấp hơn head 2,99. Head dẫn trong cả bốn tổ hợp. MNLI dùng trực tiếp đạt 82,55 khi buộc chọn, còn greedy chỉ 61,20 do 28,91% câu sinh ra ngoài bộ nhãn đích.</li>
+<li><strong>MNLI → CB</strong> cao hơn dùng trực tiếp 11,16 nhưng học độc lập cũng đạt 93,75. Cùng head trên T5 gốc đạt 93,75. Chưa cô lập được lợi ích thêm của MNLI ở ngân sách này.</li>
+<li><strong>IMDb → Yelp</strong> thấp hơn head 19,66, khoảng bootstrap theo câu từ −24,35 đến −15,10, thua cả bốn tổ hợp. Đây là cặp từ hai nhãn sang năm mức. Phân biệt được cảm xúc chưa bảo đảm sinh đúng mức đánh giá.</li>
+</ul>
+<p>Khoảng 95% theo câu cho cùng họ trừ head là [−7,68 đến +0,65] trên Amazon và [−6,12 đến +0,13] trên RTE. Hai khoảng đều chứa 0. Có cơ sở nói <strong>warm start chưa chứng minh ưu thế</strong>. Chưa đủ cơ sở tuyên bố head luôn tốt hơn trên tổng thể. Các khoảng có điều kiện trên đúng lượt train, không đo bất định khi thay nguồn, thay bộ nhãn hay đổi task. <a href="Phu_luc/output/proposal_cl/transfer4/paired.csv">Chênh lệch từng tổ hợp</a> · <a href="Phu_luc/output/proposal_cl/transfer4/deltas.csv">Tóm tắt ghép cặp</a>.</p>
+<h2>2. Có lặp lại hiệu ứng SST-2 không?</h2>
+<p>Bảng sau dùng cùng 96 câu test ở mọi mốc, riêng CB dùng 56. Mỗi ô là chênh lệch forced giữa cùng họ và đối chứng. Cột cuối dùng đúng các câu như cột đầu. Điểm của cột cuối vì vậy có thể khác bảng 1. Dữ liệu 16 câu đã có đủ nhãn theo thiết kế.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Cặp</th>
+<th style="text-align:right">16 so độc lập</th>
+<th style="text-align:right">16 so xáo</th>
+<th style="text-align:right">16 so trực tiếp</th>
+<th style="text-align:right">16 so head</th>
+<th style="text-align:right">128 so độc lập</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yelp → Amazon</td>
+<td style="text-align:right">+26,82</td>
+<td style="text-align:right">+24,48</td>
+<td style="text-align:right">−10,94</td>
+<td style="text-align:right">−10,94</td>
+<td style="text-align:right">+11,98</td>
+</tr>
+<tr>
+<td>MNLI → RTE</td>
+<td style="text-align:right">+20,31</td>
+<td style="text-align:right">+35,94</td>
+<td style="text-align:right">0,00</td>
+<td style="text-align:right">−1,04</td>
+<td style="text-align:right">−2,60</td>
+</tr>
+<tr>
+<td>MNLI → CB</td>
+<td style="text-align:right">+10,71</td>
+<td style="text-align:right">+36,16</td>
+<td style="text-align:right">+4,91</td>
+<td style="text-align:right">+1,34</td>
+<td style="text-align:right">−0,45</td>
+</tr>
+<tr>
+<td>IMDb → Yelp</td>
+<td style="text-align:right">+9,38</td>
+<td style="text-align:right">+5,73</td>
+<td style="text-align:right">−1,82</td>
+<td style="text-align:right">−16,41</td>
+<td style="text-align:right">−5,73</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Hiệu ứng đầu quá trình có khái quát trong bốn cặp khi mốc so là học từ đầu.</strong> Dấu dương vẫn còn khi buộc chọn. Ví dụ, ở 16 mẫu Amazon, học độc lập sinh ngoài bộ nhãn 79,17% trong khi cùng họ là 0%. Loại bỏ khả năng sinh ngoài bộ vẫn còn chênh 26,82 điểm. Nhưng chỉ CB vượt dùng trực tiếp ở mốc đó. Trong RTE và Amazon, một phần lớn ưu thế đã tồn tại ở bước 0. Đó là lý do cần tách khả năng dùng sẵn khỏi giá trị cập nhật.</p>
+<p><strong>Cùng 8 bước vẫn có thể cho kết luận khác.</strong> Trên RTE, 32 câu × 2 epoch cho lợi thế +0,78, còn 64 câu × 1 epoch cho +11,46. Nhánh độc lập thay đổi từ 81,51 xuống 70,31 trong khi cùng họ chỉ thay đổi từ 82,29 xuống 81,77. Số bước tiết kiệm không tự chuyển thành số nhãn tiết kiệm. Các phép so ngân sách chéo có trong <a href="Phu_luc/output/proposal_cl/transfer4/probe.md">phân tích ít mẫu</a>.</p>
+<h3>Điểm tuyệt đối theo số mẫu</h3>
+<p>Mỗi hàng dưới đây dùng đúng hai epoch trên tiền tố N. Nguồn trực tiếp chỉ phụ thuộc checkpoint nguồn. Head học trên đúng N câu, không chạy theo lịch bước của LoRA. Các đường dùng cùng tập test rút gọn để tránh so nhầm mẫu số.</p>
+<p><img alt="Bốn đường học theo số mẫu và phương pháp" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTYwIDc5MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2MiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiI+PHRpdGxlIGlkPSJ0aXRsZSI+xJDGsOG7nW5nIGjhu41jIHRyw6puIGLhu5FuIGPhurdwIExvUkE8L3RpdGxlPjxkZXNjIGlkPSJkZXNjIj5U4bu3IGzhu4cgY2jhu41uIMSRw7puZyBuaMOjbiDhu58gMTYsIDMyLCA2NCwgMTI4IG3huqt1LCBoYWkgZXBvY2guIELhuqNuZyBz4buRIOG7nyBuZ2F5IHNhdSBow6xuaC48L2Rlc2M+PHJlY3Qgd2lkdGg9IjExNjAiIGhlaWdodD0iNzkwIiBmaWxsPSIjZmZmZmZmIi8+PHRleHQgeD0iMjgiIHk9IjM3IiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTQyZTQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPsSQ4buZIGNow61uaCB4w6FjIGtoaSBideG7mWMgY2jhu41uIG5ow6NuICglKTwvdGV4dD48dGV4dCB4PSIyOCIgeT0iNjciIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM0OTYzNzgiIHRleHQtYW5jaG9yPSJzdGFydCI+SGFpIGzGsOG7o3QgaOG7jWMgdHLDqm4gbeG7l2kgYuG7mSBt4bqrdSDEkcOtY2ggIMK3ICBUcnVuZyBiw6xuaCAyIGzGsOG7o3QgcsO6dCDDlyAyIHNlZWQ8L3RleHQ+PHBhdGggZD0iTTMwLDEwNSBMNzcsMTA1IiBmaWxsPSJub25lIiBzdHJva2U9IiMwNzUxODUiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxjaXJjbGUgY3g9IjU0IiBjeT0iMTA1IiByPSI1IiBmaWxsPSIjMDc1MTg1Ii8+PHRleHQgeD0iOTAiIHk9IjExMSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE0MmU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5XYXJtIHN0YXJ0PC90ZXh0PjxwYXRoIGQ9Ik0yODAsMTA1IEwzMjcsMTA1IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDc5NjEiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxyZWN0IHg9IjI5OSIgeT0iMTAwIiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiMwMDc5NjEiLz48dGV4dCB4PSIzNDAiIHk9IjExMSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE0MmU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5OZ3Xhu5NuICsgaGVhZDwvdGV4dD48cGF0aCBkPSJNNTYwLDEwNSBMNjA3LDEwNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmQ1OTMyIiBzdHJva2Utd2lkdGg9IjMuMyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZmlsbD0iI2JkNTkzMiIgZD0iTTU3OCwxMTAgbDYsLTExIDYsMTEgWiIvPjx0ZXh0IHg9IjYyMCIgeT0iMTExIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTQyZTQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPsSQ4buZYyBs4bqtcDwvdGV4dD48cGF0aCBkPSJNODA2LDEwNSBMODUzLDEwNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjMuMyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZmlsbD0id2hpdGUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjUiIGQ9Ik04MjUsMTA1IGw1LC01IDUsNSAtNSw1IFoiLz48dGV4dCB4PSI4NjYiIHk9IjExMSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE0MmU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5OZ3Xhu5NuIHjDoW8gbmjDo248L3RleHQ+PHRleHQgeD0iMjgiIHk9IjE1OCIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE0MmU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5ZZWxwIOKGkiBBbWF6b248L3RleHQ+PHBhdGggZD0iTTc4LDM3NS4wIEw1NDAsMzc1LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhkYTRiMSIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjY0IiB5PSIzODEuMCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzRjNjU3NyIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48cGF0aCBkPSJNNzgsMzI1LjUgTDU0MCwzMjUuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDllMmU3IiBzdHJva2Utd2lkdGg9IjEiIC8+PHRleHQgeD0iNjQiIHk9IjMzMS41IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNGM2NTc3IiB0ZXh0LWFuY2hvcj0iZW5kIj4yNTwvdGV4dD48cGF0aCBkPSJNNzgsMjc2LjAgTDU0MCwyNzYuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDllMmU3IiBzdHJva2Utd2lkdGg9IjEiIC8+PHRleHQgeD0iNjQiIHk9IjI4Mi4wIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNGM2NTc3IiB0ZXh0LWFuY2hvcj0iZW5kIj41MDwvdGV4dD48cGF0aCBkPSJNNzgsMjI2LjUgTDU0MCwyMjYuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDllMmU3IiBzdHJva2Utd2lkdGg9IjEiIC8+PHRleHQgeD0iNjQiIHk9IjIzMi41IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNGM2NTc3IiB0ZXh0LWFuY2hvcj0iZW5kIj43NTwvdGV4dD48cGF0aCBkPSJNNzgsMTc3LjAgTDU0MCwxNzcuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZDllMmU3IiBzdHJva2Utd2lkdGg9IjEiIC8+PHRleHQgeD0iNjQiIHk9IjE4My4wIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNGM2NTc3IiB0ZXh0LWFuY2hvcj0iZW5kIj4xMDA8L3RleHQ+PHRleHQgeD0iNzgiIHk9IjQwMSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzM0NGY2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTY8L3RleHQ+PHRleHQgeD0iMjMyIiB5PSI0MDEiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzNDRmNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjMyPC90ZXh0Pjx0ZXh0IHg9IjM4NiIgeT0iNDAxIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzQ0ZjYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42NDwvdGV4dD48dGV4dCB4PSI1NDAiIHk9IjQwMSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzM0NGY2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTI4PC90ZXh0PjxwYXRoIGQ9Ik03OCwzMzIuNzI3IEwyMzIsMzAwLjc1IiBmaWxsPSJub25lIiBzdHJva2U9IiM3MzYxOWEiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtZGFzaGFycmF5PSI3LDUiLz48cGF0aCBkPSJNMjMyLDMwMC43NSBMMzg2LDMxMS4wNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjciIHN0cm9rZS1kYXNoYXJyYXk9IjcsNSIvPjxwYXRoIGQ9Ik0zODYsMzExLjA2NiBMNTQwLDI3MS44ODIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjciIHN0cm9rZS1kYXNoYXJyYXk9IjcsNSIvPjxwYXRoIGZpbGw9IndoaXRlIiBzdHJva2U9IiM3MzYxOWEiIHN0cm9rZS13aWR0aD0iMi41IiBkPSJNNzMsMzMyLjcyNyBsNSwtNSA1LDUgLTUsNSBaIi8+PHBhdGggZmlsbD0id2hpdGUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjUiIGQ9Ik0yMjcsMzAwLjc1IGw1LC01IDUsNSAtNSw1IFoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNSIgZD0iTTM4MSwzMTEuMDY2IGw1LC01IDUsNSAtNSw1IFoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNSIgZD0iTTUzNSwyNzEuODgyIGw1LC01IDUsNSAtNSw1IFoiLz48cGF0aCBkPSJNNzgsMzM3LjM2IEwyMzIsMzQzLjAyMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmQ1OTMyIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZD0iTTIzMiwzNDMuMDIzIEwzODYsMzI3LjA0NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmQ1OTMyIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZD0iTTM4NiwzMjcuMDQ0IEw1NDAsMjgzLjIyNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmQ1OTMyIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZmlsbD0iI2JkNTkzMiIgZD0iTTcyLDM0Mi4zNiBsNiwtMTEgNiwxMSBaIi8+PHBhdGggZmlsbD0iI2JkNTkzMiIgZD0iTTIyNiwzNDguMDIzIGw2LC0xMSA2LDExIFoiLz48cGF0aCBmaWxsPSIjYmQ1OTMyIiBkPSJNMzgwLDMzMi4wNDQgbDYsLTExIDYsMTEgWiIvPjxwYXRoIGZpbGw9IiNiZDU5MzIiIGQ9Ik01MzQsMjg4LjIyNyBsNiwtMTEgNiwxMSBaIi8+PHBhdGggZD0iTTc4LDI4NC4yNTcgTDIzMiwyNzguMDU5IiBmaWxsPSJub25lIiBzdHJva2U9IiMwNzUxODUiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxwYXRoIGQ9Ik0yMzIsMjc4LjA1OSBMMzg2LDI4MC42MzMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA3NTE4NSIgc3Ryb2tlLXdpZHRoPSIzLjMiIC8+PHBhdGggZD0iTTM4NiwyODAuNjMzIEw1NDAsMjU5LjUwNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDc1MTg1IiBzdHJva2Utd2lkdGg9IjMuMyIgLz48Y2lyY2xlIGN4PSI3OCIgY3k9IjI4NC4yNTciIHI9IjUiIGZpbGw9IiMwNzUxODUiLz48Y2lyY2xlIGN4PSIyMzIiIGN5PSIyNzguMDU5IiByPSI1IiBmaWxsPSIjMDc1MTg1Ii8+PGNpcmNsZSBjeD0iMzg2IiBjeT0iMjgwLjYzMyIgcj0iNSIgZmlsbD0iIzA3NTE4NSIvPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjI1OS41MDciIHI9IjUiIGZpbGw9IiMwNzUxODUiLz48cGF0aCBkPSJNNzgsMjYyLjU5NSBMMjMyLDI2Ny43NDMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwNzk2MSIgc3Ryb2tlLXdpZHRoPSIzLjMiIC8+PHBhdGggZD0iTTIzMiwyNjcuNzQzIEwzODYsMjYyLjA4MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OTYxIiBzdHJva2Utd2lkdGg9IjMuMyIgLz48cGF0aCBkPSJNMzg2LDI2Mi4wODEgTDU0MCwyNTMuODI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDc5NjEiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxyZWN0IHg9IjczIiB5PSIyNTcuNTk1IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiMwMDc5NjEiLz48cmVjdCB4PSIyMjciIHk9IjI2Mi43NDMiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzAwNzk2MSIvPjxyZWN0IHg9IjM4MSIgeT0iMjU3LjA4MSIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMDA3OTYxIi8+PHJlY3QgeD0iNTM1IiB5PSIyNDguODI0IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiMwMDc5NjEiLz48dGV4dCB4PSI1OTYiIHk9IjE1OCIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE0MmU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5NTkxJIOKGkiBSVEU8L3RleHQ+PHBhdGggZD0iTTY0NiwzNzUuMCBMMTEwOCwzNzUuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGRhNGIxIiBzdHJva2Utd2lkdGg9IjEiIC8+PHRleHQgeD0iNjMyIiB5PSIzODEuMCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzRjNjU3NyIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD48cGF0aCBkPSJNNjQ2LDMyNS41IEwxMTA4LDMyNS41IiBmaWxsPSJub25lIiBzdHJva2U9IiNkOWUyZTciIHN0cm9rZS13aWR0aD0iMSIgLz48dGV4dCB4PSI2MzIiIHk9IjMzMS41IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNGM2NTc3IiB0ZXh0LWFuY2hvcj0iZW5kIj4yNTwvdGV4dD48cGF0aCBkPSJNNjQ2LDI3Ni4wIEwxMTA4LDI3Ni4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNkOWUyZTciIHN0cm9rZS13aWR0aD0iMSIgLz48dGV4dCB4PSI2MzIiIHk9IjI4Mi4wIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNGM2NTc3IiB0ZXh0LWFuY2hvcj0iZW5kIj41MDwvdGV4dD48cGF0aCBkPSJNNjQ2LDIyNi41IEwxMTA4LDIyNi41IiBmaWxsPSJub25lIiBzdHJva2U9IiNkOWUyZTciIHN0cm9rZS13aWR0aD0iMSIgLz48dGV4dCB4PSI2MzIiIHk9IjIzMi41IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNGM2NTc3IiB0ZXh0LWFuY2hvcj0iZW5kIj43NTwvdGV4dD48cGF0aCBkPSJNNjQ2LDE3Ny4wIEwxMTA4LDE3Ny4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNkOWUyZTciIHN0cm9rZS13aWR0aD0iMSIgLz48dGV4dCB4PSI2MzIiIHk9IjE4My4wIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNGM2NTc3IiB0ZXh0LWFuY2hvcj0iZW5kIj4xMDA8L3RleHQ+PHRleHQgeD0iNjQ2IiB5PSI0MDEiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzNDRmNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE2PC90ZXh0Pjx0ZXh0IHg9IjgwMCIgeT0iNDAxIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzQ0ZjYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zMjwvdGV4dD48dGV4dCB4PSI5NTQiIHk9IjQwMSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzM0NGY2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NjQ8L3RleHQ+PHRleHQgeD0iMTEwOCIgeT0iNDAxIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzQ0ZjYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xMjg8L3RleHQ+PHBhdGggZD0iTTY0NiwyODAuMTE4IEw4MDAsMjczLjk0MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZD0iTTgwMCwyNzMuOTQxIEw5NTQsMjUwLjIyIiBmaWxsPSJub25lIiBzdHJva2U9IiM3MzYxOWEiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtZGFzaGFycmF5PSI3LDUiLz48cGF0aCBkPSJNOTU0LDI1MC4yMiBMMTEwOCwyMjAuMzIyIiBmaWxsPSJub25lIiBzdHJva2U9IiM3MzYxOWEiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtZGFzaGFycmF5PSI3LDUiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNSIgZD0iTTY0MSwyODAuMTE4IGw1LC01IDUsNSAtNSw1IFoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNSIgZD0iTTc5NSwyNzMuOTQxIGw1LC01IDUsNSAtNSw1IFoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNSIgZD0iTTk0OSwyNTAuMjIgbDUsLTUgNSw1IC01LDUgWiIvPjxwYXRoIGZpbGw9IndoaXRlIiBzdHJva2U9IiM3MzYxOWEiIHN0cm9rZS13aWR0aD0iMi41IiBkPSJNMTEwMywyMjAuMzIyIGw1LC01IDUsNSAtNSw1IFoiLz48cGF0aCBkPSJNNjQ2LDI0OS4xOTEgTDgwMCwyMTMuNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JkNTkzMiIgc3Ryb2tlLXdpZHRoPSIyLjciIHN0cm9rZS1kYXNoYXJyYXk9IjcsNSIvPjxwYXRoIGQ9Ik04MDAsMjEzLjYxIEw5NTQsMjE0LjY0IiBmaWxsPSJub25lIiBzdHJva2U9IiNiZDU5MzIiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtZGFzaGFycmF5PSI3LDUiLz48cGF0aCBkPSJNOTU0LDIxNC42NCBMMTEwOCwyMDkuNDkyIiBmaWxsPSJub25lIiBzdHJva2U9IiNiZDU5MzIiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtZGFzaGFycmF5PSI3LDUiLz48cGF0aCBmaWxsPSIjYmQ1OTMyIiBkPSJNNjQwLDI1NC4xOTEgbDYsLTExIDYsMTEgWiIvPjxwYXRoIGZpbGw9IiNiZDU5MzIiIGQ9Ik03OTQsMjE4LjYxIGw2LC0xMSA2LDExIFoiLz48cGF0aCBmaWxsPSIjYmQ1OTMyIiBkPSJNOTQ4LDIxOS42NCBsNiwtMTEgNiwxMSBaIi8+PHBhdGggZmlsbD0iI2JkNTkzMiIgZD0iTTExMDIsMjE0LjQ5MiBsNiwtMTEgNiwxMSBaIi8+PHBhdGggZD0iTTY0NiwyMDguOTc3IEw4MDAsMjEyLjA2NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDc1MTg1IiBzdHJva2Utd2lkdGg9IjMuMyIgLz48cGF0aCBkPSJNODAwLDIxMi4wNjYgTDk1NCwyMTguMjQzIiBmaWxsPSJub25lIiBzdHJva2U9IiMwNzUxODUiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxwYXRoIGQ9Ik05NTQsMjE4LjI0MyBMMTEwOCwyMTQuNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA3NTE4NSIgc3Ryb2tlLXdpZHRoPSIzLjMiIC8+PGNpcmNsZSBjeD0iNjQ2IiBjeT0iMjA4Ljk3NyIgcj0iNSIgZmlsbD0iIzA3NTE4NSIvPjxjaXJjbGUgY3g9IjgwMCIgY3k9IjIxMi4wNjYiIHI9IjUiIGZpbGw9IiMwNzUxODUiLz48Y2lyY2xlIGN4PSI5NTQiIGN5PSIyMTguMjQzIiByPSI1IiBmaWxsPSIjMDc1MTg1Ii8+PGNpcmNsZSBjeD0iMTEwOCIgY3k9IjIxNC42NCIgcj0iNSIgZmlsbD0iIzA3NTE4NSIvPjxwYXRoIGQ9Ik02NDYsMjA2Ljg5OCBMODAwLDIwOC40NjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwNzk2MSIgc3Ryb2tlLXdpZHRoPSIzLjMiIC8+PHBhdGggZD0iTTgwMCwyMDguNDYyIEw5NTQsMjA0LjgzOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OTYxIiBzdHJva2Utd2lkdGg9IjMuMyIgLz48cGF0aCBkPSJNOTU0LDIwNC44MzkgTDExMDgsMjA0LjMyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OTYxIiBzdHJva2Utd2lkdGg9IjMuMyIgLz48cmVjdCB4PSI2NDEiIHk9IjIwMS44OTgiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzAwNzk2MSIvPjxyZWN0IHg9Ijc5NSIgeT0iMjAzLjQ2MiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMDA3OTYxIi8+PHJlY3QgeD0iOTQ5IiB5PSIxOTkuODM5IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiMwMDc5NjEiLz48cmVjdCB4PSIxMTAzIiB5PSIxOTkuMzI0IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiMwMDc5NjEiLz48dGV4dCB4PSIyOCIgeT0iNDQ4IiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTQyZTQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPk1OTEkg4oaSIENCPC90ZXh0PjxwYXRoIGQ9Ik03OCw2NjUuMCBMNTQwLDY2NS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiM4ZGE0YjEiIHN0cm9rZS13aWR0aD0iMSIgLz48dGV4dCB4PSI2NCIgeT0iNjcxLjAiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM0YzY1NzciIHRleHQtYW5jaG9yPSJlbmQiPjA8L3RleHQ+PHBhdGggZD0iTTc4LDYxNS41IEw1NDAsNjE1LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5ZTJlNyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjY0IiB5PSI2MjEuNSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzRjNjU3NyIgdGV4dC1hbmNob3I9ImVuZCI+MjU8L3RleHQ+PHBhdGggZD0iTTc4LDU2Ni4wIEw1NDAsNTY2LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5ZTJlNyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjY0IiB5PSI1NzIuMCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzRjNjU3NyIgdGV4dC1hbmNob3I9ImVuZCI+NTA8L3RleHQ+PHBhdGggZD0iTTc4LDUxNi41IEw1NDAsNTE2LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5ZTJlNyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjY0IiB5PSI1MjIuNSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzRjNjU3NyIgdGV4dC1hbmNob3I9ImVuZCI+NzU8L3RleHQ+PHBhdGggZD0iTTc4LDQ2Ny4wIEw1NDAsNDY3LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5ZTJlNyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjY0IiB5PSI0NzMuMCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzRjNjU3NyIgdGV4dC1hbmNob3I9ImVuZCI+MTAwPC90ZXh0Pjx0ZXh0IHg9Ijc4IiB5PSI2OTEiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzNDRmNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE2PC90ZXh0Pjx0ZXh0IHg9IjIzMiIgeT0iNjkxIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzQ0ZjYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zMjwvdGV4dD48dGV4dCB4PSIzODYiIHk9IjY5MSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzM0NGY2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+NjQ8L3RleHQ+PHRleHQgeD0iNTQwIiB5PSI2OTEiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzNDRmNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEyODwvdGV4dD48cGF0aCBkPSJNNzgsNTY0LjIzOCBMMjMyLDUyNC40NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZD0iTTIzMiw1MjQuNDYgTDM4Niw0OTMuNTEyIiBmaWxsPSJub25lIiBzdHJva2U9IiM3MzYxOWEiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtZGFzaGFycmF5PSI3LDUiLz48cGF0aCBkPSJNMzg2LDQ5My41MTIgTDU0MCw0ODMuNzkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjciIHN0cm9rZS1kYXNoYXJyYXk9IjcsNSIvPjxwYXRoIGZpbGw9IndoaXRlIiBzdHJva2U9IiM3MzYxOWEiIHN0cm9rZS13aWR0aD0iMi41IiBkPSJNNzMsNTY0LjIzOCBsNSwtNSA1LDUgLTUsNSBaIi8+PHBhdGggZmlsbD0id2hpdGUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjUiIGQ9Ik0yMjcsNTI0LjQ2IGw1LC01IDUsNSAtNSw1IFoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNSIgZD0iTTM4MSw0OTMuNTEyIGw1LC01IDUsNSAtNSw1IFoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNSIgZD0iTTUzNSw0ODMuNzkgbDUsLTUgNSw1IC01LDUgWiIvPjxwYXRoIGQ9Ik03OCw1MTMuODQ3IEwyMzIsNTA0LjEyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmQ1OTMyIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZD0iTTIzMiw1MDQuMTI1IEwzODYsNDgyLjkxOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmQ1OTMyIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZD0iTTM4Niw0ODIuOTE5IEw1NDAsNDc5LjM3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmQ1OTMyIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZmlsbD0iI2JkNTkzMiIgZD0iTTcyLDUxOC44NDcgbDYsLTExIDYsMTEgWiIvPjxwYXRoIGZpbGw9IiNiZDU5MzIiIGQ9Ik0yMjYsNTA5LjEyNSBsNiwtMTEgNiwxMSBaIi8+PHBhdGggZmlsbD0iI2JkNTkzMiIgZD0iTTM4MCw0ODcuOTE5IGw2LC0xMSA2LDExIFoiLz48cGF0aCBmaWxsPSIjYmQ1OTMyIiBkPSJNNTM0LDQ4NC4zNzUgbDYsLTExIDYsMTEgWiIvPjxwYXRoIGQ9Ik03OCw0OTIuNjQxIEwyMzIsNDkxLjc1IiBmaWxsPSJub25lIiBzdHJva2U9IiMwNzUxODUiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxwYXRoIGQ9Ik0yMzIsNDkxLjc1IEwzODYsNDc5LjM3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDc1MTg1IiBzdHJva2Utd2lkdGg9IjMuMyIgLz48cGF0aCBkPSJNMzg2LDQ3OS4zNzUgTDU0MCw0ODAuMjY2IiBmaWxsPSJub25lIiBzdHJva2U9IiMwNzUxODUiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxjaXJjbGUgY3g9Ijc4IiBjeT0iNDkyLjY0MSIgcj0iNSIgZmlsbD0iIzA3NTE4NSIvPjxjaXJjbGUgY3g9IjIzMiIgY3k9IjQ5MS43NSIgcj0iNSIgZmlsbD0iIzA3NTE4NSIvPjxjaXJjbGUgY3g9IjM4NiIgY3k9IjQ3OS4zNzUiIHI9IjUiIGZpbGw9IiMwNzUxODUiLz48Y2lyY2xlIGN4PSI1NDAiIGN5PSI0ODAuMjY2IiByPSI1IiBmaWxsPSIjMDc1MTg1Ii8+PHBhdGggZD0iTTc4LDQ5NS4yOTQgTDIzMiw0OTAuODU5IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDc5NjEiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxwYXRoIGQ9Ik0yMzIsNDkwLjg1OSBMMzg2LDQ4Ni40NDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwNzk2MSIgc3Ryb2tlLXdpZHRoPSIzLjMiIC8+PHBhdGggZD0iTTM4Niw0ODYuNDQ0IEw1NDAsNDgxLjEzNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OTYxIiBzdHJva2Utd2lkdGg9IjMuMyIgLz48cmVjdCB4PSI3MyIgeT0iNDkwLjI5NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMDA3OTYxIi8+PHJlY3QgeD0iMjI3IiB5PSI0ODUuODU5IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiMwMDc5NjEiLz48cmVjdCB4PSIzODEiIHk9IjQ4MS40NDQiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzAwNzk2MSIvPjxyZWN0IHg9IjUzNSIgeT0iNDc2LjEzNyIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMDA3OTYxIi8+PHRleHQgeD0iNTk2IiB5PSI0NDgiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxNDJlNDUiIHRleHQtYW5jaG9yPSJzdGFydCI+SU1EYiDihpIgWWVscDwvdGV4dD48cGF0aCBkPSJNNjQ2LDY2NS4wIEwxMTA4LDY2NS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiM4ZGE0YjEiIHN0cm9rZS13aWR0aD0iMSIgLz48dGV4dCB4PSI2MzIiIHk9IjY3MS4wIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNGM2NTc3IiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PjxwYXRoIGQ9Ik02NDYsNjE1LjUgTDExMDgsNjE1LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5ZTJlNyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjYzMiIgeT0iNjIxLjUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM0YzY1NzciIHRleHQtYW5jaG9yPSJlbmQiPjI1PC90ZXh0PjxwYXRoIGQ9Ik02NDYsNTY2LjAgTDExMDgsNTY2LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5ZTJlNyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjYzMiIgeT0iNTcyLjAiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM0YzY1NzciIHRleHQtYW5jaG9yPSJlbmQiPjUwPC90ZXh0PjxwYXRoIGQ9Ik02NDYsNTE2LjUgTDExMDgsNTE2LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5ZTJlNyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjYzMiIgeT0iNTIyLjUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM0YzY1NzciIHRleHQtYW5jaG9yPSJlbmQiPjc1PC90ZXh0PjxwYXRoIGQ9Ik02NDYsNDY3LjAgTDExMDgsNDY3LjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q5ZTJlNyIgc3Ryb2tlLXdpZHRoPSIxIiAvPjx0ZXh0IHg9IjYzMiIgeT0iNDczLjAiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM0YzY1NzciIHRleHQtYW5jaG9yPSJlbmQiPjEwMDwvdGV4dD48dGV4dCB4PSI2NDYiIHk9IjY5MSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzM0NGY2MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTY8L3RleHQ+PHRleHQgeD0iODAwIiB5PSI2OTEiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzNDRmNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjMyPC90ZXh0Pjx0ZXh0IHg9Ijk1NCIgeT0iNjkxIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMzQ0ZjYwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42NDwvdGV4dD48dGV4dCB4PSIxMTA4IiB5PSI2OTEiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMzNDRmNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEyODwvdGV4dD48cGF0aCBkPSJNNjQ2LDYxMS44OTYgTDgwMCw2MDUuNjk5IiBmaWxsPSJub25lIiBzdHJva2U9IiM3MzYxOWEiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtZGFzaGFycmF5PSI3LDUiLz48cGF0aCBkPSJNODAwLDYwNS42OTkgTDk1NCw2MDMuMTI1IiBmaWxsPSJub25lIiBzdHJva2U9IiM3MzYxOWEiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtZGFzaGFycmF5PSI3LDUiLz48cGF0aCBkPSJNOTU0LDYwMy4xMjUgTDExMDgsNTc1LjgwMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzM2MTlhIiBzdHJva2Utd2lkdGg9IjIuNyIgc3Ryb2tlLWRhc2hhcnJheT0iNyw1Ii8+PHBhdGggZmlsbD0id2hpdGUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjUiIGQ9Ik02NDEsNjExLjg5NiBsNSwtNSA1LDUgLTUsNSBaIi8+PHBhdGggZmlsbD0id2hpdGUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjUiIGQ9Ik03OTUsNjA1LjY5OSBsNSwtNSA1LDUgLTUsNSBaIi8+PHBhdGggZmlsbD0id2hpdGUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjUiIGQ9Ik05NDksNjAzLjEyNSBsNSwtNSA1LDUgLTUsNSBaIi8+PHBhdGggZmlsbD0id2hpdGUiIHN0cm9rZT0iIzczNjE5YSIgc3Ryb2tlLXdpZHRoPSIyLjUiIGQ9Ik0xMTAzLDU3NS44MDEgbDUsLTUgNSw1IC01LDUgWiIvPjxwYXRoIGQ9Ik02NDYsNjE5LjEwNCBMODAwLDYxMy45NTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JkNTkzMiIgc3Ryb2tlLXdpZHRoPSIyLjciIHN0cm9rZS1kYXNoYXJyYXk9IjcsNSIvPjxwYXRoIGQ9Ik04MDAsNjEzLjk1NiBMOTU0LDYwMS4wNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JkNTkzMiIgc3Ryb2tlLXdpZHRoPSIyLjciIHN0cm9rZS1kYXNoYXJyYXk9IjcsNSIvPjxwYXRoIGQ9Ik05NTQsNjAxLjA2NiBMMTEwOCw1NzUuODAxIiBmaWxsPSJub25lIiBzdHJva2U9IiNiZDU5MzIiIHN0cm9rZS13aWR0aD0iMi43IiBzdHJva2UtZGFzaGFycmF5PSI3LDUiLz48cGF0aCBmaWxsPSIjYmQ1OTMyIiBkPSJNNjQwLDYyNC4xMDQgbDYsLTExIDYsMTEgWiIvPjxwYXRoIGZpbGw9IiNiZDU5MzIiIGQ9Ik03OTQsNjE4Ljk1NiBsNiwtMTEgNiwxMSBaIi8+PHBhdGggZmlsbD0iI2JkNTkzMiIgZD0iTTk0OCw2MDYuMDY2IGw2LC0xMSA2LDExIFoiLz48cGF0aCBmaWxsPSIjYmQ1OTMyIiBkPSJNMTEwMiw1ODAuODAxIGw2LC0xMSA2LDExIFoiLz48cGF0aCBkPSJNNjQ2LDYwMC41NTEgTDgwMCw2MDMuNjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzA3NTE4NSIgc3Ryb2tlLXdpZHRoPSIzLjMiIC8+PHBhdGggZD0iTTgwMCw2MDMuNjQgTDk1NCw1ODQuNTcyIiBmaWxsPSJub25lIiBzdHJva2U9IiMwNzUxODUiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxwYXRoIGQ9Ik05NTQsNTg0LjU3MiBMMTEwOCw1ODcuMTQ2IiBmaWxsPSJub25lIiBzdHJva2U9IiMwNzUxODUiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxjaXJjbGUgY3g9IjY0NiIgY3k9IjYwMC41NTEiIHI9IjUiIGZpbGw9IiMwNzUxODUiLz48Y2lyY2xlIGN4PSI4MDAiIGN5PSI2MDMuNjQiIHI9IjUiIGZpbGw9IiMwNzUxODUiLz48Y2lyY2xlIGN4PSI5NTQiIGN5PSI1ODQuNTcyIiByPSI1IiBmaWxsPSIjMDc1MTg1Ii8+PGNpcmNsZSBjeD0iMTEwOCIgY3k9IjU4Ny4xNDYiIHI9IjUiIGZpbGw9IiMwNzUxODUiLz48cGF0aCBkPSJNNjQ2LDU2OC4wNTkgTDgwMCw1NjQuNDU2IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDc5NjEiIHN0cm9rZS13aWR0aD0iMy4zIiAvPjxwYXRoIGQ9Ik04MDAsNTY0LjQ1NiBMOTU0LDU1MS41NjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwNzk2MSIgc3Ryb2tlLXdpZHRoPSIzLjMiIC8+PHBhdGggZD0iTTk1NCw1NTEuNTY2IEwxMTA4LDU0Mi43OTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwNzk2MSIgc3Ryb2tlLXdpZHRoPSIzLjMiIC8+PHJlY3QgeD0iNjQxIiB5PSI1NjMuMDU5IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiMwMDc5NjEiLz48cmVjdCB4PSI3OTUiIHk9IjU1OS40NTYiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzAwNzk2MSIvPjxyZWN0IHg9Ijk0OSIgeT0iNTQ2LjU2NiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMDA3OTYxIi8+PHJlY3QgeD0iMTEwMyIgeT0iNTM3Ljc5NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMDA3OTYxIi8+PHRleHQgeD0iNTc4IiB5PSI3MzAiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNDJlNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlPhu5EgbeG6q3UgaHXhuqVuIGx1eeG7h24gxJHDrWNoPC90ZXh0Pjx0ZXh0IHg9IjU3OCIgeT0iNzY0IiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNDg2Mjc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Dw7luZyA5NiBjw6J1IHRlc3QgcXVhIGPDoWMgbeG7kWMsIHJpw6puZyBDQiBjw7MgNTYgY8OidS4gxJBp4buDbSBjdeG7kWkgdG/DoG4gdOG6rXAgxJHGsOG7o2MgYsOhbyBjw6FvIHJpw6puZy48L3RleHQ+PC9zdmc+"/></p>
+<div class="tablewrap"><table class="dense">
+<thead>
+<tr>
+<th style="text-align:left">Cặp</th>
+<th style="text-align:right">N</th>
+<th style="text-align:right">Độc lập</th>
+<th style="text-align:right">Cùng họ</th>
+<th style="text-align:right">Xáo</th>
+<th style="text-align:right">Khác họ</th>
+<th style="text-align:right">Trực tiếp</th>
+<th style="text-align:right">Head</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">19,01</td>
+<td style="text-align:right">45,83</td>
+<td style="text-align:right">21,35</td>
+<td style="text-align:right">20,05</td>
+<td style="text-align:right">56,77</td>
+<td style="text-align:right">56,77</td>
+</tr>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">16,15</td>
+<td style="text-align:right">48,96</td>
+<td style="text-align:right">37,50</td>
+<td style="text-align:right">34,64</td>
+<td style="text-align:right">56,77</td>
+<td style="text-align:right">54,17</td>
+</tr>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">24,22</td>
+<td style="text-align:right">47,66</td>
+<td style="text-align:right">32,29</td>
+<td style="text-align:right">32,81</td>
+<td style="text-align:right">56,77</td>
+<td style="text-align:right">57,03</td>
+</tr>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">128</td>
+<td style="text-align:right">46,35</td>
+<td style="text-align:right">58,33</td>
+<td style="text-align:right">52,08</td>
+<td style="text-align:right">53,39</td>
+<td style="text-align:right">56,77</td>
+<td style="text-align:right">61,20</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">63,54</td>
+<td style="text-align:right">83,85</td>
+<td style="text-align:right">47,92</td>
+<td style="text-align:right">62,50</td>
+<td style="text-align:right">83,85</td>
+<td style="text-align:right">84,90</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">81,51</td>
+<td style="text-align:right">82,29</td>
+<td style="text-align:right">51,04</td>
+<td style="text-align:right">74,48</td>
+<td style="text-align:right">83,85</td>
+<td style="text-align:right">84,11</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">80,99</td>
+<td style="text-align:right">79,17</td>
+<td style="text-align:right">63,02</td>
+<td style="text-align:right">82,55</td>
+<td style="text-align:right">83,85</td>
+<td style="text-align:right">85,94</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">128</td>
+<td style="text-align:right">83,59</td>
+<td style="text-align:right">80,99</td>
+<td style="text-align:right">78,12</td>
+<td style="text-align:right">79,17</td>
+<td style="text-align:right">83,85</td>
+<td style="text-align:right">86,20</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">76,34</td>
+<td style="text-align:right">87,05</td>
+<td style="text-align:right">50,89</td>
+<td style="text-align:right">87,05</td>
+<td style="text-align:right">82,14</td>
+<td style="text-align:right">85,71</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">81,25</td>
+<td style="text-align:right">87,50</td>
+<td style="text-align:right">70,98</td>
+<td style="text-align:right">83,04</td>
+<td style="text-align:right">82,14</td>
+<td style="text-align:right">87,95</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">91,96</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">86,61</td>
+<td style="text-align:right">93,30</td>
+<td style="text-align:right">82,14</td>
+<td style="text-align:right">90,18</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">128</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">93,30</td>
+<td style="text-align:right">91,52</td>
+<td style="text-align:right">94,64</td>
+<td style="text-align:right">82,14</td>
+<td style="text-align:right">92,86</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">16</td>
+<td style="text-align:right">23,18</td>
+<td style="text-align:right">32,55</td>
+<td style="text-align:right">26,82</td>
+<td style="text-align:right">24,22</td>
+<td style="text-align:right">34,38</td>
+<td style="text-align:right">48,96</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">25,78</td>
+<td style="text-align:right">30,99</td>
+<td style="text-align:right">29,95</td>
+<td style="text-align:right">32,29</td>
+<td style="text-align:right">34,38</td>
+<td style="text-align:right">50,78</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">64</td>
+<td style="text-align:right">32,29</td>
+<td style="text-align:right">40,62</td>
+<td style="text-align:right">31,25</td>
+<td style="text-align:right">41,41</td>
+<td style="text-align:right">34,38</td>
+<td style="text-align:right">57,29</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">128</td>
+<td style="text-align:right">45,05</td>
+<td style="text-align:right">39,32</td>
+<td style="text-align:right">45,05</td>
+<td style="text-align:right">48,18</td>
+<td style="text-align:right">34,38</td>
+<td style="text-align:right">61,72</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Cùng 8 bước và cùng 64 câu</h3>
+<p>Mỗi ô là điểm phần trăm của warm start cùng họ trừ LoRA độc lập. Hai cột đầu giữ số bước, hai cột cuối giữ số câu.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th style="text-align:left">Cặp</th>
+<th style="text-align:right">32 × 2</th>
+<th style="text-align:right">64 × 1</th>
+<th style="text-align:right">64 × 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">+32,81</td>
+<td style="text-align:right">+19,79</td>
+<td style="text-align:right">+23,44</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">+0,78</td>
+<td style="text-align:right">+11,46</td>
+<td style="text-align:right">−1,82</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">+6,25</td>
+<td style="text-align:right">+2,68</td>
+<td style="text-align:right">+1,79</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">+5,21</td>
+<td style="text-align:right">+5,99</td>
+<td style="text-align:right">+8,33</td>
+</tr>
+</tbody>
+</table></div>
+<h2>3. Định tuyến và câu trả lời</h2>
+<p>Ở 128 mẫu, Mahalanobis sai một lượt ở Amazon trên 384 quyết định của hai bộ train, không sai ở ba đích kia. Tổng cộng một lượt sai trên 1.264, có lặp câu test giữa hai bộ. Cùng quyết định route cho mọi nhánh. Với các dự đoán sai ID, đã dùng đầu ra thực của expert được gọi.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th style="text-align:left">Cặp</th>
+<th style="text-align:right">Đúng ID</th>
+<th style="text-align:right">Greedy độc lập</th>
+<th style="text-align:right">Greedy cùng họ</th>
+<th style="text-align:right">Cùng họ sau route</th>
+<th style="text-align:right">Head sau route</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">99,74</td>
+<td style="text-align:right">45,05</td>
+<td style="text-align:right">56,12</td>
+<td style="text-align:right">56,12</td>
+<td style="text-align:right">59,64</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">100,00</td>
+<td style="text-align:right">81,12</td>
+<td style="text-align:right">80,34</td>
+<td style="text-align:right">80,34</td>
+<td style="text-align:right">83,33</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">100,00</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">92,86</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">100,00</td>
+<td style="text-align:right">43,88</td>
+<td style="text-align:right">39,58</td>
+<td style="text-align:right">39,58</td>
+<td style="text-align:right">60,29</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ở ngân sách 128, cả bốn nhánh LoRA đều không có câu ngoài tập chuỗi chuẩn. Head chỉ làm phân loại hữu hạn. So sánh chính giữa head với LoRA dùng forced, không dùng EM sinh tự do. Không suy từ một lượt sai ID rằng forgetting cuối chuỗi đã được giải quyết.</p>
+<h2>4. Điều kiện của review</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th style="text-align:left">Cặp</th>
+<th style="text-align:right">Đối chứng</th>
+<th style="text-align:right">Hiệu</th>
+<th style="text-align:right">Khoảng 95% theo câu</th>
+<th style="text-align:right">Thắng/hòa/thua</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">Độc lập</td>
+<td style="text-align:right">+11,20</td>
+<td style="text-align:right">+7,16 đến +15,23</td>
+<td style="text-align:right">4/0/0</td>
+</tr>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">Xáo</td>
+<td style="text-align:right">+7,16</td>
+<td style="text-align:right">+3,65 đến +10,68</td>
+<td style="text-align:right">4/0/0</td>
+</tr>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">Head</td>
+<td style="text-align:right">−3,52</td>
+<td style="text-align:right">−7,68 đến +0,65</td>
+<td style="text-align:right">1/0/3</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">Độc lập</td>
+<td style="text-align:right">−0,78</td>
+<td style="text-align:right">−3,52 đến +2,08</td>
+<td style="text-align:right">1/0/3</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">Xáo</td>
+<td style="text-align:right">+3,39</td>
+<td style="text-align:right">+0,26 đến +6,64</td>
+<td style="text-align:right">3/1/0</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">Head</td>
+<td style="text-align:right">−2,99</td>
+<td style="text-align:right">−6,12 đến +0,13</td>
+<td style="text-align:right">0/0/4</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">Độc lập</td>
+<td style="text-align:right">−0,45</td>
+<td style="text-align:right">−2,68 đến +1,79</td>
+<td style="text-align:right">2/0/2</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">Xáo</td>
+<td style="text-align:right">+1,79</td>
+<td style="text-align:right">−1,79 đến +5,36</td>
+<td style="text-align:right">1/3/0</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">Head</td>
+<td style="text-align:right">+0,45</td>
+<td style="text-align:right">−1,79 đến +2,68</td>
+<td style="text-align:right">2/0/2</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">Độc lập</td>
+<td style="text-align:right">−3,26</td>
+<td style="text-align:right">−5,86 đến −0,78</td>
+<td style="text-align:right">2/0/2</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">Xáo</td>
+<td style="text-align:right">−1,69</td>
+<td style="text-align:right">−5,86 đến +2,47</td>
+<td style="text-align:right">3/0/1</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">Head</td>
+<td style="text-align:right">−19,66</td>
+<td style="text-align:right">−24,35 đến −15,10</td>
+<td style="text-align:right">0/0/4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Không cặp nào có cả ba hiệu trung bình dương. Kết quả đủ để dừng việc lấy warm start làm đóng góp chính theo tiêu chí đã đặt. Nó không chứng minh mọi cấu hình khởi tạo nguồn đều kém.</p>
+<p><a href="Phu_luc/output/proposal_cl/transfer4/tables.md">Bảng đầy đủ theo ngân sách, NLL, AUC và từng tổ hợp</a> · <a href="Phu_luc/output/proposal_cl/transfer4/per_run.csv">Dữ liệu từng lượt</a> · <a href="Phu_luc/output/proposal_cl/transfer4/routes.csv">Quyết định router</a></p>
+<footer><a href="04_Ket_qua_bon_cap.md">Bản Markdown</a><a href="#c0">Về mục lục ↑</a></footer></section><section id="c5"><header>CHƯƠNG 05 <span> / </span>  T5-LARGE &amp; LoRA</header><h1>Tri thức có sẵn và khả năng đọc biểu diễn</h1>
+<h2>1. Cái gì có giá trị chuyển giao?</h2>
+<p>So cùng một lớp đầu ra trên ba mô hình cố định, cùng số mẫu, cách chọn L2 và fold. Hai nguồn có cùng input nhưng khác liên kết input–nhãn. Cột cuối là phần hơn nguồn xáo, không mặc định đó là lượng tri thức thuần túy.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Đích</th>
+<th style="text-align:right">T5 gốc</th>
+<th style="text-align:right">Nguồn xáo</th>
+<th style="text-align:right">Nguồn thật</th>
+<th style="text-align:right">Thật − T5</th>
+<th style="text-align:right">Thật − xáo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amazon</td>
+<td style="text-align:right">35,29</td>
+<td style="text-align:right">35,94</td>
+<td style="text-align:right">59,64</td>
+<td style="text-align:right">+24,35</td>
+<td style="text-align:right">+23,70</td>
+</tr>
+<tr>
+<td>RTE</td>
+<td style="text-align:right">77,34</td>
+<td style="text-align:right">69,92</td>
+<td style="text-align:right">83,33</td>
+<td style="text-align:right">+5,99</td>
+<td style="text-align:right">+13,41</td>
+</tr>
+<tr>
+<td>CB</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">78,57</td>
+<td style="text-align:right">92,86</td>
+<td style="text-align:right">−0,89</td>
+<td style="text-align:right">+14,29</td>
+</tr>
+<tr>
+<td>Yelp</td>
+<td style="text-align:right">24,09</td>
+<td style="text-align:right">51,95</td>
+<td style="text-align:right">60,29</td>
+<td style="text-align:right">+36,20</td>
+<td style="text-align:right">+8,33</td>
+</tr>
+</tbody>
+</table></div>
+<p>Trên Amazon, RTE và Yelp, head trên nguồn thật vượt cả T5 lẫn nguồn xáo trong từng tổ hợp. Hai hàng CB và Yelp cho thấy lý do cần cả ba cột. Trên CB, xáo có thể làm hại những khả năng đã có. Trên Yelp, ngay nguồn xáo cũng giúp nhiều. Không thể quy toàn bộ phần tăng cho regularization, cũng không thể quy toàn bộ cho giám sát nguồn.</p>
+<h3>Nếu chỉ cho phép một đường đọc</h3>
+<p>Linear chỉ dùng trạng thái h tại vị trí đầu decoder. Scores chỉ hiệu chỉnh vector điểm nhãn z. Residual dùng cả hai. Các head được học riêng trên cùng tập 128 câu và không chọn theo test.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th style="text-align:left">Cặp</th>
+<th style="text-align:right">Linear T5</th>
+<th style="text-align:right">Linear xáo</th>
+<th style="text-align:right">Linear thật</th>
+<th style="text-align:right">Scores thật</th>
+<th style="text-align:right">Residual thật</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">21,74</td>
+<td style="text-align:right">34,51</td>
+<td style="text-align:right">55,34</td>
+<td style="text-align:right">56,77</td>
+<td style="text-align:right">59,64</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">81,77</td>
+<td style="text-align:right">68,23</td>
+<td style="text-align:right">84,38</td>
+<td style="text-align:right">84,38</td>
+<td style="text-align:right">83,33</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">93,30</td>
+<td style="text-align:right">77,68</td>
+<td style="text-align:right">92,41</td>
+<td style="text-align:right">85,71</td>
+<td style="text-align:right">92,86</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">21,61</td>
+<td style="text-align:right">51,82</td>
+<td style="text-align:right">60,42</td>
+<td style="text-align:right">55,73</td>
+<td style="text-align:right">60,29</td>
+</tr>
+</tbody>
+</table></div>
+<h2>2. Bằng chứng có thể đọc được ở đâu?</h2>
+<p>Trong lần chạy này, h là vector 1.024 chiều tại vị trí mở đầu của decoder sau khi đã nhìn encoder. z là vector log xác suất của tất cả câu trả lời hợp lệ, gồm cả EOS. z dùng nhiều bước decoder. Head residual dự đoán bằng z + Wh + b. Vì vậy <strong>head thắng chưa chứng minh tín hiệu đến từ h</strong>. Có thể chỉ cần hiệu chỉnh z. Đối chứng linear bỏ z, còn scores chỉ xử lý z. Các kết quả cụ thể nằm trong <a href="Phu_luc/output/proposal_cl/transfer4/tables.md">bảng 2</a>.</p>
+<p>Một phép can thiệp rẻ hơn phân tích từng tầng là thay riêng h và z ở đầu vào head rồi học lại W, b trên cùng fold. Đặt T là backbone, S là nguồn thật. Phép thử sau được thêm sau khi xem điểm head. Sai số do seed và test vẫn còn. Mỗi ô là accuracy trung bình ở N = 128 trên tập test đầy đủ, đơn vị %.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Cặp</th>
+<th style="text-align:right">hT, zT</th>
+<th style="text-align:right">hS, zT</th>
+<th style="text-align:right">hT, zS</th>
+<th style="text-align:right">hS, zS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yelp → Amazon</td>
+<td style="text-align:right">35,29</td>
+<td style="text-align:right">50,65</td>
+<td style="text-align:right">56,51</td>
+<td style="text-align:right">59,64</td>
+</tr>
+<tr>
+<td>MNLI → RTE</td>
+<td style="text-align:right">77,34</td>
+<td style="text-align:right">80,86</td>
+<td style="text-align:right">83,59</td>
+<td style="text-align:right">83,33</td>
+</tr>
+<tr>
+<td>MNLI → CB</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">91,52</td>
+<td style="text-align:right">90,62</td>
+<td style="text-align:right">92,86</td>
+</tr>
+<tr>
+<td>IMDb → Yelp</td>
+<td style="text-align:right">24,09</td>
+<td style="text-align:right">52,60</td>
+<td style="text-align:right">47,79</td>
+<td style="text-align:right">60,29</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nguồn hoán vị P là đối chứng gần hơn về input và tần suất đáp án. <a href="Phu_luc/output/proposal_cl/transfer4/cross.csv">Tất cả lượt chạy</a> dùng đúng cùng quy tắc chọn L2 với head chính, các ô đường chéo được kiểm tra khớp từng dự đoán.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Cặp</th>
+<th style="text-align:right">hP, zP</th>
+<th style="text-align:right">hS, zP</th>
+<th style="text-align:right">hP, zS</th>
+<th style="text-align:right">hS, zS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yelp → Amazon</td>
+<td style="text-align:right">35,94</td>
+<td style="text-align:right">53,12</td>
+<td style="text-align:right">55,73</td>
+<td style="text-align:right">59,64</td>
+</tr>
+<tr>
+<td>MNLI → RTE</td>
+<td style="text-align:right">69,92</td>
+<td style="text-align:right">84,51</td>
+<td style="text-align:right">84,24</td>
+<td style="text-align:right">83,33</td>
+</tr>
+<tr>
+<td>MNLI → CB</td>
+<td style="text-align:right">78,57</td>
+<td style="text-align:right">91,96</td>
+<td style="text-align:right">86,16</td>
+<td style="text-align:right">92,86</td>
+</tr>
+<tr>
+<td>IMDb → Yelp</td>
+<td style="text-align:right">51,95</td>
+<td style="text-align:right">60,03</td>
+<td style="text-align:right">56,64</td>
+<td style="text-align:right">60,29</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Amazon</strong> có tín hiệu ở cả hai đường. Giữ z của nguồn thật, đổi h từ T5 sang nguồn thật chỉ thêm 3,13 điểm. Giữ z của T5, cùng thay đổi đó thêm 15,36 điểm. Hai kênh mang thông tin trùng nhau, không cộng hai hiệu để báo phần trăm đóng góp.</li>
+<li><strong>RTE</strong> có thể lấy phần lớn lợi ích bằng điểm nhãn của MNLI. Điểm cao hơn 0,26 khi dùng hT cùng zS so với hS cùng zS không đủ chứng minh ưu thế. So cả linear với linear trên backbone để tránh phóng đại lợi ích do chênh hiệu chỉnh z.</li>
+<li><strong>CB</strong> là phản ví dụ cho quy tắc “hơn shuffle tức là nguồn có ích”. Với head, nguồn đúng hơn shuffle 14,29 điểm, nhưng thấp hơn T5 0,89 điểm. Tập CB chỉ 56 câu. Khoảng cách 0,89 bằng nửa câu đúng trung bình mỗi lượt.</li>
+<li><strong>Yelp</strong> cho thấy vai trò của trạng thái decoder khi đổi bộ nhãn. Giữ z của IMDb hoán vị và thay riêng h bằng IMDb thật đạt 60,03, rất gần 60,29 khi cả hai từ IMDb thật. Nhưng ngay IMDb hoán vị cũng tăng mạnh so với backbone. Không được quy toàn bộ phần tăng đó cho nhãn thật.</li>
+</ul>
+<p>Hai can thiệp này đo nơi có thể <em>đọc</em> tín hiệu ở đầu ra. Chúng không định vị nơi tạo ra nó trong 144 phép chiếu q/v. h và z phụ thuộc cùng một mạng và mức logit thay đổi có thể làm thay đổi độ khó của hồi quy residual. Không dùng kết quả để tuyên bố tri thức nằm trong decoder, A hay B.</p>
+<h2>3. Điều gì xảy ra với cách đọc sau khi cập nhật?</h2>
+<p>Huấn luyện bản sao của expert nguồn trên 64 câu đầu trong 16 bước. Chỉ dùng 64 câu cuối để học riêng bộ đọc trước và sau cập nhật. Giữ cùng fold và quy tắc chọn L2. Cột giữ nguyên áp nguyên head học từ h trước cập nhật lên h sau. Các cột dùng test đầy đủ. Nhánh cập nhật đã thấy thêm 64 câu nên đây là phép dò cơ chế.</p>
+<div class="tablewrap"><table class="dense">
+<thead>
+<tr>
+<th style="text-align:left">Cặp</th>
+<th style="text-align:right">Forced trước</th>
+<th style="text-align:right">Forced sau</th>
+<th style="text-align:right">Linear trước</th>
+<th style="text-align:right">Giữ nguyên</th>
+<th style="text-align:right">Linear sau</th>
+<th style="text-align:right">Residual trước</th>
+<th style="text-align:right">Residual sau</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">56,25</td>
+<td style="text-align:right">48,05</td>
+<td style="text-align:right">52,86</td>
+<td style="text-align:right">47,66</td>
+<td style="text-align:right">53,91</td>
+<td style="text-align:right">56,64</td>
+<td style="text-align:right">56,77</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">82,55</td>
+<td style="text-align:right">78,78</td>
+<td style="text-align:right">83,46</td>
+<td style="text-align:right">78,52</td>
+<td style="text-align:right">81,77</td>
+<td style="text-align:right">84,11</td>
+<td style="text-align:right">81,38</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">82,14</td>
+<td style="text-align:right">93,75</td>
+<td style="text-align:right">90,62</td>
+<td style="text-align:right">91,52</td>
+<td style="text-align:right">92,41</td>
+<td style="text-align:right">88,39</td>
+<td style="text-align:right">92,41</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">40,36</td>
+<td style="text-align:right">39,06</td>
+<td style="text-align:right">57,29</td>
+<td style="text-align:right">32,68</td>
+<td style="text-align:right">51,69</td>
+<td style="text-align:right">55,73</td>
+<td style="text-align:right">53,65</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>IMDb → Yelp.</strong> Trước khi học Yelp, linear đạt 57,29. Áp nguyên head đó sau 16 bước LoRA chỉ còn 32,68. Học lại bộ đọc trên cùng 64 câu cuối đưa kết quả lên 51,69. Cả bốn tổ hợp đều tăng khi khớp lại, một tổ hợp còn vượt điểm trước cập nhật. Khoảng cách còn lại −5,60 điểm, khoảng theo câu [−9,77 đến −1,30]. Chỉ một tổ hợp có head mới vượt trước. Khả năng dùng lại bộ đọc và độ dễ học một bộ đọc mới là hai tính chất phân biệt được.</p>
+<p><strong>Yelp → Amazon.</strong> Head cũ giảm 5,21 điểm, nhưng head khớp lại chênh +1,04 so với trước cập nhật với khoảng [−1,69 đến +3,78]. Trong cùng phép thử này, điểm forced của mô hình không head lại giảm 8,20. Chỉ định vị thất bại bằng điểm đầu ra sẽ đưa ra kết luận quá mạnh. Trên RTE, linear khớp lại thay đổi −1,69 và CB +1,79, cả hai khoảng theo câu đều chứa 0.</p>
+<p>Một phép đọc thất bại có thể do cách phối hợp giữa h và bộ đọc thay đổi. Sai số sau khi học lại còn phụ thuộc quy mô và phân bố của 64 ví dụ. Chưa đo trực tiếp mức quên của expert cũ vì bản gốc không bị cập nhật.</p>
+<h2>4. Có thể nói tiết kiệm tám lần số nhãn không?</h2>
+<p>Đối chiếu phụ trên cùng 96 câu hoặc 56 ở CB. Cả ba cột trừ <strong>LoRA độc lập học 128 câu</strong>. Trực tiếp dùng nguồn thật và tập nhãn đích. Hai cột sau được dùng 16 nhãn đích với điều kiện đủ lớp.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th style="text-align:left">Cặp</th>
+<th style="text-align:right">Trực tiếp</th>
+<th style="text-align:right">Warm start 16</th>
+<th style="text-align:right">Head 16</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Yelp → Amazon</td>
+<td style="text-align:right">+10,42</td>
+<td style="text-align:right">−0,52</td>
+<td style="text-align:right">+10,42</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → RTE</td>
+<td style="text-align:right">+0,26</td>
+<td style="text-align:right">+0,26</td>
+<td style="text-align:right">+1,30</td>
+</tr>
+<tr>
+<td style="text-align:left">MNLI → CB</td>
+<td style="text-align:right">−11,61</td>
+<td style="text-align:right">−6,70</td>
+<td style="text-align:right">−8,04</td>
+</tr>
+<tr>
+<td style="text-align:left">IMDb → Yelp</td>
+<td style="text-align:right">−10,68</td>
+<td style="text-align:right">−12,50</td>
+<td style="text-align:right">+3,91</td>
+</tr>
+</tbody>
+</table></div>
+<p>Trên Amazon, head 16 hơn độc lập 128 tới 10,42 điểm nhưng dùng trực tiếp cũng đạt cùng chênh lệch. Trên Yelp, head 16 hơn dùng trực tiếp 14,58 điểm, còn hiệu so với độc lập 128 là +3,91 với khoảng theo câu từ −4,17 đến +11,72. CB lại thua rõ ở ngân sách thấp. Chưa thể báo một hệ số tiết kiệm nhãn chung.</p>
+<p><a href="Phu_luc/output/proposal_cl/transfer4/probe.md">Chi tiết 64 + 64 và so sánh ngân sách</a> · <a href="Phu_luc/output/proposal_cl/transfer4/cross.csv">Từng tổ hợp đổi chéo</a> · <a href="Phu_luc/output/proposal_cl/transfer4/addenda.md">Mốc bổ sung vào thiết kế</a></p>
+<footer><a href="05_Kha_nang_doc_bieu_dien.md">Bản Markdown</a><a href="#c0">Về mục lục ↑</a></footer></section><section id="c6"><header>CHƯƠNG 06 <span> / </span>  T5-LARGE &amp; LoRA</header><h1>Cơ sở lý thuyết và phạm vi tính mới</h1>
+<h2>Một định nghĩa kiểm chứng được</h2>
+<p>Giả sử trong T5 đã có một tín hiệu giúp phân biệt đánh giá tốt và xấu. Sau khi học Yelp, T5 thay đổi cách đưa tín hiệu đó tới đầu ra. Có ba khả năng trên Amazon.</p>
+<ol>
+<li><strong>Chạy ngay được.</strong> Ngay cả khi chưa cập nhật trên Amazon, thứ tự xác suất các nhãn đã đúng. Trường hợp này vẫn có thể cần đổi ngưỡng giữa “positive” và “very positive”.</li>
+<li><strong>Đọc ra được với ít nhãn.</strong> Đầu ra cũ chưa phù hợp nhưng một hàm tuyến tính đơn giản học trên Amazon sử dụng được trạng thái mạng khi bật Yelp. Hai tập có thể cùng chia sẻ trục cảm xúc trong khi quy ước chia mức khác nhau.</li>
+<li><strong>Học tiếp có lợi.</strong> Sau khi đã cho phép một bộ đọc mạnh, việc thay đổi chính LoRA vẫn cải thiện dự đoán trên dữ liệu đích chưa nhìn thấy. Cần tách lợi ích đó khỏi lợi ích có sẵn trước huấn luyện.</li>
+</ol>
+<p>Đây là ba phép đo, có thể cùng đúng hoặc chỉ đúng một phần. Nói “tri thức” trong phạm vi thí nghiệm này là nói về <strong>mức giảm lỗi trên dữ liệu mới nhờ liên kết input–nhãn đã học ở nguồn, dưới một cách sử dụng và ngân sách nhãn đích xác định</strong>. Phải chỉ rõ mô hình so sánh. Không thể từ phép đo này suy ra T5 ban đầu hoàn toàn thiếu khái niệm cảm xúc hay quan hệ kéo theo. LoRA là một can thiệp vào hàm của backbone. Khả năng dùng lại được đo trên hàm đã can thiệp.</p>
+<h2>Tại sao cùng họ chưa đủ?</h2>
+<p>Một cách nhìn kinh tế là tách mô hình thành biểu diễn h(x) và cách đọc phụ thuộc task. Nếu h đã bảo toàn đặc trưng đích và biên quyết định đích đơn giản trong h, ta chỉ phải ước lượng cách đọc. Nếu h làm mất phân biệt cần thiết hoặc bộ đọc bị giới hạn, việc cập nhật sâu hơn có thể giảm sai số xấp xỉ. Đổi lại, với 16–128 câu, nghiệm cập nhật có thể nhạy với mẫu và siêu tham số. Đây là giả thuyết về sai số xấp xỉ và sai số ước lượng. Số tham số tự nó không chứng minh hiện tượng quá khớp.</p>
+<p>Trong lý thuyết biểu diễn chung, lợi ích ít mẫu cần các task huấn luyện đủ đa dạng để xác định biểu diễn dùng được về sau. <a href="https://arxiv.org/abs/2006.11650">Tripuraneni, Jordan và Jin</a> phát biểu kết quả dưới các điều kiện về sự đa dạng và họ hàm. <a href="https://arxiv.org/abs/2002.11684">Bản tuyến tính</a> làm rõ trường hợp nhiều task cùng phụ thuộc một không gian con. Một nguồn IMDb nhị phân <strong>không đủ nhận dạng</strong> mọi chiều để phân biệt năm mức Yelp. Ví dụ, hai biểu diễn đều dự đoán đúng dấu cảm xúc trên IMDb. Một biểu diễn chỉ giữ dấu, biểu diễn kia giữ cả cường độ. Dữ liệu nhị phân không buộc hai nghiệm phải khác nhau về loss. Khả năng đọc cường độ trên Yelp có thể nhờ cấu trúc đã có trong T5.</p>
+<p>Trong NLP, <a href="https://aclanthology.org/2020.emnlp-main.635/">Vu và cộng sự</a> quan sát cả chuyển giao giữa những nhiệm vụ khác loại, còn <a href="https://aclanthology.org/2020.acl-main.467/">Pruksachatkun và cộng sự</a> cho thấy khó quy lợi ích cho một kỹ năng nhỏ từ probe. Cùng nhãn, cùng miền và cùng phép suy luận là ba yếu tố khác nhau. Bốn cặp O4 không tạo thiết kế trực giao để định lượng riêng từng yếu tố.</p>
+<h2>Tại sao đối chứng xáo nhãn vẫn có thể rất mạnh hoặc rất yếu?</h2>
+<p>Xáo trả lời giữa mẫu giữ phân bố nhãn và bộ input. Nguồn vẫn có thể học sinh câu hợp lệ, thay đổi độ tự tin, điều hướng biểu diễn tới một miền hoặc làm hỏng khả năng có sẵn. Thêm nữa, một hoán vị hữu hạn có thể còn tương quan tình cờ. Trong thị giác, <a href="https://arxiv.org/abs/2006.10455">Maennel và cộng sự</a> đã quan sát huấn luyện nhãn ngẫu nhiên giúp tối ưu task sau. Đây là tiền lệ, không xác nhận cùng cơ chế trên T5. Trong LLM, <a href="https://arxiv.org/abs/2609.19589">nghiên cứu về định dạng và độ tương đồng gradient</a> cũng khuyến cáo thận trọng khi dùng gradient cosine suy ra kỹ năng. Kiểm tra ở đây phải dùng cả backbone lẫn nguồn hoán vị.</p>
+<p>Có thể tách đúng theo đại số trên cùng tập test. Lợi thế của nguồn thật so với backbone bằng lợi thế của thật so với hoán vị cộng lợi thế của hoán vị so với backbone. Vế thứ hai gồm nhiều cơ chế. Gọi nó là regularization thuần túy sẽ vượt bằng chứng. Tương tự, một kết quả tốt hơn khi buộc chọn vẫn có thể đến từ prior nhãn, ngưỡng phân lớp hoặc độ dài chuỗi.</p>
+<h2>Tại sao khởi tạo cả BA không bảo đảm kế thừa?</h2>
+<p>Giữ nguyên tích BA khi thay B bằng BQ và A bằng Q⁻¹A với Q khả nghịch. Hàm tại bước 0 không đổi về toán học. Tuy nhiên Adam trên hai thừa số có thể đi theo quỹ đạo khác. <a href="https://arxiv.org/abs/2410.20625">LoRA Done RITE</a> nghiên cứu đúng vấn đề bất biến này. Ở đây chép A và B gốc, rồi đặt lại Adam. Thử nghiệm đánh giá <strong>thủ tục chép hai thừa số trong cấu hình đã khóa</strong>, chưa tách được tác dụng của hàm ban đầu khỏi hình học tối ưu. Không nên giải thích chênh lệch của warm start bằng tri thức lưu trong riêng một thừa số.</p>
+<p>Một nguyên nhân có thể kiểm tra là việc học lại quy ước trả lời cùng lúc với thay đổi biểu diễn có thể làm giảm tín hiệu sẵn có. <a href="https://arxiv.org/abs/2202.10054">Kumar và cộng sự</a> phân tích méo đặc trưng trong thiết lập OOD và mô hình tuyến tính. T5 ở đây đánh giá trong phân phối đích, nên không thể viện kết quả đó làm định lý cho thí nghiệm này.</p>
+<p><strong>Một ví dụ tuyến tính.</strong> Giả sử cập nhật chỉ xoay tọa độ của h. Khi ấy một vector phân lớp quay theo cùng phép xoay giữ nguyên mọi tích vô hướng với h, nhưng dùng nguyên vector cũ có thể cho dự đoán sai. Trái lại, nếu hai vùng h mang nhãn khác nhau bị ép vào đúng một điểm thì mọi hàm chỉ quan sát h đều phải sai ở một phần của hai vùng. Dữ liệu cho phép đo độ hồi phục của bộ đọc tuyến tính. Nó không chứng minh mạng đã xoay h hoặc làm trùng hai vùng. Các thao tác đổi tỷ lệ, đổi bias, nhiễu và sai số ước lượng ở 64 mẫu cũng có thể cho kết quả tương tự.</p>
+<p>So sánh linear probe trước và sau có tiền lệ trong <a href="https://arxiv.org/abs/2203.13381">Davari và cộng sự</a>. <a href="https://arxiv.org/abs/2303.14595">Backward Feature Projection</a> cho phép thay đổi biểu diễn qua ánh xạ tuyến tính trong bài toán bảo toàn phân tách lớp cũ. <a href="https://aclanthology.org/2024.acl-long.794/">SEQ*</a> cũng nhấn mạnh giá trị của baseline đơn giản cho NLP. Điểm cần giữ ở đây là đang đo khả năng đọc <strong>nhãn đích</strong> trên một bản sao được phép cập nhật, đồng thời giữ nguyên expert gốc. Đây là câu hỏi về forward transfer. Không gọi phần giảm trên bản sao là catastrophic forgetting của expert nguồn.</p>
+<h2>Giới hạn novelty và quyết định kiến trúc</h2>
+<p><a href="https://aclanthology.org/2024.naacl-short.39/">MoCL</a> và <a href="https://aclanthology.org/2024.acl-long.625/">SAPT</a> đã nghiên cứu tương tác giữa mô-đun cũ với task mới. <a href="https://aclanthology.org/2026.eacl-long.37/">SAFM</a> nghiên cứu dùng lại và phối hợp adapter. <a href="https://proceedings.mlr.press/v306/he26f.html">LoDA</a> khai thác các hướng chia sẻ và riêng. Gần hơn, <a href="https://arxiv.org/abs/2606.28117">LiteLoRA</a> đã học quyết định tái sử dụng hay cấp adapter, <a href="https://arxiv.org/abs/2610.01702">TORA</a> chọn chuyển giao hay tách riêng qua hình học và <a href="https://arxiv.org/abs/2609.31600">READ</a> đề xuất ghép nối một chiều. Ba bài cuối là bản thảo arXiv ở các đường dẫn trên. “Có cơ chế tích hợp”, “tự chọn expert” hoặc “giữ đông LoRA cũ” đều chưa tự tạo đóng góp.</p>
+<p><strong>Câu hỏi nghiên cứu có thể kiểm chứng</strong> là liệu trên dữ liệu task mới, lợi ích của việc sửa biểu diễn so với cách đọc tốt nhất từ các đường đóng băng có thể được ước lượng đủ tin cậy để quyết định cấp tham số mà không replay. Đường cơ sở nghiêm túc là CV chọn giữa backbone + head, nguồn cũ + head và LoRA độc lập. Với ít mẫu, kết quả CV cũng nhiễu. Phải so trực tiếp với quy tắc đơn giản này, không dùng một ngưỡng giống nhau đặt bằng test. Một phương pháp đắt ngang học thử mọi nhánh rồi mới chọn chỉ là baseline nghiên cứu. Cần báo chi phí tìm nguồn, số lần forward, số tham số bổ sung và sai số do chọn nhầm. Điểm cao của nguồn được chỉ định thủ công chưa giải quyết truy hồi từ pool.</p>
+<p><strong>Giới hạn phạm vi.</strong> Trên bài sinh tự do, một head hữu hạn thay đổi không gian đầu ra. Kết quả này trực tiếp hỗ trợ phân loại có nhãn biết trước. Muốn giữ tuyên bố generative CL, kiểm tra riêng một cách thích nghi đầu ra bảo toàn sinh tự do, chẳng hạn một biến đổi nhỏ trên trạng thái decoder với ma trận từ vựng giữ nguyên, dưới cùng ngân sách và metric sinh. Chưa có bằng chứng rằng cách đó đạt kết quả của head phân loại.</p>
+<h2>Mỗi công cụ trả lời được câu hỏi nào?</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Công cụ</th>
+<th>Đo được gì?</th>
+<th>Chưa đủ để khẳng định</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SVD, góc chính và phổ của BA</td>
+<td>Thành phần cập nhật có lặp lại qua seed hay không</td>
+<td>Một hướng có ý nghĩa ngữ nghĩa cố định</td>
+</tr>
+<tr>
+<td>Gradient hoặc can thiệp tắt/bật LoRA</td>
+<td>Độ nhạy cục bộ hoặc mức cần thiết trong một ngữ cảnh</td>
+<td>Expert nào luôn truyền tri thức tốt nhất</td>
+</tr>
+<tr>
+<td>Forced và NLL có điều kiện</td>
+<td>Khả năng xếp đúng chuỗi nhãn nếu biết bộ đáp án</td>
+<td>Năng lực sinh tự do hay hiểu nội dung độc lập với prompt</td>
+</tr>
+<tr>
+<td>Linear probe trên h</td>
+<td>Một lớp tuyến tính học với n ví dụ có đọc được nhãn không</td>
+<td>Vị trí duy nhất lưu tri thức hoặc việc thông tin đã biến mất</td>
+</tr>
+<tr>
+<td>Đổi riêng h hay z khi học head</td>
+<td>Mức phụ thuộc của thuật toán đọc vào từng kênh</td>
+<td>Phân rã nhân quả độc lập hoặc phần trăm thông tin trong từng tầng</td>
+</tr>
+<tr>
+<td>Can thiệp trước và sau cập nhật trên bộ rời</td>
+<td>Bộ đọc cũ còn dùng được và khớp lại có phục hồi không</td>
+<td>Forgetting của expert đã đóng băng trên các task cũ</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Liên hệ với nghiên cứu trước</h3>
+<p>Đối với mô hình cô lập, <a href="https://aclanthology.org/2023.acl-long.612/">EPI</a> là mốc cho câu chuyện giữ tham số và truy xuất. Đối với hình học, <a href="Phu_luc/output/acl_revision/reading.md">ghi chú MSA</a> phân biệt biến đổi cục bộ của hai hàm trên cùng đầu vào với độ phân tán các câu của một task. Hai đại lượng có thể liên hệ, nhưng phép so Jacobian đắt hơn và chưa được chứng minh có giá trị dự báo chuyển giao trong các thí nghiệm trên. <a href="Phu_luc/output/isolation_prior_work/README.md">Tổng hợp prior work về cô lập</a> giữ các hướng liên quan và phạm vi đối chiếu.</p>
+<p><strong>Giới hạn của hồ sơ.</strong> Đây là tổng hợp tài liệu đã đọc trong dự án. Các kết luận về khoảng trống cần được đối chiếu lại trước khi nộp. Các kết quả cao trên bốn cặp không phải bằng chứng về tính mới của thuật toán. Xem <a href="Phu_luc/output/proposal_cl/ACL_review.md">phản biện đề xuất cũ</a> trước khi sử dụng lại bộ nhớ hướng gradient.</p>
+<footer><a href="06_Ly_thuyet_va_prior_work.md">Bản Markdown</a><a href="#c0">Về mục lục ↑</a></footer></section><section id="c7"><header>CHƯƠNG 07 <span> / </span>  T5-LARGE &amp; LoRA</header><h1>Hướng phát triển và điều kiện đi tiếp</h1>
+<blockquote>
+<p><strong>Trạng thái đề xuất.</strong> Phần dưới là thiết kế cho vòng nghiên cứu sau. Chưa có kết quả xác nhận một thuật toán chọn nguồn hay quyết định cấp LoRA mới.</p>
+</blockquote>
+<h2>1. Câu hỏi nên đưa lên đầu bài</h2>
+<p>Với một lượng nhỏ dữ liệu gán nhãn của nhiệm vụ đang đến và một kho expert cũ không còn dữ liệu huấn luyện, <strong>khi nào việc cập nhật biểu diễn đem lại lợi ích ngoài những gì có thể đạt được bằng cách học lại đầu ra?</strong> Có dự báo được điều đó đủ sớm để tránh huấn luyện thử toàn bộ kho không?</p>
+<p>Đây là hai vấn đề gắn với CL. Thứ nhất là giữ đường truy xuất của nhiệm vụ cũ khi hệ thống có thêm lựa chọn. Thứ hai là sử dụng lịch sử để giảm chi phí học nhiệm vụ mới. Đánh giá riêng từng vế, rồi kiểm tra xem mức lợi có còn sau định tuyến.</p>
+<h3>Điều đã biết và điều còn thiếu</h3>
+<ul>
+<li>Trên Amazon, expert Yelp dùng trực tiếp đã mạnh. Cải thiện so với huấn luyện độc lập có thể chỉ là thừa hưởng một hàm dự đoán có sẵn.</li>
+<li>Trên Yelp, trạng thái decoder của IMDb cho phép học đầu ra năm lớp tốt dù nguồn chỉ sinh Good/Bad. Đây là trường hợp nên phân biệt tín hiệu dùng lại được và quy ước đầu ra.</li>
+<li>Trên CB, backbone cho phép đọc tốt. Nguồn thật vượt nguồn xáo chưa đủ để chứng minh cần lịch sử.</li>
+<li>Trên RTE, chỉ hiệu chỉnh điểm nhãn đã cạnh tranh. Tăng quy mô bộ đọc chưa chắc đáng chi phí.</li>
+<li>Với DBpedia và Yahoo ở các vòng O4 trước, một LoRA MNLI duy nhất còn thiếu hụt. Dùng chúng như ứng viên tìm trường hợp cần học sâu hơn. Vì đã quan sát kết quả, phải có phép xác nhận ở dữ liệu hoặc thứ tự khác.</li>
+</ul>
+<h2>2. Nên giữ kiến trúc nào?</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Thành phần</th>
+<th>Quyết định</th>
+<th>Lý do và giới hạn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Backbone</td>
+<td>Đóng băng trong thí nghiệm chính</td>
+<td>Giữ đối chứng về tri thức đã có, tránh thay đổi ngầm mọi đường cũ</td>
+</tr>
+<tr>
+<td>LoRA đã lưu</td>
+<td>Bất biến. Muốn cập nhật thì tạo bản sao</td>
+<td>Không cần replay để đảm bảo cùng hàm khi được gọi đúng. Router vẫn có thể đi sai</td>
+</tr>
+<tr>
+<td>Mỗi task</td>
+<td>Lưu định danh phép biến đổi và đầu ra riêng</td>
+<td>Nhiều task được phép dùng cùng một LoRA hoặc chỉ backbone</td>
+</tr>
+<tr>
+<td>Router lúc suy luận</td>
+<td>Bắt đầu bằng Mahalanobis encoder tắt adapter</td>
+<td>Chọn đúng đường trả lời. Chưa dùng khoảng cách này để kết luận nguồn nào chuyển giao tốt</td>
+</tr>
+<tr>
+<td>Lựa chọn lúc học</td>
+<td>So phần lợi của dùng lịch sử và sửa biểu diễn</td>
+<td>Đánh giá trên mẫu chưa dùng để khớp. Tránh chọn bằng test</td>
+</tr>
+<tr>
+<td>Tích hợp nhiều LoRA</td>
+<td>Tạm hoãn</td>
+<td>Cần chứng minh hai nguồn có ích bổ sung ngoài nguồn đơn tốt nhất và ngoài giá trị của head</td>
+</tr>
+</tbody>
+</table></div>
+<p>Một đường lưu cho task mới có thể là backbone + head, một LoRA cũ + head riêng hoặc LoRA mới + head. Với rank 8 ở 144 phép chiếu, một LoRA có 2.359.296 tham số. Một head tuyến tính với bias cho K lớp có 1.025 × K tham số. Với hai đến năm lớp là 2.050–5.125. So sánh này chỉ tính tham số tăng thêm. Residual head có thể cần chấm từng chuỗi nhãn, nên phải báo cả thời gian suy luận và số token. Khóa router, head và metadata vẫn tăng theo số task. Trường hợp xấu nhất vẫn có một LoRA cho mỗi task.</p>
+<h2>3. Phép thử quyết định, giữ cùng bộ đọc</h2>
+<p>So sánh cũ có một bất đối xứng. Nguồn đóng băng được học head chuyên biệt, còn warm start thường dự đoán qua xác suất chuỗi có sẵn của T5. Phép thử 64 + 64 giúp nhìn cơ chế nhưng cấp thêm 64 câu cho một nhánh. Cần đo lại với cùng tập nhãn, cùng ví dụ đích, cùng kiểu head và cùng giao thức khớp.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Nhánh dự kiến</th>
+<th>Biểu diễn khi bắt đầu</th>
+<th>Phần được phép học</th>
+<th>Câu hỏi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T0</td>
+<td>Backbone</td>
+<td>Head</td>
+<td>Đích đã đọc được từ mô hình gốc đến đâu?</td>
+</tr>
+<tr>
+<td>T1</td>
+<td>Nguồn thật</td>
+<td>Head</td>
+<td>Lịch sử bổ sung bao nhiêu ngoài T0?</td>
+</tr>
+<tr>
+<td>T2</td>
+<td>Bản sao nguồn thật</td>
+<td>A, B và head</td>
+<td>Cập nhật sâu hơn T1 có lợi không?</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>LoRA mới độc lập</td>
+<td>A, B và head</td>
+<td>T2 có hơn việc khởi tạo độc lập không?</td>
+</tr>
+<tr>
+<td>P1, P2</td>
+<td>Nguồn xáo nhãn</td>
+<td>Lần lượt giống T1, T2</td>
+<td>Quan hệ input–nhãn nguồn có đóng góp không?</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Giao thức đề xuất.</strong> Dùng linear trên h làm phép chính vì không nhận điểm nhãn sẵn có. Lặp riêng với residual head để kiểm tra độ nhạy với z. Không gộp hai bảng và không chọn biến thể tốt nhất theo test.</p>
+<ol>
+<li>Khóa danh sách cặp, ngân sách, task xác nhận và metric trước khi xem điểm. Dùng nhiều lần rút độc lập cho <strong>cả nguồn lẫn đích</strong>, nhiều hoán vị cho mỗi nguồn. Giữ task đầu O4 làm trường hợp chưa có lịch sử.</li>
+<li>Trên từng fold huấn luyện, khớp head cùng quy tắc cho mỗi biểu diễn ban đầu. T2 xuất phát từ bản sao của T1 và chính head đó. T3 dùng cùng quy trình khớp đầu ra ở trạng thái ban đầu. Cho từng nhánh có cập nhật cùng ngân sách và lịch lựa chọn siêu tham số. Đối chiếu thêm head chỉ học tiếp cùng số bước nếu các tối ưu khác nhau.</li>
+<li>Để đánh giá giá trị <strong>sau khi đã thay biểu diễn</strong>, cố định từng biểu diễn cuối và khớp lại cùng kiểu head từ đầu trên cùng phần train. Chấm cả phiên bản trước và sau khi khớp lại. Lưu dự đoán ngoài fold. Câu dùng chấm không được dùng ở bất kỳ bước chọn nguồn, huấn luyện LoRA hay chọn L2 nào của fold đó.</li>
+<li>Nếu phải chọn siêu tham số hoặc nguồn, dùng fold trong hoặc cấu hình khóa trước. Khi lớp quá hiếm, báo rõ phần không ước lượng được. Không dùng test để bù. Sau khi khóa lựa chọn, khớp lại trên toàn bộ support và chấm test một lần.</li>
+<li>Báo chênh lệch ghép cặp theo support nguồn, support đích và seed. Báo riêng phân bố theo task, chi phí tìm kiếm, latency, bộ nhớ và số câu cần để đạt mức chất lượng định trước. NLL và accuracy có thể khác thứ hạng. Xác định metric chính từ đầu.</li>
+</ol>
+<h3>Quy tắc diễn giải kết quả</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Nếu quan sát trên task xác nhận</th>
+<th>Diễn giải và hành động</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T1 thắng T0 và P1, T2 không hơn T1</td>
+<td>Nguồn đã cung cấp tín hiệu mà đầu ra mới khai thác được. Dùng lại nguồn và học head</td>
+</tr>
+<tr>
+<td>T2 thắng T1, T3 và P2</td>
+<td>Có lý do nghiên cứu cơ chế cập nhật từ nguồn. Kiểm tra hiệu quả khi không biết sẵn nguồn phù hợp</td>
+</tr>
+<tr>
+<td>T2 cao hơn T1 nhưng không hơn T3</td>
+<td>Có bằng chứng cần thích nghi biểu diễn. Chưa xác định lợi ích riêng của lịch sử đối với cập nhật</td>
+</tr>
+<tr>
+<td>T0 cạnh tranh với T1, T2 và T3</td>
+<td>Giữ backbone + head làm baseline thực tế. Chưa có động lực cho thêm expert ở task đó</td>
+</tr>
+<tr>
+<td>Không có khác biệt ổn định hoặc khoảng bất định quá rộng</td>
+<td>Không suy ra tương đương. Tăng số lần rút nguồn và đích trước khi thêm module</td>
+</tr>
+</tbody>
+</table></div>
+<h2>4. Từ đối chứng đắt đến một method đáng nghiên cứu</h2>
+<p>Việc thử mọi đường và dùng cross-validation đã là một đối chứng mạnh nhưng đắt. Chỉ sau khi phát hiện nhiều chế độ hành vi khác nhau mới đáng thiết kế cách dự đoán rẻ hơn.</p>
+<p><strong>Giả thuyết ứng viên.</strong> Một bước cập nhật LoRA từ nguồn, sau khi head đã được khớp, có cải thiện loss trên những câu khác với câu tạo gradient hay không? Nếu có, kiểm tra liệu mức cải thiện đó dự báo lợi ích cuối của T2 so với T1 tốt hơn chỉ dùng lỗi của head ban đầu. Đây là dự đoán có thể sai. Lợi ích bước đầu có thể chỉ phản ánh tốc độ học, độ hiệu chỉnh hoặc nhiễu ở fold nhỏ.</p>
+<ul>
+<li>So trên hai tập tín hiệu. Một bên chỉ dùng thông tin đã có ở đầu ra, bên còn lại thêm quan sát sau cập nhật ngắn. Dùng cùng support và ngân sách thử. Không thêm nhiều thống kê trước khi chứng minh quan sát sau cập nhật có thông tin tăng thêm.</li>
+<li>Với kho nhiều expert, dùng truy hồi rẻ để tạo shortlist và đánh giá riêng tỷ lệ bỏ lỡ nguồn hữu ích. Đối chứng phải gồm chọn ngẫu nhiên, nguồn gần nhất theo biểu diễn backbone, chọn bằng NLL trên support và kiểm tra toàn kho như mốc chẩn đoán. Việc duyệt toàn kho không phải lời giải cho khả năng mở rộng.</li>
+<li>Đo mức hụt so với lựa chọn tốt nhất trong tập ứng viên, so cả với chính sách luôn học head hoặc luôn học LoRA. Chỉ dùng điểm test của nhánh tốt nhất làm mốc sau thí nghiệm. Không cho thuật toán quyền chọn nhánh bằng điểm đó.</li>
+<li>Nếu lợi ích sau cập nhật ngắn không dự đoán được lợi ích cuối hoặc chi phí thử gần bằng huấn luyện đầy đủ, dừng biến thể này. Không ghép thêm heuristic để cứu điểm trung bình.</li>
+</ul>
+<p><strong>Chưa có bằng chứng đây là novelty.</strong> Cần phân biệt với các phương pháp chọn adapter, mở rộng theo task và học đầu ra đã có. Giá trị tiềm năng là dự báo khi nào phải sửa biểu diễn sau khi đã biết đầu ra có thể thích nghi đến đâu, với chi phí thấp hơn thử đầy đủ và không replay.</p>
+<h2>5. Xác nhận ở cấp continual learning</h2>
+<p>Sau phép thử cặp, chạy thật theo thứ tự O4 và ít nhất một thứ tự hoặc tập nhiệm vụ giữ riêng. Tại mỗi bước chỉ dùng backbone và các nhánh đã thực sự được cấp trước đó. Không mượn checkpoint từ một quỹ đạo khác. Tách rõ kết quả khi biết task ID và khi hệ thống tự route.</p>
+<ul>
+<li>Chấm mỗi task lúc vừa học và sau từng task tiếp theo. Báo AP cuối, mức quên, BWT, phần lỗi đi nhầm đường và trường hợp route khác nhưng đáp án vẫn đúng.</li>
+<li>Dùng cùng ngân sách mẫu và head khi so nguồn lịch sử với mô hình chưa có lịch sử. Báo những task bị chuyển giao âm. Tách student dùng nguồn thật, nguồn xáo và backbone.</li>
+<li>Đo quy mô lưu trữ tuyệt đối và theo số task, số forward/backward lúc lựa chọn và huấn luyện, thời gian, latency và tần suất cấp LoRA. Với hệ thống chia sẻ, kiểm tra hash và đầu ra cũ khi cấp đúng đường.</li>
+<li>Nếu muốn giữ tuyên bố về sinh văn bản, thay head K lớp bằng thích nghi đầu ra dùng chung từ vựng và thử trên tác vụ sinh tự do. Chấm EM chuẩn hóa hoặc metric sinh đúng benchmark. Không dùng danh sách nhãn đích như điều kiện ngầm.</li>
+</ul>
+<h2>6. Sửa bài ở đâu?</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Phần</th>
+<th>Nên viết hoặc giữ</th>
+<th>Nên hạ xuống phụ lục hoặc bỏ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduction</td>
+<td>Hai câu hỏi về giữ quyền truy cập và kế thừa</td>
+<td>Suy từ điểm tuyệt đối cao sang tính mới của router</td>
+</tr>
+<tr>
+<td>Related work</td>
+<td>Tách truy xuất, học biểu diễn, học head, chọn/cấp adapter và chuyển giao</td>
+<td>Tuyên bố đầu tiên khi chưa so các phương pháp gần nhất</td>
+</tr>
+<tr>
+<td>Method</td>
+<td>Giữ cấu trúc bất biến, baseline router và định nghĩa chi phí</td>
+<td>Trình bày warm start, phân rã NLL hoặc một head tuyến tính như đóng góp đã đủ</td>
+</tr>
+<tr>
+<td>Experiments</td>
+<td>Bốn cặp có đối chứng cùng ngân sách, cả ví dụ âm, kiểm tra cùng head và chuỗi CL thật</td>
+<td>Lấy +69,79 ở SST-2 hoặc +1,18 O4 làm bằng chứng nhân quả duy nhất</td>
+</tr>
+<tr>
+<td>Limitations</td>
+<td>Biết tập nhãn, nguồn chỉ định, không gian task, chi phí chọn nguồn và số support</td>
+<td>Khẳng định loại bỏ forgetting hoặc tăng trưởng bộ nhớ tuyến tính đã được giải quyết</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Điểm dừng.</strong> Nếu mọi task đều nghiêng về cùng một chính sách hoặc lựa chọn thích nghi không vượt được baseline đơn giản sau tính chi phí, chưa có lý do viết một thuật toán cấp LoRA mới. Khi đó nên giữ kết quả như nghiên cứu chẩn đoán có đối chứng, đồng thời đánh giá liệu phát hiện này có đủ mới và tổng quát để đứng thành một bài độc lập.</p>
+<footer><a href="07_Huong_phat_trien.md">Bản Markdown</a><a href="#c0">Về mục lục ↑</a></footer></section><section id="c8"><header>CHƯƠNG 08 <span> / </span>  T5-LARGE &amp; LoRA</header><h1>Tìm dữ liệu, kiểm tra và tính lại kết quả</h1>
+<h2>Bản lưu có những gì?</h2>
+<p>Từ thư mục này, mở <a href="Phu_luc/README.md">phụ lục theo câu hỏi</a>. Bản sao giữ cấu trúc đường dẫn của dự án. Trọng tâm kiểm định bốn cặp nằm trong <a href="Phu_luc/output/proposal_cl/transfer4/README.md">transfer4</a>. Các báo cáo tiền đề vẫn mang kết luận ở thời điểm chúng được viết.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Muốn kiểm tra</th>
+<th>Tệp hoặc thư mục</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ngân sách khóa trước thí nghiệm</td>
+<td><a href="Phu_luc/output/proposal_cl/transfer4/plan.md">plan.md</a>, <a href="Phu_luc/output/proposal_cl/transfer4/design.json">design.json</a>, <a href="Phu_luc/output/proposal_cl/transfer4/addenda.md">addenda.md</a></td>
+</tr>
+<tr>
+<td>Từng dự đoán và cập nhật</td>
+<td><a href="Phu_luc/output/proposal_cl/transfer4/pred/">pred</a>, <a href="Phu_luc/output/proposal_cl/transfer4/runs/">runs</a>, <a href="Phu_luc/output/proposal_cl/transfer4/routes.csv">routes.csv</a></td>
+</tr>
+<tr>
+<td>Trung bình và số theo seed</td>
+<td><a href="Phu_luc/output/proposal_cl/transfer4/results.csv">results.csv</a>, <a href="Phu_luc/output/proposal_cl/transfer4/per_run.csv">per_run.csv</a></td>
+</tr>
+<tr>
+<td>Hiệu ghép cặp, bootstrap</td>
+<td><a href="Phu_luc/output/proposal_cl/transfer4/deltas.csv">deltas.csv</a>, <a href="Phu_luc/output/proposal_cl/transfer4/paired.csv">paired.csv</a></td>
+</tr>
+<tr>
+<td>Head và chọn hệ số</td>
+<td><a href="Phu_luc/output/proposal_cl/transfer4/fits.csv">fits.csv</a>, <a href="Phu_luc/output/proposal_cl/transfer4/base-fits.csv">base-fits.csv</a>, <a href="Phu_luc/output/proposal_cl/transfer4/shuffle-fits.csv">shuffle-fits.csv</a></td>
+</tr>
+<tr>
+<td>Hoán đổi nguồn của h và z</td>
+<td><a href="Phu_luc/output/proposal_cl/transfer4/cross.csv">cross.csv</a>, <a href="Phu_luc/output/proposal_cl/transfer4/cross/">dự đoán</a></td>
+</tr>
+<tr>
+<td>Khả năng đọc trước và sau cập nhật</td>
+<td><a href="Phu_luc/output/proposal_cl/transfer4/probe.csv">probe.csv</a>, <a href="Phu_luc/output/proposal_cl/transfer4/probe_deltas.csv">probe_deltas.csv</a>, <a href="Phu_luc/output/proposal_cl/transfer4/probe/">dự đoán</a></td>
+</tr>
+<tr>
+<td>So sánh ngân sách chéo</td>
+<td><a href="Phu_luc/output/proposal_cl/transfer4/fewshot.csv">fewshot.csv</a></td>
+</tr>
+<tr>
+<td>Bảng đầy đủ xuất từ mã</td>
+<td><a href="Phu_luc/output/proposal_cl/transfer4/tables.md">tables.md</a>, <a href="Phu_luc/output/proposal_cl/transfer4/probe.md">probe.md</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Cách đọc CSV</h2>
+<ul>
+<li><code class="inline">t</code> là đích. <code class="inline">draw</code> là lượt rút 0 hoặc 1. <code class="inline">seed</code> là 7 hoặc 27. <code class="inline">n</code> là số câu đích duy nhất và <code class="inline">k</code> là số bước của nhánh LoRA cùng mốc. Head không chạy theo số bước này. <code class="inline">m</code> là số câu chấm.</li>
+<li><code class="inline">scope=common</code> dùng cùng 96 câu hoặc 56 ở CB trên toàn đường học. <code class="inline">scope=full</code> dùng 192 hoặc 56 ở 128/32. Không cộng hai scope. Tập nhỏ là một phần của tập lớn.</li>
+<li><code class="inline">ind</code>, <code class="inline">related</code>, <code class="inline">other</code>, <code class="inline">shuffle</code> là LoRA độc lập, cùng họ, khác họ và xáo nhãn nguồn. <code class="inline">direct_*</code> là không khớp thêm trên đích. <code class="inline">head</code>, <code class="inline">linear</code>, <code class="inline">scores</code> lần lượt là head residual, linear chỉ dùng h và hiệu chỉnh chỉ dùng z. Tiền tố <code class="inline">base_</code> hoặc <code class="inline">shuffle_</code> chỉ nguồn của bộ đọc.</li>
+<li><code class="inline">forced</code>, <code class="inline">greedy</code>, <code class="inline">invalid</code>, <code class="inline">auc</code>, <code class="inline">route</code>, <code class="inline">routed_emit</code> là %. <code class="inline">routed_forced</code> vẫn cung cấp bộ nhãn đúng khi đi sai, chỉ dùng chẩn đoán. Ô trống là không áp dụng. <code class="inline">format_nll</code>, <code class="inline">cond_nll</code>, <code class="inline">nll</code> có đơn vị nat mỗi câu.</li>
+<li><code class="inline">delta</code> là a trừ b. <code class="inline">positive</code> là số tổ hợp có hiệu dương, không nhất thiết tốt hơn khi đo loss hoặc tỷ lệ sai. <code class="inline">tie</code> đếm hòa, <code class="inline">lo</code> và <code class="inline">hi</code> là phân vị bootstrap theo câu. Các số được làm tròn khi trình bày. Tính hiệu từ số gốc.</li>
+<li>Tệp <code class="inline">shuffle_*.json</code> lưu hoán vị chỉ số, số nhãn trùng và hash nguồn. CSV của kiểm tra cơ chế ghi <code class="inline">pre</code> trước, <code class="inline">post</code> sau và <code class="inline">unchanged</code> khi giữ bộ đọc cũ.</li>
+</ul>
+<h2>Kiểm tra không làm thay đổi bản lưu</h2>
+<p>Giải nén nếu dùng ZIP. Đứng tại thư mục có tệp này và chạy lệnh đầu để đối chiếu SHA-256 với danh mục. Lệnh thứ hai thực hiện thêm bước tính lại bảng từ dự đoán trên một bản sao tạm.</p>
+<pre><code class="language-sh">python3 kiem_tra.py
+python3 kiem_tra.py --recompute
+</code></pre>
+<p>Lệnh đầu chỉ cần thư viện chuẩn. Bước thứ hai cần Python từ 3.11, NumPy và SciPy. Bộ dùng để kiểm tra tại máy chạy là Python 3.11.13, NumPy 2.4.6 và SciPy 1.17.1. Không cần GPU để tính lại. Script đối chiếu chín bảng CSV/Markdown và dữ liệu hình, tổng cộng mười tệp. Nó không huấn luyện lại model hay tạo lại dự đoán gốc. Danh mục checksum không tự liệt kê chính nó. Hash kiểm tra sự toàn vẹn của bản sao, không xác nhận giá trị khoa học của kết luận.</p>
+<h2>Ranh giới tái lập</h2>
+<ul>
+<li>Có 64 log nhánh, mỗi log năm mốc và hash 320 checkpoint. Có 550 tệp dự đoán trong pred, 16 trong probe và 16 trong cross. Sáu nguồn hoán vị có ghi nhận cấu hình. Không đồng nhất hash checkpoint với chính checkpoint.</li>
+<li>Mã gốc, trọng số lớn, kho dữ liệu và cache huấn luyện được giữ nguyên ở dự án gốc. Trong dự án sepia, bắt đầu từ <code class="inline">output/proposal_cl/transfer4/protocol.md</code>. Cache thiết lập trước đây là <code class="inline">~/Library/Caches/sepia-ag128/transfer4</code>. Môi trường MLX, T5-Large, kho checkpoint O4 và dữ liệu gốc là điều kiện để huấn luyện lại.</li>
+<li>Bản lưu kèm mã và bảng lịch sử để tra cứu. Một số thư mục ngoài phạm vi có ghi chú thay cho tensor hoặc tập dữ liệu. Không chạy lệnh huấn luyện trực tiếp trong bản lưu. Các trang so sánh cũ trong phụ lục dùng thuật ngữ theo đợt chạy cũ.</li>
+<li>Để đối chiếu, <a href="#c3">chương 03</a> mô tả cấu hình. <a href="#c7">Chương 07</a> là kế hoạch sau kiểm định, chưa phải đầu ra của các script.</li>
+</ul>
+<footer><a href="08_Du_lieu_va_tai_lap.md">Bản Markdown</a><a href="#c0">Về mục lục ↑</a></footer></section></article></main><script>const pages=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a[href^="#"]')];function track(){let i=0;pages.forEach((s,k)=>{if(s.getBoundingClientRect().top<160)i=k});links.forEach((a,k)=>{if(k===i)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}window.addEventListener('scroll',track,{passive:true});track();</script></body></html>

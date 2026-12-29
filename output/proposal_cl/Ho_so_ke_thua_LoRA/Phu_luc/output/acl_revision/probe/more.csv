@@ -1,0 +1,827 @@
+task,index,prompt,expert,gold,prediction,em
+mnli,349,original,mnli,contradiction,contradiction,1
+agnews,6658,original,mnli,science or technology,neutral,0
+boolq,2482,original,mnli,true,contradiction,0
+qqp,2995,original,mnli,yes,entailment,0
+dbpedia,6905,original,mnli,written work,neutral,0
+rte,250,original,mnli,contradiction,entailment,0
+imdb,7523,original,mnli,good,neutral,0
+rte,142,original,mnli,entailment,entailment,1
+rte,210,original,mnli,contradiction,entailment,0
+rte,101,original,mnli,entailment,entailment,1
+yahoo,6247,original,mnli,business finance,neutral,0
+yahoo,4049,original,mnli,politics government,neutral,0
+rte,57,original,mnli,entailment,contradiction,0
+qqp,2823,original,mnli,no,entailment,0
+rte,32,original,mnli,contradiction,entailment,0
+yahoo,3410,original,mnli,entertainment music,contradiction,0
+rte,133,original,mnli,entailment,entailment,1
+rte,257,original,mnli,contradiction,neutral,0
+rte,38,original,mnli,entailment,entailment,1
+rte,192,original,mnli,contradiction,neutral,0
+rte,243,original,mnli,entailment,entailment,1
+wic,33,original,mnli,true,entailment,0
+rte,191,original,mnli,contradiction,neutral,0
+rte,30,original,mnli,contradiction,contradiction,1
+rte,154,original,mnli,contradiction,neutral,0
+rte,272,original,mnli,contradiction,neutral,0
+rte,61,original,mnli,contradiction,contradiction,1
+rte,167,original,mnli,contradiction,contradiction,1
+rte,214,original,mnli,contradiction,entailment,0
+rte,149,original,mnli,contradiction,neutral,0
+rte,69,original,mnli,contradiction,contradiction,1
+rte,120,original,mnli,contradiction,neutral,0
+dbpedia,4295,original,mnli,animal,neutral,0
+rte,213,original,mnli,contradiction,neutral,0
+agnews,4181,original,mnli,sports,neutral,0
+wic,16,original,mnli,false,contradiction,0
+rte,22,original,mnli,contradiction,neutral,0
+wic,220,original,mnli,false,neutral,0
+rte,93,original,mnli,entailment,entailment,1
+sst2,178,original,mnli,good,neutral,0
+wic,428,original,mnli,false,neutral,0
+sst2,311,original,mnli,good,entailment,0
+rte,5,original,mnli,contradiction,entailment,0
+wic,30,original,mnli,true,contradiction,0
+sst2,482,original,mnli,bad,neutral,0
+multirc,1242,original,cb,false,entailment,0
+cb,23,original,cb,contradiction,contradiction,1
+mnli,349,original,cb,contradiction,contradiction,1
+yelp,359,original,cb,neutral,entailment,0
+mnli,5166,original,cb,contradiction,contradiction,1
+mnli,469,original,cb,entailment,entailment,1
+mnli,2148,original,cb,entailment,entailment,1
+mnli,2578,original,cb,contradiction,entailment,0
+mnli,6232,original,cb,contradiction,entailment,0
+mnli,1912,original,cb,entailment,entailment,1
+mnli,1595,original,cb,contradiction,entailment,0
+mnli,7122,original,cb,contradiction,contradiction,1
+yahoo,3330,original,cb,politics government,entailment,0
+mnli,4241,original,cb,entailment,entailment,1
+mnli,5491,original,cb,entailment,entailment,1
+qqp,1856,original,cb,no,entailment,0
+rte,231,original,cb,contradiction,entailment,0
+mnli,4356,original,cb,entailment,entailment,1
+mnli,4917,original,cb,neutral,entailment,0
+mnli,2614,original,cb,entailment,entailment,1
+mnli,4441,original,cb,neutral,entailment,0
+mnli,79,original,cb,neutral,entailment,0
+mnli,5179,original,cb,contradiction,entailment,0
+mnli,6527,original,cb,neutral,entailment,0
+mnli,4297,original,cb,entailment,entailment,1
+mnli,5001,original,cb,contradiction,contradiction,1
+mnli,7312,original,cb,contradiction,neutral,0
+mnli,2751,original,cb,contradiction,contradiction,1
+mnli,6363,original,cb,contradiction,entailment,0
+mnli,3707,original,cb,contradiction,contradiction,1
+mnli,4232,original,cb,entailment,entailment,1
+mnli,5317,original,cb,contradiction,entailment,0
+rte,57,original,cb,entailment,entailment,1
+mnli,5997,original,cb,entailment,entailment,1
+qqp,2823,original,cb,no,entailment,0
+mnli,1122,original,cb,contradiction,entailment,0
+mnli,4521,original,cb,entailment,entailment,1
+mnli,4817,original,cb,contradiction,contradiction,1
+mnli,4773,original,cb,neutral,entailment,0
+mnli,4152,original,cb,entailment,entailment,1
+mnli,5149,original,cb,neutral,neutral,1
+qqp,3634,original,cb,no,entailment,0
+mnli,3120,original,cb,neutral,entailment,0
+rte,111,original,cb,entailment,entailment,1
+rte,272,original,cb,contradiction,entailment,0
+mnli,738,original,cb,contradiction,entailment,0
+mnli,1350,original,cb,entailment,entailment,1
+rte,214,original,cb,contradiction,entailment,0
+mnli,4470,original,cb,contradiction,contradiction,1
+qqp,1315,original,cb,no,entailment,0
+rte,149,original,cb,contradiction,entailment,0
+mnli,6870,original,cb,entailment,entailment,1
+rte,36,original,cb,contradiction,contradiction,1
+mnli,3447,original,cb,contradiction,contradiction,1
+mnli,297,original,cb,entailment,neutral,0
+wic,530,original,cb,true,entailment,0
+sst2,29,original,cb,good,entailment,0
+rte,93,original,cb,entailment,entailment,1
+wic,602,original,cb,true,entailment,0
+mnli,4817,original,wic,contradiction,true,0
+yelp,5859,original,wic,positive,true,0
+mnli,5716,original,wic,contradiction,true,0
+wic,301,original,wic,false,false,1
+mnli,5477,original,wic,contradiction,true,0
+mnli,6961,original,wic,contradiction,false,0
+yelp,528,original,wic,very positive,true,0
+mnli,1350,original,wic,entailment,true,0
+sst2,812,original,wic,good,false,0
+copa,10,original,copa,a,a,1
+wic,51,original,copa,false,output,0
+wic,495,original,copa,true,output,0
+wic,314,original,copa,true,output,0
+sst2,419,original,copa,good,output,0
+multirc,3241,original,qqp,false,no,0
+qqp,2995,original,qqp,yes,yes,1
+cb,24,original,qqp,contradiction,yes,0
+yahoo,6567,original,qqp,politics government,yes,0
+cb,40,original,qqp,entailment,no,0
+cb,0,original,qqp,contradiction,no,0
+rte,154,original,qqp,contradiction,no,0
+agnews,5327,original,qqp,sports,no,0
+boolq,1306,original,qqp,true,no,0
+rte,213,original,qqp,contradiction,no,0
+cb,1,original,qqp,neutral,no,0
+yahoo,3268,original,qqp,education reference,no,0
+yahoo,6573,original,qqp,business finance,no,0
+wic,84,original,qqp,false,no,0
+yahoo,7161,original,qqp,entertainment music,no,0
+yahoo,3791,original,qqp,politics government,no,0
+yahoo,6017,original,boolq,health,true,0
+multirc,615,original,boolq,true,true,1
+multirc,587,original,boolq,false,false,1
+boolq,225,original,boolq,false,true,0
+multirc,4235,original,boolq,true,true,1
+multirc,4211,original,boolq,true,true,1
+yahoo,1257,original,boolq,sports,true,0
+multirc,137,original,boolq,true,true,1
+multirc,105,original,boolq,true,true,1
+multirc,3241,original,boolq,false,true,0
+multirc,3244,original,boolq,false,true,0
+yahoo,6810,original,boolq,computers internet,true,0
+multirc,4477,original,boolq,false,true,0
+multirc,4504,original,boolq,false,true,0
+multirc,4408,original,boolq,true,true,1
+yahoo,1014,original,boolq,science mathematics,true,0
+dbpedia,6317,original,boolq,plant,true,0
+yahoo,3671,original,boolq,politics government,true,0
+amazon,4255,original,boolq,negative,true,0
+dbpedia,163,original,boolq,plant,true,0
+dbpedia,903,original,boolq,mean of transportation,true,0
+dbpedia,6723,original,boolq,natural place,true,0
+yahoo,2494,original,boolq,entertainment music,false,0
+mnli,7122,original,boolq,contradiction,true,0
+agnews,6008,original,boolq,world,true,0
+dbpedia,2119,original,boolq,album,true,0
+mnli,4917,original,boolq,neutral,true,0
+dbpedia,7239,original,boolq,company,true,0
+mnli,4297,original,boolq,entailment,true,0
+rte,81,original,boolq,contradiction,true,0
+cb,36,original,boolq,contradiction,false,0
+rte,57,original,boolq,entailment,true,0
+qqp,2823,original,boolq,no,true,0
+rte,153,original,boolq,entailment,true,0
+yahoo,3410,original,boolq,entertainment music,true,0
+agnews,2001,original,boolq,science or technology,true,0
+rte,192,original,boolq,contradiction,true,0
+sst2,297,original,boolq,bad,true,0
+yahoo,7409,original,boolq,computers internet,true,0
+wic,33,original,boolq,true,true,1
+cb,28,original,boolq,contradiction,false,0
+rte,237,original,boolq,entailment,true,0
+dbpedia,2722,original,boolq,animal,true,0
+mnli,1570,original,boolq,entailment,true,0
+mnli,738,original,boolq,contradiction,true,0
+sst2,836,original,boolq,good,true,0
+wic,67,original,boolq,false,true,0
+rte,213,original,boolq,contradiction,true,0
+sst2,376,original,boolq,bad,true,0
+wic,530,original,boolq,true,true,1
+wic,271,original,boolq,true,true,1
+agnews,4223,original,boolq,science or technology,true,0
+wic,323,original,boolq,true,true,1
+wic,220,original,boolq,false,true,0
+sst2,21,original,boolq,good,true,0
+wic,12,original,boolq,true,true,1
+wic,223,original,boolq,false,true,0
+rte,93,original,boolq,entailment,true,0
+sst2,472,original,boolq,bad,raps araps between the stars input basically a static series of semiimprovised and semiimprovised raps between the stars,0
+yahoo,1713,original,boolq,sports,true,0
+sst2,482,original,boolq,bad,true,0
+sst2,328,original,boolq,good,contains some thrilling moments contains some thrilling moments contains some thrilling moments contains some thrilling moments contains some thrilling moments contains some thrilling moments,0
+sst2,419,original,boolq,good,text one from the heart output text one from the heart output text one from the heart output one from the heart text,0
+multirc,1724,original,rte,false,contradiction,0
+multirc,3421,original,rte,true,entailment,0
+multirc,3797,original,rte,false,contradiction,0
+multirc,4536,original,rte,true,contradiction,0
+multirc,3364,original,rte,true,entailment,0
+multirc,882,original,rte,false,entailment,0
+multirc,1133,original,rte,false,contradiction,0
+multirc,1138,original,rte,false,contradiction,0
+boolq,102,original,rte,true,contradiction,0
+multirc,4211,original,rte,true,entailment,0
+yahoo,5067,original,rte,society culture,contradiction,0
+rte,64,original,rte,contradiction,contradiction,1
+boolq,1928,original,rte,true,entailment,0
+boolq,519,original,rte,true,contradiction,0
+cb,4,original,rte,contradiction,contradiction,1
+boolq,2277,original,rte,false,contradiction,0
+boolq,2543,original,rte,true,entailment,0
+agnews,6658,original,rte,science or technology,contradiction,0
+boolq,2976,original,rte,true,contradiction,0
+boolq,2550,original,rte,true,contradiction,0
+amazon,6351,original,rte,negative,contradiction,0
+boolq,2482,original,rte,true,contradiction,0
+qqp,2995,original,rte,yes,entailment,0
+dbpedia,5706,original,rte,album,contradiction,0
+dbpedia,3154,original,rte,office holder,contradiction,0
+yahoo,3330,original,rte,politics government,contradiction,0
+agnews,3091,original,rte,world,contradiction,0
+qqp,2765,original,rte,yes,contradiction,0
+amazon,282,original,rte,positive,contradiction,0
+qqp,1856,original,rte,no,contradiction,0
+qqp,5678,original,rte,no,contradiction,0
+boolq,1288,original,rte,false,contradiction,0
+dbpedia,4128,original,rte,village,contradiction,0
+qqp,4736,original,rte,no,contradiction,0
+agnews,7121,original,rte,business,contradiction,0
+dbpedia,569,original,rte,artist,contradiction,0
+wic,301,original,rte,false,contradiction,0
+agnews,6247,original,rte,world,contradiction,0
+wic,33,original,rte,true,contradiction,0
+agnews,3252,original,rte,world,contradiction,0
+qqp,2052,original,rte,yes,entailment,0
+qqp,4965,original,rte,yes,contradiction,0
+wic,619,original,rte,false,contradiction,0
+qqp,2166,original,rte,yes,entailment,0
+qqp,4679,original,rte,no,entailment,0
+agnews,5397,original,rte,science or technology,contradiction,0
+agnews,5327,original,rte,sports,contradiction,0
+qqp,4408,original,rte,no,contradiction,0
+agnews,614,original,rte,world,entailment,0
+agnews,1022,original,rte,science or technology,contradiction,0
+qqp,1591,original,rte,yes,contradiction,0
+qqp,3533,original,rte,yes,entailment,0
+qqp,5054,original,rte,yes,entailment,0
+wic,67,original,rte,false,contradiction,0
+dbpedia,1090,original,rte,animal,contradiction,0
+dbpedia,4295,original,rte,animal,contradiction,0
+qqp,1816,original,rte,no,contradiction,0
+dbpedia,6527,original,rte,animal,contradiction,0
+qqp,5285,original,rte,yes,entailment,0
+qqp,6479,original,rte,no,contradiction,0
+qqp,6631,original,rte,no,contradiction,0
+qqp,6498,original,rte,no,contradiction,0
+agnews,4181,original,rte,sports,contradiction,0
+wic,582,original,rte,true,contradiction,0
+agnews,2872,original,rte,world,contradiction,0
+dbpedia,4040,original,rte,film,contradiction,0
+wic,330,original,rte,false,contradiction,0
+wic,376,original,rte,true,contradiction,0
+wic,231,original,rte,true,contradiction,0
+imdb,7342,original,imdb,bad,bad,1
+multirc,3857,original,imdb,false,good,0
+yelp,2884,original,imdb,very positive,good,0
+amazon,2236,original,imdb,neutral,bad,0
+mnli,349,original,imdb,contradiction,good,0
+amazon,2265,original,imdb,negative,bad,0
+amazon,6483,original,imdb,negative,bad,0
+boolq,3186,original,imdb,true,good,0
+amazon,7154,original,imdb,positive,good,0
+boolq,1000,original,imdb,true,good,0
+amazon,3393,original,imdb,very positive,good,0
+amazon,1881,original,imdb,very negative,bad,0
+amazon,3563,original,imdb,very negative,bad,0
+amazon,441,original,imdb,very positive,good,0
+cb,8,original,imdb,neutral,good,0
+amazon,1020,original,imdb,negative,bad,0
+amazon,5037,original,imdb,very positive,good,0
+amazon,2705,original,imdb,positive,good,0
+amazon,2929,original,imdb,negative,bad,0
+boolq,519,original,imdb,true,good,0
+yelp,359,original,imdb,neutral,good,0
+amazon,5474,original,imdb,very negative,bad,0
+amazon,1591,original,imdb,very positive,good,0
+amazon,4921,original,imdb,negative,good,0
+amazon,2387,original,imdb,negative,bad,0
+qqp,2995,original,imdb,yes,good,0
+cb,24,original,imdb,contradiction,good,0
+yahoo,1811,original,imdb,sports,bad,0
+amazon,2131,original,imdb,neutral,bad,0
+qqp,4311,original,imdb,no,good,0
+mnli,1912,original,imdb,entailment,good,0
+amazon,53,original,imdb,negative,bad,0
+amazon,3799,original,imdb,positive,good,0
+amazon,2795,original,imdb,very positive,good,0
+mnli,3707,original,imdb,contradiction,good,0
+qqp,3196,original,imdb,no,good,0
+qqp,2823,original,imdb,no,good,0
+yahoo,7120,original,imdb,science mathematics,good,0
+qqp,144,original,imdb,no,good,0
+wic,301,original,imdb,false,good,0
+agnews,3981,original,imdb,sports,good,0
+rte,69,original,imdb,contradiction,bad,0
+wic,484,original,imdb,false,good,0
+wic,271,original,imdb,true,good,0
+wic,563,original,imdb,true,good,0
+dbpedia,4040,original,imdb,film,good,0
+wic,330,original,imdb,false,good,0
+wic,488,original,imdb,true,good,0
+wic,223,original,imdb,false,good,0
+wic,602,original,imdb,true,good,0
+wic,428,original,imdb,false,good,0
+wic,29,original,imdb,false,good,0
+yahoo,6017,original,yelp,health,neutral,0
+yelp,316,original,yelp,negative,neutral,0
+yahoo,6810,original,yelp,computers internet,neutral,0
+cb,4,original,yelp,contradiction,negative,0
+yahoo,7569,original,yelp,politics government,neutral,0
+cb,22,original,yelp,entailment,positive,0
+yahoo,1811,original,yelp,sports,negative,0
+cb,55,original,yelp,entailment,neutral,0
+mnli,1595,original,yelp,contradiction,positive,0
+cb,34,original,yelp,entailment,neutral,0
+yahoo,4049,original,yelp,politics government,very negative,0
+cb,36,original,yelp,contradiction,negative,0
+qqp,2823,original,yelp,no,neutral,0
+mnli,4152,original,yelp,entailment,neutral,0
+sst2,450,original,yelp,bad,negative,0
+wic,368,original,yelp,false,negative,0
+wic,419,original,yelp,true,neutral,0
+wic,1,original,yelp,false,very negative,0
+wic,206,original,yelp,true,neutral,0
+yahoo,3517,original,amazon,computers internet,very negative,0
+imdb,2543,original,amazon,good,polarity ad hoc dr evil and the very positive,0
+imdb,1785,original,amazon,bad,negative,0
+amazon,3043,original,amazon,very positive,positive,0
+imdb,7028,original,amazon,good,neutral,0
+imdb,6144,original,amazon,bad,negative,0
+imdb,6174,original,amazon,bad,negative,0
+imdb,5713,original,amazon,bad,negative,0
+imdb,1911,original,amazon,good,positive,0
+imdb,4683,original,amazon,bad,negative,0
+imdb,4222,original,amazon,bad,very negative,0
+imdb,2725,original,amazon,good,positive,0
+imdb,5771,original,amazon,bad,negative,0
+agnews,6658,original,amazon,science or technology,positive,0
+imdb,7251,original,amazon,good,very positive,0
+imdb,7523,original,amazon,good,negative,0
+imdb,248,original,amazon,good,positive,0
+yahoo,4049,original,amazon,politics government,very negative,0
+imdb,4587,original,amazon,bad,very negative,0
+qqp,2823,original,amazon,no,neutral,0
+agnews,4486,original,amazon,science or technology,positive,0
+mnli,7543,original,amazon,contradiction,neutral,0
+agnews,3981,original,amazon,sports,neutral,0
+agnews,6247,original,amazon,world,neutral,0
+imdb,4559,original,amazon,good,positive,0
+agnews,5327,original,amazon,sports,neutral,0
+agnews,614,original,amazon,world,neutral,0
+agnews,3226,original,amazon,science or technology,positive,0
+rte,213,original,amazon,contradiction,neutral,0
+sst2,348,original,amazon,good,positive,0
+sst2,492,original,amazon,good,positive,0
+wic,114,original,amazon,true,neutral,0
+sst2,472,original,amazon,bad,neutral,0
+sst2,178,original,amazon,good,positive,0
+sst2,175,original,sst2,good,good,1
+yelp,5859,original,sst2,positive,good,0
+mnli,1628,original,sst2,entailment,good,0
+wic,241,original,sst2,true,bad,0
+mnli,6870,original,sst2,entailment,good,0
+mnli,297,original,sst2,entailment,bad,0
+wic,484,original,sst2,false,bad,0
+wic,271,original,sst2,true,good,0
+wic,368,original,sst2,false,bad,0
+wic,188,original,sst2,false,bad,0
+wic,16,original,sst2,false,good,0
+wic,134,original,sst2,false,bad,0
+wic,563,original,sst2,true,good,0
+wic,323,original,sst2,true,good,0
+wic,220,original,sst2,false,bad,0
+wic,330,original,sst2,false,bad,0
+wic,454,original,sst2,false,good,0
+wic,488,original,sst2,true,good,0
+wic,495,original,sst2,true,bad,0
+wic,114,original,sst2,true,bad,0
+wic,468,original,sst2,false,bad,0
+wic,153,original,sst2,true,bad,0
+wic,376,original,sst2,true,bad,0
+wic,206,original,sst2,true,bad,0
+wic,272,original,sst2,true,good,0
+wic,531,original,sst2,false,bad,0
+wic,182,original,sst2,false,good,0
+wic,428,original,sst2,false,bad,0
+wic,29,original,sst2,false,good,0
+wic,30,original,sst2,true,bad,0
+wic,290,original,sst2,true,good,0
+wic,18,original,sst2,true,bad,0
+wic,83,original,sst2,false,bad,0
+wic,314,original,sst2,true,bad,0
+dbpedia,6317,original,dbpedia,plant,plant,1
+mnli,469,original,dbpedia,entailment,company,0
+rte,51,original,dbpedia,entailment,office holder,0
+amazon,53,original,dbpedia,negative,album,0
+rte,101,original,dbpedia,entailment,village,0
+mnli,4917,original,dbpedia,neutral,company,0
+amazon,2795,original,dbpedia,very positive,film,0
+amazon,5461,original,dbpedia,very positive,mean of transportation,0
+agnews,6930,original,dbpedia,business,company,0
+agnews,5715,original,dbpedia,science or technology,company,0
+wic,301,original,dbpedia,false,natural place,0
+wic,33,original,dbpedia,true,company,0
+agnews,3252,original,dbpedia,world,office holder,0
+yelp,528,original,dbpedia,very positive,building,0
+agnews,4014,original,dbpedia,world,office holder,0
+wic,241,original,dbpedia,true,company,0
+agnews,1022,original,dbpedia,science or technology,company,0
+rte,120,original,dbpedia,contradiction,company,0
+wic,67,original,dbpedia,false,office holder,0
+agnews,3226,original,dbpedia,science or technology,company,0
+agnews,7553,original,dbpedia,business,company,0
+wic,84,original,dbpedia,false,company,0
+rte,87,original,dbpedia,contradiction,educational institution,0
+wic,16,original,dbpedia,false,written work,0
+agnews,2872,original,dbpedia,world,company,0
+wic,114,original,dbpedia,true,written work,0
+wic,468,original,dbpedia,false,written work,0
+wic,376,original,dbpedia,true,mean of transportation,0
+wic,17,original,dbpedia,true,company,0
+wic,29,original,dbpedia,false,artist,0
+wic,314,original,dbpedia,true,natural place,0
+amazon,1058,original,agnews,negative,science or technology,0
+amazon,235,original,agnews,very negative,science or technology,0
+amazon,3318,original,agnews,very positive,science or technology,0
+amazon,2929,original,agnews,negative,science or technology,0
+amazon,120,original,agnews,very positive,science or technology,0
+rte,107,original,agnews,entailment,world,0
+amazon,4255,original,agnews,negative,science or technology,0
+amazon,1591,original,agnews,very positive,science or technology,0
+amazon,2387,original,agnews,negative,science or technology,0
+agnews,6658,original,agnews,science or technology,science or technology,1
+amazon,6585,original,agnews,very positive,science or technology,0
+amazon,6351,original,agnews,negative,science or technology,0
+amazon,783,original,agnews,negative,science or technology,0
+amazon,6946,original,agnews,very negative,science or technology,0
+dbpedia,2134,original,agnews,mean of transportation,world,0
+amazon,1103,original,agnews,very negative,science or technology,0
+amazon,2131,original,agnews,neutral,science or technology,0
+imdb,7523,original,agnews,good,world,0
+rte,51,original,agnews,entailment,world,0
+amazon,2407,original,agnews,very positive,science or technology,0
+mnli,6232,original,agnews,contradiction,science or technology,0
+mnli,1912,original,agnews,entailment,world,0
+amazon,6138,original,agnews,very positive,science or technology,0
+amazon,282,original,agnews,positive,science or technology,0
+amazon,5461,original,agnews,very positive,science or technology,0
+mnli,5001,original,agnews,contradiction,business,0
+rte,33,original,agnews,entailment,business,0
+yelp,6509,original,agnews,very positive,business,0
+rte,32,original,agnews,contradiction,business,0
+yelp,451,original,agnews,neutral,business,0
+sst2,175,original,agnews,good,sports,0
+yahoo,7120,original,agnews,science mathematics,science or technology,0
+yelp,6329,original,agnews,very positive,business,0
+yelp,5859,original,agnews,positive,business,0
+wic,301,original,agnews,false,science or technology,0
+wic,33,original,agnews,true,science or technology,0
+rte,111,original,agnews,entailment,business,0
+wic,619,original,agnews,false,science or technology,0
+rte,237,original,agnews,entailment,sports,0
+sst2,807,original,agnews,bad,science or technology,0
+sst2,12,original,agnews,good,science or technology,0
+yelp,528,original,agnews,very positive,world,0
+wic,241,original,agnews,true,science or technology,0
+rte,69,original,agnews,contradiction,world,0
+rte,120,original,agnews,contradiction,business,0
+rte,206,original,agnews,contradiction,business,0
+sst2,857,original,agnews,good,world,0
+wic,67,original,agnews,false,world,0
+dbpedia,4295,original,agnews,animal,science or technology,0
+dbpedia,6527,original,agnews,animal,science or technology,0
+sst2,376,original,agnews,bad,science or technology,0
+wic,484,original,agnews,false,business,0
+wic,530,original,agnews,true,science or technology,0
+wic,368,original,agnews,false,science or technology,0
+sst2,812,original,agnews,good,sports,0
+wic,84,original,agnews,false,business,0
+wic,188,original,agnews,false,science or technology,0
+wic,274,original,agnews,true,world,0
+wic,16,original,agnews,false,science or technology,0
+wic,419,original,agnews,true,business,0
+wic,563,original,agnews,true,science or technology,0
+sst2,348,original,agnews,good,science or technology,0
+wic,323,original,agnews,true,world,0
+wic,582,original,agnews,true,science or technology,0
+dbpedia,4040,original,agnews,film,science or technology,0
+sst2,19,original,agnews,good,world,0
+wic,51,original,agnews,false,world,0
+sst2,72,original,agnews,good,world,0
+sst2,98,original,agnews,good,world,0
+sst2,232,original,agnews,good,science or technology,0
+sst2,484,original,agnews,good,world,0
+sst2,514,original,agnews,good,world,0
+wic,1,original,agnews,false,world,0
+wic,220,original,agnews,false,science or technology,0
+wic,330,original,agnews,false,science or technology,0
+wic,454,original,agnews,false,world,0
+wic,488,original,agnews,true,world,0
+wic,495,original,agnews,true,world,0
+sst2,21,original,agnews,good,world,0
+wic,12,original,agnews,true,sports,0
+wic,114,original,agnews,true,science or technology,0
+sst2,474,original,agnews,bad,sports,0
+wic,153,original,agnews,true,world,0
+wic,223,original,agnews,false,science or technology,0
+wic,376,original,agnews,true,science or technology,0
+sst2,208,original,agnews,good,world,0
+wic,17,original,agnews,true,world,0
+wic,195,original,agnews,false,sports,0
+wic,206,original,agnews,true,world,0
+wic,272,original,agnews,true,world,0
+wic,417,original,agnews,true,world,0
+wic,531,original,agnews,false,world,0
+sst2,178,original,agnews,good,science or technology,0
+wic,231,original,agnews,true,business,0
+wic,602,original,agnews,true,science or technology,0
+wic,182,original,agnews,false,science or technology,0
+wic,428,original,agnews,false,science or technology,0
+sst2,311,original,agnews,good,science or technology,0
+sst2,363,original,agnews,good,world,0
+wic,29,original,agnews,false,science or technology,0
+wic,30,original,agnews,true,world,0
+wic,18,original,agnews,true,world,0
+sst2,287,original,agnews,good,science or technology,0
+sst2,532,original,agnews,good,world,0
+wic,314,original,agnews,true,world,0
+wic,444,original,agnews,true,world,0
+sst2,184,original,agnews,good,sports,0
+sst2,624,original,agnews,good,science or technology,0
+sst2,84,original,agnews,bad,world,0
+sst2,145,original,agnews,bad,science or technology,0
+imdb,7342,original,multirc,bad,said said said the film is a travesty the characters are a mess the story is a mess the characters are a mess there is nothing to be said the,0
+multirc,1724,original,multirc,false,false,1
+cb,23,original,multirc,contradiction,false,0
+amazon,2236,original,multirc,neutral,true,0
+mnli,349,original,multirc,contradiction,true,0
+boolq,1808,original,multirc,true,true,1
+boolq,3186,original,multirc,true,true,1
+boolq,82,original,multirc,false,false,1
+yahoo,6810,original,multirc,computers internet,notduplicate,0
+boolq,3061,original,multirc,false,false,1
+boolq,888,original,multirc,true,true,1
+boolq,1996,original,multirc,true,true,1
+amazon,6289,original,multirc,negative,true,0
+amazon,973,original,multirc,negative,true,0
+boolq,881,original,multirc,true,false,0
+boolq,2140,original,multirc,true,true,1
+cb,42,original,multirc,contradiction,false,0
+boolq,119,original,multirc,true,false,0
+amazon,5999,original,multirc,very negative,true,0
+yahoo,7115,original,multirc,family relationships,true,0
+cb,20,original,multirc,entailment,true,0
+cb,8,original,multirc,neutral,true,0
+yahoo,5067,original,multirc,society culture,false,0
+amazon,5037,original,multirc,very positive,true,0
+amazon,6464,original,multirc,positive,true,0
+rte,53,original,multirc,contradiction,false,0
+boolq,1232,original,multirc,true,true,1
+amazon,1058,original,multirc,negative,true,0
+boolq,267,original,multirc,true,false,0
+yahoo,1014,original,multirc,science mathematics,not,0
+amazon,235,original,multirc,very negative,true,0
+rte,160,original,multirc,entailment,true,0
+amazon,3318,original,multirc,very positive,false,0
+boolq,1928,original,multirc,true,true,1
+boolq,34,original,multirc,true,true,1
+amazon,2929,original,multirc,negative,true,0
+amazon,2655,original,multirc,negative,true,0
+cb,3,original,multirc,contradiction,false,0
+rte,266,original,multirc,entailment,true,0
+amazon,120,original,multirc,very positive,false,0
+boolq,2277,original,multirc,false,false,1
+boolq,2556,original,multirc,true,false,0
+cb,18,original,multirc,entailment,true,0
+boolq,266,original,multirc,true,true,1
+cb,48,original,multirc,entailment,true,0
+rte,107,original,multirc,entailment,true,0
+rte,170,original,multirc,contradiction,false,0
+yahoo,5033,original,multirc,politics government,true,0
+yahoo,3671,original,multirc,politics government,notduplicate,0
+amazon,5474,original,multirc,very negative,true,0
+dbpedia,163,original,multirc,plant,true,0
+dbpedia,6345,original,multirc,film,true,0
+agnews,6658,original,multirc,science or technology,true,0
+amazon,6585,original,multirc,very positive,true,0
+boolq,2550,original,multirc,true,false,0
+dbpedia,3192,original,multirc,album,true,0
+rte,102,original,multirc,entailment,true,0
+amazon,6946,original,multirc,very negative,true,0
+dbpedia,3773,original,multirc,office holder,true,0
+mnli,5166,original,multirc,contradiction,false,0
+cb,10,original,multirc,contradiction,false,0
+cb,24,original,multirc,contradiction,true,0
+cb,6,original,multirc,entailment,true,0
+amazon,1103,original,multirc,very negative,false,0
+mnli,1275,original,multirc,contradiction,false,0
+amazon,5558,original,multirc,very negative,true,0
+rte,139,original,multirc,entailment,true,0
+dbpedia,5706,original,multirc,album,true,0
+mnli,469,original,multirc,entailment,true,0
+yahoo,5790,original,multirc,computers internet,not,0
+rte,250,original,multirc,contradiction,true,0
+mnli,2148,original,multirc,entailment,true,0
+imdb,7523,original,multirc,good,,0
+amazon,369,original,multirc,very positive,true,0
+mnli,2578,original,multirc,contradiction,false,0
+mnli,6232,original,multirc,contradiction,false,0
+amazon,6138,original,multirc,very positive,true,0
+cb,54,original,multirc,contradiction,true,0
+dbpedia,5177,original,multirc,natural place,true,0
+agnews,5401,original,multirc,business,false,0
+agnews,6591,original,multirc,world,true,0
+rte,142,original,multirc,entailment,true,0
+mnli,1595,original,multirc,contradiction,false,0
+agnews,1483,original,multirc,sports,true,0
+dbpedia,3154,original,multirc,office holder,true,0
+agnews,1299,original,multirc,world,true,0
+agnews,1732,original,multirc,science or technology,true,0
+agnews,7441,original,multirc,world,true,0
+imdb,248,original,multirc,good,0 0 output 0 output 0 output 0 output 0 output 0 output 0 output 0 output 0 out,0
+qqp,2385,original,multirc,no,true,0
+yahoo,3330,original,multirc,politics government,false,0
+cb,40,original,multirc,entailment,true,0
+agnews,3091,original,multirc,world,true,0
+agnews,241,original,multirc,world,true,0
+qqp,2765,original,multirc,yes,true,0
+mnli,5491,original,multirc,entailment,true,0
+amazon,282,original,multirc,positive,true,0
+dbpedia,2119,original,multirc,album,true,0
+mnli,4917,original,multirc,neutral,true,0
+amazon,3799,original,multirc,positive,true,0
+mnli,4441,original,multirc,neutral,true,0
+rte,230,original,multirc,entailment,true,0
+mnli,79,original,multirc,neutral,false,0
+mnli,5179,original,multirc,contradiction,true,0
+mnli,6527,original,multirc,neutral,false,0
+qqp,5678,original,multirc,no,false,0
+rte,81,original,multirc,contradiction,true,0
+agnews,7289,original,multirc,business,true,0
+cb,29,original,multirc,entailment,true,0
+rte,153,original,multirc,entailment,true,0
+agnews,595,original,multirc,science or technology,true,0
+agnews,7583,original,multirc,sports,false,0
+yelp,451,original,multirc,neutral,false,0
+agnews,99,original,multirc,business,true,0
+qqp,4285,original,multirc,no,true,0
+agnews,2001,original,multirc,science or technology,true,0
+agnews,2975,original,multirc,science or technology,false,0
+agnews,1166,original,multirc,science or technology,false,0
+agnews,6430,original,multirc,sports,false,0
+agnews,6938,original,multirc,sports,true,0
+rte,257,original,multirc,contradiction,false,0
+agnews,2862,original,multirc,science or technology,true,0
+rte,38,original,multirc,entailment,true,0
+rte,192,original,multirc,contradiction,true,0
+yelp,6329,original,multirc,very positive,true,0
+agnews,4832,original,multirc,world,true,0
+yelp,5859,original,multirc,positive,true,0
+rte,44,original,multirc,contradiction,true,0
+sst2,297,original,multirc,bad,false,0
+agnews,4240,original,multirc,world,true,0
+agnews,6247,original,multirc,world,true,0
+rte,191,original,multirc,contradiction,true,0
+agnews,3252,original,multirc,world,true,0
+agnews,4959,original,multirc,science or technology,true,0
+wic,619,original,multirc,false,false,1
+rte,154,original,multirc,contradiction,true,0
+agnews,3361,original,multirc,sports,true,0
+rte,167,original,multirc,contradiction,false,0
+agnews,5397,original,multirc,science or technology,true,0
+sst2,836,original,multirc,good,false,0
+agnews,5327,original,multirc,sports,true,0
+agnews,4014,original,multirc,world,true,0
+wic,241,original,multirc,true,false,0
+agnews,614,original,multirc,world,true,0
+agnews,1022,original,multirc,science or technology,true,0
+agnews,175,original,multirc,world,true,0
+wic,530,original,multirc,true,true,1
+wic,271,original,multirc,true,false,0
+agnews,4181,original,multirc,sports,true,0
+wic,84,original,multirc,false,true,0
+wic,188,original,multirc,false,false,1
+wic,274,original,multirc,true,false,0
+wic,134,original,multirc,false,true,0
+agnews,4223,original,multirc,science or technology,false,0
+wic,582,original,multirc,true,true,1
+agnews,2872,original,multirc,world,true,0
+sst2,98,original,multirc,good,true,0
+sst2,484,original,multirc,good,true,0
+wic,454,original,multirc,false,false,1
+wic,114,original,multirc,true,false,0
+wic,376,original,multirc,true,false,0
+wic,272,original,multirc,true,false,0
+wic,531,original,multirc,false,false,1
+wic,602,original,multirc,true,false,0
+sst2,662,original,multirc,bad,false,0
+yahoo,6017,original,yahoo,health,society culture,0
+imdb,224,original,yahoo,bad,entertainment music,0
+yelp,85,original,yahoo,neutral,sports,0
+imdb,7557,original,yahoo,good,entertainment music,0
+multirc,2355,original,yahoo,false,entertainment music,0
+multirc,2404,original,yahoo,false,entertainment music,0
+imdb,2361,original,yahoo,bad,entertainment music,0
+yelp,5884,original,yahoo,very negative,entertainment music,0
+multirc,3244,original,yahoo,false,entertainment music,0
+boolq,881,original,yahoo,true,science mathematics,0
+yelp,6086,original,yahoo,negative,entertainment music,0
+yelp,6006,original,yahoo,negative,entertainment music,0
+yelp,3360,original,yahoo,very negative,education reference,0
+amazon,1058,original,yahoo,negative,business finance,0
+yelp,1851,original,yahoo,positive,entertainment music,0
+amazon,3318,original,yahoo,very positive,business finance,0
+yelp,6366,original,yahoo,negative,entertainment music,0
+yelp,3479,original,yahoo,very positive,health,0
+yelp,4325,original,yahoo,very positive,entertainment music,0
+yelp,4715,original,yahoo,positive,entertainment music,0
+amazon,139,original,yahoo,very negative,business finance,0
+amazon,2655,original,yahoo,negative,business finance,0
+yelp,7056,original,yahoo,very positive,entertainment music,0
+yelp,1681,original,yahoo,very negative,entertainment music,0
+amazon,4255,original,yahoo,negative,computers internet,0
+amazon,5474,original,yahoo,very negative,entertainment music,0
+amazon,4921,original,yahoo,negative,business finance,0
+amazon,6585,original,yahoo,very positive,business finance,0
+boolq,656,original,yahoo,true,science mathematics,0
+yelp,3684,original,yahoo,very negative,entertainment music,0
+yelp,1099,original,yahoo,negative,entertainment music,0
+amazon,6351,original,yahoo,negative,business finance,0
+cb,46,original,yahoo,contradiction,education reference,0
+qqp,2995,original,yahoo,yes,education reference,0
+yelp,3851,original,yahoo,positive,entertainment music,0
+amazon,3559,original,yahoo,very negative,business finance,0
+amazon,2131,original,yahoo,neutral,entertainment music,0
+amazon,369,original,yahoo,very positive,entertainment music,0
+qqp,4311,original,yahoo,no,education reference,0
+mnli,1912,original,yahoo,entailment,education reference,0
+amazon,53,original,yahoo,negative,entertainment music,0
+amazon,6138,original,yahoo,very positive,entertainment music,0
+amazon,5699,original,yahoo,neutral,business finance,0
+amazon,6846,original,yahoo,positive,business finance,0
+mnli,1595,original,yahoo,contradiction,education reference,0
+mnli,7122,original,yahoo,contradiction,education reference,0
+qqp,2385,original,yahoo,no,society culture,0
+agnews,5786,original,yahoo,science or technology,computers internet,0
+mnli,4241,original,yahoo,entailment,education reference,0
+qqp,2765,original,yahoo,yes,science mathematics,0
+amazon,282,original,yahoo,positive,business finance,0
+qqp,1856,original,yahoo,no,education reference,0
+qqp,5700,original,yahoo,no,computers internet,0
+mnli,4917,original,yahoo,neutral,education reference,0
+yelp,6682,original,yahoo,neutral,entertainment music,0
+amazon,3799,original,yahoo,positive,entertainment music,0
+mnli,79,original,yahoo,neutral,education reference,0
+agnews,235,original,yahoo,sports,sports,1
+mnli,7312,original,yahoo,contradiction,education reference,0
+qqp,3534,original,yahoo,no,business finance,0
+qqp,3196,original,yahoo,no,entertainment music,0
+mnli,1122,original,yahoo,contradiction,education reference,0
+qqp,4736,original,yahoo,no,computers internet,0
+qqp,1045,original,yahoo,no,computers internet,0
+qqp,4285,original,yahoo,no,business finance,0
+agnews,6147,original,yahoo,world,politics government,0
+qqp,1067,original,yahoo,no,sports,0
+qqp,144,original,yahoo,no,education reference,0
+qqp,3999,original,yahoo,no,education reference,0
+yelp,6329,original,yahoo,very positive,entertainment music,0
+boolq,2804,original,yahoo,true,health,0
+mnli,5149,original,yahoo,neutral,education reference,0
+mnli,5716,original,yahoo,contradiction,education reference,0
+mnli,7543,original,yahoo,contradiction,education reference,0
+wic,301,original,yahoo,false,education reference,0
+agnews,3981,original,yahoo,sports,sports,1
+qqp,3634,original,yahoo,no,education reference,0
+qqp,2276,original,yahoo,no,education reference,0
+qqp,5782,original,yahoo,yes,education reference,0
+qqp,554,original,yahoo,yes,education reference,0
+sst2,807,original,yahoo,bad,education reference,0
+qqp,2547,original,yahoo,yes,education reference,0
+sst2,836,original,yahoo,good,entertainment music,0
+boolq,1306,original,yahoo,true,sports,0
+mnli,4470,original,yahoo,contradiction,education reference,0
+qqp,1315,original,yahoo,no,education reference,0
+agnews,1022,original,yahoo,science or technology,health,0
+qqp,1591,original,yahoo,yes,education reference,0
+qqp,2713,original,yahoo,no,computers internet,0
+qqp,3533,original,yahoo,yes,education reference,0
+qqp,4216,original,yahoo,no,education reference,0
+mnli,3447,original,yahoo,contradiction,education reference,0
+qqp,466,original,yahoo,no,education reference,0
+qqp,1820,original,yahoo,no,education reference,0
+rte,213,original,yahoo,contradiction,education reference,0
+dbpedia,6527,original,yahoo,animal,science mathematics,0
+qqp,1602,original,yahoo,yes,entertainment music,0
+qqp,3291,original,yahoo,yes,education reference,0
+qqp,4837,original,yahoo,yes,sports,0
+mnli,297,original,yahoo,entailment,education reference,0
+qqp,4394,original,yahoo,yes,education reference,0
+qqp,2489,original,yahoo,no,education reference,0
+qqp,1239,original,yahoo,no,education reference,0
+qqp,957,original,yahoo,no,education reference,0
+qqp,2782,original,yahoo,no,education reference,0
+qqp,6498,original,yahoo,no,science mathematics,0
+wic,419,original,yahoo,true,education reference,0
+sst2,29,original,yahoo,good,entertainment music,0
+dbpedia,4040,original,yahoo,film,entertainment music,0
+wic,330,original,yahoo,false,education reference,0
+wic,488,original,yahoo,true,education reference,0
+sst2,208,original,yahoo,good,entertainment music,0
+wic,428,original,yahoo,false,education reference,0
+sst2,124,original,yahoo,good,entertainment music,0
+wic,30,original,yahoo,true,education reference,0

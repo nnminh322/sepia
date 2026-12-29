@@ -1,0 +1,849 @@
+task,index,prompt,expert,gold,prediction,em
+yelp,813,A_two,imdb,good,good,1
+yelp,813,B_two,imdb,good,good,1
+yelp,1640,A_two,imdb,good,good,1
+yelp,1640,B_two,imdb,good,good,1
+yelp,6710,A_two,imdb,bad,bad,1
+yelp,6710,B_two,imdb,bad,bad,1
+yelp,6296,B_two,imdb,good,good,1
+yelp,6296,A_two,imdb,good,good,1
+yelp,1499,B_two,imdb,bad,bad,1
+yelp,1499,A_two,imdb,bad,bad,1
+yelp,6137,B_two,imdb,bad,bad,1
+yelp,6137,A_two,imdb,bad,bad,1
+yelp,7296,B_two,imdb,bad,bad,1
+yelp,7296,A_two,imdb,bad,bad,1
+yelp,4419,B_two,imdb,good,good,1
+yelp,4419,A_two,imdb,good,good,1
+yelp,1195,B_two,imdb,good,good,1
+yelp,1195,A_two,imdb,good,good,1
+amazon,5476,B_five,imdb,negative,good,0
+amazon,5476,A_five,imdb,negative,good,0
+yelp,2962,B_two,imdb,bad,bad,1
+yelp,2962,A_two,imdb,bad,bad,1
+yelp,3725,B_two,imdb,bad,bad,1
+amazon,5476,B_two,imdb,bad,good,0
+yelp,3725,A_two,imdb,bad,bad,1
+amazon,5476,A_two,imdb,bad,good,0
+yelp,4509,B_two,imdb,bad,bad,1
+amazon,7006,B_two,imdb,good,good,1
+yelp,4509,A_two,imdb,bad,bad,1
+amazon,7006,A_two,imdb,good,good,1
+yelp,3822,B_five,imdb,very positive,good,0
+yelp,3822,A_five,imdb,very positive,good,0
+yelp,645,B_two,imdb,good,good,1
+yelp,645,A_two,imdb,good,good,1
+yelp,3822,B_two,imdb,good,good,1
+yelp,3822,A_two,imdb,good,good,1
+amazon,5875,B_two,imdb,good,good,1
+amazon,5875,A_two,imdb,good,good,1
+amazon,5335,B_two,imdb,bad,bad,1
+amazon,5335,A_two,imdb,bad,bad,1
+amazon,1536,B_two,imdb,bad,good,0
+amazon,1536,A_two,imdb,bad,good,0
+yelp,3489,B_two,imdb,good,good,1
+yelp,3489,A_two,imdb,good,good,1
+amazon,6545,B_two,imdb,good,good,1
+amazon,6545,A_two,imdb,good,good,1
+yelp,1404,B_two,imdb,good,good,1
+yelp,1404,A_two,imdb,good,good,1
+yelp,3719,B_two,imdb,bad,bad,1
+yelp,3719,A_two,imdb,bad,bad,1
+amazon,6633,B_two,imdb,good,good,1
+amazon,6633,A_two,imdb,good,good,1
+yelp,25,B_two,imdb,bad,bad,1
+yelp,25,A_two,imdb,bad,bad,1
+amazon,1418,B_two,imdb,good,good,1
+amazon,1418,A_two,imdb,good,good,1
+yelp,6969,B_two,imdb,bad,bad,1
+yelp,6969,A_two,imdb,bad,bad,1
+amazon,6548,B_two,imdb,bad,bad,1
+amazon,6548,A_two,imdb,bad,bad,1
+amazon,7095,B_two,imdb,bad,bad,1
+amazon,7095,A_two,imdb,bad,bad,1
+amazon,5270,B_two,imdb,bad,good,0
+amazon,5270,A_two,imdb,bad,good,0
+amazon,6537,B_five,imdb,very negative,bad,0
+amazon,6537,A_five,imdb,very negative,bad,0
+amazon,4803,B_two,imdb,bad,bad,1
+amazon,4803,A_two,imdb,bad,bad,1
+amazon,6537,B_two,imdb,bad,bad,1
+amazon,6537,A_two,imdb,bad,bad,1
+yelp,5047,B_two,imdb,good,good,1
+amazon,6441,B_two,imdb,bad,bad,1
+yelp,5047,A_two,imdb,good,good,1
+yelp,6124,B_two,imdb,good,good,1
+amazon,6441,A_two,imdb,bad,bad,1
+yelp,6124,A_two,imdb,good,good,1
+amazon,6420,B_two,imdb,bad,bad,1
+amazon,6420,A_two,imdb,bad,bad,1
+amazon,2609,B_two,imdb,good,good,1
+amazon,2609,A_two,imdb,good,good,1
+yelp,67,B_two,imdb,good,good,1
+yelp,67,A_two,imdb,good,good,1
+yelp,3128,B_two,imdb,bad,bad,1
+yelp,3128,A_two,imdb,bad,bad,1
+amazon,1835,B_two,imdb,good,good,1
+yelp,1940,B_two,imdb,good,good,1
+yelp,2267,B_two,imdb,good,good,1
+amazon,1835,A_two,imdb,good,good,1
+amazon,2666,B_five,imdb,positive,good,0
+yelp,1940,A_two,imdb,good,good,1
+yelp,2267,A_two,imdb,good,good,1
+yelp,3871,B_two,imdb,good,good,1
+amazon,1396,B_two,imdb,good,good,1
+amazon,2666,A_five,imdb,positive,good,0
+yelp,3871,A_two,imdb,good,good,1
+amazon,1396,A_two,imdb,good,good,1
+yelp,399,B_two,imdb,good,good,1
+yelp,399,A_two,imdb,good,good,1
+amazon,5008,B_two,imdb,good,good,1
+amazon,5100,B_two,imdb,bad,bad,1
+amazon,916,B_two,imdb,good,good,1
+amazon,5008,A_two,imdb,good,good,1
+amazon,5100,A_two,imdb,bad,bad,1
+amazon,916,A_two,imdb,good,good,1
+amazon,2666,B_two,imdb,good,good,1
+yelp,2339,B_two,imdb,good,good,1
+amazon,2666,A_two,imdb,good,good,1
+yelp,2339,A_two,imdb,good,good,1
+amazon,5025,B_two,imdb,bad,bad,1
+amazon,3211,A_five,imdb,positive,good,0
+amazon,5025,A_two,imdb,bad,bad,1
+amazon,4332,B_two,imdb,bad,bad,1
+amazon,4332,A_two,imdb,bad,bad,1
+yelp,4905,B_two,imdb,bad,bad,1
+yelp,5192,B_two,imdb,bad,bad,1
+yelp,4905,A_two,imdb,bad,bad,1
+yelp,5192,A_two,imdb,bad,bad,1
+yelp,7370,B_two,imdb,bad,bad,1
+yelp,7370,A_two,imdb,bad,bad,1
+amazon,3211,B_two,imdb,good,good,1
+amazon,5985,B_two,imdb,bad,bad,1
+amazon,3211,A_two,imdb,good,good,1
+amazon,5985,A_two,imdb,bad,bad,1
+yelp,1122,B_two,imdb,bad,bad,1
+yelp,1122,A_two,imdb,bad,bad,1
+yelp,8,B_two,imdb,bad,bad,1
+yelp,8,A_two,imdb,bad,bad,1
+amazon,729,B_two,imdb,good,good,1
+amazon,5939,B_two,imdb,good,good,1
+yelp,2725,B_two,imdb,bad,bad,1
+amazon,729,A_two,imdb,good,good,1
+amazon,5939,A_two,imdb,good,good,1
+yelp,2725,A_two,imdb,bad,bad,1
+amazon,1763,B_two,imdb,good,good,1
+amazon,1763,A_two,imdb,good,good,1
+amazon,1626,B_two,imdb,bad,bad,1
+amazon,1626,A_two,imdb,bad,bad,1
+amazon,7339,B_two,imdb,bad,bad,1
+amazon,4220,A_five,imdb,positive,good,0
+amazon,7339,A_two,imdb,bad,bad,1
+amazon,216,B_two,imdb,bad,bad,1
+amazon,216,A_two,imdb,bad,bad,1
+yelp,2669,B_two,imdb,bad,bad,1
+yelp,3945,B_two,imdb,good,good,1
+amazon,4170,A_five,imdb,very positive,good,0
+yelp,2669,A_two,imdb,bad,bad,1
+yelp,3945,A_two,imdb,good,good,1
+amazon,4220,B_two,imdb,good,good,1
+yelp,4225,B_two,imdb,good,good,1
+amazon,4220,A_two,imdb,good,good,1
+yelp,4225,A_two,imdb,good,good,1
+amazon,4170,B_two,imdb,good,good,1
+amazon,4170,A_two,imdb,good,good,1
+amazon,3033,B_two,imdb,bad,bad,1
+amazon,3033,A_two,imdb,bad,bad,1
+yelp,5545,B_two,imdb,good,good,1
+yelp,7166,B_two,imdb,good,good,1
+yelp,5545,A_two,imdb,good,good,1
+yelp,7166,A_two,imdb,good,good,1
+amazon,4773,B_two,imdb,bad,good,0
+amazon,4773,A_two,imdb,bad,good,0
+yelp,2431,B_two,imdb,good,good,1
+yelp,2431,A_two,imdb,good,good,1
+yelp,2705,B_two,imdb,bad,bad,1
+yelp,2705,A_two,imdb,bad,bad,1
+amazon,1414,B_two,imdb,bad,bad,1
+yelp,2162,B_two,imdb,bad,bad,1
+amazon,1414,A_two,imdb,bad,bad,1
+yelp,2162,A_two,imdb,bad,bad,1
+amazon,3680,B_two,imdb,bad,bad,1
+amazon,3680,A_two,imdb,bad,bad,1
+amazon,5781,B_two,imdb,good,good,1
+amazon,5781,A_two,imdb,good,good,1
+yelp,7168,B_two,imdb,good,good,1
+yelp,7168,A_two,imdb,good,good,1
+amazon,6746,B_two,imdb,good,good,1
+amazon,7393,B_two,imdb,good,good,1
+amazon,1438,B_two,imdb,good,good,1
+amazon,4233,B_two,imdb,bad,bad,1
+amazon,5659,B_two,imdb,good,good,1
+amazon,6746,A_two,imdb,good,good,1
+amazon,7393,A_two,imdb,good,good,1
+amazon,1438,A_two,imdb,good,good,1
+amazon,4233,A_two,imdb,bad,good,0
+amazon,5659,A_two,imdb,good,good,1
+yelp,6112,B_two,imdb,bad,bad,1
+amazon,3260,B_two,imdb,good,good,1
+yelp,6112,A_two,imdb,bad,bad,1
+amazon,3260,A_two,imdb,good,good,1
+yelp,6993,B_two,imdb,bad,bad,1
+amazon,2702,B_two,imdb,bad,bad,1
+yelp,6993,A_two,imdb,bad,bad,1
+amazon,2702,A_two,imdb,bad,bad,1
+amazon,3432,B_two,imdb,bad,bad,1
+amazon,3432,A_two,imdb,bad,bad,1
+amazon,2049,B_two,imdb,good,good,1
+amazon,2049,A_two,imdb,good,good,1
+yelp,6360,B_two,imdb,bad,bad,1
+yelp,1882,B_two,imdb,bad,bad,1
+yelp,6360,A_two,imdb,bad,bad,1
+yelp,1882,A_two,imdb,bad,bad,1
+yelp,4294,B_two,imdb,good,good,1
+yelp,4294,A_two,imdb,good,good,1
+yelp,813,A_five,yelp,very positive,very positive,1
+yelp,813,A_two,yelp,good,positive,0
+yelp,813,B_five,yelp,very positive,very positive,1
+yelp,813,B_two,yelp,good,positive,0
+yelp,1640,A_five,yelp,positive,positive,1
+yelp,1640,A_two,yelp,good,positive,0
+yelp,1640,B_five,yelp,positive,positive,1
+yelp,1640,B_two,yelp,good,positive,0
+yelp,6710,B_five,yelp,negative,negative,1
+yelp,6710,A_five,yelp,negative,negative,1
+yelp,6710,A_two,yelp,bad,negative,0
+yelp,6710,B_two,yelp,bad,negative,0
+yelp,6296,B_five,yelp,positive,positive,1
+yelp,6296,A_five,yelp,positive,positive,1
+yelp,6296,B_two,yelp,good,positive,0
+yelp,6296,A_two,yelp,good,positive,0
+yelp,1499,B_five,yelp,very negative,negative,0
+yelp,1499,A_five,yelp,very negative,negative,0
+yelp,1499,B_two,yelp,bad,negative,0
+yelp,1499,A_two,yelp,bad,negative,0
+yelp,6137,B_five,yelp,negative,negative,1
+yelp,6137,A_five,yelp,negative,negative,1
+yelp,7296,B_five,yelp,negative,negative,1
+yelp,7296,A_five,yelp,negative,negative,1
+yelp,6137,B_two,yelp,bad,negative,0
+yelp,6137,A_two,yelp,bad,negative,0
+yelp,7296,B_two,yelp,bad,negative,0
+yelp,7296,A_two,yelp,bad,negative,0
+yelp,4419,B_five,yelp,very positive,very positive,1
+yelp,4419,A_five,yelp,very positive,very positive,1
+yelp,4419,B_two,yelp,good,very positive,0
+yelp,1195,B_five,yelp,positive,very positive,0
+yelp,4419,A_two,yelp,good,very positive,0
+yelp,1195,A_five,yelp,positive,very positive,0
+yelp,1195,B_two,yelp,good,positive,0
+yelp,1195,A_two,yelp,good,positive,0
+yelp,2962,B_five,yelp,very negative,very negative,1
+yelp,2962,A_five,yelp,very negative,very negative,1
+yelp,3725,B_five,yelp,negative,negative,1
+amazon,5476,B_five,yelp,negative,negative,1
+yelp,3725,A_five,yelp,negative,negative,1
+amazon,5476,A_five,yelp,negative,negative,1
+yelp,2962,B_two,yelp,bad,very negative,0
+yelp,2962,A_two,yelp,bad,very negative,0
+yelp,3725,B_two,yelp,bad,negative,0
+yelp,3725,A_two,yelp,bad,negative,0
+yelp,4509,B_five,yelp,very negative,negative,0
+amazon,7006,B_five,yelp,very positive,neutral,0
+yelp,4509,A_five,yelp,very negative,negative,0
+amazon,7006,A_five,yelp,very positive,neutral,0
+yelp,4509,B_two,yelp,bad,negative,0
+amazon,7006,B_two,yelp,good,neutral,0
+yelp,4509,A_two,yelp,bad,negative,0
+amazon,7006,A_two,yelp,good,neutral,0
+yelp,645,B_five,yelp,positive,positive,1
+yelp,645,A_five,yelp,positive,positive,1
+yelp,3822,B_five,yelp,very positive,very positive,1
+yelp,3822,A_five,yelp,very positive,very positive,1
+yelp,645,B_two,yelp,good,positive,0
+amazon,5875,B_five,yelp,positive,neutral,0
+yelp,645,A_two,yelp,good,positive,0
+amazon,5875,A_five,yelp,positive,neutral,0
+amazon,5335,B_five,yelp,negative,negative,1
+amazon,5335,A_five,yelp,negative,negative,1
+yelp,3822,B_two,yelp,good,positive,0
+amazon,1536,B_five,yelp,negative,neutral,0
+yelp,3822,A_two,yelp,good,positive,0
+amazon,1536,A_five,yelp,negative,neutral,0
+yelp,3489,B_five,yelp,very positive,positive,0
+yelp,3489,A_five,yelp,very positive,positive,0
+yelp,3489,B_two,yelp,good,positive,0
+yelp,3489,A_two,yelp,good,positive,0
+amazon,6545,B_five,yelp,very positive,very positive,1
+amazon,6545,A_five,yelp,very positive,very positive,1
+yelp,1404,B_five,yelp,positive,positive,1
+yelp,1404,A_five,yelp,positive,neutral,0
+yelp,3719,B_five,yelp,very negative,very negative,1
+yelp,1404,B_two,yelp,good,neutral,0
+yelp,3719,A_five,yelp,very negative,very negative,1
+amazon,6633,B_five,yelp,positive,positive,1
+yelp,1404,A_two,yelp,good,neutral,0
+amazon,6633,A_five,yelp,positive,positive,1
+yelp,25,B_five,yelp,very negative,very negative,1
+yelp,25,A_five,yelp,very negative,very negative,1
+amazon,1418,B_five,yelp,positive,positive,1
+yelp,3719,B_two,yelp,bad,very negative,0
+amazon,1418,A_five,yelp,positive,positive,1
+yelp,3719,A_two,yelp,bad,very negative,0
+yelp,6969,B_five,yelp,very negative,very negative,1
+yelp,6969,A_five,yelp,very negative,very negative,1
+yelp,25,B_two,yelp,bad,very negative,0
+amazon,6548,B_five,yelp,very negative,negative,0
+yelp,25,A_two,yelp,bad,very negative,0
+amazon,6548,A_five,yelp,very negative,negative,0
+amazon,7095,B_five,yelp,very negative,very negative,1
+amazon,7095,A_five,yelp,very negative,very negative,1
+yelp,6969,B_two,yelp,bad,very negative,0
+amazon,5270,B_five,yelp,negative,negative,1
+yelp,6969,A_two,yelp,bad,very negative,0
+amazon,5270,A_five,yelp,negative,negative,1
+amazon,7095,B_two,yelp,bad,negative,0
+amazon,4803,B_five,yelp,very negative,very negative,1
+amazon,4803,A_five,yelp,very negative,very negative,1
+amazon,6537,B_five,yelp,very negative,very negative,1
+amazon,6537,A_five,yelp,very negative,very negative,1
+yelp,5047,B_five,yelp,very positive,very positive,1
+amazon,6441,B_five,yelp,negative,negative,1
+yelp,5047,A_five,yelp,very positive,positive,0
+yelp,6124,B_five,yelp,very positive,very positive,1
+amazon,6441,A_five,yelp,negative,negative,1
+yelp,6124,A_five,yelp,very positive,very positive,1
+amazon,6420,B_five,yelp,negative,negative,1
+amazon,6420,A_five,yelp,negative,negative,1
+amazon,2609,B_five,yelp,positive,very positive,0
+amazon,2609,A_five,yelp,positive,very positive,0
+yelp,5047,B_two,yelp,good,positive,0
+yelp,5047,A_two,yelp,good,positive,0
+yelp,6124,B_two,yelp,good,very positive,0
+yelp,6124,A_two,yelp,good,very positive,0
+yelp,67,B_five,yelp,positive,positive,1
+yelp,67,A_five,yelp,positive,positive,1
+yelp,3128,B_five,yelp,very negative,very negative,1
+yelp,3128,A_five,yelp,very negative,very negative,1
+amazon,1835,B_five,yelp,very positive,very positive,1
+yelp,1940,B_five,yelp,very positive,very positive,1
+yelp,2267,B_five,yelp,positive,very positive,0
+amazon,1835,A_five,yelp,very positive,very positive,1
+yelp,67,B_two,yelp,good,positive,0
+yelp,1940,A_five,yelp,very positive,very positive,1
+yelp,2267,A_five,yelp,positive,very positive,0
+yelp,3871,B_five,yelp,very positive,very positive,1
+amazon,1396,B_five,yelp,very positive,very positive,1
+yelp,67,A_two,yelp,good,positive,0
+yelp,3128,B_two,yelp,bad,very negative,0
+yelp,3871,A_five,yelp,very positive,very positive,1
+amazon,1396,A_five,yelp,very positive,very positive,1
+yelp,3128,A_two,yelp,bad,very negative,0
+yelp,399,B_five,yelp,positive,positive,1
+yelp,399,A_five,yelp,positive,positive,1
+amazon,5008,B_five,yelp,very positive,very positive,1
+amazon,5100,B_five,yelp,negative,negative,1
+amazon,916,B_five,yelp,positive,very positive,0
+amazon,5008,A_five,yelp,very positive,very positive,1
+amazon,5100,A_five,yelp,negative,negative,1
+amazon,916,A_five,yelp,positive,very positive,0
+yelp,1940,B_two,yelp,good,positive,0
+yelp,2267,B_two,yelp,good,positive,0
+amazon,2666,B_five,yelp,positive,neutral,0
+yelp,1940,A_two,yelp,good,positive,0
+yelp,2267,A_two,yelp,good,very positive,0
+yelp,2339,B_five,yelp,very positive,very positive,1
+yelp,3871,B_two,yelp,good,very positive,0
+amazon,2666,A_five,yelp,positive,neutral,0
+yelp,2339,A_five,yelp,very positive,very positive,1
+yelp,3871,A_two,yelp,good,very positive,0
+yelp,399,B_two,yelp,good,neutral,0
+yelp,399,A_two,yelp,good,neutral,0
+yelp,2339,B_two,yelp,good,positive,0
+yelp,2339,A_two,yelp,good,positive,0
+amazon,5025,B_five,yelp,very negative,very negative,1
+amazon,5025,A_five,yelp,very negative,very negative,1
+amazon,4332,B_five,yelp,very negative,negative,0
+amazon,4332,A_five,yelp,very negative,negative,0
+yelp,4905,B_five,yelp,negative,negative,1
+yelp,5192,B_five,yelp,very negative,very negative,1
+yelp,4905,A_five,yelp,negative,negative,1
+yelp,5192,A_five,yelp,very negative,very negative,1
+yelp,7370,B_five,yelp,negative,negative,1
+yelp,7370,A_five,yelp,negative,negative,1
+amazon,3211,B_five,yelp,positive,very positive,0
+amazon,5985,B_five,yelp,very negative,very negative,1
+amazon,3211,A_five,yelp,positive,very positive,0
+amazon,5985,A_five,yelp,very negative,very negative,1
+yelp,1122,B_five,yelp,negative,negative,1
+yelp,1122,A_five,yelp,negative,negative,1
+yelp,4905,B_two,yelp,bad,negative,0
+yelp,5192,B_two,yelp,bad,very negative,0
+yelp,8,B_five,yelp,very negative,very negative,1
+yelp,4905,A_two,yelp,bad,negative,0
+yelp,5192,A_two,yelp,bad,very negative,0
+yelp,8,A_five,yelp,very negative,very negative,1
+yelp,7370,B_two,yelp,bad,negative,0
+yelp,7370,A_two,yelp,bad,negative,0
+amazon,729,B_five,yelp,very positive,positive,0
+amazon,5939,B_five,yelp,very positive,very positive,1
+yelp,2725,B_five,yelp,very negative,very negative,1
+amazon,729,A_five,yelp,very positive,positive,0
+amazon,5939,A_five,yelp,very positive,very positive,1
+yelp,1122,B_two,yelp,bad,negative,0
+yelp,2725,A_five,yelp,very negative,very negative,1
+amazon,1763,B_five,yelp,positive,very positive,0
+yelp,1122,A_two,yelp,bad,negative,0
+amazon,1763,A_five,yelp,positive,very positive,0
+yelp,8,B_two,yelp,bad,very negative,0
+yelp,8,A_two,yelp,bad,very negative,0
+amazon,1626,B_five,yelp,negative,negative,1
+amazon,1626,A_five,yelp,negative,very negative,0
+amazon,5939,B_two,yelp,good,very positive,0
+yelp,2725,B_two,yelp,bad,negative,0
+yelp,2725,A_two,yelp,bad,negative,0
+amazon,1763,B_two,yelp,good,positive,0
+amazon,7339,B_five,yelp,very negative,negative,0
+amazon,7339,A_five,yelp,very negative,negative,0
+amazon,216,B_five,yelp,very negative,negative,0
+amazon,216,A_five,yelp,very negative,negative,0
+yelp,2669,B_five,yelp,negative,negative,1
+yelp,3945,B_five,yelp,positive,positive,1
+yelp,2669,A_five,yelp,negative,negative,1
+yelp,3945,A_five,yelp,positive,positive,1
+amazon,4220,B_five,yelp,positive,very positive,0
+yelp,4225,B_five,yelp,very positive,very positive,1
+amazon,4220,A_five,yelp,positive,very positive,0
+yelp,4225,A_five,yelp,very positive,very positive,1
+amazon,4170,B_five,yelp,very positive,very positive,1
+yelp,2669,B_two,yelp,bad,negative,0
+yelp,3945,B_two,yelp,good,positive,0
+amazon,4170,A_five,yelp,very positive,very positive,1
+yelp,2669,A_two,yelp,bad,negative,0
+yelp,3945,A_two,yelp,good,positive,0
+amazon,3033,B_five,yelp,negative,negative,1
+amazon,3033,A_five,yelp,negative,negative,1
+yelp,5545,B_five,yelp,positive,positive,1
+yelp,7166,B_five,yelp,very positive,very positive,1
+yelp,4225,B_two,yelp,good,very positive,0
+yelp,5545,A_five,yelp,positive,neutral,0
+yelp,7166,A_five,yelp,very positive,very positive,1
+amazon,4773,B_five,yelp,very negative,very positive,0
+yelp,4225,A_two,yelp,good,very positive,0
+amazon,4773,A_five,yelp,very negative,very positive,0
+yelp,2431,B_five,yelp,positive,neutral,0
+yelp,2431,A_five,yelp,positive,neutral,0
+yelp,2705,B_five,yelp,very negative,very negative,1
+yelp,2705,A_five,yelp,very negative,very negative,1
+amazon,1414,B_five,yelp,negative,very negative,0
+yelp,2162,B_five,yelp,negative,negative,1
+amazon,1414,A_five,yelp,negative,very negative,0
+yelp,2162,A_five,yelp,negative,negative,1
+yelp,5545,B_two,yelp,good,positive,0
+yelp,7166,B_two,yelp,good,very positive,0
+amazon,3680,B_five,yelp,very negative,very negative,1
+yelp,5545,A_two,yelp,good,positive,0
+yelp,7166,A_two,yelp,good,very positive,0
+amazon,3680,A_five,yelp,very negative,very negative,1
+amazon,5781,B_five,yelp,very positive,very positive,1
+amazon,5781,A_five,yelp,very positive,very positive,1
+yelp,2431,B_two,yelp,good,neutral,0
+yelp,7168,B_five,yelp,very positive,very positive,1
+yelp,2431,A_two,yelp,good,neutral,0
+yelp,7168,A_five,yelp,very positive,very positive,1
+amazon,6746,B_five,yelp,very positive,very positive,1
+amazon,7393,B_five,yelp,very positive,positive,0
+yelp,2705,B_two,yelp,bad,negative,0
+amazon,1438,B_five,yelp,positive,positive,1
+amazon,4233,B_five,yelp,negative,negative,1
+amazon,5659,B_five,yelp,positive,neutral,0
+amazon,6746,A_five,yelp,very positive,very positive,1
+amazon,7393,A_five,yelp,very positive,positive,0
+yelp,2705,A_two,yelp,bad,negative,0
+amazon,1438,A_five,yelp,positive,positive,1
+amazon,4233,A_five,yelp,negative,negative,1
+amazon,5659,A_five,yelp,positive,neutral,0
+yelp,2162,B_two,yelp,bad,negative,0
+yelp,6112,B_five,yelp,negative,negative,1
+amazon,3260,B_five,yelp,very positive,very positive,1
+yelp,2162,A_two,yelp,bad,negative,0
+yelp,6112,A_five,yelp,negative,very negative,0
+amazon,3260,A_five,yelp,very positive,very positive,1
+yelp,6993,B_five,yelp,negative,negative,1
+amazon,2702,B_five,yelp,very negative,very negative,1
+yelp,6993,A_five,yelp,negative,negative,1
+yelp,7168,B_two,yelp,good,very positive,0
+amazon,2702,A_five,yelp,very negative,very negative,1
+yelp,7168,A_two,yelp,good,very positive,0
+amazon,3432,B_five,yelp,negative,very negative,0
+amazon,3432,A_five,yelp,negative,very negative,0
+yelp,6112,B_two,yelp,bad,negative,0
+yelp,6112,A_two,yelp,bad,negative,0
+amazon,2049,B_five,yelp,positive,positive,1
+yelp,6993,B_two,yelp,bad,negative,0
+amazon,2049,A_five,yelp,positive,very positive,0
+yelp,6993,A_two,yelp,bad,negative,0
+yelp,6360,B_five,yelp,very negative,neutral,0
+yelp,1882,B_five,yelp,negative,negative,1
+yelp,6360,A_five,yelp,very negative,negative,0
+yelp,1882,A_five,yelp,negative,neutral,0
+yelp,4294,B_five,yelp,positive,positive,1
+yelp,4294,A_five,yelp,positive,positive,1
+yelp,6360,B_two,yelp,bad,negative,0
+yelp,1882,B_two,yelp,bad,negative,0
+yelp,6360,A_two,yelp,bad,negative,0
+yelp,1882,A_two,yelp,bad,negative,0
+yelp,4294,B_two,yelp,good,positive,0
+yelp,4294,A_two,yelp,good,positive,0
+amazon,5476,B_five,amazon,negative,positive,0
+amazon,5476,A_five,amazon,negative,positive,0
+amazon,5476,B_two,amazon,bad,positive,0
+amazon,5476,A_two,amazon,bad,positive,0
+amazon,7006,B_five,amazon,very positive,very positive,1
+amazon,7006,A_five,amazon,very positive,very positive,1
+amazon,7006,B_two,amazon,good,positive,0
+amazon,7006,A_two,amazon,good,positive,0
+yelp,3822,A_five,amazon,very positive,positive,0
+amazon,5875,B_five,amazon,positive,positive,1
+amazon,5875,A_five,amazon,positive,positive,1
+amazon,5335,B_five,amazon,negative,negative,1
+amazon,5335,A_five,amazon,negative,negative,1
+amazon,1536,B_five,amazon,negative,neutral,0
+amazon,1536,A_five,amazon,negative,neutral,0
+amazon,5875,B_two,amazon,good,positive,0
+amazon,5875,A_two,amazon,good,positive,0
+amazon,5335,B_two,amazon,bad,negative,0
+amazon,5335,A_two,amazon,bad,negative,0
+amazon,1536,B_two,amazon,bad,neutral,0
+amazon,1536,A_two,amazon,bad,neutral,0
+amazon,6545,B_five,amazon,very positive,very positive,1
+amazon,6545,A_five,amazon,very positive,very positive,1
+amazon,6545,B_two,amazon,good,very positive,0
+amazon,6545,A_two,amazon,good,very positive,0
+amazon,6633,B_five,amazon,positive,neutral,0
+amazon,6633,A_five,amazon,positive,neutral,0
+amazon,1418,B_five,amazon,positive,positive,1
+amazon,1418,A_five,amazon,positive,positive,1
+amazon,6633,B_two,amazon,good,neutral,0
+amazon,6633,A_two,amazon,good,negative,0
+amazon,6548,B_five,amazon,very negative,negative,0
+amazon,1418,B_two,amazon,good,positive,0
+amazon,6548,A_five,amazon,very negative,negative,0
+amazon,1418,A_two,amazon,good,positive,0
+amazon,7095,B_five,amazon,very negative,very negative,1
+amazon,7095,A_five,amazon,very negative,very negative,1
+amazon,5270,B_five,amazon,negative,very negative,0
+amazon,5270,A_five,amazon,negative,very negative,0
+amazon,6548,B_two,amazon,bad,negative,0
+amazon,6548,A_two,amazon,bad,negative,0
+amazon,7095,B_two,amazon,bad,negative,0
+amazon,7095,A_two,amazon,bad,very negative,0
+amazon,5270,B_two,amazon,bad,negative,0
+amazon,5270,A_two,amazon,bad,negative,0
+amazon,4803,B_five,amazon,very negative,very negative,1
+amazon,4803,A_five,amazon,very negative,very negative,1
+amazon,6537,B_five,amazon,very negative,very negative,1
+amazon,6537,A_five,amazon,very negative,very negative,1
+amazon,4803,B_two,amazon,bad,negative,0
+amazon,6441,B_five,amazon,negative,negative,1
+amazon,4803,A_two,amazon,bad,negative,0
+amazon,6441,A_five,amazon,negative,negative,1
+amazon,6420,B_five,amazon,negative,negative,1
+amazon,6420,A_five,amazon,negative,negative,1
+amazon,2609,B_five,amazon,positive,very positive,0
+amazon,2609,A_five,amazon,positive,very positive,0
+amazon,6441,B_two,amazon,bad,negative,0
+amazon,6441,A_two,amazon,bad,negative,0
+amazon,6420,B_two,amazon,bad,negative,0
+amazon,6420,A_two,amazon,bad,negative,0
+amazon,2609,B_two,amazon,good,positive,0
+amazon,2609,A_two,amazon,good,positive,0
+amazon,1835,B_five,amazon,very positive,very positive,1
+yelp,1940,B_five,amazon,very positive,very positive,1
+amazon,1835,A_five,amazon,very positive,very positive,1
+yelp,1940,A_five,amazon,very positive,very positive,1
+amazon,1396,B_five,amazon,very positive,very positive,1
+amazon,1396,A_five,amazon,very positive,very positive,1
+amazon,5008,B_five,amazon,very positive,very positive,1
+amazon,5100,B_five,amazon,negative,negative,1
+amazon,916,B_five,amazon,positive,very positive,0
+amazon,5008,A_five,amazon,very positive,very positive,1
+amazon,5100,A_five,amazon,negative,negative,1
+amazon,916,A_five,amazon,positive,very positive,0
+amazon,1835,B_two,amazon,good,very positive,0
+yelp,1940,B_two,amazon,good,positive,0
+amazon,1835,A_two,amazon,good,very positive,0
+amazon,2666,B_five,amazon,positive,positive,1
+yelp,1940,A_two,amazon,good,positive,0
+amazon,1396,B_two,amazon,good,positive,0
+amazon,2666,A_five,amazon,positive,positive,1
+amazon,1396,A_two,amazon,good,positive,0
+amazon,5008,B_two,amazon,good,very positive,0
+amazon,5100,B_two,amazon,bad,negative,0
+amazon,916,B_two,amazon,good,positive,0
+amazon,5008,A_two,amazon,good,very positive,0
+amazon,5100,A_two,amazon,bad,negative,0
+amazon,916,A_two,amazon,good,positive,0
+amazon,2666,B_two,amazon,good,positive,0
+amazon,2666,A_two,amazon,good,positive,0
+amazon,5025,B_five,amazon,very negative,negative,0
+amazon,5025,A_five,amazon,very negative,negative,0
+amazon,4332,B_five,amazon,very negative,negative,0
+amazon,4332,A_five,amazon,very negative,negative,0
+amazon,3211,B_five,amazon,positive,very positive,0
+amazon,5025,B_two,amazon,bad,negative,0
+amazon,5985,B_five,amazon,very negative,very negative,1
+amazon,3211,A_five,amazon,positive,very positive,0
+amazon,5025,A_two,amazon,bad,negative,0
+amazon,5985,A_five,amazon,very negative,very negative,1
+amazon,4332,B_two,amazon,bad,negative,0
+amazon,4332,A_two,amazon,bad,negative,0
+amazon,3211,B_two,amazon,good,very positive,0
+amazon,5985,B_two,amazon,bad,very negative,0
+amazon,3211,A_two,amazon,good,very positive,0
+amazon,5985,A_two,amazon,bad,very negative,0
+amazon,729,B_five,amazon,very positive,very positive,1
+amazon,5939,B_five,amazon,very positive,very positive,1
+yelp,2725,B_five,amazon,very negative,very negative,1
+amazon,729,A_five,amazon,very positive,very positive,1
+amazon,5939,A_five,amazon,very positive,very positive,1
+yelp,2725,A_five,amazon,very negative,very negative,1
+amazon,1763,B_five,amazon,positive,very positive,0
+amazon,1763,A_five,amazon,positive,positive,1
+amazon,1626,B_five,amazon,negative,negative,1
+amazon,1626,A_five,amazon,negative,negative,1
+amazon,729,B_two,amazon,good,positive,0
+amazon,5939,B_two,amazon,good,positive,0
+yelp,2725,B_two,amazon,bad,negative,0
+amazon,729,A_two,amazon,good,positive,0
+amazon,5939,A_two,amazon,good,very positive,0
+yelp,2725,A_two,amazon,bad,negative,0
+amazon,1763,B_two,amazon,good,positive,0
+amazon,1763,A_two,amazon,good,positive,0
+amazon,7339,B_five,amazon,very negative,negative,0
+amazon,1626,B_two,amazon,bad,negative,0
+amazon,7339,A_five,amazon,very negative,negative,0
+amazon,216,B_five,amazon,very negative,very negative,1
+amazon,1626,A_two,amazon,bad,negative,0
+amazon,216,A_five,amazon,very negative,very negative,1
+amazon,4220,B_five,amazon,positive,positive,1
+amazon,7339,B_two,amazon,bad,negative,0
+yelp,4225,B_five,amazon,very positive,very positive,1
+amazon,4220,A_five,amazon,positive,positive,1
+amazon,7339,A_two,amazon,bad,negative,0
+yelp,4225,A_five,amazon,very positive,very positive,1
+amazon,216,B_two,amazon,bad,negative,0
+amazon,216,A_two,amazon,bad,negative,0
+amazon,4170,B_five,amazon,very positive,very positive,1
+amazon,4170,A_five,amazon,very positive,very positive,1
+amazon,3033,B_five,amazon,negative,negative,1
+amazon,3033,A_five,amazon,negative,negative,1
+amazon,4220,B_two,amazon,good,positive,0
+yelp,4225,B_two,amazon,good,very positive,0
+amazon,4220,A_two,amazon,good,positive,0
+amazon,4773,B_five,amazon,very negative,very positive,0
+yelp,4225,A_two,amazon,good,very positive,0
+amazon,4773,A_five,amazon,very negative,very positive,0
+amazon,4170,B_two,amazon,good,very positive,0
+amazon,4170,A_two,amazon,good,very positive,0
+amazon,1414,B_five,amazon,negative,negative,1
+amazon,3033,B_two,amazon,bad,negative,0
+yelp,2162,B_five,amazon,negative,neutral,0
+amazon,1414,A_five,amazon,negative,negative,1
+amazon,3033,A_two,amazon,bad,negative,0
+yelp,2162,A_five,amazon,negative,neutral,0
+amazon,3680,B_five,amazon,very negative,very negative,1
+amazon,3680,A_five,amazon,very negative,very negative,1
+amazon,4773,B_two,amazon,bad,negative,0
+amazon,5781,B_five,amazon,very positive,very positive,1
+amazon,4773,A_two,amazon,bad,very negative,0
+amazon,5781,A_five,amazon,very positive,very positive,1
+yelp,7168,B_five,amazon,very positive,very positive,1
+yelp,7168,A_five,amazon,very positive,very positive,1
+amazon,6746,B_five,amazon,very positive,very positive,1
+amazon,7393,B_five,amazon,very positive,positive,0
+amazon,1438,B_five,amazon,positive,very positive,0
+amazon,4233,B_five,amazon,negative,neutral,0
+amazon,5659,B_five,amazon,positive,neutral,0
+amazon,6746,A_five,amazon,very positive,very positive,1
+amazon,7393,A_five,amazon,very positive,positive,0
+amazon,1414,B_two,amazon,bad,negative,0
+amazon,1438,A_five,amazon,positive,very positive,0
+amazon,4233,A_five,amazon,negative,neutral,0
+amazon,5659,A_five,amazon,positive,neutral,0
+yelp,6112,B_five,amazon,negative,negative,1
+amazon,1414,A_two,amazon,bad,negative,0
+amazon,3260,B_five,amazon,very positive,very positive,1
+yelp,6112,A_five,amazon,negative,negative,1
+amazon,3260,A_five,amazon,very positive,very positive,1
+amazon,3680,B_two,amazon,bad,very negative,0
+amazon,3680,A_two,amazon,bad,very negative,0
+amazon,5781,B_two,amazon,good,positive,0
+yelp,6993,B_five,amazon,negative,negative,1
+amazon,2702,B_five,amazon,very negative,very negative,1
+amazon,5781,A_two,amazon,good,positive,0
+yelp,6993,A_five,amazon,negative,negative,1
+amazon,2702,A_five,amazon,very negative,very negative,1
+amazon,6746,B_two,amazon,good,positive,0
+amazon,7393,B_two,amazon,good,positive,0
+amazon,1438,B_two,amazon,good,positive,0
+amazon,3432,B_five,amazon,negative,negative,1
+amazon,4233,B_two,amazon,bad,neutral,0
+amazon,5659,B_two,amazon,good,neutral,0
+amazon,6746,A_two,amazon,good,positive,0
+amazon,7393,A_two,amazon,good,positive,0
+amazon,1438,A_two,amazon,good,positive,0
+amazon,3432,A_five,amazon,negative,negative,1
+amazon,4233,A_two,amazon,bad,neutral,0
+amazon,5659,A_two,amazon,good,neutral,0
+yelp,6112,B_two,amazon,bad,negative,0
+amazon,3260,B_two,amazon,good,very positive,0
+amazon,3260,A_two,amazon,good,very positive,0
+amazon,2049,B_five,amazon,positive,very positive,0
+yelp,6993,B_two,amazon,bad,negative,0
+amazon,2049,A_five,amazon,positive,very positive,0
+amazon,2702,B_two,amazon,bad,very negative,0
+yelp,6993,A_two,amazon,bad,negative,0
+amazon,2702,A_two,amazon,bad,very negative,0
+amazon,3432,B_two,amazon,bad,negative,0
+amazon,3432,A_two,amazon,bad,negative,0
+amazon,2049,B_two,amazon,good,positive,0
+amazon,2049,A_two,amazon,good,positive,0
+yelp,6360,B_five,amazon,very negative,negative,0
+yelp,1882,B_five,amazon,negative,negative,1
+yelp,6360,A_five,amazon,very negative,negative,0
+yelp,1882,A_five,amazon,negative,negative,1
+yelp,4294,B_five,amazon,positive,positive,1
+yelp,4294,A_five,amazon,positive,positive,1
+yelp,1882,B_two,amazon,bad,negative,0
+yelp,1882,A_two,amazon,bad,negative,0
+yelp,4294,B_two,amazon,good,positive,0
+yelp,4294,A_two,amazon,good,positive,0
+amazon,7006,B_two,sst2,good,good,1
+amazon,7006,A_two,sst2,good,good,1
+amazon,5025,B_two,sst2,bad,bad,1
+amazon,5025,A_two,sst2,bad,bad,1
+amazon,1626,B_two,sst2,bad,bad,1
+amazon,1626,A_two,sst2,bad,bad,1
+amazon,216,B_two,sst2,bad,bad,1
+amazon,216,A_two,sst2,bad,bad,1
+yelp,3945,B_two,sst2,good,good,1
+yelp,3945,A_two,sst2,good,good,1
+yelp,4225,B_two,sst2,good,good,1
+yelp,4225,A_two,sst2,good,good,1
+amazon,3033,B_two,sst2,bad,bad,1
+amazon,3033,A_two,sst2,bad,bad,1
+yelp,5545,B_two,sst2,good,good,1
+yelp,7166,B_two,sst2,good,good,1
+yelp,5545,A_two,sst2,good,good,1
+yelp,7166,A_two,sst2,good,good,1
+amazon,4773,B_two,sst2,bad,bad,1
+amazon,4773,A_two,sst2,bad,bad,1
+yelp,2431,B_two,sst2,good,good,1
+yelp,2431,A_two,sst2,good,good,1
+yelp,2705,B_two,sst2,bad,bad,1
+yelp,2705,A_two,sst2,bad,bad,1
+amazon,1414,B_two,sst2,bad,bad,1
+yelp,2162,B_two,sst2,bad,bad,1
+amazon,1414,A_two,sst2,bad,bad,1
+yelp,2162,A_two,sst2,bad,bad,1
+amazon,3680,B_two,sst2,bad,bad,1
+amazon,3680,A_two,sst2,bad,bad,1
+yelp,7168,B_two,sst2,good,good,1
+yelp,7168,A_two,sst2,good,good,1
+amazon,6746,B_two,sst2,good,good,1
+amazon,7393,B_two,sst2,good,good,1
+amazon,1438,B_two,sst2,good,good,1
+amazon,4233,B_two,sst2,bad,bad,1
+amazon,6746,A_two,sst2,good,good,1
+amazon,7393,A_two,sst2,good,good,1
+amazon,1438,A_two,sst2,good,good,1
+amazon,4233,A_two,sst2,bad,bad,1
+yelp,6112,B_two,sst2,bad,bad,1
+amazon,3260,B_two,sst2,good,good,1
+yelp,6112,A_two,sst2,bad,bad,1
+amazon,3260,A_two,sst2,good,good,1
+yelp,6993,B_two,sst2,bad,bad,1
+amazon,2702,B_two,sst2,bad,bad,1
+yelp,6993,A_two,sst2,bad,bad,1
+amazon,2702,A_two,sst2,bad,bad,1
+amazon,3432,B_two,sst2,bad,bad,1
+amazon,3432,A_two,sst2,bad,bad,1
+amazon,2049,B_two,sst2,good,good,1
+amazon,2049,A_two,sst2,good,good,1
+yelp,6360,B_two,sst2,bad,bad,1
+yelp,1882,B_two,sst2,bad,bad,1
+yelp,6360,A_two,sst2,bad,bad,1
+yelp,1882,A_two,sst2,bad,bad,1
+yelp,4294,B_two,sst2,good,good,1
+yelp,4294,A_two,sst2,good,good,1
+amazon,7006,B_five,agnews,very positive,business,0
+amazon,7006,A_five,agnews,very positive,business,0
+amazon,7006,B_two,agnews,good,business,0
+amazon,7006,A_two,agnews,good,business,0
+amazon,5939,B_two,agnews,good,science or technology,0
+amazon,5939,A_two,agnews,good,science or technology,0
+amazon,4170,B_five,agnews,very positive,world,0
+amazon,4170,B_two,agnews,good,world,0
+amazon,4170,A_two,agnews,good,world,0
+amazon,4773,A_two,agnews,bad,science or technology,0
+yelp,2162,B_two,agnews,bad,business,0
+amazon,3680,B_two,agnews,bad,science or technology,0
+amazon,3680,A_two,agnews,bad,science or technology,0
+amazon,5781,B_two,agnews,good,science or technology,0
+amazon,5781,A_two,agnews,good,science or technology,0
+yelp,7168,B_two,agnews,good,business,0
+yelp,7168,A_two,agnews,good,business,0
+amazon,1438,B_two,agnews,good,science or technology,0
+amazon,7393,A_two,agnews,good,science or technology,0
+amazon,1438,A_two,agnews,good,science or technology,0
+yelp,6112,A_two,agnews,bad,world,0
+amazon,2049,B_five,agnews,positive,science or technology,0
+amazon,2702,B_two,agnews,bad,science or technology,0
+amazon,3432,A_two,agnews,bad,science or technology,0
+amazon,2049,B_two,agnews,good,science or technology,0
+amazon,2049,A_two,agnews,good,science or technology,0
+yelp,4294,B_two,agnews,good,world,0
+amazon,7006,B_five,multirc,very positive,false,0
+amazon,7006,A_five,multirc,very positive,false,0
+amazon,7006,B_two,multirc,good,false,0
+amazon,7006,A_two,multirc,good,false,0
+amazon,5335,A_five,multirc,negative,true,0
+amazon,5875,B_two,multirc,good,true,0
+amazon,5875,A_two,multirc,good,true,0
+amazon,5335,B_two,multirc,bad,true,0
+amazon,5335,A_two,multirc,bad,true,0
+amazon,1418,B_five,multirc,positive,true,0
+amazon,1418,A_five,multirc,positive,true,0
+amazon,1418,B_two,multirc,good,true,0
+amazon,6548,B_two,multirc,bad,false,0
+amazon,7095,A_two,multirc,bad,false,0
+amazon,5270,B_two,multirc,bad,false,0
+amazon,6441,B_two,multirc,bad,false,0
+amazon,6420,B_two,multirc,bad,true,0
+amazon,2609,B_two,multirc,good,true,0
+amazon,1835,B_two,multirc,good,true,0
+yelp,1940,A_two,multirc,good,true,0
+amazon,4332,B_two,multirc,bad,true,0
+amazon,729,B_two,multirc,good,true,0
+amazon,1626,B_two,multirc,bad,true,0
+amazon,216,B_two,multirc,bad,true,0
+amazon,3033,B_two,multirc,bad,true,0
+yelp,7166,B_two,multirc,good,true,0
+amazon,4773,B_two,multirc,bad,true,0
+yelp,2705,B_two,multirc,bad,true,0
+amazon,1414,B_two,multirc,bad,true,0
+yelp,2162,B_two,multirc,bad,true,0
+amazon,3680,B_two,multirc,bad,false,0
+amazon,7393,B_two,multirc,good,true,0
+amazon,1438,B_two,multirc,good,true,0
+amazon,4233,B_two,multirc,bad,true,0
+amazon,5659,B_two,multirc,good,false,0
+amazon,1438,A_two,multirc,good,true,0
+amazon,4233,A_two,multirc,bad,false,0
+yelp,6112,B_two,multirc,bad,false,0
+yelp,6993,B_two,multirc,bad,true,0
+amazon,2702,B_two,multirc,bad,true,0
+amazon,3432,B_two,multirc,bad,false,0
+amazon,5100,B_two,yahoo,bad,entertainment music,0
+yelp,4294,B_five,yahoo,positive,society culture,0

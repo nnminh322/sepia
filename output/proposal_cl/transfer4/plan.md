@@ -1,0 +1,9 @@
+# Thiết kế trước khi xem điểm đích
+
+T5-Large O4, LoRA q/v rank 8. Bốn cặp theo yêu cầu. Hai lượt rút đích × hai seed 7 và 27, ghép cặp giữa các nhánh. Tất cả nguồn dùng đúng 128 mẫu, 32 bước loss B. Nguồn hoán vị xáo câu trả lời giữa 128 input trong từng seed, giữ tần suất, dropout và thứ tự batch. Nguồn khác họ là MNLI cho Amazon và Yelp, WiC cho RTE và CB. WiC ở sau CB, nên riêng dòng WiC → CB là đối chứng ngoại tuyến.
+
+Đích dùng CE không trọng số, không KD hoặc thống kê nhìn trước tập 128. Dùng batch 8, LoRA+ và dropout như O4. N = 16, 32, 64, 128 lồng nhau có đủ nhãn ngay từ 16. Một epoch đầu theo khối 16, 16, 32, 64, trong khối chia batch theo độ dài và xáo batch cùng seed. Tại từng N tách nhánh học thêm một epoch xáo trên đúng N câu rồi đánh giá, không chuyển cập nhật nhánh này sang N lớn hơn. Các điểm cuối ở bước 4, 8, 16, 32. Đo thêm sau 8 bước trên 64 câu để đối chiếu cùng số bước với 32 câu và cùng số mẫu với bước 16. Mọi điểm được chọn trước, không chọn checkpoint theo test.
+
+Tập test là O4 đã lọc. Dùng cùng 96 câu đầu theo hoán vị O4 ở mọi mốc, CB dùng hết 56. Đánh giá thêm toàn bộ 192 câu (CB 56) ở mốc chính 128/32. Mỗi lớp tương ứng đúng một chuỗi token chuẩn kèm EOS. Đo sinh greedy khớp chính xác chuỗi chuẩn, accuracy khi buộc chọn, tỷ lệ ngoài tập chuẩn và NLL. So với expert trực tiếp và expert đóng băng + head residual O4 ở cùng số mẫu. Head biết tập nhãn nên so với cả hai thước đo, ưu tiên kết quả cùng tập nhãn. Chọn L2 chỉ trên train. Đo Mahalanobis từ backbone tắt adapter, một tâm mỗi task. Đích tại bước đến cùng các task trước O4. Không chọn nguồn bằng test.
+
+Quyết định chính theo review tại Amazon và RTE. Warm start phải hơn độc lập, shuffle và head trên cả hai cặp. Báo thêm hiệu so với khác họ, dùng trực tiếp và hai cặp còn lại. Các seed dùng cùng support trong mỗi lượt rút. Không coi các lần chấm cùng câu là độc lập. Mẫu số ít nên các khoảng bootstrap theo câu chỉ là mô tả.

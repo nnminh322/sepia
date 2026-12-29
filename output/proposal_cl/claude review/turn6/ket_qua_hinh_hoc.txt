@@ -1,0 +1,38 @@
+14 task
+n	goc	nguon	chon1	ghep	ghep-goc [khoang 95% theo task]
+16	57.28	60.26	61.97	61.94	+4.66 [+1.13, +8.86]
+32	63.71	65.05	67.28	67.23	+3.52 [+0.57, +7.65]
+64	68.15	69.23	71.20	71.16	+3.02 [+0.54, +6.13]
+128	71.33	72.08	73.03	73.42	+2.09 [+0.20, +4.38]
+10 task ngoai cam xuc
+n	goc	nguon	chon1	ghep	ghep-goc [khoang 95% theo task]
+16	59.57	58.98	60.77	60.83	+1.26 [-0.10, +3.11]
+32	66.12	63.45	66.73	66.65	+0.53 [+0.02, +1.06]
+64	70.56	68.06	70.97	71.00	+0.44 [-0.03, +1.02]
+128	72.88	71.07	72.55	73.12	+0.24 [-0.76, +1.26]
+
+Tung task, n=128 (ghep-goc; n=16)
+cb	91.1	92.9	94.6	+2.5
+wic	57.8	54.4	57.8	+0.0
+copa	51.0	48.0	48.0	+0.8
+qqp	87.0	83.1	87.0	-0.4
+boolq	81.8	76.8	81.8	+0.0
+rte	81.2	79.2	80.7	+8.7
+imdb	85.9	87.5	85.9	+0.0
+yelp	47.4	55.5	55.7	+9.5
+amazon	49.0	61.2	61.2	+20.5
+sst2	87.5	94.3	93.8	+22.6
+dbpedia	84.4	87.0	86.7	+0.1
+agnews	85.9	84.1	85.9	-1.6
+multirc	63.9	60.2	63.9	+1.9
+yahoo	44.8	45.1	44.8	+0.6
+
+Du bao loi ich tu tap hoc, 37 cap: Spearman voi (nguon - goc), khoang boot theo task; ngoai cam xuc
+CKA_nguon_goc               -0.49 [-0.73, -0.15]  -0.26
+lang_gieng_trung            -0.46 [-0.73, -0.19]  -0.32
+hop_nhan_nguon              +0.44 [+0.05, +0.70]  +0.20
+hop_nhan_tang               +0.64 [+0.24, +0.82]  +0.52
+lang_gieng_cung_nhan_tang   +0.69 [+0.36, +0.86]  +0.55
+co_lop_nguon                +0.46 [+0.03, +0.78]  +0.27
+LOO_giam                    +0.66 [+0.33, +0.82]  +0.50
+CKA nguon-goc theo cap: {('cb', 'old7'): 0.25, ('cb', 'old43'): 0.32, ('wic', 'old7'): 0.01, ('wic', 'old43'): 0.02, ('wic', 'greedy7'): 0.05, ('copa', 'old7'): 0.08, ('copa', 'old43'): 0.06, ('copa', 'greedy7'): 0.07, ('qqp', 'old7'): 0.54, ('qqp', 'old43'): 0.25, ('boolq', 'old7'): 0.8, ('boolq', 'old43'): 0.22, ('rte', 'old7'): 0.17, ('rte', 'old43'): 0.2, ('imdb', 'old7'): 0.03, ('imdb', 'old43'): 0.02, ('imdb', 'greedy7'): 0.07, ('yelp', 'old7'): 0.01, ('yelp', 'old43'): 0.01, ('yelp', 'greedy7'): 0.07, ('amazon', 'old7'): 0.02, ('amazon', 'old43'): 0.02, ('sst2', 'old7'): 0.07, ('sst2', 'old43'): 0.04, ('sst2', 'greedy7'): 0.05, ('dbpedia', 'old7'): 0.25, ('dbpedia', 'old43'): 0.25, ('dbpedia', 'greedy7'): 0.63, ('agnews', 'old7'): 0.2, ('agnews', 'old43'): 0.26, ('agnews', 'greedy7'): 0.61, ('multirc', 'old7'): 0.35, ('multirc', 'old43'): 0.41, ('multirc', 'greedy7'): 0.63, ('yahoo', 'old7'): 0.18, ('yahoo', 'old43'): 0.21, ('yahoo', 'greedy7'): 0.09}

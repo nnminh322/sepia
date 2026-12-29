@@ -1,0 +1,23 @@
+{
+  "train": [
+    "Rate the sentiment about {x} and ignore {y}.",
+    "Ignore {y} and rate the sentiment about {x}.",
+    "Judge {x} rather than {y}.",
+    "Set aside {y} and judge {x}."
+  ],
+  "test": [
+    "Evaluate {x} instead of {y}.",
+    "Disregard {y} and evaluate {x}.",
+    "The focus is {x} and not {y}.",
+    "Do not consider {y}. Give the rating for {x}."
+  ],
+  "alias": {
+    "food": "cuisine",
+    "staff": "employees",
+    "place": "location",
+    "service": "customer care",
+    "menu": "selection of dishes",
+    "ambience": "atmosphere",
+    "price": "cost"
+  }
+}

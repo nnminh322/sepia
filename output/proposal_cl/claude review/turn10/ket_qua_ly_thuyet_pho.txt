@@ -1,0 +1,15 @@
+MSE chuan hoa: du bao vs do, r=0.985, sai lech tuyet doi TB=0.061, N=255
+n=8 (37 cap) loi ich MSE: du bao vs do r=0.968; dung dau 0.95; du bao vs loi ich do dung (hang) +0.92; dung dau voi do dung 0.89
+n=16 (37 cap) loi ich MSE: du bao vs do r=0.982; dung dau 0.92; du bao vs loi ich do dung (hang) +0.97; dung dau voi do dung 0.95
+n=32 (37 cap) loi ich MSE: du bao vs do r=0.989; dung dau 0.92; du bao vs loi ich do dung (hang) +0.96; dung dau voi do dung 0.97
+n=64 (37 cap) loi ich MSE: du bao vs do r=0.980; dung dau 0.89; du bao vs loi ich do dung (hang) +0.98; dung dau voi do dung 0.89
+n=128 (37 cap) loi ich MSE: du bao vs do r=0.973; dung dau 0.92; du bao vs loi ich do dung (hang) +0.96; dung dau voi do dung 0.86
+Doi dau theo n (MSE do) va du bao co bat duoc khong
+  copa wic do [ 0.012 -0.068 -0.081 -0.078 -0.068] du bao [ 0.062 -0.036 -0.034  0.019  0.07 ]
+  copa wic_s43 do [ 0.057 -0.065 -0.048 -0.037 -0.023] du bao [ 0.076 -0.013 -0.002  0.056  0.107]
+  imdb copa do [ 0.084  0.033 -0.031 -0.051 -0.06 ] du bao [ 0.032 -0.02  -0.051 -0.067 -0.075]
+  imdb wic do [ 0.089  0.03  -0.057 -0.091 -0.131] du bao [ 0.087 -0.023 -0.099 -0.143 -0.166]
+  imdb wic_s43 do [ 0.1    0.053 -0.03  -0.083 -0.103] du bao [ 0.109 -0.    -0.076 -0.119 -0.142]
+  multirc copa do [ 0.023 -0.003 -0.032 -0.053 -0.053] du bao [-0.004 -0.023 -0.025 -0.013  0.001]
+  multirc mnli_s43 do [ 0.039 -0.023 -0.028 -0.036 -0.032] du bao [-0.042 -0.034 -0.034 -0.039 -0.044]
+so cap doi dau duong->am 7 bat duoc 3 bao nham 0

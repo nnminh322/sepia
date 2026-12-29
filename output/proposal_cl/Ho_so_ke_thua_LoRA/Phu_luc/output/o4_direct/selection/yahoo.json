@@ -1,0 +1,62 @@
+{
+ "design": "8c005d01ddeaa0d151b292d5a540b0dcd6c15919395d30de556583e3df312db5",
+ "chosen": "agnews",
+ "cal": {
+  "mnli": {
+   "correct": 0,
+   "nll": 11.188051834702492
+  },
+  "cb": {
+   "correct": 0,
+   "nll": 7.6872378289699554
+  },
+  "wic": {
+   "correct": 0,
+   "nll": 7.476191356778145
+  },
+  "copa": {
+   "correct": 0,
+   "nll": 4.695263743400574
+  },
+  "qqp": {
+   "correct": 0,
+   "nll": 7.963978037238121
+  },
+  "boolq": {
+   "correct": 0,
+   "nll": 6.777162656188011
+  },
+  "rte": {
+   "correct": 0,
+   "nll": 7.538418188691139
+  },
+  "imdb": {
+   "correct": 0,
+   "nll": 7.377796366810799
+  },
+  "yelp": {
+   "correct": 0,
+   "nll": 6.666069179773331
+  },
+  "amazon": {
+   "correct": 0,
+   "nll": 6.720476612448692
+  },
+  "sst2": {
+   "correct": 0,
+   "nll": 8.658973962068558
+  },
+  "dbpedia": {
+   "correct": 0,
+   "nll": 8.524595975875854
+  },
+  "agnews": {
+   "correct": 2,
+   "nll": 8.011837437748909
+  },
+  "multirc": {
+   "correct": 0,
+   "nll": 6.037324145436287
+  }
+ }
+}

@@ -1,0 +1,42 @@
+task	E	chieu tu LoRA	E+chieu LoRA	E+chieu ghep sai	E+chieu T5 decoder	E+dau nguon (khong LoRA)	E+chay LoRA that	R2 PC1-4
+cb	75.4	71.3	76.5	75.7	75.4	77.8	88.4	[0.08 0.35 0.1  0.07]
+wic	56.9	49.3	55.7	55.5	56.3	55.7	56.0	[-0.02  0.04  0.05  0.05]
+copa	50.4	48.2	48.8	50.3	50.0	49.1	50.2	[0.19 0.17 0.19 0.24]
+qqp	83.0	77.6	83.1	82.7	84.2	82.9	83.0	[0.38 0.28 0.42 0.35]
+boolq	62.9	61.3	63.6	62.4	66.0	63.0	72.1	[0.16 0.27 0.19 0.22]
+rte	59.0	59.7	60.7	58.6	60.4	61.9	78.2	[ 0.01  0.2  -0.03  0.16]
+imdb	83.8	76.9	83.9	84.0	83.4	84.0	83.7	[ 0.26 -0.46  0.02  0.38]
+yelp	44.6	45.7	47.4	44.7	44.5	45.8	52.4	[0.74 0.46 0.63 0.2 ]
+amazon	41.4	48.5	49.0	40.7	41.4	52.3	54.7	[0.66 0.58 0.42 0.28]
+sst2	85.1	86.6	87.6	85.0	84.2	88.6	93.2	[0.68 0.1  0.46 0.17]
+dbpedia	77.6	36.1	77.8	77.6	77.4	77.6	77.5	[0.78 0.76 0.65 0.55]
+agnews	84.0	63.0	84.0	83.8	84.0	84.0	83.0	[0.65 0.31 0.33 0.34]
+multirc	54.9	59.0	55.0	54.6	56.2	55.3	60.8	[-0.01  0.49  0.15 -0.01]
+yahoo	37.2	16.4	37.3	37.2	36.8	37.2	37.2	[0.5  0.47 0.3  0.33]
+
+14 task
+E                           64.02  so voi E +0.00 [+0.00, +0.00]
+chieu tu LoRA               57.12  so voi E -6.90 [-14.24, -1.17]
+E+chieu LoRA                65.01  so voi E +0.99 [+0.01, +2.23]
+E+chieu ghep sai            63.77  so voi E -0.24 [-0.48, -0.05]
+E+chieu T5 decoder          64.31  so voi E +0.29 [-0.21, +0.91]
+E+dau nguon (khong LoRA)    65.37  so voi E +1.35 [+0.06, +3.03]
+E+chay LoRA that            69.33  so voi E +5.31 [+2.14, +8.74]
+
+10 ngoai cam xuc
+E                           64.14  so voi E +0.00 [+0.00, +0.00]
+chieu tu LoRA               54.20  so voi E -9.94 [-18.79, -2.68]
+E+chieu LoRA                64.22  so voi E +0.09 [-0.50, +0.66]
+E+chieu ghep sai            63.84  so voi E -0.29 [-0.58, -0.08]
+E+chieu T5 decoder          64.67  so voi E +0.54 [-0.08, +1.27]
+E+dau nguon (khong LoRA)    64.45  so voi E +0.32 [-0.41, +1.17]
+E+chay LoRA that            68.66  so voi E +4.52 [+0.83, +9.12]
+
+4 cam xuc
+E                           63.73  so voi E +0.00 [+0.00, +0.00]
+chieu tu LoRA               64.44  so voi E +0.71 [-4.79, +5.60]
+E+chieu LoRA                66.97  so voi E +3.24 [+0.77, +6.29]
+E+chieu ghep sai            63.61  so voi E -0.12 [-0.50, +0.18]
+E+chieu T5 decoder          63.40  so voi E -0.33 [-0.65, -0.03]
+E+dau nguon (khong LoRA)    67.67  so voi E +3.94 [+0.68, +8.46]
+E+chay LoRA that            71.00  so voi E +7.28 [+1.96, +11.87]

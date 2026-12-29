@@ -1,0 +1,7 @@
+# Tách riêng cơ chế pha loãng
+
+Đối chứng bổ sung sau khi xem MAMS hai tên, trước khi xem WNUT. Dùng cùng router Mahalanobis đã fit trên mean pooling train gốc. Với từng truy vấn ở khung mới hai tên và bản lặp nội dung bốn lần, giữ riêng trung bình instruction và phần còn lại. Ghép chéo trạng thái vùng của hai câu với tỷ trọng token của câu ngắn và câu dài. Hai góc chéo là mean pooling thật. Hai góc khác chỉ là can thiệp khi đọc đặc trưng. Nếu kéo dài làm mất điểm ngay cả khi giữ nguyên tỷ trọng, không thể quy mọi thiệt hại cho phép trung bình. Thử thêm một encoder chỉ nhận instruction, dùng lại các khung câu cùng cách chia. So điểm ghép cặp trên cùng thân và từng khung, không coi việc lặp đoạn văn là đánh giá tự nhiên của long context.
+
+## Thử cạnh tranh giữa các ID có tên trong câu
+
+Bổ sung sau khi đã xem các khung mới. Với từng truy vấn mới hai tên, xét mọi bank ba ID có mục tiêu thật và chưa có đối thủ được nhắc tên. So thêm ID đối thủ đó với thêm một ID khác chưa có (trung bình đều mọi lựa chọn). Mỗi phía đều thêm đúng một ID. Đo khi giữ metric của ba ID và khi cập nhật OAS với ID thứ tư. Không dùng test để fit. Việc dùng ID thật và tên đối thủ xác định tập can thiệp cho thí nghiệm, không phải thông tin cấp cho router. Các bank chồng lặp không phải mẫu độc lập. Đây là phép thử truy cập vào ID đã có, chưa sinh đáp án thật. Đối chứng phi tuyến hậu nghiệm dùng MLP 32 ReLU ba seed trên cùng feature.

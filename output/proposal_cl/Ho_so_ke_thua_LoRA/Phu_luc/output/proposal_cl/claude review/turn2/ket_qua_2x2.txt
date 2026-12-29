@@ -1,0 +1,63 @@
+== 2x2, task moi (156 lan)
+156 lan chay
+
+cos | goc, viet lai, mau thuan (thap nhat-cao nhat), mau thuan+viet lai || chi dan o cuoi: goc, mau thuan, mau thuan+viet lai
+  mean      lap goc   n=39   96.2  92.6   26.8 (20.8-38.6)   19.9 ||  92.2  26.5  26.7
+  mean      doi chung n=39   97.7  94.7   38.0 (34.2-42.8)   28.5 ||  95.1  34.3  29.8
+  attention lap goc   n=39   96.2  71.0   61.6 (6.9-100.0)   33.4 ||  90.0  54.9  32.0
+  attention doi chung n=39   99.7  60.7   95.8 (52.8-100.0)   58.4 ||  97.1  89.6  46.7
+  B-A doi chung khi mean           +11.2 [7.9, 14.3] (bootstrap theo tap task)
+  C-A attention khi lap goc        +34.8 [26.1, 42.8] (bootstrap theo tap task)
+  D-B attention khi co doi chung   +57.7 [54.5, 60.5] (bootstrap theo tap task)
+  D-C doi chung khi attention      +34.1 [28.6, 40.4] (bootstrap theo tap task)
+
+maha | goc, viet lai, mau thuan (thap nhat-cao nhat), mau thuan+viet lai || chi dan o cuoi: goc, mau thuan, mau thuan+viet lai
+  mean      lap goc   n=39  100.0  94.6   55.5 (55.3-56.1)   31.8 ||  99.9  51.5  34.9
+  mean      doi chung n=39  100.0  94.9   55.3 (54.4-56.1)   31.7 ||  99.9  50.7  34.3
+  attention lap goc   n=39   99.9  79.5   67.2 (28.3-100.0)   28.6 ||  98.8  55.0  30.4
+  attention doi chung n=39  100.0  67.5   96.1 (55.8-100.0)   59.5 ||  98.9  80.8  47.4
+  B-A doi chung khi mean           -0.2 [-0.3, -0.1] (bootstrap theo tap task)
+  C-A attention khi lap goc        +11.7 [6.3, 16.4] (bootstrap theo tap task)
+  D-B attention khi co doi chung   +40.8 [37.1, 43.9] (bootstrap theo tap task)
+  D-C doi chung khi attention      +28.9 [26.4, 31.6] (bootstrap theo tap task)
+
+mahaW | goc, viet lai, mau thuan (thap nhat-cao nhat), mau thuan+viet lai || chi dan o cuoi: goc, mau thuan, mau thuan+viet lai
+  mean      lap goc   n=39  100.0  93.7   54.5 (52.5-56.7)   33.3 ||  99.8  50.2  35.6
+  mean      doi chung n=39  100.0  93.6   54.8 (51.7-57.8)   33.0 ||  99.9  51.2  35.0
+  attention lap goc   n=39   99.9  79.2   66.9 (28.6-100.0)   29.1 ||  98.7  55.0  30.9
+  attention doi chung n=39  100.0  65.6   96.0 (55.6-100.0)   58.7 ||  98.8  81.1  46.7
+  B-A doi chung khi mean           +0.4 [-0.4, 1.2] (bootstrap theo tap task)
+  C-A attention khi lap goc        +12.4 [7.0, 17.3] (bootstrap theo tap task)
+  D-B attention khi co doi chung   +41.2 [36.9, 44.8] (bootstrap theo tap task)
+  D-C doi chung khi attention      +29.1 [26.6, 31.8] (bootstrap theo tap task)
+
+tach phuong sai ty le theo yeu cau tren cau mau thuan (do lech chuan, diem), k = 2, 3, 5, moi k 4 tap task, 3 seed
+  cos  attention, lap goc   | seed 36.2 (99%) | danh tinh task 0.0 (0%) | so task 4.3 (1%) | trung binh theo k [53.6 59.1 70.9]
+  cos  attention, doi chung | seed 11.3 (83%) | danh tinh task 0.0 (0%) | so task 5.2 (17%) | trung binh theo k [88.8 97.6 99.9]
+  maha attention, lap goc   | seed 26.3 (97%) | danh tinh task 0.0 (0%) | so task 4.6 (3%) | trung binh theo k [60.5 66.7 73.5]
+  maha attention, doi chung | seed 8.8 (74%) | danh tinh task 0.0 (0%) | so task 5.3 (26%) | trung binh theo k [89.1 98.3 99.9]
+
+== 2x2, cung nhom task
+seed 0 attention 0 doi chung 0 | goc 100.0 | mau thuan 28.7 | mau thuan + viet lai 26.7 | n train 240
+seed 0 attention 0 doi chung 1 | goc 100.0 | mau thuan 99.2 | mau thuan + viet lai 90.4 | n train 240
+seed 0 attention 1 doi chung 0 | goc 100.0 | mau thuan 87.9 | mau thuan + viet lai 63.7 | n train 240
+seed 0 attention 1 doi chung 1 | goc 100.0 | mau thuan 100.0 | mau thuan + viet lai 85.8 | n train 240
+seed 1 attention 0 doi chung 0 | goc 100.0 | mau thuan 30.4 | mau thuan + viet lai 28.3 | n train 240
+seed 1 attention 0 doi chung 1 | goc 100.0 | mau thuan 98.3 | mau thuan + viet lai 93.3 | n train 240
+seed 1 attention 1 doi chung 0 | goc 100.0 | mau thuan 98.3 | mau thuan + viet lai 96.2 | n train 240
+seed 1 attention 1 doi chung 1 | goc 100.0 | mau thuan 100.0 | mau thuan + viet lai 100.0 | n train 240
+seed 2 attention 0 doi chung 0 | goc 100.0 | mau thuan 30.8 | mau thuan + viet lai 27.5 | n train 240
+seed 2 attention 0 doi chung 1 | goc 99.2 | mau thuan 99.6 | mau thuan + viet lai 92.9 | n train 240
+seed 2 attention 1 doi chung 0 | goc 100.0 | mau thuan 65.0 | mau thuan + viet lai 39.2 | n train 240
+seed 2 attention 1 doi chung 1 | goc 100.0 | mau thuan 100.0 | mau thuan + viet lai 97.1 | n train 240
+
+== nguon dao dong, 10 seed x 2 tap x 2 k
+lap goc (10, 4) tb 54.3, thap nhat 6.9, cao nhat 100.0 | phan tong binh phuong: seed 80%, so task 2%, danh tinh task 3%, tuong tac 15% | duoi 50%: 17/40
+doi chung (10, 4) tb 97.9, thap nhat 73.9, cao nhat 100.0 | phan tong binh phuong: seed 17%, so task 7%, danh tinh task 6%, tuong tac 70% | duoi 50%: 0/40
+
+== baseline khong hoc
+mean toan input {'cos_goc': 97.1, 'cos_vl': 94.4, 'cos_mt': 33.3, 'cos_mtvl': 27.9, 'cos_goc_cuoi': 93.3, 'cos_vl_cuoi': 89.4, 'cos_mt_cuoi': 32.2, 'cos_mtvl_cuoi': 29.2, 'maha_goc': 100.0, 'maha_vl': 95.0, 'maha_mt': 54.4, 'maha_mtvl': 31.7, 'maha_goc_cuoi': 100.0, 'maha_vl_cuoi': 95.0, 'maha_mt_cuoi': 50.6, 'maha_mtvl_cuoi': 35.4}
+vung chi dan, biet ranh gioi luc test {'cos_goc': 100.0, 'cos_vl': 83.9, 'cos_mt': 100.0, 'cos_mtvl': 84.6, 'cos_goc_cuoi': 95.7, 'cos_vl_cuoi': 90.0, 'cos_mt_cuoi': 87.5, 'cos_mtvl_cuoi': 60.4, 'maha_goc': 100.0, 'maha_vl': 91.1, 'maha_mt': 100.0, 'maha_mtvl': 87.5, 'maha_goc_cuoi': 100.0, 'maha_vl_cuoi': 99.4, 'maha_mt_cuoi': 100.0, 'maha_mtvl_cuoi': 85.0}
+16 token dau {'cos_goc': 100.0, 'cos_vl': 50.0, 'cos_mt': 99.4, 'cos_mtvl': 67.9, 'cos_goc_cuoi': 25.2, 'cos_vl_cuoi': 31.1, 'cos_mt_cuoi': 20.3, 'cos_mtvl_cuoi': 27.5, 'maha_goc': 100.0, 'maha_vl': 51.7, 'maha_mt': 100.0, 'maha_mtvl': 56.7, 'maha_goc_cuoi': 13.3, 'maha_vl_cuoi': 15.6, 'maha_mt_cuoi': 15.0, 'maha_mtvl_cuoi': 29.6}
+32 token dau {'cos_goc': 100.0, 'cos_vl': 92.8, 'cos_mt': 96.9, 'cos_mtvl': 86.7, 'cos_goc_cuoi': 51.4, 'cos_vl_cuoi': 43.3, 'cos_mt_cuoi': 30.3, 'cos_mtvl_cuoi': 30.4, 'maha_goc': 100.0, 'maha_vl': 94.4, 'maha_mt': 100.0, 'maha_mtvl': 95.4, 'maha_goc_cuoi': 53.8, 'maha_vl_cuoi': 53.3, 'maha_mt_cuoi': 36.9, 'maha_mtvl_cuoi': 44.6}
+16 token dau + 16 token cuoi {'cos_goc': 100.0, 'cos_vl': 61.1, 'cos_mt': 96.1, 'cos_mtvl': 57.1, 'cos_goc_cuoi': 61.4, 'cos_vl_cuoi': 51.7, 'cos_mt_cuoi': 53.6, 'cos_mtvl_cuoi': 34.2, 'maha_goc': 100.0, 'maha_vl': 63.9, 'maha_mt': 100.0, 'maha_mtvl': 59.6, 'maha_goc_cuoi': 57.6, 'maha_vl_cuoi': 65.6, 'maha_mt_cuoi': 58.3, 'maha_mtvl_cuoi': 47.9}

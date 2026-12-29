@@ -1,0 +1,15 @@
+group,row,id,intent
+0,2330,30_00037_18,BuyBusTicket
+0,3009,28_00099_14,ReserveCar
+1,2340,4_00106_8,BuyBusTicket
+1,2937,13_00123_6,PlayMovie
+1,3154,15_00035_10,ScheduleVisit
+2,2397,22_00024_22,BuyEventTickets
+2,2905,32_00054_8,PlayMedia
+2,2956,22_00127_26,PlayMovie
+2,3160,30_00083_6,ScheduleVisit
+3,2448,30_00056_8,FindBus
+3,3195,27_00093_24,SearchHotel
+4,2782,24_00074_14,GetTimesForMovie
+4,3063,34_00031_8,ReserveHotel
+4,3246,26_00014_8,SearchHouse

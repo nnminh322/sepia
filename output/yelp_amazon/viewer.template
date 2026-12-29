@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yelp → Amazon · Tỷ lệ mẫu nhận KD</title>
+<style>
+:root{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f5f6f4;color:#1c333b;--blue:#126395;--orange:#bc5020}
+*{box-sizing:border-box}
+body{max-width:1030px;margin:2.2rem auto;padding:0 18px 32px}
+h1{font-size:clamp(1.8rem,4.1vw,2.85rem);letter-spacing:-.04em;line-height:1.12;margin:.45em 0 .2em}
+h2{font-size:1.13rem;margin:0 0 8px;letter-spacing:-.02em}
+section{background:#fff;border:1px solid #dce1df;border-radius:12px;padding:1.15rem;margin-top:16px}
+.small,.subtitle{font-size:.9rem;color:#536972} .eyebrow{font-size:12px;color:#036466;letter-spacing:1.6px;font-weight:700}
+.controls,.legend{display:flex;flex-wrap:wrap;gap:.8em;align-items:baseline}
+.controls{margin:1.55em 0 .8em}label{font-size:.9em;font-weight:600}
+select{background:white;color:inherit;padding:.45em .6em;border:1px solid #c9d3d5;border-radius:6px;font:inherit;margin-left:5px}
+.legend{font-size:.9em;justify-content:center;font-weight:600}
+.rnd{color:var(--orange)}.sig{color:var(--blue)}
+table{border-collapse:collapse;font-size:.91rem;white-space:nowrap;width:100%;font-variant-numeric:tabular-nums}
+.scroll{overflow:auto}td,th{padding:.52em .7em;text-align:right;border-bottom:1px solid #e4e9e9}
+td:first-child,th:first-child{text-align:left}th{font-weight:550;color:#5a6b72;font-size:.9em}
+tr:last-child td{border-bottom:0}
+td.mean{font-weight:bold;background:#f0f6f8}.compare{background:#fbf8f1}
+svg{display:block;width:100%;min-width:530px;max-width:900px;margin:auto}svg text{font-family:inherit;font-size:13px}
+#readout{min-height:1.5em;font-size:.95em;margin-top:.8em}
+#mainNotes{border-left:3px solid #218383;padding-left:.7em}
+details{margin-top:1em}summary{cursor:pointer}
+</style>
+<div class="eyebrow">YELP → AMAZON &nbsp; / &nbsp; T5-LARGE &nbsp; / &nbsp; 5 SEED</div>
+<h1>Bao nhiêu câu nên nhận KD?</h1>
+<div class="subtitle">128 mẫu học · Một teacher Yelp · 32 bước LoRA · Cấp đúng task ID</div>
+<div class="controls">
+<label>Tập chấm<select id="split"><option value="predictions">192 câu vòng A–G</option><option value="confirm">192 câu mới</option></select></label>
+<label>Chỉ số<select id="metric"><option value="em">EM (%) ↑</option><option value="nll">NLL mỗi token ↓</option><option value="forced">Buộc chọn nhãn (%) ↑</option></select></label>
+<label>Hiển thị<select id="seed"><option value="mean">Trung bình 5 seed</option><option>7</option><option>17</option><option>27</option><option>37</option><option>47</option></select></label>
+</div>
+<section>
+<div class="legend"><span class="rnd">◆ Chọn ngẫu nhiên</span><span class="sig">● SigRoute theo thứ hạng</span><span>■ Mốc chung</span></div>
+<div class="scroll"><svg viewBox="0 0 830 330" id="plot" role="img" aria-label="So sánh ngẫu nhiên và SigRoute theo tỷ lệ mẫu nhận KD"></svg></div>
+<div id="readout"></div>
+<div class="small" id="description"></div>
+</section>
+<section><h2>Kết quả theo seed</h2>
+<div class="scroll"><table><thead><tr><th>Chọn câu</th><th>Số câu KD</th><th>7</th><th>17</th><th>27</th><th>37</th><th>47</th><th>TB</th><th>SD</th></tr></thead><tbody id="runs"></tbody></table></div></section>
+<section><h2>Chênh lệch EM ghép cặp</h2>
+<p class="small">Nhánh đầu trừ nhánh sau, theo điểm phần trăm. Khoảng t 95% tính trên 5 hiệu theo seed. Các cột cuối đếm số seed.</p>
+<div class="scroll"><table><thead><tr><th>So sánh</th><th>Δ EM</th><th>Khoảng 95%</th><th>Bỏ seed 7</th><th>Thắng</th><th>Hòa</th><th>Thua</th></tr></thead><tbody id="diffs"></tbody></table></div>
+<details><summary>Cách đọc kết quả</summary>
+<p class="small">Hai nhánh dùng cùng dữ liệu, khởi tạo, minibatch và dropout trong mỗi seed. SigRoute chọn câu theo chênh lệch giữa điểm Yelp và điểm cao nhất của đối thủ cũ. Mặt nạ 50% khớp 64 câu Yelp ở thí nghiệm trước. Tỷ lệ 25% và 75% là mở rộng của phép chọn. Các tập con lồng nhau, giữ nguyên trong hai epoch.</p>
+<p class="small">Các mức có KD giữ cùng tổng hệ số mỗi epoch. Hệ số từng câu tỷ lệ với độ gần Yelp và xác suất Yelp gán cho nhãn đúng. Tốc độ cập nhật và KL thực có thể khác nhau. Tất cả các nhánh dùng chung supervised loss Geometry. Khoảng 95% chỉ mô tả biến thiên theo seed trên bộ dữ liệu đã cố định, không điều chỉnh nhiều phép so.</p></details>
+</section>
+<script>
+const {runs,summary,contrasts}=__RESULTS__;
+const $=id=>document.getElementById(id), seeds=[7,17,27,37,47];
+const fmt=(x,k=2)=>Number(x).toFixed(k).replace('.',','),signed=x=>(x>0?'+':'')+fmt(x);
+const mean=a=>a.reduce((x,y)=>x+y,0)/a.length, sd=a=>Math.sqrt(a.reduce((s,v)=>s+(v-mean(a))**2,0)/(a.length-1));
+function name(a){return a==='none'?'0%':a==='all'?'100%':(a.startsWith('sig')?'SigRoute ':'Random ')+a.slice(3)+'%'}
+function render(){
+ const sp=$('split').value,metric=$('metric').value,seed=$('seed').value,k=metric==='nll'?3:2;
+ const rows=summary.filter(z=>z.split===sp), ss=runs.filter(z=>z.split===sp);
+ const map={}; for(const d of rows){const v=seeds.map(i=>+ss.find(z=>z.arm===d.arm&&+z.seed===i)[metric]);map[d.arm]={v,m:mean(v),sd:sd(v),rate:+d.rate};}
+ const val=a=>seed==='mean'?map[a].m:map[a].v[seeds.indexOf(+seed)];
+ const points=Object.keys(map).map(val);
+ const step=metric==='nll'?.01:1,bot=Math.floor(Math.min(...points)/step)*step-step,top=Math.ceil(Math.max(...points)/step)*step+step;
+ const X=t=>80+6.78*t,Y=x=>270-222*(x-bot)/(top-bot);
+ let svg='';
+ for(let i=0;i<=4;i++){const y=bot+(top-bot)*i/4;svg+='<path d="M66 '+Y(y)+'h708" stroke="#e4eaed"/><text x="56" y="'+(Y(y)+4)+'" text-anchor="end" fill="#596c76">'+fmt(y,metric==='nll'?3:1)+'</text>'}
+ const rates=[0,25,50,75,100];
+ function arm(key,t){return t===0?'none':t===100?'all':key+t}
+ for(const rate of rates)svg+='<text x="'+X(rate)+'" y="300" text-anchor="middle">'+rate+'%</text>';
+ for(const [key,color] of [['rnd','#bc5020'],['sig','#126395']]){
+   const xy=rates.map(t=>[X(t),Y(val(arm(key,t)))]);
+   svg+='<polyline fill="none" stroke="'+color+'" stroke-width="2.5" '+(key==='rnd'?'stroke-dasharray="6 4"':'')+' points="'+xy.map(t=>t.join(',')).join(' ')+'"/>';
+ }
+ for(const a in map){
+  const rate=map[a].rate,x=X(rate),y=Y(val(a)),common=rate===0||rate===100,sig=a.startsWith('sig');
+  const fill=common?'#173843':sig?'#126395':'#bc5020',above=common||val(a)>val(arm(sig?'rnd':'sig',rate))||(sig&&val(a)===val('rnd'+rate));
+  svg+='<g fill="'+fill+'"><title>'+name(a)+' · '+fmt(val(a),k)+'</title>';
+  svg+=sig?'<circle cx="'+x+'" cy="'+y+'" r="5" stroke="white"/>':'<rect x="'+(x-5)+'" y="'+(y-5)+'" width="10" height="10" transform="rotate('+(common?0:45)+' '+x+' '+y+')" stroke="white"/>';
+  svg+='<text text-anchor="middle" x="'+x+'" y="'+(y+(above?-14:23))+'" font-weight="650" stroke="white" paint-order="stroke" stroke-width="4">'+fmt(val(a),k)+'</text></g>';
+ }
+ $('plot').innerHTML=svg;
+ const gap=val('sig50')-val('rnd50');
+ $('readout').textContent='Ở 50%, SigRoute trừ random bằng '+(gap>0?'+':'')+fmt(gap,k)+(metric==='nll'?' NLL.':' điểm phần trăm.');
+ $('description').textContent=(sp==='confirm'?'Tập mới có 0%, 50%, 100% theo kế hoạch ban đầu, thêm 25% và 75% để thăm dò. ':'')+'Trục dọc tự điều chỉnh. Chỉ các điểm đánh dấu đã được đo. Các bảng bên dưới luôn hiển thị đủ 5 seed.';
+ $('runs').innerHTML=rows.map(d=>{
+  const a=d.arm,r=map[a];
+  return '<tr><td class="'+a.slice(0,3)+'">'+name(a)+'</td><td>'+r.rate*1.28+'</td>'+r.v.map(v=>'<td>'+fmt(v,k)+'</td>').join('')+'<td class="mean">'+fmt(r.m,k)+'</td><td>'+fmt(r.sd,k)+'</td></tr>';
+ }).join('');
+ $('diffs').innerHTML=contrasts.filter(z=>z.split===sp).map(d=>{
+  let [a,b]=d.contrast.split('-');
+  return '<tr class="'+(d.contrast==='sig50-rnd50'?'compare':'')+'"><td>'+name(a)+' − '+name(b)+'</td><td>'+signed(d.mean)+'</td><td>['+signed(d.low)+' đến '+signed(d.high)+']</td><td>'+signed(d.without7)+'</td><td>'+d.win+'</td><td>'+d.tie+'</td><td>'+d.loss+'</td></tr>';
+ }).join('');
+}
+for(const k of ['split','metric','seed'])$(k).onchange=render;
+render();
+</script></html>

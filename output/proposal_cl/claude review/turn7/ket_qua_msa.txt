@@ -1,0 +1,12 @@
+do do	cung task	cung ho	khac ho	nhan dung task (30 lan)	AUC cung ho/khac ho	tuong quan trong tung dich [95%]	muc dung cua nguon duoc chon
+MSA trung binh token	0.471	0.473	0.472	3	0.49	-0.13 [-0.35, +0.08]	43.42
+MSA tung token	0.526	0.525	0.522	2	0.50	-0.13 [-0.36, +0.09]	41.12
+CKA bieu dien	0.878	0.824	0.832	9	0.50	-0.09 [-0.31, +0.11]	45.59
+CKA phan thay doi	0.650	0.560	0.537	10	0.54	-0.14 [-0.41, +0.12]	46.46
+cosine trong so	0.014	0.003	0.001	28	0.84	+0.28 [+0.01, +0.53]	53.06
+loi do tren 32 cau (nll)						+0.37 [+0.12, +0.60]	51.37
+do dung tren 32 cau						+0.65 [+0.38, +0.84]	59.31
+chon ngau nhien 43.14 tot nhat co the 59.78
+MSA voi T5 goc: {'mnli': np.float64(0.53), 'cb': np.float64(0.47), 'wic': np.float64(0.44), 'copa': np.float64(0.47), 'qqp': np.float64(0.48), 'boolq': np.float64(0.47), 'rte': np.float64(0.45), 'imdb': np.float64(0.46), 'yelp': np.float64(0.48), 'amazon': np.float64(0.47), 'sst2': np.float64(0.47), 'dbpedia': np.float64(0.51), 'agnews': np.float64(0.46), 'multirc': np.float64(0.49), 'yahoo': np.float64(0.4)}
+g1 cung task tru khac task -0.0007 [-0.0119, +0.0109], do lech giua cac diem 0.25; chi diem cua task dich -0.0387
+g2 cung task tru khac task +0.0032 [-0.0067, +0.0131], do lech giua cac diem 0.25; chi diem cua task dich -0.0343
